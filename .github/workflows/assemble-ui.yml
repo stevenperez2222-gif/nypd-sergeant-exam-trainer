@@ -1,0 +1,28 @@
+name: Assemble website source
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'transfer/html-*.bin'
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Assemble and validate
+        run: |
+          cat transfer/html-*.bin > src/public/index.html
+          node --check src/api/chat.js
+          node --check src/api/_auth.js
+          node --check src/api/questions.js
+          node validate_bank.js
+          rm -rf transfer
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add polished study dashboard and Patrol Guide AI chat"
+          git push
