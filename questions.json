@@ -3867,7 +3867,7 @@
       "Place all five in the pen if the arresting officers remain nearby."
     ],
     "correct": 1,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: The reason and amount of time, charge, and prisoner’s name, gender, and age. See page 1, para. 2.",
+    "explanation": "210-08, 5(c), addresses the holding-pen requirement tested here: “Do not place more prisoners in the pen than can reasonably be accommodated, considering both capacity and expected detention time.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
     "why": [
       "Incorrect. The restriction applies at all times.",
       "Correct. PG 210-08 step 5(c) prohibits more prisoners than can reasonably be accommodated and requires consideration of detention duration.",
@@ -4203,7 +4203,7 @@
       "The prisoner is searched only if the arresting officer requests it."
     ],
     "correct": 1,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Attorney’s name, address, telephone number; name and address of the person who retained the attorney; whether the prisoner was interviewed; and arrival/departure times. See page 2, para. 9.",
+    "explanation": "210-08, 5(d), addresses the holding-pen requirement tested here: “The prisoner’s clothing and person are thoroughly searched; generally, a female prisoner is searched by a female police attendant or female uniformed member.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
     "why": [
       "Incorrect. The search must be thorough and occurs before placement.",
       "Correct. Step 5(d) requires a thorough search before placement and states that female prisoners will generally be searched by a female attendant or female uniformed member.",
@@ -4299,7 +4299,7 @@
       "Only firearms and knives."
     ],
     "correct": 2,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: The prisoner has been detained more than four hours. See page 2, para. 10.",
+    "explanation": "210-08, 5(f), addresses the holding-pen requirement tested here: “Belts, neckties, shoelaces, drawstrings, jackets, overcoats, and similar outer garments.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
     "why": [
       "Incorrect. The list is broader and tied to the potential for misuse.",
       "Incorrect. The desk officer must ensure removal when the items could be used for suicide or assault; it is not voluntary.",
@@ -4443,7 +4443,7 @@
       "Allow mixed-gender detention when the holding pen is not full."
     ],
     "correct": 1,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: The prisoner must be permitted to use those telephone privileges later. See page 2, para. 13.",
+    "explanation": "210-08, 5(g)–(h), addresses the holding-pen requirement tested here: “Never detain male and female prisoners together or adult and juvenile prisoners together; juveniles must be held in the designated juvenile area.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
     "why": [
       "Incorrect. The procedure separately prohibits adult/juvenile commingling.",
       "Correct. Steps 5(g)–(h) prohibit male/female and adult/juvenile prisoners from being held in the same pen and require juveniles in the designated area.",
@@ -4491,7 +4491,7 @@
       "The prisoner is checked only at the next 30-minute inspection."
     ],
     "correct": 0,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Do not confine the female prisoner with a nursing baby in a cell; assign a female police attendant or female uniformed member as guard if available within the command. See page 2, para. 14.",
+    "explanation": "210-08, 5(i), addresses the holding-pen requirement tested here: “A member of the service continues to monitor the prisoner closely.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
     "why": [
       "Correct. Step 5(i) requires close continued monitoring when a prisoner is isolated for threats, fighting, disruption, or any other reason.",
       "Incorrect. The decision to separate does not automatically end when the other prisoner leaves; continued monitoring remains required while isolated.",
@@ -4539,7 +4539,7 @@
       "Assign a female uniformed member to escort the prisoner to the restroom, ensure the issuing member notes it on the Prisoner Holding Pen Roster, and make a Command Log margin entry next to the arrest entry."
     ],
     "correct": 3,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Have the child delivered to a responsible family member or to a hospital. See page 2, para. 15.",
+    "explanation": "210-08, 5(j), addresses the holding-pen requirement tested here: “Assign a female uniformed member to escort the prisoner to the restroom, ensure the issuing member notes it on the Prisoner Holding Pen Roster, and make a Command Log margin entry next to the arrest entry.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
     "why": [
       "Incorrect. Products must be issued upon request, not deferred until court.",
       "Incorrect. The procedure requires an escort and documentation.",
@@ -4587,7 +4587,7 @@
       "Comply with PG 208-83, “Arrests – Religious Head Covering Guidelines,” as necessary."
     ],
     "correct": 3,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: The desk officer or borough court section supervisor. See page 3, para. 16.",
+    "explanation": "210-08, 5(e) and Additional Data, Prisoner Conflicts, addresses the holding-pen requirement tested here: “Comply with PG 208-83, “Arrests – Religious Head Covering Guidelines,” as necessary.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
     "why": [
       "Incorrect. The procedure does not authorize blanket removal; the referenced guideline controls.",
       "Incorrect. The operations coordinator is not the specified procedure or decision authority.",
@@ -4635,7 +4635,7 @@
       "The other prisoner’s name and arrest number, plus an indication of why separation is necessary."
     ],
     "correct": 3,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: When assigning an escorting officer would result in overtime. See page 3, para. 16(a).",
+    "explanation": "210-08, 5(e) and Additional Data, Prisoner Conflicts, addresses the holding-pen requirement tested here: “The other prisoner’s name and arrest number, plus an indication of why separation is necessary.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
     "why": [
       "Incorrect. The required identifying details and reason are omitted.",
       "Incorrect. Sensitive reasons should not be disclosed on the slip; use investigator contact details.",
@@ -4683,7 +4683,7 @@
       "Enter the assigned investigator’s name and telephone number so detention personnel can obtain further information, rather than recording the confidential reason; keep the prisoners separated if the investigator cannot be reached."
     ],
     "correct": 3,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: For prisoners having different destinations, such as female cells or a hospital. See page 3, para. 16(b).",
+    "explanation": "210-08, the cited section, addresses the holding-pen requirement tested here: “Enter the assigned investigator’s name and telephone number so detention personnel can obtain further information, rather than recording the confidential reason; keep the prisoners separated if the investigator cannot be reached.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
     "why": [
       "Incorrect. Recording the sensitive reason could compromise confidentiality; investigator contact information is used instead.",
       "Incorrect. The prisoners must remain separated, and the required contact information must be recorded.",
@@ -4803,7 +4803,7 @@
       "Command Log only, with no separate roster."
     ],
     "correct": 1,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Transport chains or handcuffs. See page 3, para. 21(a).",
+    "explanation": "210-08, 1, addresses the holding-pen requirement tested here: “PRISONER HOLDING PEN ROSTER (PD244-1410), with a copy maintained at the desk and completed forms filed every 24 hours.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
     "why": [
       "Incorrect. The Prisoner Roster is a separate record and does not replace the holding-pen roster.",
       "Correct. PG 210-08 step 1 requires PD244-1410, a copy at the desk, and filing completed forms at the end of each 24-hour period.",
@@ -4851,7 +4851,7 @@
       "A designated member must inspect and check each prisoner’s condition every thirty minutes; prisoners must not be left unattended."
     ],
     "correct": 3,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Transport chains must be used. See page 3, para. 21(a).",
+    "explanation": "210-08, 2, addresses the holding-pen requirement tested here: “A designated member must inspect and check each prisoner’s condition every thirty minutes; prisoners must not be left unattended.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
     "why": [
       "Incorrect. The procedure requires regular 30-minute checks in addition to supervisory inspections.",
       "Incorrect. Inspections are routine and not request-triggered.",
@@ -4899,7 +4899,7 @@
       "Only injuries or unusual behavior reported by the prisoner."
     ],
     "correct": 1,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: That the transport chains are in double-lock mode. See page 3, para. 21(b).",
+    "explanation": "210-08, 4, addresses the holding-pen requirement tested here: “Inspection results, the prisoner’s condition, and the prisoner’s position.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
     "why": [
       "Incorrect. The required entries include more than the supervisor’s identity and time.",
       "Correct. Step 4 requires the supervisor to record results, prisoner condition, and position under the appropriate captions.",
@@ -4947,7 +4947,7 @@
       "The desk officer must approve the extension and the reason must be documented in the Command Log."
     ],
     "correct": 3,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: That all prisoners are secured to transport chains or rear handcuffed, as appropriate. See page 3, para. 22.",
+    "explanation": "210-08, 5(a), addresses the holding-pen requirement tested here: “The desk officer must approve the extension and the reason must be documented in the Command Log.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
     "why": [
       "Incorrect. The desk officer is the approving authority for command holding pens; the reason must be logged.",
       "Incorrect. The arresting officer is not the approving authority and documentation is required.",
@@ -4995,7 +4995,7 @@
       "Do not detain the prisoner in the holding pen; comply with PG 210-04 when appropriate."
     ],
     "correct": 3,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Ride in the transporting vehicle and keep prisoners under constant surveillance. See page 4, para. 27.",
+    "explanation": "210-08, 5(b), addresses the holding-pen requirement tested here: “Do not detain the prisoner in the holding pen; comply with PG 210-04 when appropriate.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
     "why": [
       "Incorrect. The prohibition applies regardless of whether other prisoners are present.",
       "Incorrect. More frequent checks do not override the prohibition.",
