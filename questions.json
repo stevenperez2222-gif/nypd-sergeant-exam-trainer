@@ -7039,7 +7039,7 @@
       "In writing to the commanding officer."
     ],
     "correct": 3,
-    "explanation": "Step 7 lists those specialized personnel, including applicable Conditions Team and Neighborhood Safety Team supervisors.",
+    "explanation": "202-19, 20, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “In writing to the commanding officer.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. The procedure directs the recommendation to the CO, not directly to Personnel.",
       "Incorrect. The procedure specifies a written submission to the CO.",
@@ -7063,7 +7063,7 @@
       "Visit each location once at the same scheduled time every day."
     ],
     "correct": 2,
-    "explanation": "Step 9 requires inspection and signature of the digital Activity Log each week.",
+    "explanation": "202-19, 21, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Visit various locations within the command at different times.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. The procedure requires personal visits, not reliance solely on radio checks.",
       "Incorrect. The procedure assigns this duty to the patrol supervisor.",
@@ -7087,7 +7087,7 @@
       "By the fifth day of the month."
     ],
     "correct": 3,
-    "explanation": "Step 10(a) sets the deadline at within seven days following the month for which the reports were submitted.",
+    "explanation": "202-19, 22(a), assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “By the fifth day of the month.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. The procedure sets a recurring deadline, not a request-based one.",
       "Incorrect. The report covers the previous month and is delivered in the following month.",
@@ -7111,7 +7111,7 @@
       "Respond to all such arrests; for a felony arrest, reassign it to a uniformed member and ensure evidence, interviews, and points of contact are preserved and forwarded."
     ],
     "correct": 3,
-    "explanation": "Step 11 directs the lieutenant to review and approve subordinate schedules weekly.",
+    "explanation": "202-19, 23, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Respond to all such arrests; for a felony arrest, reassign it to a uniformed member and ensure evidence, interviews, and points of contact are preserved and forwarded.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. The patrol supervisor has an immediate response and supervisory role; the task is not deferred until arraignment.",
       "Incorrect. The procedure specifies reassignment of felony arrests to a uniformed member, not every arrest to a detective.",
@@ -7135,7 +7135,7 @@
       "Assign the switchboard operator to monitor it."
     ],
     "correct": 0,
-    "explanation": "Step 9 directs the operations coordinator to supervise the principal administrative associate assigned to the command.",
+    "explanation": "202-18, 5, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Operate and monitor the base radio.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Correct. Step 5 directs the desk officer to operate and monitor the base radio.",
       "Incorrect. The duty is not conditional on the patrol supervisor’s radio status.",
@@ -7159,7 +7159,7 @@
       "An estimate of available personnel without using CPR System Roll Call."
     ],
     "correct": 0,
-    "explanation": "Step 10 requires a Command Log entry whenever leaving or returning to the command during the tour, including the reason.",
+    "explanation": "202-18, 9, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “A complete rundown of command resources listed in the CPR System Roll Call.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Correct. Step 9 requires a complete rundown of command resources listed in CPR System Roll Call.",
       "Incorrect. The initial rundown is complete; changes are reported separately as they occur.",
@@ -7183,7 +7183,7 @@
       "Record the absence but take no further action until the member calls."
     ],
     "correct": 1,
-    "explanation": "Step 11 specifically directs the operations coordinator to supervise the arrest processing officer.",
+    "explanation": "202-18, 10, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Conduct an immediate investigation; if the member remains unaccounted for after two hours, comply with A.G. 324-17.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. Operations Coordinator notification alone does not satisfy the immediate-investigation requirement.",
       "Correct. Step 10 requires an immediate investigation and compliance with A.G. 324-17 if the member remains unaccounted for after two hours.",
@@ -7207,7 +7207,7 @@
       "Tax number(s) and overtime hours."
     ],
     "correct": 2,
-    "explanation": "Step 16(c) requires the applicable portions of the NYPD Recycling Report and Plan to be submitted by email by June 1 annually.",
+    "explanation": "202-18, 11, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Tax number(s), tour assignment, and assigned vehicle information, if applicable.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. Tax numbers and vehicle information are also required.",
       "Incorrect. Name and shield number alone do not satisfy the specified DAS fields.",
@@ -7231,7 +7231,7 @@
       "The operations coordinator."
     ],
     "correct": 0,
-    "explanation": "Step 12 directs the lieutenant to query the NYPD 360 CCRB Dashboard regularly to identify and review complaints pertaining to the command’s specialized personnel.",
+    "explanation": "202-19, 13(b), assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Internal Affairs Bureau.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Correct. Step 13(b) directs all RMP seatbelt vandalism to IAB.",
       "Incorrect. Fleet Services is not the required recipient for vandalism.",
@@ -7255,7 +7255,7 @@
       "Make a Command Log entry only and leave the investigation to the next tour."
     ],
     "correct": 0,
-    "explanation": "Step 13(a)(1) assigns assisting the commanding officer in identifying major crime and quality-of-life problems affecting the command.",
+    "explanation": "202-19, 14, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Conduct investigations and submit reports as required, including member injuries and Department property damage.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Correct. Step 14 requires investigations and reports, including member injuries and Department property damage.",
       "Incorrect. The procedure is not limited to injuries requiring hospitalization.",
@@ -7279,7 +7279,7 @@
       "Return home and end the tour."
     ],
     "correct": 0,
-    "explanation": "Step 13(a)(2)–(4) calls for analysis, designing a response using command, Department and community resources (and other agencies where possible), and implementing the response.",
+    "explanation": "202-19, 17, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Report to the lieutenant platoon commander or desk officer for reassignment.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Correct. Step 17 directs scooter-duty members to report to the lieutenant platoon commander or desk officer for reassignment when conditions make operation dangerous.",
       "Incorrect. The specified reassignment authority is the lieutenant platoon commander or desk officer.",
@@ -7303,7 +7303,7 @@
       "10-90F1, 10-90F2, 10-90J1, 10-90J2, 10-92F, 10-92J, 10-93F, and 10-93J."
     ],
     "correct": 3,
-    "explanation": "Step 8 requires the coordinator to supervise command staff and ensure proper uniform and performance of a necessary police function.",
+    "explanation": "202-18, 12, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “10-90F1, 10-90F2, 10-90J1, 10-90J2, 10-92F, 10-92J, 10-93F, and 10-93J.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. This omits several listed dispositions.",
       "Incorrect. The requirement is tied to listed codes, not whether an arrest occurred.",
@@ -7327,7 +7327,7 @@
       "Permit access because federal officers are automatically authorized."
     ],
     "correct": 0,
-    "explanation": "Step 14 specifies close liaison with the Borough Community Affairs Coordinator and the Chief, Community Affairs.",
+    "explanation": "202-18, 13 and note, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Do not permit access.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Correct. The note to step 13 prohibits non-local law enforcement access absent a warrant or listed exception.",
       "Incorrect. Identification does not replace a warrant or listed exception.",
@@ -7351,7 +7351,7 @@
       "Review paperwork only after the prisoner is transferred to court."
     ],
     "correct": 0,
-    "explanation": "Step 17 requires appropriate custodial staffing, identification of cleanliness deficiencies for correction, and keeping FMS apprised of important cleanliness matters.",
+    "explanation": "202-18, 14(e), assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Directly supervise in conjunction with the operations coordinator, monitor processing, and periodically inspect the area, prisoner count, and time in command.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Correct. Step 14(e) assigns direct desk-officer supervision in conjunction with the operations coordinator and requires monitoring and periodic inspection.",
       "Incorrect. The procedure assigns shared supervisory responsibility.",
@@ -7375,7 +7375,7 @@
       "Only during the first platoon."
     ],
     "correct": 1,
-    "explanation": "Step 4 assigns review and supervision of the maintenance of command records and files.",
+    "explanation": "202-18, 15, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “On each tour.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. The sheet is prepared each tour, not only after reassignment.",
       "Correct. Step 15 requires preparation on each tour.",
@@ -7399,7 +7399,7 @@
       "Only whether the rooms are occupied during roll call."
     ],
     "correct": 0,
-    "explanation": "Step 5 requires ensuring members work within the correct and authorized chart relative to their assignment.",
+    "explanation": "202-18, 16(a), assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Structural defects that could permit persons outside to see into these private areas.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Correct. Step 16(a) requires a personal check for structural defects permitting outside visual access and immediate corrective action when circumstances dictate.",
       "Incorrect. The inspection is proactive and is not limited to complaints.",
@@ -7423,7 +7423,7 @@
       "Parking facilities and surrounding streets/sidewalks for illegal parking or vehicle violations, plus public-access routes for cleanliness, clutter, and obstacles."
     ],
     "correct": 3,
-    "explanation": "Step 7 assigns coordination of the command safety programs, including OSHA, to the operations coordinator.",
+    "explanation": "202-18, 17, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Parking facilities and surrounding streets/sidewalks for illegal parking or vehicle violations, plus public-access routes for cleanliness, clutter, and obstacles.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. It includes more than hydrants and requires review of accessible routes.",
       "Incorrect. The inspection extends beyond the command garage.",
@@ -7447,7 +7447,7 @@
       "FINEST messages affecting the command or its members, and Department directives; disseminate information affecting the command as appropriate."
     ],
     "correct": 3,
-    "explanation": "Step 12 states that the operations coordinator performs tours as designated by the commanding officer.",
+    "explanation": "202-18, 19(b)–(c), assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “FINEST messages affecting the command or its members, and Department directives; disseminate information affecting the command as appropriate.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. The desk officer must monitor these sources directly, not only forwarded messages.",
       "Incorrect. The procedure concerns Department information sources, not personal email.",
@@ -7471,7 +7471,7 @@
       "Keep it in personal notes for the next tour."
     ],
     "correct": 0,
-    "explanation": "Step 13 authorizes representation of the commanding officer at civic and fraternal meetings within the command when designated.",
+    "explanation": "202-18, 19(d), assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Relay it to the outgoing platoon or appropriate command personnel, as required.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Correct. Step 19(d) requires important or actionable information to be relayed to the outgoing platoon or appropriate command personnel.",
       "Incorrect. The information must be relayed, not left for the next tour to discover.",
@@ -7495,7 +7495,7 @@
       "Notify only the operations coordinator and remove the vehicle from service."
     ],
     "correct": 2,
-    "explanation": "Step 15 assigns supervision of maintenance of the command library.",
+    "explanation": "202-18, 21, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Notify the ITB Service Desk and follow its instructions, make a Telephone Record entry, and inform the patrol supervisor.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. The required ITB contact and Telephone Record entry are omitted.",
       "Incorrect. Notification must be made to ITB during the tour; it is not deferred.",
@@ -7519,7 +7519,7 @@
       "Only when the patrol borough commander personally requests it."
     ],
     "correct": 0,
-    "explanation": "Step 5 assigns the operations coordinator responsibility for ensuring members work within the correct and authorized chart for their assignment.",
+    "explanation": "202-18, 22, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “When deemed appropriate by the Commanding Officer, Intelligence Division and/or the precinct, PSA, or transit district commanding officer.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Correct. Step 22 ties the notification to circumstances deemed appropriate by the specified commanding officer(s).",
       "Incorrect. The specified discretion belongs to the Commanding Officer, Intelligence Division and/or command CO, not the operations coordinator.",
@@ -7543,7 +7543,7 @@
       "Only that the property was delivered to final storage."
     ],
     "correct": 2,
-    "explanation": "Step 8 requires the operations coordinator to supervise command staff and ensure they are properly uniformed and performing a necessary police function.",
+    "explanation": "202-18, 23, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Their accuracy and completeness.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. The procedure requires desk-officer certification of the log entry, not merely an officer signature.",
       "Incorrect. The certification covers the entire entry, not just the invoice number.",
@@ -7567,7 +7567,7 @@
       "After the fourth hour and at the end of the tour."
     ],
     "correct": 3,
-    "explanation": "Step 13 provides for the operations coordinator to represent the commanding officer at civic and fraternal meetings within the command when designated.",
+    "explanation": "202-18, 25, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “After the fourth hour and at the end of the tour.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. The procedure specifies the fourth hour and end of tour.",
       "Incorrect. The schedule is tour-based, not calendar-day based.",
@@ -7591,7 +7591,7 @@
       "The community affairs coordinator only."
     ],
     "correct": 1,
-    "explanation": "Step 12 states that the operations coordinator performs tours as designated by the commanding officer.",
+    "explanation": "202-18, 28, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “The commanding officer, executive officer, and operations coordinator.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. These are not the required command-level conferees.",
       "Correct. Step 28 identifies the CO, XO, and operations coordinator as the persons with whom the desk officer confers.",
@@ -7615,7 +7615,7 @@
       "Pertinent information such as injured members and their condition/location, confirmed shots fired, 10-13/10-85 runs, open missing persons, hospitalized prisoners, fixed posts needing relief, pending report sign-offs, and other required information."
     ],
     "correct": 3,
-    "explanation": "Step 14 specifies close liaison with the Borough Community Affairs Coordinator and the Chief, Community Affairs.",
+    "explanation": "202-18, 43, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Pertinent information such as injured members and their condition/location, confirmed shots fired, 10-13/10-85 runs, open missing persons, hospitalized prisoners, fixed posts needing relief, pending report sign-offs, and other required information.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. Overtime names are not the specified final-entry content.",
       "Incorrect. Arrest and summons totals alone omit the required operational handoff details.",
@@ -7639,7 +7639,7 @@
       "Request the borough court section to provide a civilian operator in every instance."
     ],
     "correct": 0,
-    "explanation": "Step 17 addresses appropriate custodial staffing, identifying cleanliness deficiencies for correction, and keeping FMS apprised of important cleanliness matters.",
+    "explanation": "202-18, 35, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Assign a qualified member of the service to operate the patrolwagon; if none is available in the command, request the patrol borough command to assign an operator.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Correct. Step 35 authorizes assignment of a qualified member when a civilian operator is unavailable; if neither is available in the command, request an operator from patrol borough command.",
       "Incorrect. The desk officer must seek a qualified member and then request patrol borough assistance if none is available.",
@@ -11767,7 +11767,7 @@
       "Take the meal only at the command and never relieve another supervisor."
     ],
     "correct": 2,
-    "explanation": "Step 14 directs use of the Salesforce application to assist in supervising and conducting Quality of Life operations, as applicable.",
+    "explanation": "202-19, 16, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Notify the switchboard operator of the meal location and provide the designated meal relief.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. Notification is required when the meal is taken, not only after returning.",
       "Incorrect. Switchboard notification is required; an Activity Log entry alone is insufficient.",
@@ -11791,7 +11791,7 @@
       "The Telephone Record."
     ],
     "correct": 3,
-    "explanation": "Step 15 authorizes attendance at these meetings at the direction of the commanding officer.",
+    "explanation": "202-18, 26, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “The Telephone Record.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. The Interrupted Patrol Log records members entering the command, not telephone communications.",
       "Incorrect. The Telephone Dispatch Log is a separate log with its own certification times.",
@@ -11815,7 +11815,7 @@
       "Delegate all meal arrangements to the operations coordinator."
     ],
     "correct": 1,
-    "explanation": "Step 17 directs the lieutenant to attend public meetings where subordinate members address groups to observe and supervise their performance.",
+    "explanation": "202-18, 27, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Arrange meals and reliefs for those personnel.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. The step concerns personnel assigned to duty in the command facility.",
       "Correct. Step 27 assigns the desk officer responsibility for arranging meals and reliefs for command-facility personnel.",
@@ -11839,7 +11839,7 @@
       "Check repair, availability, and distribution of field/emergency equipment and make entries in pertinent records."
     ],
     "correct": 3,
-    "explanation": "Step 20 requires the lieutenant to be knowledgeable in current orders and procedures and to instruct and test subordinate personnel.",
+    "explanation": "202-18, 29, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Check repair, availability, and distribution of field/emergency equipment and make entries in pertinent records.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. The desk officer must check availability and document the issue; blanket removal is not the stated step.",
       "Incorrect. The procedure requires action and records, not deferral to the next tour.",
@@ -11863,7 +11863,7 @@
       "Forward every form without examining or signing it."
     ],
     "correct": 2,
-    "explanation": "Step 25(b) directs use of OMNIFORM to ensure Juvenile Report System Worksheets were not completed in error, including duplication with an online booking arrest worksheet.",
+    "explanation": "202-18, 30, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Examine, sign, and forward forms and reports as required.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. The procedure requires forwarding as required, not automatic retention.",
       "Incorrect. The procedure assigns the task to the desk officer.",
@@ -11887,7 +11887,7 @@
       "Refuse service until the associate returns."
     ],
     "correct": 1,
-    "explanation": "Step 26(a) directs the special operations lieutenant to respond to incidents where a school safety agent is a victim of an offense in lieu of the patrol supervisor, if working.",
+    "explanation": "202-18, 32, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Accept service and notify the member concerned.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. The desk officer must accept service and notify the member.",
       "Correct. Step 32 directs the desk officer to accept service when the principal administrative associate is absent and notify the member.",
@@ -11911,7 +11911,7 @@
       "Record the notice but do not contact the member."
     ],
     "correct": 1,
-    "explanation": "Step 27 requires regular conferral with the School Safety Division Field Intelligence Unit to develop strategies and coordinate command resources.",
+    "explanation": "202-18, 33, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Make the required notification to the member.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. The desk officer is responsible for making the notification.",
       "Correct. Step 33 assigns these notifications to the desk officer.",
@@ -11959,7 +11959,7 @@
       "Whenever the desk officer approves, without consulting the borough court section."
     ],
     "correct": 2,
-    "explanation": "Step 18 assigns preparation of annual evaluations for subordinate supervisors under the lieutenant’s direct control.",
+    "explanation": "202-18, 35(a), assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Only with prior approval of the borough court section concerned; its assignments have priority over precinct assignments.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. The restriction is not waived when no prisoner is currently being transported.",
       "Incorrect. The required approval is from the borough court section concerned.",
@@ -11983,7 +11983,7 @@
       "Deploy the member if the operations coordinator approves."
     ],
     "correct": 0,
-    "explanation": "Step 19 requires maintaining contact with local school principals and ensuring the youth coordination officer maintains contact with these institutions.",
+    "explanation": "202-18, 38, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Do not deploy the specialized unit member.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Correct. Step 38 expressly prohibits deploying specialized unit personnel unless a specialized unit supervisor is assigned directly and totally to their supervision.",
       "Incorrect. A fixed post is still a deployment without the required supervisor.",
@@ -12031,7 +12031,7 @@
       "Only summonses issued during the current first platoon."
     ],
     "correct": 2,
-    "explanation": "Step 23 assigns supervision and coordination through the auxiliary police coordinator, with recruitment, training, equipment, and integration into problem-solving objectives.",
+    "explanation": "202-18, 42, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Forms and reports, and summonses, prepared or issued during the previous twenty-four hours.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. The requirement is not limited to felony arrests.",
       "Incorrect. The time period is 24 hours and summonses are expressly included.",
@@ -12055,7 +12055,7 @@
       "Wait until the incoming platoon completes roll call."
     ],
     "correct": 0,
-    "explanation": "Step 24 assigns the lieutenant as command liaison to the New York State Office of Victim Services and external State and City victim advocacy agencies.",
+    "explanation": "202-18, 41, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Make all required entries and corresponding changes before the incoming platoon starts.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Correct. Step 41 requires required entries and corresponding changes on CPR System Roll Call before the incoming platoon begins.",
       "Incorrect. The desk officer is responsible for the updates.",
@@ -12079,7 +12079,7 @@
       "Make a Command Log entry only."
     ],
     "correct": 2,
-    "explanation": "Step 25 requires daily review and sign-off of pending Juvenile Report System Worksheets using the On-Line Juvenile Report System.",
+    "explanation": "202-18, 36, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Sign the Personnel Schedule and Time Sheet.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. The Telephone Dispatch Log is unrelated to receptionist timekeeping.",
       "Incorrect. Verbal confirmation does not replace the required signature.",
@@ -12103,7 +12103,7 @@
       "Send them only to the operations coordinator, regardless of the reporting instructions."
     ],
     "correct": 1,
-    "explanation": "Step 25(a) requires a weekly audit and review of Juvenile Report System Worksheets to ensure accuracy.",
+    "explanation": "202-18, 37, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Forward them as required.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
     "why": [
       "Incorrect. The procedure does not direct destruction of reports.",
       "Correct. Step 37 directs the desk officer to forward command receptionist program reports as required.",
