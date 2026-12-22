@@ -6,6 +6,7 @@ on:
     paths:
       - '.github/workflows/assemble-ui.yml'
       - 'transfer/html-*.bin'
+      - 'transfer/trigger.txt'
 permissions:
   contents: write
 jobs:
