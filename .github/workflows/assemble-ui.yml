@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'transfer/html-*.bin'
+      - '.github/workflows/assemble-ui.yml'
 permissions:
   contents: write
 jobs:
@@ -15,6 +16,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
       - name: Assemble and validate
         run: |
+          mkdir -p src/public
           cat transfer/html-*.bin > src/public/index.html
           node --check src/api/chat.js
           node --check src/api/_auth.js
