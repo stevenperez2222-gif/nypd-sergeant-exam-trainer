@@ -1,0 +1,27 @@
+name: Reassemble verified question bank
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'transfer/gzip-*.bin'
+permissions:
+  contents: write
+jobs:
+  reassemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Rebuild and validate question bank
+        run: |
+          cat transfer/gzip-*.bin > /tmp/questions.json.gz
+          gzip -dc /tmp/questions.json.gz > questions.json
+          node validate_bank.js
+          node -e "const q=require('./questions.json'); if(q.length!==500) process.exit(1); console.log('Verified question count:',q.length)"
+          rm -rf transfer
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add questions.json transfer
+          git commit -m "Publish validated 500-question Sergeant exam bank"
+          git push
