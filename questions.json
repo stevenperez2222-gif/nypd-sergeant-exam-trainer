@@ -8412,7 +8412,7 @@
       "In uniform, as primary training instructor and coordinator for all uniformed and civilian members, unless otherwise authorized by the Command Level Training Section CO."
     ],
     "correct": 3,
-    "explanation": "Step 4 requires a master file of key community member and group contact information for disseminating newsworthy community developments.",
+    "explanation": "Step 2 makes the training sergeant primary instructor/coordinator for all uniformed and civilian members and requires uniform unless otherwise authorized.",
     "why": [
       "Incorrect. The scope includes all uniformed and civilian members.",
       "Incorrect. This is an instructional/coordinator assignment, not desk-officer administrative work.",
@@ -8460,7 +8460,7 @@
       "The precinct CO independently sets tours without regard to the Command Level Training Section."
     ],
     "correct": 2,
-    "explanation": "Step 9 requires a copy of every Police Accident Report involving a crossover collision to be faxed to the Corporation Counsel and the Highway District.",
+    "explanation": "Step 5 gives tour direction to the Command Level Training Section CO and requires exposure to all members, including off-tour adjustments.",
     "why": [
       "Incorrect. The desk officer is not the designated authority.",
       "Incorrect. Training may be adjusted outside normal tours.",
@@ -8876,7 +8876,7 @@
       "A member selected by the desk officer attends without command approval."
     ],
     "correct": 0,
-    "explanation": "Step 7 requires duplicate collision reports for limited-access highway collisions to be forwarded daily to the concerned Highway Unit.",
+    "explanation": "Step 7(a) directs the CO to assign an appropriate alternate trainer if the training sergeant cannot attend.",
     "why": [
       "Correct. Step 7(a) directs the CO to assign an appropriate alternate trainer if the training sergeant cannot attend.",
       "Incorrect. The alternate is not automatically the operations coordinator.",
@@ -8900,7 +8900,7 @@
       "Only arrests made by the training sergeant personally."
     ],
     "correct": 0,
-    "explanation": "Step 11 directs reports that cannot be addressed at the precinct level to the Patrol Borough Traffic Safety Coordinator.",
+    "explanation": "Step 9 requires awareness of occurrences and current events at command, borough, and citywide levels.",
     "why": [
       "Correct. Step 9 requires awareness of occurrences and current events at command, borough, and citywide levels.",
       "Incorrect. The procedure does not limit awareness to referrals from the operations coordinator.",
@@ -8924,7 +8924,7 @@
       "Wait for formal complaints before identifying training needs."
     ],
     "correct": 0,
-    "explanation": "Steps 12–14 require identifying collision-prone locations and contributing factors, surveying them, and recommending engineering, enforcement, and education strategies.",
+    "explanation": "Step 11 requires frequent member surveys and feedback regarding training.",
     "why": [
       "Correct. Step 11 requires frequent member surveys and feedback regarding training.",
       "Incorrect. The procedure requires ongoing member feedback, not only an annual evaluation.",
@@ -8948,7 +8948,7 @@
       "Forward the order only to the operations coordinator."
     ],
     "correct": 1,
-    "explanation": "Step 16 requires maintaining a liaison with the city Department of Transportation regarding engineering recommendations.",
+    "explanation": "Step 12 requires frequent checks of current orders/messages and dissemination through training and announcements/roll call.",
     "why": [
       "Incorrect. The information should be relayed promptly, not deferred to the annual cycle.",
       "Correct. Step 12 requires frequent checks of current orders/messages and dissemination through training and announcements/roll call.",
@@ -8972,7 +8972,7 @@
       "Create an unrelated generic course in TACTICS without consultation."
     ],
     "correct": 2,
-    "explanation": "Step 18 assigns maintenance of construction permit copies, site visits, and summons issuance for permit violations.",
+    "explanation": "The note following step 14 directs the training sergeant to confer with the Training Bureau when no generic course matches the identified need.",
     "why": [
       "Incorrect. The operations coordinator is not the designated training resource.",
       "Incorrect. The need for guidance is immediate and not deferred to an inspection.",
@@ -8996,7 +8996,7 @@
       "Training Bureau lesson plans, accessible for supervisors to use while the training sergeant is unavailable."
     ],
     "correct": 3,
-    "explanation": "Step 20 requires daily entry of each moving summons served into the “B” Summons application in FORMS using the “Paper” option.",
+    "explanation": "Step 16 requires Training Bureau lesson plans to be available and accessible to supervisors when the training sergeant is unavailable due to vacation, sick leave, etc.",
     "why": [
       "Incorrect. The materials must be accessible during the absence, not only after return.",
       "Incorrect. Access to TACTICS alone does not provide the required lesson plans.",
@@ -9020,7 +9020,7 @@
       "Post relevant training information and general messages, including advance notice of upcoming training topics."
     ],
     "correct": 3,
-    "explanation": "Step 21 requires maintaining and updating the precinct Traffic Safety Plan and Emergency Plans A, B, and C.",
+    "explanation": "Step 17(a) directs use of digital displays for relevant training information/general messages and advance notice to increase interest.",
     "why": [
       "Incorrect. The procedure specifies training information and general messages.",
       "Incorrect. The displays are used to inform members in advance, not only post completed rosters.",
@@ -9044,7 +9044,7 @@
       "Leave all bulletin boards to the property clerk."
     ],
     "correct": 1,
-    "explanation": "Step 22 assigns evaluation and monitoring of the precinct Pedestrian Safety Program.",
+    "explanation": "Step 17(b)–(c) requires bulletin boards when digital displays are unavailable and supervision of all command boards/pin maps.",
     "why": [
       "Incorrect. The duty extends to all command bulletin boards and pin maps.",
       "Correct. Step 17(b)–(c) requires bulletin boards when digital displays are unavailable and supervision of all command boards/pin maps.",
@@ -9684,7 +9684,7 @@
       "The platoon commander."
     ],
     "correct": 2,
-    "explanation": "Step 3(b) limits supervision to no more than five NST members per tour.",
+    "explanation": "Step 4 directs the NST supervisor to report to the special operations lieutenant.",
     "why": [
       "Incorrect. The operations coordinator is a separate command role and is not the reporting line stated here.",
       "Incorrect. The desk officer receives team-location information but is not the NST supervisor’s reporting line.",
@@ -9708,7 +9708,7 @@
       "Inform the desk officer of NST locations so the information can be provided to uniformed members on patrol."
     ],
     "correct": 3,
-    "explanation": "Step 4 directs the supervisor to report to the special operations lieutenant.",
+    "explanation": "Step 6 requires informing the desk officer so patrol MOS can be given the locations.",
     "why": [
       "Incorrect. The notification is operational and not deferred until tour end.",
       "Incorrect. Activity Logs do not replace the required notification to the desk officer.",
@@ -9732,7 +9732,7 @@
       "Notify the desk officer only, who may decide whether to tell the CO at the end of the tour."
     ],
     "correct": 1,
-    "explanation": "Step 6 requires informing the desk officer of NST locations to provide information to uniformed members on patrol.",
+    "explanation": "Step 7 expressly requires the NST supervisor to notify the CO of all incidents of importance during the tour within the command.",
     "why": [
       "Incorrect. The rule applies to all incidents of importance, not only arrests.",
       "Correct. Step 7 expressly requires the NST supervisor to notify the CO of all incidents of importance during the tour within the command.",
@@ -10212,7 +10212,7 @@
       "Review only use-of-force videos and send all commendations to the operations coordinator."
     ],
     "correct": 0,
-    "explanation": "Step 12 requires daily inspection and signature of NST members’ digital Activity Logs.",
+    "explanation": "Steps 13 and 14 require systematic BWC review, feedback/remediation, and use of the CRAFT form for commendable actions when warranted.",
     "why": [
       "Correct. Steps 13 and 14 require systematic BWC review, feedback/remediation, and use of the CRAFT form for commendable actions when warranted.",
       "Incorrect. The procedure does not prescribe monthly-only review or Activity Log as the commendation mechanism.",
@@ -11523,7 +11523,7 @@
       "Yes, if the desk officer personally approves the deployment."
     ],
     "correct": 2,
-    "explanation": "Step 37 prohibits deployment of specialized unit personnel unless a specialized unit supervisor is assigned directly and totally to their supervision.",
+    "explanation": "This is a categorical supervision condition.",
     "why": [
       "Incorrect. No short-duration exception is provided.",
       "Incorrect. Seniority does not create an exception.",
@@ -11547,7 +11547,7 @@
       "Only during the first hour of each tour."
     ],
     "correct": 0,
-    "explanation": "Step 38 requires scheduling supervising officers’ meals so that a supervisor is on patrol at all times.",
+    "explanation": "Continuous supervisory patrol coverage is required.",
     "why": [
       "Correct. Continuous supervisory patrol coverage is required.",
       "Incorrect. The procedure does not require waiting until a supervisor leaves.",
@@ -11671,7 +11671,7 @@
       "Rely only on TACTICS attendance records."
     ],
     "correct": 1,
-    "explanation": "Step 24 requires compiling necessary statistical data for Traffic Stat meetings and attending with the executive officer when the precinct is scheduled to present.",
+    "explanation": "Step 18(a) requires questioning members on recent training topics and current Orders/directives.",
     "why": [
       "Incorrect. Attendance alone does not measure whether members retained or understand the training.",
       "Correct. Step 18(a) requires questioning members on recent training topics and current Orders/directives.",
@@ -11695,7 +11695,7 @@
       "Observe members only during roll call."
     ],
     "correct": 2,
-    "explanation": "Step 25 permits attendance at these forums at the direction of the commanding officer.",
+    "explanation": "Step 18(b) identifies all three settings for observing member performance.",
     "why": [
       "Incorrect. Observation is routine and not complaint-triggered.",
       "Incorrect. The training sergeant evaluates members across the command, not only one platoon.",
@@ -11719,7 +11719,7 @@
       "Only arrest totals and summons counts."
     ],
     "correct": 1,
-    "explanation": "Step 29 requires review of the HIGHWAY CONDITION RECORD for conditions requiring notification to or follow-up with other agencies.",
+    "explanation": "Step 18(c)–(d) requires observing interactions with the public, prisoners, suspects, witnesses, victims, and Department members, and reviewing forms/reports.",
     "why": [
       "Incorrect. Complaints are not the sole basis for evaluation; the procedure calls for broader observation and report review.",
       "Correct. Step 18(c)–(d) requires observing interactions with the public, prisoners, suspects, witnesses, victims, and Department members, and reviewing forms/reports.",
@@ -11743,7 +11743,7 @@
       "The property clerk’s voucher archive."
     ],
     "correct": 0,
-    "explanation": "Step 30 requires preparing the MISSING TRAFFIC CONTROL DEVICE REPORT and forwarding it to the appropriate DOT Borough Commissioner.",
+    "explanation": "Step 19 requires the training sergeant to maintain the command library.",
     "why": [
       "Correct. Step 19 requires the training sergeant to maintain the command library.",
       "Incorrect. The Telephone Record is maintained by the desk officer.",
@@ -11935,7 +11935,7 @@
       "Assign the operations coordinator to process the arrest."
     ],
     "correct": 0,
-    "explanation": "Steps 28–29 assign coordination of daily crossing guard activities and evaluation/coordination of Safe Passage and Safe Corridor programs.",
+    "explanation": "Step 34 requires the desk officer to assign and direct a uniformed member to assist the School Safety Agent.",
     "why": [
       "Correct. Step 34 requires the desk officer to assign and direct a uniformed member to assist the School Safety Agent.",
       "Incorrect. The procedure specifically requires assistance from a uniformed member.",
@@ -12007,7 +12007,7 @@
       "Fleet Services Division, Fuel Control."
     ],
     "correct": 3,
-    "explanation": "Steps 21–22 require regular conferral with platoon commanders and the command detective squad commander to share information and encourage exchange among units.",
+    "explanation": "Step 40 specifically directs defective gas-pumping equipment reports to Fleet Services Division, Fuel Control.",
     "why": [
       "Incorrect. The operations coordinator is not the designated recipient.",
       "Incorrect. The borough court section supervisor is not the designated recipient.",
@@ -12127,7 +12127,7 @@
       "Provide positive feedback for the commendable action and address the performance/tactical deficiency."
     ],
     "correct": 3,
-    "explanation": "Step 33 requires daily review of summonses for moving violations and violations returnable to criminal court and OATH.",
+    "explanation": "Step 20 directs periodic BWC review to provide positive feedback and address performance or tactical deficiencies.",
     "why": [
       "Incorrect. The review is for training and performance improvement, not solely discipline.",
       "Incorrect. The training sergeant has a direct feedback and remediation role, not merely forwarding.",
@@ -12151,7 +12151,7 @@
       "Refer every deficiency directly to Internal Affairs Bureau."
     ],
     "correct": 2,
-    "explanation": "Step 33(b) requires two photocopies and the next respective sequential log number on each.",
+    "explanation": "Step 21 requires assessing compliance with PG 212-123 and taking necessary remedial action.",
     "why": [
       "Incorrect. TACTICS attendance records do not correct BWC compliance deficiencies.",
       "Incorrect. The procedure requires action when deficiencies are identified, not deferral.",
@@ -12175,7 +12175,7 @@
       "By the 30th of each month, covering videos reviewed during the current month."
     ],
     "correct": 2,
-    "explanation": "Steps 33(b)–(c) specify forwarding one copy to TLC and filing the remaining copy behind the log or in the command file.",
+    "explanation": "Step 22 sets the deadline at the 20th and the report covers videos reviewed in the previous month.",
     "why": [
       "Incorrect. The fifth-day deadline belongs to other monthly reporting procedures; this report is due by the 20th.",
       "Incorrect. The report is monthly, not quarterly.",
