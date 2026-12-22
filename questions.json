@@ -2164,24 +2164,24 @@
   },
   {
     "id": "pgx008-2",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 7",
+    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 8",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Notifications",
     "difficulty": "Easy",
-    "prompt": "An officer observes an unusual occurrence requiring immediate attention. Which officials must be notified immediately?",
+    "prompt": "An officer observes a condition on the post that does not require immediate attention. To whom should the officer report it?",
     "choices": [
-      "The borough commander directly in every instance.",
-      "Only the desk officer at the end of the tour.",
-      "Only the telephone switchboard operator.",
-      "The patrol supervisor and the platoon commander."
+      "The patrol supervisor and the platoon commander immediately.",
+      "The desk officer at the end of the tour.",
+      "The telephone switchboard operator.",
+      "The borough commander directly."
     ],
-    "correct": 3,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 7: “Report immediately to the patrol supervisor and the platoon commander any unusual crime, occurrence or condition.” The correct choice reflects this requirement.",
+    "correct": 2,
+    "explanation": "PG 202-01, paragraph 8, directs officers to report conditions that do not require immediate attention to the telephone switchboard operator. This is distinct from paragraph 7, which requires immediate reporting of unusual crimes, occurrences, or conditions to the patrol supervisor and platoon commander.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 7: “Report immediately to the patrol supervisor and the platoon commander any unusual crime, occurrence or condition.” This choice does not match the quoted PG requirement: “The borough commander directly in every instance.”.",
-      "Incorrect. PG 202-01, paragraph 7: “Report immediately to the patrol supervisor and the platoon commander any unusual crime, occurrence or condition.” This choice does not match the quoted PG requirement: “Only the desk officer at the end of the tour.”.",
-      "Incorrect. PG 202-01, paragraph 7: “Report immediately to the patrol supervisor and the platoon commander any unusual crime, occurrence or condition.” This choice does not match the quoted PG requirement: “Only the telephone switchboard operator.”.",
-      "Correct. PG 202-01, paragraph 7: “Report immediately to the patrol supervisor and the platoon commander any unusual crime, occurrence or condition.”"
+      "Incorrect. Paragraph 7 applies to unusual crimes, occurrences, or conditions requiring immediate attention; this question specifies a condition that does not require immediate attention.",
+      "Incorrect. The procedure does not defer this report until the end of the tour.",
+      "Correct. Paragraph 8 directs officers to report conditions not requiring immediate attention to the telephone switchboard operator.",
+      "Incorrect. The procedure does not require direct borough-commander notification for this routine condition."
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "wording-reviewed",
