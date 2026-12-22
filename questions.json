@@ -109,7 +109,7 @@
       "Review only arrest totals at the end of each month."
     ],
     "correct": 1,
-    "explanation": "The current NYPD Patrol Guide (effective 02/02/26, R.O.15) states: P.G. 202-27, step 2: “Make an entry in the Command Log when reporting on or off duty.” Watch the distinction between the start/end-of-tour Command Log entry, entries for leaving/returning during a tour, and the commanding officer’s approval of tour selection.",
+    "explanation": "PG 202-19, step 18, requires the patrol supervisor to supervise member performance, test members’ knowledge of command conditions, and closely evaluate their activity. This is an ongoing supervisory responsibility, not a monthly arrest-count review.",
     "why": [
       "Incorrect. The procedure assigns these responsibilities to the patrol supervisor.",
       "Correct. PG 202-19 step 18 requires supervision of performance, testing command-condition knowledge, and close evaluation of member activity.",
@@ -135,7 +135,7 @@
       "Document the concern but take no action unless the commanding officer requests it."
     ],
     "correct": 1,
-    "explanation": "The current NYPD Patrol Guide (effective 02/02/26, R.O.15) states: P.G. 202-27, step 3: “Perform tours as approved by the commanding officer, choosing tours that maximize supervision of subordinate personnel.” Watch the distinction between the start/end-of-tour Command Log entry, entries for leaving/returning during a tour, and the commanding officer’s approval of tour selection.",
+    "explanation": "PG 202-19, step 19, requires the patrol supervisor to evaluate members’ driving habits and abilities and take corrective action when necessary. The supervisor should address unsafe driving before an incident occurs.",
     "why": [
       "Incorrect. Fleet Services is not the sole route for supervisory evaluation of a member’s driving.",
       "Correct. Step 19 requires evaluation of members’ driving habits and abilities and corrective action as necessary.",
@@ -161,7 +161,7 @@
       "Only detention areas if a prisoner is lodged."
     ],
     "correct": 0,
-    "explanation": "PG 202-28, step 6 (effective 10/24/25, R.O. 111), assigns the operations coordinator responsibility to “Coordinate all overtime programs within the command.” The procedure does not say the operations coordinator personally grants final approval of every overtime request or assumes the patrol supervisor's or timekeeper's separate functions.",
+    "explanation": "PG 202-18, step 3, requires the desk officer, before assuming desk duties, to inspect all arrest-processing areas and prisoner-detention areas within the command. The inspection is not limited to areas where a prisoner is currently lodged.",
     "why": [
       "Correct. Step 3 requires inspection of all arrest processing and prisoner detention areas before assuming desk duties.",
       "Incorrect. Property and library inspections are separate.",
@@ -185,7 +185,7 @@
       "Log departures only if leaving the command building."
     ],
     "correct": 2,
-    "explanation": "PG 202-28, steps 2-3 (effective 10/24/25, R.O.111), describes the operations coordinator as a uniformed staff officer assisting the commanding officer in administrative matters and expressly directs: “Do not perform patrol duty, or be assigned to desk duty.” The prohibition is not written as a temporary or staffing-shortage exception.",
+    "explanation": "PG 202-18, step 4(a)–(b), requires the desk officer to sign the Command Log when assuming desk duties and to sign out whenever leaving the desk area, regardless of the reason. The requirement is not limited to leaving the command building.",
     "why": [
       "Incorrect. The desk officer is responsible for the entries.",
       "Incorrect. Entries are required at assumption and each departure.",
