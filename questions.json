@@ -12234,5 +12234,2213 @@
     "reviewStatus": "wording-reviewed",
     "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.111.",
     "rationaleStyle": "official-PG-wording"
+  },
+  {
+    "id": "ag304-03-001",
+    "source": "AG 304-03 · effective 06/10/21 · R.O. 47 · step 2",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "General regulations",
+    "difficulty": "Easy",
+    "prompt": "A sergeant gives Officer Malik a lawful instruction while supervising the tour. What does AG 304-03 require?",
+    "choices": [
+      "Obey the lawful order and instruction of the supervising officer.",
+      "Follow the order only if repeated by the commanding officer.",
+      "Disregard the order if it differs from the officer's usual assignment.",
+      "Seek written approval from the duty captain before complying."
+    ],
+    "correct": 0,
+    "explanation": "AG 304-03 directs members to obey lawful orders and instructions of supervising officers.",
+    "why": [
+      "Correct. AG 304-03 directs members to obey lawful orders and instructions of supervising officers.",
+      "Incorrect. A second order from the commanding officer is not required.",
+      "Incorrect. Assignment preferences do not excuse disobedience to a lawful order.",
+      "Incorrect. The procedure does not impose a written-approval prerequisite."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 304-03; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag304-03-002",
+    "source": "AG 304-03 · effective 06/10/21 · R.O. 47 · step 5 and note",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "General regulations",
+    "difficulty": "Medium",
+    "prompt": "A uniformed member tells the desk officer that the member's New York State driver's license has been suspended. What must the member do under AG 304-03?",
+    "choices": [
+      "Notify the commanding officer and provide pertinent details.",
+      "Notify only the next tour's desk officer.",
+      "Continue driving Department vehicles until the next license renewal date.",
+      "Wait for Internal Affairs to contact the command before making any notification."
+    ],
+    "correct": 0,
+    "explanation": "AG 304-03 requires the member to notify the commanding officer, with pertinent details, when the license is suspended, revoked, or not renewed.",
+    "why": [
+      "Correct. AG 304-03 requires the member to notify the commanding officer, with pertinent details, when the license is suspended, revoked, or not renewed.",
+      "Incorrect. The required notification is to the commanding officer.",
+      "Incorrect. A member may not operate a Department vehicle while the license status prevents lawful operation.",
+      "Incorrect. The member's notification obligation does not depend on a later IAB inquiry."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 304-03; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag304-03-003",
+    "source": "AG 304-03 · effective 06/10/21 · R.O. 47 · step 4",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "General regulations",
+    "difficulty": "Medium",
+    "prompt": "A sergeant is temporarily assigned to perform the duties of a lieutenant. Which rule applies under AG 304-03?",
+    "choices": [
+      "The sergeant is governed by orders affecting the rank whose duties are being performed, unless otherwise indicated.",
+      "The sergeant remains governed only by orders applicable to police officers.",
+      "The sergeant may choose which rank's orders to follow.",
+      "The temporary assignment automatically suspends all rank-specific orders."
+    ],
+    "correct": 0,
+    "explanation": "A member temporarily assigned to perform another rank's duties is governed by orders affecting that rank, except as otherwise indicated.",
+    "why": [
+      "Correct. A member temporarily assigned to perform another rank's duties is governed by orders affecting that rank, except as otherwise indicated.",
+      "Incorrect. The procedure expressly addresses temporary performance of another rank's duties.",
+      "Incorrect. The procedure does not make compliance optional.",
+      "Incorrect. The procedure does not suspend rank-specific orders."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 304-03; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag304-06-004",
+    "source": "AG 304-06 · effective 06/17/26 · R.O. 58 · step 11",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "General regulations",
+    "difficulty": "Hard",
+    "prompt": "A sergeant is assigned to participate in an internal disciplinary investigation and realizes the respondent is a close personal friend. What is the required immediate action under AG 304-06?",
+    "choices": [
+      "Notify the commanding officer or executive officer immediately because the relationship may require recusal.",
+      "Continue the investigation unless the respondent submits a written objection.",
+      "Notify the respondent and allow the respondent to select another investigator.",
+      "Wait until the investigation is completed and disclose the relationship in the final report."
+    ],
+    "correct": 0,
+    "explanation": "AG 304-06 requires immediate notification to the commanding officer or executive officer when a familial or personal relationship is discovered that may require recusal.",
+    "why": [
+      "Correct. AG 304-06 requires immediate notification to the commanding officer or executive officer when a familial or personal relationship is discovered that may require recusal.",
+      "Incorrect. The conflict must be disclosed promptly; respondent objection is not a prerequisite.",
+      "Incorrect. The respondent does not select the investigator.",
+      "Incorrect. Disclosure is required immediately, not deferred."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 304-06; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag304-06-005",
+    "source": "AG 304-06 · effective 06/17/26 · R.O. 58 · step 13",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "General regulations",
+    "difficulty": "Medium",
+    "prompt": "A uniformed member reports for duty wearing personally owned smart glasses with video and audio recording capability. The device is not approved for Department use. What does AG 304-06 prohibit?",
+    "choices": [
+      "Wearing or possessing the device while on duty, performing or representing official capacity, or within Department facilities or vehicles.",
+      "Wearing the device only while inside a stationhouse.",
+      "Using the device only while interacting with the public.",
+      "Possessing the device only when assigned to patrol."
+    ],
+    "correct": 0,
+    "explanation": "AG 304-06 prohibits unauthorized video-, photographic-, audio-, live-streaming-, or data-transmission-capable eyewear or head/body-mounted devices in the listed duty and Department settings.",
+    "why": [
+      "Correct. AG 304-06 prohibits unauthorized video-, photographic-, audio-, live-streaming-, or data-transmission-capable eyewear or head/body-mounted devices in the listed duty and Department settings.",
+      "Incorrect. The restriction also applies while on duty and in official capacity, not just inside a stationhouse.",
+      "Incorrect. The prohibition is not limited to public interactions.",
+      "Incorrect. The rule is not limited to patrol assignments."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 304-06; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag304-06-006",
+    "source": "AG 304-06 · effective 06/17/26 · R.O. 58 · steps 9-10",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "General regulations",
+    "difficulty": "Hard",
+    "prompt": "A member is asked by a community advocate to discuss the substance of a pending disciplinary case outside an authorized Department process. Which response is consistent with AG 304-06?",
+    "choices": [
+      "Do not discuss the substance of the pending case ex parte.",
+      "Provide details as long as the advocate promises confidentiality.",
+      "Discuss the case if the member is off duty.",
+      "Share the information if the advocate is an elected official."
+    ],
+    "correct": 0,
+    "explanation": "AG 304-06 prohibits ex parte discussion of the substance of a pending case with members of the public and other listed outside parties.",
+    "why": [
+      "Correct. AG 304-06 prohibits ex parte discussion of the substance of a pending case with members of the public and other listed outside parties.",
+      "Incorrect. A confidentiality promise does not create authorization.",
+      "Incorrect. The restriction is not limited to on-duty conversations.",
+      "Incorrect. The procedure includes elected officials among outside parties."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 304-06; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag305-08-007",
+    "source": "AG 305-08 · effective 01/06/26 · step 1",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Uniforms and equipment",
+    "difficulty": "Easy",
+    "prompt": "A newly assigned patrol officer has not completed Department training for a less-lethal device. What does AG 305-08 require before the officer carries that device?",
+    "choices": [
+      "The officer must be properly trained by the Department.",
+      "The officer may carry it after receiving a briefing from a partner.",
+      "The officer may carry it if the desk officer approves verbally.",
+      "The officer may carry it after completing one tour of patrol."
+    ],
+    "correct": 0,
+    "explanation": "AG 305-08 states firearms, body-worn cameras, and less-lethal devices are carried only when the member is properly trained by the Department.",
+    "why": [
+      "Correct. AG 305-08 states firearms, body-worn cameras, and less-lethal devices are carried only when the member is properly trained by the Department.",
+      "Incorrect. A partner briefing is not a substitute for Department training.",
+      "Incorrect. Verbal approval does not replace training.",
+      "Incorrect. Completing a tour does not establish qualification."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 305-08; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag305-08-008",
+    "source": "AG 305-08 · effective 01/06/26 · step 3",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Uniforms and equipment",
+    "difficulty": "Easy",
+    "prompt": "During roll call, a sergeant notices an officer's assigned Department smartphone is not charged. Which equipment requirement applies?",
+    "choices": [
+      "The assigned Department smartphone must be charged.",
+      "The smartphone is required only when the officer is assigned to a vehicle.",
+      "A personal phone may replace the assigned phone for the tour.",
+      "The phone may remain uncharged if the officer has a portable radio."
+    ],
+    "correct": 0,
+    "explanation": "AG 305-08 lists the assigned Department smartphone, charged, as equipment to be carried on the person.",
+    "why": [
+      "Correct. AG 305-08 lists the assigned Department smartphone, charged, as equipment to be carried on the person.",
+      "Incorrect. The requirement is not limited to vehicle assignments.",
+      "Incorrect. A personal phone is not identified as a substitute.",
+      "Incorrect. The portable radio does not replace the smartphone requirement."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 305-08; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag305-08-009",
+    "source": "AG 305-08 · effective 01/06/26 · steps 6-8",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Uniforms and equipment",
+    "difficulty": "Medium",
+    "prompt": "A patrol officer reports without Right to Know Business Cards. Which statement best reflects AG 305-08?",
+    "choices": [
+      "An appropriate amount of both types of Right to Know Business Cards is required equipment.",
+      "Only supervisors are required to carry the cards.",
+      "The cards are required only when conducting an arrest.",
+      "The cards may be kept at the command rather than carried."
+    ],
+    "correct": 0,
+    "explanation": "AG 305-08 requires an appropriate amount of both RIGHT TO KNOW BUSINESS CARDS (PD142-012) and RIGHT TO KNOW BUSINESS CARDS - GENERAL (PD142-013).",
+    "why": [
+      "Correct. AG 305-08 requires an appropriate amount of both RIGHT TO KNOW BUSINESS CARDS (PD142-012) and RIGHT TO KNOW BUSINESS CARDS - GENERAL (PD142-013).",
+      "Incorrect. The provision applies to uniformed patrol members, not only supervisors.",
+      "Incorrect. The requirement is not limited to arrests.",
+      "Incorrect. The procedure lists the cards as equipment on the person."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 305-08; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag305-08-010",
+    "source": "AG 305-08 · effective 01/06/26 · steps 11-15",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Uniforms and equipment",
+    "difficulty": "Medium",
+    "prompt": "An officer has been assigned a CEW and is properly trained. Where does AG 305-08 direct the officer to carry the CEW and holster?",
+    "choices": [
+      "On the support side, opposite the firearm.",
+      "On the same side as the firearm, behind the holster.",
+      "In the patrol vehicle's equipment compartment.",
+      "In a pocket of the uniform shirt."
+    ],
+    "correct": 0,
+    "explanation": "AG 305-08 directs that an assigned CEW and holster be attached on the support side, opposite the firearm.",
+    "why": [
+      "Correct. AG 305-08 directs that an assigned CEW and holster be attached on the support side, opposite the firearm.",
+      "Incorrect. The procedure specifies the opposite side, not the firearm side.",
+      "Incorrect. The equipment is listed as carried on the belt, not stored in the vehicle.",
+      "Incorrect. The prescribed location is the support side of the belt."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 305-08; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag305-08-011",
+    "source": "AG 305-08 · effective 01/06/26 · steps 24-25",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Uniforms and equipment",
+    "difficulty": "Medium",
+    "prompt": "A uniformed member below captain is assigned to enforcement duties. Which item must be readily available under AG 305-08?",
+    "choices": [
+      "A sufficient amount of summonses.",
+      "A second set of handcuffs in every case.",
+      "A personal laptop for report writing.",
+      "A spare Department smartphone."
+    ],
+    "correct": 0,
+    "explanation": "AG 305-08 requires a sufficient amount of summonses to be readily available for members below captain assigned to enforcement duties.",
+    "why": [
+      "Correct. AG 305-08 requires a sufficient amount of summonses to be readily available for members below captain assigned to enforcement duties.",
+      "Incorrect. A second set of handcuffs is optional, not mandatory.",
+      "Incorrect. A personal laptop is not listed in this requirement.",
+      "Incorrect. A spare smartphone is not listed as required equipment."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 305-08; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag318-02-012",
+    "source": "AG 318-02 · effective 08/12/25 · R.O. 71 · scope",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Disciplinary matters",
+    "difficulty": "Easy",
+    "prompt": "A sergeant observes a rule violation by a police officer and considers recommending command discipline. What rank relationship is required by AG 318-02?",
+    "choices": [
+      "The supervisor must be at least one rank above the violator.",
+      "The supervisor must be at least two ranks above the violator.",
+      "The supervisor must hold the rank of lieutenant or higher.",
+      "Any member may recommend command discipline regardless of rank."
+    ],
+    "correct": 0,
+    "explanation": "AG 318-02 requires a supervisor recommending command discipline to be at least one rank above the violator.",
+    "why": [
+      "Correct. AG 318-02 requires a supervisor recommending command discipline to be at least one rank above the violator.",
+      "Incorrect. One rank above is the stated threshold.",
+      "Incorrect. The procedure does not require a two-rank difference.",
+      "Incorrect. A sergeant may satisfy the requirement for a police officer."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 318-02; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag318-02-013",
+    "source": "AG 318-02 · effective 08/12/25 · R.O. 71 · step 1",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Disciplinary matters",
+    "difficulty": "Medium",
+    "prompt": "After observing a potential violation, what is the first action assigned to the supervisory member under AG 318-02?",
+    "choices": [
+      "Conduct an investigation.",
+      "Immediately impose a Schedule B penalty.",
+      "Enter the matter in the command discipline log personally.",
+      "Forward the allegation directly to the Police Commissioner."
+    ],
+    "correct": 0,
+    "explanation": "The supervisory member is directed first to conduct an investigation.",
+    "why": [
+      "Correct. The supervisory member is directed first to conduct an investigation.",
+      "Incorrect. The procedure assigns investigation before the commanding/executive officer determines disposition.",
+      "Incorrect. The desk officer makes the required log entries.",
+      "Incorrect. The procedure routes the report to the subject member's commanding officer."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 318-02; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag318-02-014",
+    "source": "AG 318-02 · effective 08/12/25 · R.O. 71 · steps 2-4",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Disciplinary matters",
+    "difficulty": "Medium",
+    "prompt": "A sergeant decides to prepare a SUPERVISOR'S COMPLAINT REPORT/COMMAND DISCIPLINE ELECTION REPORT. Which additional action is required by AG 318-02?",
+    "choices": [
+      "Notify the violator, then notify the desk officer of the member's command and obtain the next serial number.",
+      "Obtain the serial number from the next higher command and notify the violator after disposition.",
+      "Send the report to the desk officer without notifying the violator.",
+      "Use the same serial number assigned to the prior year's last report."
+    ],
+    "correct": 0,
+    "explanation": "AG 318-02 directs the supervisory member to notify the violator when preparing the report, then notify the desk officer of the member's command and obtain the next serial number.",
+    "why": [
+      "Correct. AG 318-02 directs the supervisory member to notify the violator when preparing the report, then notify the desk officer of the member's command and obtain the next serial number.",
+      "Incorrect. The serial number comes through the desk officer of the subject member's command.",
+      "Incorrect. The violator is to be notified when the report is prepared.",
+      "Incorrect. Serial numbers restart at one each year."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 318-02; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag318-02-015",
+    "source": "AG 318-02 · effective 08/12/25 · R.O. 71 · step 5",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Disciplinary matters",
+    "difficulty": "Easy",
+    "prompt": "Who makes the required entries in the COMMAND DISCIPLINE LOG under AG 318-02?",
+    "choices": [
+      "The desk officer.",
+      "The investigating supervisor only.",
+      "The subject member.",
+      "The next higher command's executive officer."
+    ],
+    "correct": 0,
+    "explanation": "AG 318-02 assigns the required COMMAND DISCIPLINE LOG entries to the desk officer.",
+    "why": [
+      "Correct. AG 318-02 assigns the required COMMAND DISCIPLINE LOG entries to the desk officer.",
+      "Incorrect. The supervisor obtains the serial number and submits the report; the desk officer makes the log entries.",
+      "Incorrect. The subject member has no log-entry role in this step.",
+      "Incorrect. The procedure identifies the desk officer of the subject member's command."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 318-02; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag318-02-016",
+    "source": "AG 318-02 · effective 08/12/25 · R.O. 71 · steps 8-10",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Disciplinary matters",
+    "difficulty": "Hard",
+    "prompt": "After receiving the report, what must the commanding/executive officer do under AG 318-02?",
+    "choices": [
+      "Investigate whether the allegation is substantiated and determine whether the violation may be disposed of under command discipline.",
+      "Automatically approve the recommended penalty without further review.",
+      "Return the report to the supervisor for a final decision.",
+      "Forward every allegation for formal charges regardless of findings."
+    ],
+    "correct": 0,
+    "explanation": "AG 318-02 directs the commanding/executive officer to investigate substantiation and determine whether a substantiated violation may be handled through command discipline.",
+    "why": [
+      "Correct. AG 318-02 directs the commanding/executive officer to investigate substantiation and determine whether a substantiated violation may be handled through command discipline.",
+      "Incorrect. The procedure requires an independent review and determination.",
+      "Incorrect. The final determination belongs to the commanding/executive officer, not solely the supervisor.",
+      "Incorrect. The procedure expressly allows command discipline when authorized."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 318-02; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag324-01-017",
+    "source": "AG 324-01 · effective 10/20/25 · R.O. 104 · step 1",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Leave, payroll and timekeeping",
+    "difficulty": "Medium",
+    "prompt": "Two police officers appointed on the same date from different exams are selecting vacation. Which factor determines seniority under AG 324-01?",
+    "choices": [
+      "The officer hired from the older exam has seniority.",
+      "The officer with the higher shield number has seniority.",
+      "The officer with the earlier date of birth has seniority.",
+      "The officer with more overtime hours has seniority."
+    ],
+    "correct": 0,
+    "explanation": "For members with the same appointment date, AG 324-01 uses exam numbers; the member hired from the older exam has seniority.",
+    "why": [
+      "Correct. For members with the same appointment date, AG 324-01 uses exam numbers; the member hired from the older exam has seniority.",
+      "Incorrect. Shield number is not the stated tie-breaker.",
+      "Incorrect. Date of birth is not the stated tie-breaker.",
+      "Incorrect. Overtime hours do not determine vacation seniority."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 324-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag324-01-018",
+    "source": "AG 324-01 · effective 10/20/25 · R.O. 104 · step 1(c)",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Leave, payroll and timekeeping",
+    "difficulty": "Medium",
+    "prompt": "Two officers were appointed on the same date from the same exam. What determines their vacation selection seniority under AG 324-01?",
+    "choices": [
+      "Their exam list numbers.",
+      "Their shield numbers.",
+      "Their current command assignment date.",
+      "Their total years of prior civilian employment."
+    ],
+    "correct": 0,
+    "explanation": "When members are appointed on the same date from the same exam, AG 324-01 uses the exam list number to determine seniority.",
+    "why": [
+      "Correct. When members are appointed on the same date from the same exam, AG 324-01 uses the exam list number to determine seniority.",
+      "Incorrect. The procedure specifically identifies the exam list number.",
+      "Incorrect. Shield numbers are not the stated tie-breaker.",
+      "Incorrect. Command assignment date is not the stated criterion."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 324-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag324-01-019",
+    "source": "AG 324-01 · effective 10/20/25 · R.O. 104 · step 2",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Leave, payroll and timekeeping",
+    "difficulty": "Easy",
+    "prompt": "A sergeant asks how supervisors' vacation selections are prioritized. Which standard applies under AG 324-01?",
+    "choices": [
+      "Seniority in rank.",
+      "Date of appointment as a police officer.",
+      "Exam number from the original police officer exam.",
+      "Total years of Department service, regardless of rank."
+    ],
+    "correct": 0,
+    "explanation": "AG 324-01 bases vacation selections for supervisors on seniority in rank.",
+    "why": [
+      "Correct. AG 324-01 bases vacation selections for supervisors on seniority in rank.",
+      "Incorrect. Appointment date to police officer rank is the rule for officers and detectives.",
+      "Incorrect. Exam numbers are used for officer/detective tie-breaking, not supervisor selection.",
+      "Incorrect. The procedure specifies seniority in rank."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 324-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag324-01-020",
+    "source": "AG 324-01 · effective 10/20/25 · R.O. 104 · step 3",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Leave, payroll and timekeeping",
+    "difficulty": "Medium",
+    "prompt": "A command is planning vacation selections for police officers and detectives. What is the maximum percentage permitted to take vacation at the same time under AG 324-01?",
+    "choices": [
+      "12%.",
+      "10%.",
+      "15%.",
+      "20%."
+    ],
+    "correct": 0,
+    "explanation": "AG 324-01 states that no more than 12% of police officers and detectives may be permitted to take vacation at the same time.",
+    "why": [
+      "Correct. AG 324-01 states that no more than 12% of police officers and detectives may be permitted to take vacation at the same time.",
+      "Incorrect. The stated cap is 12%, not 10%.",
+      "Incorrect. The stated cap is 12%, not 15%.",
+      "Incorrect. The stated cap is 12%, not 20%."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 324-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag324-01-021",
+    "source": "AG 324-01 · effective 10/20/25 · R.O. 104 · step 4",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Leave, payroll and timekeeping",
+    "difficulty": "Medium",
+    "prompt": "Uniformed patrol command staff and members performing special tours ask whether they select vacation with the rest of the command. What does AG 324-01 provide?",
+    "choices": [
+      "They select vacation separately from other uniformed members of the command.",
+      "They must select vacation after all other members.",
+      "They select vacation solely by shield number.",
+      "They are excluded from vacation selection."
+    ],
+    "correct": 0,
+    "explanation": "AG 324-01 provides that staff members of uniformed patrol commands and uniformed members performing special tours select vacation separately from other uniformed members of the command.",
+    "why": [
+      "Correct. AG 324-01 provides that staff members of uniformed patrol commands and uniformed members performing special tours select vacation separately from other uniformed members of the command.",
+      "Incorrect. The procedure calls for separate selection, not a later combined selection.",
+      "Incorrect. Shield number is not the stated method.",
+      "Incorrect. The procedure does not exclude these members."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 324-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag329-14-022",
+    "source": "AG 329-14 · effective 09/11/26 · R.O. 81 · definition",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Career development",
+    "difficulty": "Medium",
+    "prompt": "Which group makes up the Supervisory Assignment Board under AG 329-14?",
+    "choices": [
+      "Chief of Personnel, Chief of Internal Affairs, Chief of Detectives, Chief of Counterterrorism, Chief of Intelligence, and Chief of Patrol or their representatives.",
+      "Chief of Personnel, Chief of Patrol, Chief of Housing, Chief of Transit, and Chief of Training.",
+      "Police Commissioner, First Deputy Commissioner, Chief of Department, and borough commanders.",
+      "Chief of Detectives, Chief of Patrol, Chief of Operations, and all precinct commanding officers."
+    ],
+    "correct": 0,
+    "explanation": "AG 329-14 identifies the six listed chiefs or their representatives as the Supervisory Assignment Board.",
+    "why": [
+      "Correct. AG 329-14 identifies the six listed chiefs or their representatives as the Supervisory Assignment Board.",
+      "Incorrect. The listed board membership includes the chiefs of IAB, Detectives, Counterterrorism, Intelligence, Personnel, and Patrol.",
+      "Incorrect. The procedure does not list the alternate group in this option.",
+      "Incorrect. The Police Commissioner and borough commanders are not the defined board membership."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 329-14; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag329-14-023",
+    "source": "AG 329-14 · effective 09/11/26 · R.O. 81 · definition",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Career development",
+    "difficulty": "Hard",
+    "prompt": "A sergeant seeks an assignment to the Intelligence Division through the career path in AG 329-14. What is the board's role?",
+    "choices": [
+      "Screen and select highly motivated supervisors with the skills and potential for the specialized assignments.",
+      "Guarantee assignment to any applicant with a minimum number of years on the job.",
+      "Select only members recommended by their union representative.",
+      "Approve applications solely in order of submission."
+    ],
+    "correct": 0,
+    "explanation": "The Supervisory Assignment Board screens and selects supervisors based on motivation, skills, and potential for the covered assignments.",
+    "why": [
+      "Correct. The Supervisory Assignment Board screens and selects supervisors based on motivation, skills, and potential for the covered assignments.",
+      "Incorrect. The process is selective and does not guarantee placement based on tenure.",
+      "Incorrect. Union recommendation is not the stated selection standard.",
+      "Incorrect. The procedure describes evaluation of records and suitability, not first-come order."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 329-14; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag329-14-024",
+    "source": "AG 329-14 · effective 09/11/26 · R.O. 81 · definition",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Career development",
+    "difficulty": "Medium",
+    "prompt": "Under AG 329-14, from which pool may the covered bureaus/divisions select new supervisors?",
+    "choices": [
+      "Only supervisors approved by the Supervisory Assignment Board.",
+      "Any supervisor who submits a transfer request.",
+      "Only supervisors with a prior detective assignment.",
+      "Any supervisor whose commanding officer approves the request."
+    ],
+    "correct": 0,
+    "explanation": "The covered units may select new supervisors only from among those approved by the Supervisory Assignment Board.",
+    "why": [
+      "Correct. The covered units may select new supervisors only from among those approved by the Supervisory Assignment Board.",
+      "Incorrect. Submitting a request alone is not enough.",
+      "Incorrect. Prior detective assignment is not an absolute prerequisite.",
+      "Incorrect. A command recommendation does not replace board approval."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 329-14; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag329-14-025",
+    "source": "AG 329-14 · effective 09/11/26 · R.O. 81 · step 1",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Career development",
+    "difficulty": "Medium",
+    "prompt": "A lieutenant begins the AG 329-14 career-path application. Which form is identified for the application?",
+    "choices": [
+      "CAREER PROGRAM APPLICATION FOR TRANSFER OF SERGEANT/LIEUTENANT (PD406-1416).",
+      "PERSONNEL CHANGE REPORT (PD407-150).",
+      "SUPERVISOR'S COMPLAINT REPORT (PD468-123).",
+      "REQUEST FOR TRANSFER (PD406-140)."
+    ],
+    "correct": 0,
+    "explanation": "AG 329-14 directs the member to prepare the CAREER PROGRAM APPLICATION FOR TRANSFER OF SERGEANT/LIEUTENANT (PD406-1416).",
+    "why": [
+      "Correct. AG 329-14 directs the member to prepare the CAREER PROGRAM APPLICATION FOR TRANSFER OF SERGEANT/LIEUTENANT (PD406-1416).",
+      "Incorrect. The procedure identifies PD406-1416 specifically.",
+      "Incorrect. PD407-150 is not the form identified here.",
+      "Incorrect. PD468-123 is a command discipline report."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 329-14; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag329-14-026",
+    "source": "AG 329-14 · effective 09/11/26 · R.O. 81 · step 1(a)",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Career development",
+    "difficulty": "Hard",
+    "prompt": "When completing the AG 329-14 application, how must the sergeant/lieutenant's signature be witnessed?",
+    "choices": [
+      "The member signs in the presence of a supervisor who serves as a witness.",
+      "The member signs before a fellow officer of any rank.",
+      "The commanding officer signs in place of the applicant.",
+      "The member submits an unsigned application for later endorsement."
+    ],
+    "correct": 0,
+    "explanation": "AG 329-14 requires the applicant to sign in the presence of a supervisor who serves as a witness.",
+    "why": [
+      "Correct. AG 329-14 requires the applicant to sign in the presence of a supervisor who serves as a witness.",
+      "Incorrect. The procedure specifies a supervisor as witness.",
+      "Incorrect. A peer without supervisory status is not the stated witness.",
+      "Incorrect. The applicant must sign personally."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 329-14; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag330-03-027",
+    "source": "AG 330-03 · effective 05/05/26 · R.O. 33 · steps 1-3",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Medical, health and wellness",
+    "difficulty": "Medium",
+    "prompt": "Officer Rivera is injured while performing police duty. What should the officer do under AG 330-03?",
+    "choices": [
+      "Request a supervisor to respond and notify the desk officer of the circumstances and witness information.",
+      "Leave the scene immediately and submit a report at the end of tour.",
+      "Ask a witness to notify the commanding officer instead of contacting the desk officer.",
+      "Wait for EMS to complete its paperwork before requesting a supervisor."
+    ],
+    "correct": 0,
+    "explanation": "AG 330-03 directs the member to request a supervisor, notify the desk officer of the circumstances and witness names/addresses, and ask witnesses to await the supervisor.",
+    "why": [
+      "Correct. AG 330-03 directs the member to request a supervisor, notify the desk officer of the circumstances and witness names/addresses, and ask witnesses to await the supervisor.",
+      "Incorrect. The member remains unless medical attention or further police action requires departure.",
+      "Incorrect. Direct notification to the desk officer is required.",
+      "Incorrect. The supervisor should be requested promptly."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 330-03; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag330-03-028",
+    "source": "AG 330-03 · effective 05/05/26 · R.O. 33 · step 4",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Medical, health and wellness",
+    "difficulty": "Medium",
+    "prompt": "An injured officer is at the scene of a line-of-duty injury and does not require hospitalization or medical attention. No further police action is necessary. What does AG 330-03 direct?",
+    "choices": [
+      "Remain at the scene.",
+      "Leave once the desk officer has been notified.",
+      "Return to the command and complete the report there.",
+      "Leave after obtaining one witness's telephone number."
+    ],
+    "correct": 0,
+    "explanation": "AG 330-03 directs the member to remain at the scene unless hospitalization/medical attention is required or further police action is necessary.",
+    "why": [
+      "Correct. AG 330-03 directs the member to remain at the scene unless hospitalization/medical attention is required or further police action is necessary.",
+      "Incorrect. Notification alone is not an exception.",
+      "Incorrect. The procedure does not direct departure for report preparation.",
+      "Incorrect. Obtaining one witness's number is not a listed exception."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 330-03; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag330-03-029",
+    "source": "AG 330-03 · effective 05/05/26 · R.O. 33 · step 5",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Medical, health and wellness",
+    "difficulty": "Hard",
+    "prompt": "An NYPD member sustains a line-of-duty injury while outside New York City. Which immediate notifications are required under AG 330-03?",
+    "choices": [
+      "Notify local police authorities and the Operations Unit immediately.",
+      "Notify only the member's precinct desk officer after returning to New York City.",
+      "Notify only the Operations Unit by the end of the next tour.",
+      "Notify the local hospital and media relations office."
+    ],
+    "correct": 0,
+    "explanation": "AG 330-03 requires immediate notification of local police authorities and the Operations Unit for an out-of-city line-of-duty injury.",
+    "why": [
+      "Correct. AG 330-03 requires immediate notification of local police authorities and the Operations Unit for an out-of-city line-of-duty injury.",
+      "Incorrect. The requirement is immediate and includes local police authorities.",
+      "Incorrect. The procedure does not permit delaying the Operations Unit notification.",
+      "Incorrect. The specified recipients are local police authorities and Operations Unit."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 330-03; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag330-03-030",
+    "source": "AG 330-03 · effective 05/05/26 · R.O. 33 · definition/note",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Medical, health and wellness",
+    "difficulty": "Hard",
+    "prompt": "A line-of-duty injury occurs outside New York City. What rank must the investigating supervisor hold under AG 330-03?",
+    "choices": [
+      "Captain or above.",
+      "Sergeant or above.",
+      "Lieutenant or above.",
+      "Any uniformed supervisor."
+    ],
+    "correct": 0,
+    "explanation": "AG 330-03 states that the investigating supervisor for out-of-city line-of-duty injuries must be in the rank of captain or above.",
+    "why": [
+      "Correct. AG 330-03 states that the investigating supervisor for out-of-city line-of-duty injuries must be in the rank of captain or above.",
+      "Incorrect. The general definition begins at sergeant, but the out-of-city note sets a higher threshold.",
+      "Incorrect. The out-of-city-specific requirement is captain or above.",
+      "Incorrect. The procedure does not permit any supervisor regardless of rank."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 330-03; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag330-03-031",
+    "source": "AG 330-03 · effective 05/05/26 · R.O. 33 · step 15",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Medical, health and wellness",
+    "difficulty": "Hard",
+    "prompt": "A sergeant is the investigating supervisor for a line-of-duty injury. Absent exceptional circumstances, when must the supervisor review and electronically sign the Line of Duty Injury Report?",
+    "choices": [
+      "Prior to completion of the supervisor's tour.",
+      "Within 24 hours after the tour.",
+      "Before the injured member leaves the hospital.",
+      "At the next monthly command review."
+    ],
+    "correct": 0,
+    "explanation": "AG 330-03 directs the investigating supervisor to review the report and electronically sign it prior to completion of tour, absent exceptional circumstances.",
+    "why": [
+      "Correct. AG 330-03 directs the investigating supervisor to review the report and electronically sign it prior to completion of tour, absent exceptional circumstances.",
+      "Incorrect. The stated deadline is before completion of tour.",
+      "Incorrect. The procedure does not set a 24-hour deadline for this sign-off.",
+      "Incorrect. Hospital discharge is not the stated deadline."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 330-03; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag331-05-032",
+    "source": "AG 331-05 · effective 05/03/24 · R.O. 24 · purpose",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Evaluations",
+    "difficulty": "Easy",
+    "prompt": "What is the minimum evaluation frequency for uniformed sergeants and lieutenants under AG 331-05?",
+    "choices": [
+      "At least once each year.",
+      "Once every two years.",
+      "Only when promoted.",
+      "Only when the commanding officer requests one."
+    ],
+    "correct": 0,
+    "explanation": "AG 331-05 is intended to ensure each uniformed sergeant and lieutenant is evaluated at least once each year.",
+    "why": [
+      "Correct. AG 331-05 is intended to ensure each uniformed sergeant and lieutenant is evaluated at least once each year.",
+      "Incorrect. The procedure requires annual evaluation.",
+      "Incorrect. The interval is annual, not biennial.",
+      "Incorrect. Evaluation is not limited to promotion events."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 331-05; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag331-05-033",
+    "source": "AG 331-05 · effective 05/03/24 · R.O. 24 · step 1",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Evaluations",
+    "difficulty": "Medium",
+    "prompt": "A probationary sergeant has completed the fourth month of probation. When does AG 331-05 require the next scheduled probationary evaluation?",
+    "choices": [
+      "At the tenth month.",
+      "At the eighth month.",
+      "At the twelfth month.",
+      "Only at the sixteenth month."
+    ],
+    "correct": 0,
+    "explanation": "AG 331-05 requires probationary sergeant evaluations at the fourth and tenth months; a sixteenth-month evaluation is required only if probation is extended.",
+    "why": [
+      "Correct. AG 331-05 requires probationary sergeant evaluations at the fourth and tenth months; a sixteenth-month evaluation is required only if probation is extended.",
+      "Incorrect. The next standard evaluation is at month ten.",
+      "Incorrect. Month eight is not the stated schedule.",
+      "Incorrect. Month twelve is not the stated schedule."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 331-05; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag331-05-034",
+    "source": "AG 331-05 · effective 05/03/24 · R.O. 24 · step 1 note",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Evaluations",
+    "difficulty": "Hard",
+    "prompt": "A probationary lieutenant's performance changes substantially between scheduled evaluations. What does AG 331-05 permit the rater to do?",
+    "choices": [
+      "Submit an interim evaluation when necessary, such as when performance changes.",
+      "Wait until the next scheduled evaluation in all circumstances.",
+      "Submit an interim evaluation only after Police Commissioner approval.",
+      "Replace the next scheduled evaluation with an informal oral briefing."
+    ],
+    "correct": 0,
+    "explanation": "AG 331-05 notes that interim evaluations are to be submitted when necessary, including when the ratee's performance changes.",
+    "why": [
+      "Correct. AG 331-05 notes that interim evaluations are to be submitted when necessary, including when the ratee's performance changes.",
+      "Incorrect. The note expressly allows interim evaluations when necessary.",
+      "Incorrect. The procedure does not require waiting in all cases.",
+      "Incorrect. Police Commissioner approval is not identified as a prerequisite."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 331-05; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag331-05-035",
+    "source": "AG 331-05 · effective 05/03/24 · R.O. 24 · step 3",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Evaluations",
+    "difficulty": "Medium",
+    "prompt": "A sergeant being evaluated is assigned as a precinct detective squad supervisor. What additional action is required of the rater under AG 331-05?",
+    "choices": [
+      "Confer with the commanding officer and record the conferral in the Overall Rater's Comments section.",
+      "Obtain a written evaluation from every detective squad member.",
+      "Have the desk officer complete the evaluation instead.",
+      "Submit the evaluation directly to the Chief of Detectives for rating."
+    ],
+    "correct": 0,
+    "explanation": "AG 331-05 requires the rater to confer with the commanding officer for sergeants/lieutenants assigned as precinct detective squad supervisors/commanders and record the conferral in Overall Rater's Comments.",
+    "why": [
+      "Correct. AG 331-05 requires the rater to confer with the commanding officer for sergeants/lieutenants assigned as precinct detective squad supervisors/commanders and record the conferral in Overall Rater's Comments.",
+      "Incorrect. The procedure specifies a conferral with the commanding officer, not every squad member.",
+      "Incorrect. The rater retains responsibility for the evaluation.",
+      "Incorrect. The desk officer is not assigned as rater by this provision."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 331-05; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag331-05-036",
+    "source": "AG 331-05 · effective 05/03/24 · R.O. 24 · step 4",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Evaluations",
+    "difficulty": "Easy",
+    "prompt": "Who reviews and signs the evaluation under AG 331-05?",
+    "choices": [
+      "The reviewer.",
+      "The ratee's desk officer.",
+      "The training sergeant in every case.",
+      "The next higher borough command."
+    ],
+    "correct": 0,
+    "explanation": "AG 331-05 assigns review and signature of the evaluation to the reviewer.",
+    "why": [
+      "Correct. AG 331-05 assigns review and signature of the evaluation to the reviewer.",
+      "Incorrect. The procedure identifies the reviewer for this step.",
+      "Incorrect. The desk officer is not assigned this responsibility.",
+      "Incorrect. The training sergeant is not the universal reviewer."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 331-05; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag332-14-037",
+    "source": "AG 332-14 · effective 03/17/25 · R.O. 12 · purpose/scope",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Employee rights and responsibilities",
+    "difficulty": "Medium",
+    "prompt": "A member voluntarily reports suspected corruption and later alleges a retaliatory transfer. Which principle governs under AG 332-14?",
+    "choices": [
+      "Retaliation against a member for voluntarily providing information about misconduct or corruption will not be tolerated.",
+      "Only dismissal or demotion can qualify as retaliation.",
+      "Protection applies only when the report is made to an outside agency.",
+      "A transfer can never constitute retaliation."
+    ],
+    "correct": 0,
+    "explanation": "AG 332-14 states retaliation for voluntarily providing information regarding misconduct or corruption will not be tolerated and includes unwanted transfers or assignments among protected interests.",
+    "why": [
+      "Correct. AG 332-14 states retaliation for voluntarily providing information regarding misconduct or corruption will not be tolerated and includes unwanted transfers or assignments among protected interests.",
+      "Incorrect. The definition is broader than dismissal or demotion.",
+      "Incorrect. The procedure addresses voluntary reporting within the Department context.",
+      "Incorrect. The definition specifically includes certain transfers and assignments."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 332-14; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag332-14-038",
+    "source": "AG 332-14 · effective 03/17/25 · R.O. 12 · definition",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Employee rights and responsibilities",
+    "difficulty": "Hard",
+    "prompt": "Which action is expressly included among examples of retaliation in AG 332-14?",
+    "choices": [
+      "A negative performance evaluation imposed because the member reported misconduct.",
+      "A routine evaluation supported by documented performance deficiencies.",
+      "A voluntary transfer requested by the member.",
+      "A schedule change made for legitimate operational need without retaliatory motive."
+    ],
+    "correct": 0,
+    "explanation": "AG 332-14 expressly includes a negative performance evaluation among examples of retaliation when imposed because of protected reporting.",
+    "why": [
+      "Correct. AG 332-14 expressly includes a negative performance evaluation among examples of retaliation when imposed because of protected reporting.",
+      "Incorrect. The other choices describe actions without the retaliatory connection.",
+      "Incorrect. The procedure requires a retaliatory nexus to protected reporting.",
+      "Incorrect. A voluntary request is not an adverse action against the member's wishes."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 332-14; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag332-14-039",
+    "source": "AG 332-14 · effective 03/17/25 · R.O. 12 · step 1",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Employee rights and responsibilities",
+    "difficulty": "Easy",
+    "prompt": "A member believes they are being retaliated against for voluntarily reporting misconduct. What does AG 332-14 direct the member to do?",
+    "choices": [
+      "Notify the Internal Affairs Bureau Command Center.",
+      "Notify only the union delegate.",
+      "Submit a complaint to the precinct desk officer and take no further action.",
+      "Wait for an annual performance review before reporting."
+    ],
+    "correct": 0,
+    "explanation": "AG 332-14 directs the member concerned to notify the Internal Affairs Bureau Command Center.",
+    "why": [
+      "Correct. AG 332-14 directs the member concerned to notify the Internal Affairs Bureau Command Center.",
+      "Incorrect. The procedure names the IAB Command Center as recipient.",
+      "Incorrect. The union is not the designated recipient in this step.",
+      "Incorrect. The required notification is to IAB Command Center."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 332-14; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag332-14-040",
+    "source": "AG 332-14 · effective 03/17/25 · R.O. 12 · step 2(a)",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Employee rights and responsibilities",
+    "difficulty": "Hard",
+    "prompt": "A unit receives a retaliation allegation from a member. What confidentiality obligation applies under AG 332-14?",
+    "choices": [
+      "Make reasonable efforts to protect the anonymity and confidentiality of the employee making the allegation.",
+      "Disclose the employee's identity to all command personnel as a matter of routine.",
+      "Protect identity only if the member requests it in writing.",
+      "Release the member's identity to the subject immediately."
+    ],
+    "correct": 0,
+    "explanation": "AG 332-14 requires the unit receiving notification to make reasonable efforts to protect the employee's anonymity and confidentiality.",
+    "why": [
+      "Correct. AG 332-14 requires the unit receiving notification to make reasonable efforts to protect the employee's anonymity and confidentiality.",
+      "Incorrect. The procedure requires reasonable protective efforts, not broad disclosure.",
+      "Incorrect. The obligation is not conditioned on a written request.",
+      "Incorrect. Immediate disclosure is inconsistent with the confidentiality requirement."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 332-14; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "ag332-14-041",
+    "source": "AG 332-14 · effective 03/17/25 · R.O. 12 · step 2",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Employee rights and responsibilities",
+    "difficulty": "Medium",
+    "prompt": "After a member notifies a unit of alleged retaliation, what must the receiving unit do under AG 332-14?",
+    "choices": [
+      "Notify the Internal Affairs Bureau and forward all pertinent information.",
+      "Refer the matter to the subject's immediate supervisor only.",
+      "Close the matter if no written complaint form is attached.",
+      "Forward only the member's name without supporting details."
+    ],
+    "correct": 0,
+    "explanation": "AG 332-14 directs the unit receiving notification to notify IAB and forward all pertinent information.",
+    "why": [
+      "Correct. AG 332-14 directs the unit receiving notification to notify IAB and forward all pertinent information.",
+      "Incorrect. The procedure requires IAB notification and pertinent information.",
+      "Incorrect. The procedure does not limit notification to the subject's supervisor.",
+      "Incorrect. A written form is not stated as a condition to forwarding."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for AG 332-14; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg207-01-042",
+    "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · definitions",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Complaints",
+    "difficulty": "Medium",
+    "prompt": "A complainant alleges an unlawful act or improper omission and requests investigation to determine whether wrongdoing occurred. How does PG 207-01 characterize this allegation?",
+    "choices": [
+      "A complaint.",
+      "A field interview only.",
+      "A closed case automatically.",
+      "A summons notification."
+    ],
+    "correct": 0,
+    "explanation": "PG 207-01 defines a complaint as an allegation of an unlawful or improper act or omission, or other condition necessitating investigation to determine whether an unlawful act or omission occurred.",
+    "why": [
+      "Correct. PG 207-01 defines a complaint as an allegation of an unlawful or improper act or omission, or other condition necessitating investigation to determine whether an unlawful act or omission occurred.",
+      "Incorrect. A field interview is not the definition of a complaint.",
+      "Incorrect. The allegation does not become closed merely because it is reported.",
+      "Incorrect. A summons notification is a different process."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 207-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg207-01-043",
+    "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · definitions",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Complaints",
+    "difficulty": "Medium",
+    "prompt": "An officer arrests a person for an offense that had not previously been reported. What term does PG 207-01 use for this arrest?",
+    "choices": [
+      "Pick-up arrest.",
+      "Follow-up arrest.",
+      "Exceptional clearance.",
+      "Complaint revision."
+    ],
+    "correct": 0,
+    "explanation": "PG 207-01 defines a pick-up arrest as an arrest for an offense or juvenile delinquency not previously reported.",
+    "why": [
+      "Correct. PG 207-01 defines a pick-up arrest as an arrest for an offense or juvenile delinquency not previously reported.",
+      "Incorrect. This is the exact defined term.",
+      "Incorrect. A follow-up arrest is not the term used in the definition.",
+      "Incorrect. Exceptional clearance is a case disposition."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 207-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg207-07-044",
+    "source": "PG 207-07 · effective 08/14/26 · R.O. 72 · definitions",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Complaints",
+    "difficulty": "Hard",
+    "prompt": "A complaint has been investigated, results were obtained in part, and no further results can be obtained. How may the case be classified under PG 207-07?",
+    "choices": [
+      "Closed case.",
+      "Active case.",
+      "Unfounded case automatically.",
+      "Voided complaint."
+    ],
+    "correct": 0,
+    "explanation": "PG 207-07 includes a complaint with partial results and no further obtainable results within the definition of a closed case.",
+    "why": [
+      "Correct. PG 207-07 includes a complaint with partial results and no further obtainable results within the definition of a closed case.",
+      "Incorrect. The procedure includes partial results when no further results can be obtained.",
+      "Incorrect. An active case has not exhausted investigation or been classified closed.",
+      "Incorrect. Partial results alone do not establish that the complaint was unfounded."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 207-07; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg207-07-045",
+    "source": "PG 207-07 · effective 08/14/26 · R.O. 72 · definitions",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Complaints",
+    "difficulty": "Medium",
+    "prompt": "A complaint report was properly prepared, but later investigation establishes that the reported event did not occur as alleged. Which classification concept is distinct from voiding under PG 207-07?",
+    "choices": [
+      "Unfounded case.",
+      "Duplicate complaint.",
+      "Pick-up arrest.",
+      "Unrecorded complaint."
+    ],
+    "correct": 0,
+    "explanation": "PG 207-07 distinguishes an unfounded case, where the report should have been prepared but later information supports an unfounded disposition, from a voided complaint that should not have been prepared.",
+    "why": [
+      "Correct. PG 207-07 distinguishes an unfounded case, where the report should have been prepared but later information supports an unfounded disposition, from a voided complaint that should not have been prepared.",
+      "Incorrect. An unfounded case is the proper distinction described.",
+      "Incorrect. A duplicate complaint is a separate reporting issue.",
+      "Incorrect. A pick-up arrest is an arrest for an unreported offense."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 207-07; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg207-06-046",
+    "source": "PG 207-06 · effective 09/28/26 · R.O. 92 · step 1",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Complaints",
+    "difficulty": "Hard",
+    "prompt": "A desk officer receives a complaint involving suspected tampering with consumer products. What notification channel does PG 207-06 direct?",
+    "choices": [
+      "Notify the Operations Unit directly for the Operations Unit to notify the New York State Police.",
+      "Notify only the precinct detective squad.",
+      "Notify the local community affairs officer and close the complaint.",
+      "Forward the complaint to the Department of Consumer and Worker Protection without Operations Unit involvement."
+    ],
+    "correct": 0,
+    "explanation": "PG 207-06 lists actual or suspected tampering with consumer products among complaints for which the desk officer notifies the Operations Unit directly; the listed agency notification is to New York State Police.",
+    "why": [
+      "Correct. PG 207-06 lists actual or suspected tampering with consumer products among complaints for which the desk officer notifies the Operations Unit directly; the listed agency notification is to New York State Police.",
+      "Incorrect. The procedure specifies the Operations Unit direct-notification route.",
+      "Incorrect. The detective squad alone is not the specified route.",
+      "Incorrect. The procedure does not authorize closing the complaint on that basis."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 207-06; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg207-09-047",
+    "source": "PG 207-09 · effective 11/29/23 · R.O. 54 · step 1",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Complaints",
+    "difficulty": "Hard",
+    "prompt": "A finalized complaint report later requires adding a previously unreported stolen item. What report mechanism does PG 207-09 require?",
+    "choices": [
+      "An Omniform Complaint Revision.",
+      "A new unrelated complaint report without reference to the original.",
+      "A handwritten activity log entry only.",
+      "A voiding of the original complaint in every case."
+    ],
+    "correct": 0,
+    "explanation": "PG 207-09 identifies additional stolen property not previously reported as a reason to prepare an Omniform Complaint Revision after the original complaint is finalized.",
+    "why": [
+      "Correct. PG 207-09 identifies additional stolen property not previously reported as a reason to prepare an Omniform Complaint Revision after the original complaint is finalized.",
+      "Incorrect. The procedure directs a revision tied to the finalized complaint.",
+      "Incorrect. The added property belongs in a revision to the existing complaint.",
+      "Incorrect. A log entry alone does not replace the prescribed revision."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 207-09; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg207-09-048",
+    "source": "PG 207-09 · effective 11/29/23 · R.O. 54 · note",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Complaints",
+    "difficulty": "Hard",
+    "prompt": "A vehicle was reported stolen and a complaint report was properly prepared. Later, a tow company establishes that the vehicle had been legally towed. How does PG 207-09 distinguish this from a voided complaint?",
+    "choices": [
+      "The case may be unfounded because the report should have been prepared, but later information changes the finding.",
+      "The complaint must be voided because any recovery means the report was improper.",
+      "The case is automatically cleared by arrest.",
+      "The original complaint must remain active regardless of the new information."
+    ],
+    "correct": 0,
+    "explanation": "PG 207-09 explains that an unfounded case is one where the report should have been prepared but subsequent information leads to an unfounded determination; a voided case is one where the report should not have been prepared.",
+    "why": [
+      "Correct. PG 207-09 explains that an unfounded case is one where the report should have been prepared but subsequent information leads to an unfounded determination; a voided case is one where the report should not have been prepared.",
+      "Incorrect. This is the procedure's example of an unfounded case.",
+      "Incorrect. A legally towed vehicle does not mean the initial report was improper when made.",
+      "Incorrect. No arrest clearance is described."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 207-09; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg207-10-049",
+    "source": "PG 207-10 · effective 08/14/26 · R.O. 71 · steps 3-7",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Complaints",
+    "difficulty": "Hard",
+    "prompt": "An officer responds to an incident with facts suggesting a possible bias motivation. What supervisory sequence does PG 207-10 require?",
+    "choices": [
+      "Request a patrol supervisor; the patrol supervisor requests the commanding officer/duty captain to respond and notifies the desk officer.",
+      "Notify the desk officer only and allow the responding officer to decide whether it is a bias incident.",
+      "Request the Hate Crimes Task Force directly without notifying a supervisor.",
+      "Have the desk officer make the final bias determination before a supervisor responds."
+    ],
+    "correct": 0,
+    "explanation": "PG 207-10 directs the responding member to request a patrol supervisor when bias is suspected; the patrol supervisor requests the commanding officer/duty captain to respond and notifies the desk officer.",
+    "why": [
+      "Correct. PG 207-10 directs the responding member to request a patrol supervisor when bias is suspected; the patrol supervisor requests the commanding officer/duty captain to respond and notifies the desk officer.",
+      "Incorrect. The procedure calls for supervisor response and escalation.",
+      "Incorrect. The responding officer does not bypass the required supervisory steps.",
+      "Incorrect. The patrol supervisor and command/duty captain response are part of the procedure."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 207-10; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg207-10-050",
+    "source": "PG 207-10 · effective 08/14/26 · R.O. 71 · step 8",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Complaints",
+    "difficulty": "Medium",
+    "prompt": "What must the patrol supervisor ensure is included when directing preparation of the complaint report worksheet for a possible bias incident?",
+    "choices": [
+      "Whether the occurrence was determined to be a possible bias incident.",
+      "Only the complainant's preferred classification.",
+      "A statement that the Hate Crimes Task Force has already assumed the investigation.",
+      "The final case disposition, even though the investigation has not concluded."
+    ],
+    "correct": 0,
+    "explanation": "PG 207-10 directs the patrol supervisor to ensure the worksheet includes whether the occurrence was determined to be a possible bias incident.",
+    "why": [
+      "Correct. PG 207-10 directs the patrol supervisor to ensure the worksheet includes whether the occurrence was determined to be a possible bias incident.",
+      "Incorrect. The procedure requires recording the possible-bias determination, not the complainant's preferred label.",
+      "Incorrect. Referral does not mean the task force has already assumed control.",
+      "Incorrect. A final disposition is not required at this preliminary stage."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 207-10; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg207-10-051",
+    "source": "PG 207-10 · effective 08/14/26 · R.O. 71 · steps 26-28",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Complaints",
+    "difficulty": "Hard",
+    "prompt": "Following a possible bias incident, within what period must the commanding officer of the command concerned forward the comprehensive follow-up report on Typed Letterhead?",
+    "choices": [
+      "Within ten days of the incident.",
+      "Within 24 hours of the incident.",
+      "Within five business days after the investigation is closed.",
+      "Within thirty calendar days of the incident."
+    ],
+    "correct": 0,
+    "explanation": "PG 207-10 requires the command concerned's comprehensive follow-up report on Typed Letterhead within ten days of the incident.",
+    "why": [
+      "Correct. PG 207-10 requires the command concerned's comprehensive follow-up report on Typed Letterhead within ten days of the incident.",
+      "Incorrect. The procedure sets a ten-day deadline.",
+      "Incorrect. Twenty-four hours is not the stated deadline for this report.",
+      "Incorrect. The deadline runs from the incident, not solely from closure."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 207-10; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg207-23-052",
+    "source": "PG 207-23 · effective 11/21/25 · R.O. 121 · definitions",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Complaints",
+    "difficulty": "Medium",
+    "prompt": "Which person falls within PG 207-23's listed definition of a missing person?",
+    "choices": [
+      "A person aged 65 or older who is missing from a New York residence.",
+      "Any adult who is late returning from work, regardless of circumstances.",
+      "Any person who leaves a public event without telling a friend.",
+      "Any person who refuses to disclose their destination."
+    ],
+    "correct": 0,
+    "explanation": "PG 207-23 includes a person 65 years of age or older who is missing from a New York residence in its definition.",
+    "why": [
+      "Correct. PG 207-23 includes a person 65 years of age or older who is missing from a New York residence in its definition.",
+      "Incorrect. Age 65 or older is an expressly listed category.",
+      "Incorrect. Lateness alone is not one of the listed criteria.",
+      "Incorrect. Leaving an event without notifying a friend does not automatically meet the definition."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 207-23; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg209-07-053",
+    "source": "PG 209-07 · effective 06/23/26 · R.O. 60 · definitions",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Summonses",
+    "difficulty": "Medium",
+    "prompt": "Under PG 209-07, a vehicle with no license plates has been left unattended on a public highway for more than six hours. How is it classified?",
+    "choices": [
+      "Abandoned vehicle.",
+      "Derelict vehicle only.",
+      "Stolen vehicle automatically.",
+      "Improperly registered vehicle only."
+    ],
+    "correct": 0,
+    "explanation": "PG 209-07 defines a motor vehicle left unattended with no license plates for more than six hours on a highway or other public place as abandoned.",
+    "why": [
+      "Correct. PG 209-07 defines a motor vehicle left unattended with no license plates for more than six hours on a highway or other public place as abandoned.",
+      "Incorrect. This matches the abandoned-vehicle definition.",
+      "Incorrect. Derelict describes a dilapidated or damaged condition, not simply missing plates.",
+      "Incorrect. Missing plates do not automatically establish that the vehicle is stolen."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 209-07; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg209-07-054",
+    "source": "PG 209-07 · effective 06/23/26 · R.O. 60 · definitions",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Summonses",
+    "difficulty": "Medium",
+    "prompt": "A vehicle remains unattended on an unrestricted public street for eight consecutive days. Under PG 209-07, what classification applies?",
+    "choices": [
+      "Abandoned vehicle.",
+      "Derelict vehicle.",
+      "Vehicle held for evidence.",
+      "Vehicle illegally stored for 96 hours on private property."
+    ],
+    "correct": 0,
+    "explanation": "PG 209-07 includes a vehicle left unattended on an unrestricted public street for more than seven consecutive days within the abandoned-vehicle definition.",
+    "why": [
+      "Correct. PG 209-07 includes a vehicle left unattended on an unrestricted public street for more than seven consecutive days within the abandoned-vehicle definition.",
+      "Incorrect. Eight days exceeds the seven-day threshold.",
+      "Incorrect. Derelict status depends on dilapidated condition.",
+      "Incorrect. No evidence hold is established."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 209-07; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg209-07-055",
+    "source": "PG 209-07 · effective 06/23/26 · R.O. 60 · definitions",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Summonses",
+    "difficulty": "Medium",
+    "prompt": "A vehicle is left unattended on another person's property without permission for 100 hours. Which PG 209-07 definition is implicated?",
+    "choices": [
+      "Abandoned vehicle.",
+      "Derelict vehicle.",
+      "Recovered stolen vehicle.",
+      "Commercial vehicle."
+    ],
+    "correct": 0,
+    "explanation": "PG 209-07 includes a vehicle left on another person's property without permission for more than 96 hours in its abandoned-vehicle definition.",
+    "why": [
+      "Correct. PG 209-07 includes a vehicle left on another person's property without permission for more than 96 hours in its abandoned-vehicle definition.",
+      "Incorrect. One hundred hours exceeds the 96-hour threshold.",
+      "Incorrect. Derelict requires a dilapidated or damaged condition.",
+      "Incorrect. No stolen status is established."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 209-07; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg209-07-056",
+    "source": "PG 209-07 · effective 06/23/26 · R.O. 60 · definitions",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Summonses",
+    "difficulty": "Easy",
+    "prompt": "What does PG 209-07 mean by a 'highway' for purposes of the procedure?",
+    "choices": [
+      "Any public roadway, street, or avenue.",
+      "Only a limited-access expressway.",
+      "Only a state-maintained road.",
+      "Any private driveway open to delivery vehicles."
+    ],
+    "correct": 0,
+    "explanation": "PG 209-07 defines highway as any public roadway, street, or avenue.",
+    "why": [
+      "Correct. PG 209-07 defines highway as any public roadway, street, or avenue.",
+      "Incorrect. This is the definition used in the procedure.",
+      "Incorrect. The definition is broader than expressways.",
+      "Incorrect. It is not limited to state-maintained roads."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 209-07; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg209-07-057",
+    "source": "PG 209-07 · effective 06/23/26 · R.O. 60 · purpose",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Summonses",
+    "difficulty": "Medium",
+    "prompt": "A uniformed member observes an unoccupied vehicle illegally parked on a public highway. What is the subject of PG 209-07?",
+    "choices": [
+      "The proper preparation of a parking summons and processing of related papers.",
+      "The investigation of stolen vehicles only.",
+      "The towing of vehicles involved in collisions.",
+      "The processing of criminal court summonses for moving violations."
+    ],
+    "correct": 0,
+    "explanation": "PG 209-07 governs the proper manner of preparing parking summonses and processing related papers for parking violations.",
+    "why": [
+      "Correct. PG 209-07 governs the proper manner of preparing parking summonses and processing related papers for parking violations.",
+      "Incorrect. This is the stated purpose.",
+      "Incorrect. Stolen-vehicle investigations are addressed elsewhere.",
+      "Incorrect. Collision towing is outside this procedure's stated purpose."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 209-07; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg211-09-058",
+    "source": "PG 211-09 · effective 07/06/26 · R.O. 64 · step 1",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Court and agency appearances",
+    "difficulty": "Hard",
+    "prompt": "A sergeant is invited to testify in an official capacity before a private organization about NYPD policy. What initial submission does PG 211-09 require?",
+    "choices": [
+      "A written request/notification on Typed Letterhead, in triplicate, addressed to the Police Commissioner, with a synopsis and required identifying/proceeding details.",
+      "An email to the precinct commanding officer after the appearance.",
+      "A verbal notification to the duty captain on the day of testimony.",
+      "A request to the Legal Bureau without a synopsis or supporting information."
+    ],
+    "correct": 0,
+    "explanation": "PG 211-09 requires a written request/notification on Typed Letterhead in triplicate addressed to the Police Commissioner, including a synopsis and specified details.",
+    "why": [
+      "Correct. PG 211-09 requires a written request/notification on Typed Letterhead in triplicate addressed to the Police Commissioner, including a synopsis and specified details.",
+      "Incorrect. The procedure requires advance written notice in triplicate.",
+      "Incorrect. The notice is not deferred until after the appearance.",
+      "Incorrect. A same-day verbal notification does not satisfy the written submission requirement."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 211-09; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg211-09-059",
+    "source": "PG 211-09 · effective 07/06/26 · R.O. 64 · step 2",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Court and agency appearances",
+    "difficulty": "Hard",
+    "prompt": "How far in advance must the written request/notification ordinarily be forwarded under PG 211-09?",
+    "choices": [
+      "No later than 60 business days before the testimony or statement.",
+      "No later than 30 calendar days before the appearance.",
+      "At least 10 business days before the appearance.",
+      "Within five days after receiving the invitation."
+    ],
+    "correct": 0,
+    "explanation": "PG 211-09 sets the ordinary submission deadline at no later than 60 business days before the date of testimony or statement.",
+    "why": [
+      "Correct. PG 211-09 sets the ordinary submission deadline at no later than 60 business days before the date of testimony or statement.",
+      "Incorrect. The stated period is 60 business days.",
+      "Incorrect. The procedure does not use a 30-calendar-day period.",
+      "Incorrect. Ten business days is not the specified deadline."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 211-09; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg211-09-060",
+    "source": "PG 211-09 · effective 07/06/26 · R.O. 64 · step 2(a)-(c)",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Court and agency appearances",
+    "difficulty": "Medium",
+    "prompt": "Under PG 211-09, where are the original and copies of the request/notification sent?",
+    "choices": [
+      "Original to the Police Commissioner direct; copy to the Police Commissioner through channels; copy to the Deputy Commissioner, Public Information direct.",
+      "Original to the commanding officer; copies to the borough commander and desk officer.",
+      "Original to the Legal Bureau; copies to Internal Affairs and the Chief of Patrol.",
+      "All three copies through the chain of command only."
+    ],
+    "correct": 0,
+    "explanation": "PG 211-09 specifies the original to the Police Commissioner direct, a copy through channels to the Police Commissioner, and a copy direct to the Deputy Commissioner, Public Information.",
+    "why": [
+      "Correct. PG 211-09 specifies the original to the Police Commissioner direct, a copy through channels to the Police Commissioner, and a copy direct to the Deputy Commissioner, Public Information.",
+      "Incorrect. This is the exact distribution required.",
+      "Incorrect. The listed recipients are not the commanding officer and borough commander.",
+      "Incorrect. The procedure does not direct those recipients."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 211-09; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg211-09-061",
+    "source": "PG 211-09 · effective 07/06/26 · R.O. 64 · note",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Court and agency appearances",
+    "difficulty": "Hard",
+    "prompt": "A member receives a personal subpoena requiring testimony about Department policy, and the appearance date makes the 60-business-day notice impossible. What must the member do under PG 211-09?",
+    "choices": [
+      "Immediately notify the Office of the Police Commissioner or Legal Bureau by telephone and still send the written request/notification through channels.",
+      "Ignore the notice requirement because a subpoena was served.",
+      "Notify the precinct desk officer and wait for the appearance date.",
+      "Submit only a written request after the appearance."
+    ],
+    "correct": 0,
+    "explanation": "PG 211-09 directs immediate telephone notification to the Office of the Police Commissioner or Legal Bureau when the 60-business-day requirement cannot be met, while still requiring the written request/notification through channels.",
+    "why": [
+      "Correct. PG 211-09 directs immediate telephone notification to the Office of the Police Commissioner or Legal Bureau when the 60-business-day requirement cannot be met, while still requiring the written request/notification through channels.",
+      "Incorrect. The procedure requires both immediate phone notification and written submission.",
+      "Incorrect. The procedure does not waive notification because a subpoena was served.",
+      "Incorrect. The specified contacts are the Police Commissioner's Office or Legal Bureau."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 211-09; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg211-09-062",
+    "source": "PG 211-09 · effective 07/06/26 · R.O. 64 · scope/note",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Court and agency appearances",
+    "difficulty": "Medium",
+    "prompt": "A member is appearing in the normal course of duty before criminal court on an ordinary case. Does PG 211-09's special official-statement procedure apply?",
+    "choices": [
+      "No. The procedure excludes normal-course appearances before criminal or civil courts and other listed routine forums.",
+      "Yes. Every court appearance requires the 60-business-day request.",
+      "Yes, but only when the member is on duty.",
+      "No, because members are never required to notify the Department about testimony."
+    ],
+    "correct": 0,
+    "explanation": "PG 211-09 states that its special procedure does not apply to normal-course appearances before criminal/civil courts, Grand Jury, Corporation Counsel, Trial Room, TVB, and other listed routine forums.",
+    "why": [
+      "Correct. PG 211-09 states that its special procedure does not apply to normal-course appearances before criminal/civil courts, Grand Jury, Corporation Counsel, Trial Room, TVB, and other listed routine forums.",
+      "Incorrect. The procedure expressly excludes these ordinary duty appearances.",
+      "Incorrect. The 60-business-day process is not applied to every court appearance.",
+      "Incorrect. The exclusion is based on type of appearance, not whether the member is on duty."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 211-09; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg213-03-063",
+    "source": "PG 213-03 · effective 05/19/26 · R.O. 40 · step 1",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Mobilization and emergency incidents",
+    "difficulty": "Medium",
+    "prompt": "A patrol supervisor determines that immediate assistance is needed at an unusual disorder scene. Who is authorized to activate Mobilization Level 1?",
+    "choices": [
+      "The patrol supervisor, through the radio dispatcher.",
+      "Only the commanding officer.",
+      "Only the duty captain after written approval.",
+      "The desk officer after consulting the operations coordinator."
+    ],
+    "correct": 0,
+    "explanation": "PG 213-03 authorizes patrol supervisors to activate Mobilization Level 1 through the radio dispatcher when needed.",
+    "why": [
+      "Correct. PG 213-03 authorizes patrol supervisors to activate Mobilization Level 1 through the radio dispatcher when needed.",
+      "Incorrect. The procedure expressly authorizes the patrol supervisor.",
+      "Incorrect. A CO is not the only authorized activator.",
+      "Incorrect. Written approval is not specified for ordinary Level 1 activation."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 213-03; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg213-03-064",
+    "source": "PG 213-03 · effective 05/19/26 · R.O. 40 · step 1(b)",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Mobilization and emergency incidents",
+    "difficulty": "Hard",
+    "prompt": "A patrol supervisor is considering Level 1 mobilization for a missing person investigation. There are no exigent circumstances. What must occur before activation under PG 213-03?",
+    "choices": [
+      "Consult with the commanding officer or duty captain.",
+      "Activate immediately and notify the commanding officer after the fact.",
+      "Obtain approval from the Operations Unit only.",
+      "Wait for the next tour's platoon commander."
+    ],
+    "correct": 0,
+    "explanation": "PG 213-03 requires consultation with the commanding officer/duty captain before activating Level 1 for a missing person investigation absent exigent circumstances.",
+    "why": [
+      "Correct. PG 213-03 requires consultation with the commanding officer/duty captain before activating Level 1 for a missing person investigation absent exigent circumstances.",
+      "Incorrect. The procedure calls for prior consultation absent exigency.",
+      "Incorrect. The after-the-fact approach reverses the required sequence.",
+      "Incorrect. The specified consultation is with the CO or duty captain."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 213-03; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg213-03-065",
+    "source": "PG 213-03 · effective 05/19/26 · R.O. 40 · step 2",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Mobilization and emergency incidents",
+    "difficulty": "Medium",
+    "prompt": "A Level 1 mobilization is active, but the patrol supervisor determines assistance beyond Level 1 is required. What does PG 213-03 direct?",
+    "choices": [
+      "Notify the commanding officer or duty captain.",
+      "Activate Level 2 without notifying anyone.",
+      "Cancel Level 1 and restart the request through the desk officer.",
+      "Notify only the radio dispatcher."
+    ],
+    "correct": 0,
+    "explanation": "PG 213-03 directs the patrol supervisor to notify the commanding officer/duty captain when assistance beyond Level 1 is required.",
+    "why": [
+      "Correct. PG 213-03 directs the patrol supervisor to notify the commanding officer/duty captain when assistance beyond Level 1 is required.",
+      "Incorrect. This is the escalation notification stated in the procedure.",
+      "Incorrect. The procedure does not authorize unilateral Level 2 activation without the required notification.",
+      "Incorrect. There is no restart requirement described."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 213-03; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg213-03-066",
+    "source": "PG 213-03 · effective 05/19/26 · R.O. 40 · purpose",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Mobilization and emergency incidents",
+    "difficulty": "Easy",
+    "prompt": "What is the primary purpose of PG 213-03?",
+    "choices": [
+      "To have personnel respond rapidly to an unusual disorder or emergency incident.",
+      "To establish routine roll-call procedures.",
+      "To govern all missing-person complaint classifications.",
+      "To regulate crowd-control arrests after an event."
+    ],
+    "correct": 0,
+    "explanation": "PG 213-03 is intended to have personnel respond rapidly to the scene of an unusual disorder/emergency incident.",
+    "why": [
+      "Correct. PG 213-03 is intended to have personnel respond rapidly to the scene of an unusual disorder/emergency incident.",
+      "Incorrect. This is the stated purpose.",
+      "Incorrect. Roll call is covered by another procedure.",
+      "Incorrect. Missing-person classification is not the purpose of rapid mobilization."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 213-03; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg213-03-067",
+    "source": "PG 213-03 · effective 05/19/26 · R.O. 40 · step 1",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Mobilization and emergency incidents",
+    "difficulty": "Hard",
+    "prompt": "A patrol supervisor believes Level 1 mobilization is warranted at a rapidly developing disorder. Which statement is accurate under PG 213-03?",
+    "choices": [
+      "The patrol supervisor may activate Level 1 through the radio dispatcher, subject to the special missing-person consultation rule absent exigency.",
+      "The patrol supervisor must always obtain written CO approval before Level 1.",
+      "Only the duty captain may activate Level 1.",
+      "Level 1 may be activated only after a borough-wide mobilization."
+    ],
+    "correct": 0,
+    "explanation": "PG 213-03 grants patrol supervisors Level 1 activation authority; it separately requires consultation before Level 1 for a missing-person investigation absent exigent circumstances.",
+    "why": [
+      "Correct. PG 213-03 grants patrol supervisors Level 1 activation authority; it separately requires consultation before Level 1 for a missing-person investigation absent exigent circumstances.",
+      "Incorrect. This accurately states the general authority and the stated exception.",
+      "Incorrect. Written approval is not the general prerequisite.",
+      "Incorrect. The procedure expressly authorizes patrol supervisors."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 213-03; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg214-06-068",
+    "source": "PG 214-06 · effective 09/22/26 · R.O. 88 · definition",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Quality of life matters",
+    "difficulty": "Medium",
+    "prompt": "Under PG 214-06, which interaction is expressly included in the definition of a contact with a homeless individual?",
+    "choices": [
+      "A member requests that the individual leave private property.",
+      "A member sees an individual from a patrol vehicle but has no interaction.",
+      "A member observes an individual sleeping in a public park without engaging them.",
+      "A member hears a third party describe an individual as homeless."
+    ],
+    "correct": 0,
+    "explanation": "PG 214-06 includes an interaction in which the individual is requested to leave private property or publicly owned property not usually open to the public or not open at that time.",
+    "why": [
+      "Correct. PG 214-06 includes an interaction in which the individual is requested to leave private property or publicly owned property not usually open to the public or not open at that time.",
+      "Incorrect. This is an expressly included contact type.",
+      "Incorrect. The definition requires an interaction, not mere observation.",
+      "Incorrect. Mere observation without interaction is not one of the listed categories."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 214-06; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg214-06-069",
+    "source": "PG 214-06 · effective 09/22/26 · R.O. 88 · step 1",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Quality of life matters",
+    "difficulty": "Medium",
+    "prompt": "An officer contacts a homeless individual who appears intoxicated and whose behavior suggests risk of serious injury to the individual or others. Which additional procedure does PG 214-06 direct the officer to follow?",
+    "choices": [
+      "PG 221-13, Mentally Ill or Emotionally Disturbed Persons.",
+      "PG 209-07, Parking Summonses.",
+      "PG 218-01, Invoicing Property.",
+      "PG 211-09, Agency Appearances."
+    ],
+    "correct": 0,
+    "explanation": "PG 214-06 directs compliance with PG 221-13 when the homeless individual is intoxicated and the circumstances indicate risk of serious injury to self or others.",
+    "why": [
+      "Correct. PG 214-06 directs compliance with PG 221-13 when the homeless individual is intoxicated and the circumstances indicate risk of serious injury to self or others.",
+      "Incorrect. This is the cross-referenced procedure for the described circumstance.",
+      "Incorrect. Parking summonses are unrelated.",
+      "Incorrect. Property invoicing is unrelated."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 214-06; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg214-06-070",
+    "source": "PG 214-06 · effective 09/22/26 · R.O. 88 · step 1(c)",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Quality of life matters",
+    "difficulty": "Medium",
+    "prompt": "A homeless individual identifies as a client of the Department of Homeless Services. What should the responding member do under PG 214-06?",
+    "choices": [
+      "Contact that agency to respond, if available, to continue outreach efforts.",
+      "Transport the individual to a precinct for processing in every case.",
+      "Close the contact without recording services rendered.",
+      "Refer the individual only to the local hospital."
+    ],
+    "correct": 0,
+    "explanation": "PG 214-06 directs that the identified service provider be contacted to respond, if available, to continue outreach efforts.",
+    "why": [
+      "Correct. PG 214-06 directs that the identified service provider be contacted to respond, if available, to continue outreach efforts.",
+      "Incorrect. This is the stated outreach step.",
+      "Incorrect. The procedure does not require precinct processing in every case.",
+      "Incorrect. The procedure's purpose includes recording occurrences and services rendered."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 214-06; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg214-06-071",
+    "source": "PG 214-06 · effective 09/22/26 · R.O. 88 · step 2(a)",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Quality of life matters",
+    "difficulty": "Hard",
+    "prompt": "A homeless individual repeatedly refuses available services after multiple encounters. What referral does PG 214-06 direct?",
+    "choices": [
+      "Refer the individual to Department of Homeless Services personnel.",
+      "Issue a summons solely because services were refused.",
+      "Transport the individual to a shelter against their wishes.",
+      "Make no further referral because the individual declined."
+    ],
+    "correct": 0,
+    "explanation": "PG 214-06 directs referral to Department of Homeless Services personnel when an individual refuses services after repeated encounters.",
+    "why": [
+      "Correct. PG 214-06 directs referral to Department of Homeless Services personnel when an individual refuses services after repeated encounters.",
+      "Incorrect. This is the specified referral.",
+      "Incorrect. Refusal of services alone is not a summons basis under this procedure.",
+      "Incorrect. The procedure does not authorize involuntary shelter transport based solely on refusal."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 214-06; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg214-06-072",
+    "source": "PG 214-06 · effective 09/22/26 · R.O. 88 · step 3",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Quality of life matters",
+    "difficulty": "Medium",
+    "prompt": "A homeless individual accepts an offer of shelter. What transportation destination does PG 214-06 identify?",
+    "choices": [
+      "The nearest 24-hour Intake Shelter or Drop-in Center.",
+      "The nearest precinct stationhouse.",
+      "Any shelter selected by the responding officer, regardless of availability.",
+      "The Department of Homeless Services central office."
+    ],
+    "correct": 0,
+    "explanation": "PG 214-06 directs transportation to the nearest 24-hour Intake Shelter or Drop-in Center when the individual requests or accepts shelter.",
+    "why": [
+      "Correct. PG 214-06 directs transportation to the nearest 24-hour Intake Shelter or Drop-in Center when the individual requests or accepts shelter.",
+      "Incorrect. This is the stated destination.",
+      "Incorrect. A precinct is not the shelter destination.",
+      "Incorrect. The procedure specifies nearest 24-hour intake or drop-in location."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 214-06; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg215-03-073",
+    "source": "PG 215-03 · effective 10/20/25 · R.O. 104 · purpose",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Juvenile matters",
+    "difficulty": "Medium",
+    "prompt": "What is the central distinction PG 215-03 makes when responding to suspected child abuse or neglect?",
+    "choices": [
+      "Emergency removal proceedings are instituted when the child is in imminent danger; otherwise, an investigation is conducted and findings reported.",
+      "Every allegation requires immediate removal regardless of danger.",
+      "Police investigate only when ACS requests an escort.",
+      "No investigation is conducted unless a criminal arrest is made."
+    ],
+    "correct": 0,
+    "explanation": "PG 215-03 distinguishes emergency removal when a child is in imminent danger from investigation and reporting when the child is not in imminent danger.",
+    "why": [
+      "Correct. PG 215-03 distinguishes emergency removal when a child is in imminent danger from investigation and reporting when the child is not in imminent danger.",
+      "Incorrect. This accurately reflects the purpose statement.",
+      "Incorrect. The procedure does not require removal in every allegation.",
+      "Incorrect. The procedure covers investigations beyond escort requests."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 215-03; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg215-03-074",
+    "source": "PG 215-03 · effective 10/20/25 · R.O. 104 · definition",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Juvenile matters",
+    "difficulty": "Medium",
+    "prompt": "What agencies/personnel may comprise the Instant Response Team under PG 215-03?",
+    "choices": [
+      "ACS caseworkers and members from Special Victims/Precinct Detective Squads and/or patrol personnel, as required.",
+      "Only precinct patrol officers and the desk officer.",
+      "Only ACS caseworkers and uniformed supervisors.",
+      "Only Special Victims Squad detectives and prosecutors."
+    ],
+    "correct": 0,
+    "explanation": "PG 215-03 defines the IRT as ACS caseworkers and members from Special Victims/Precinct Detective Squads and/or patrol personnel, as required.",
+    "why": [
+      "Correct. PG 215-03 defines the IRT as ACS caseworkers and members from Special Victims/Precinct Detective Squads and/or patrol personnel, as required.",
+      "Incorrect. This is the stated composition.",
+      "Incorrect. The IRT may include ACS and detective personnel as well as patrol.",
+      "Incorrect. It is not limited to ACS and supervisors."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 215-03; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg215-03-075",
+    "source": "PG 215-03 · effective 10/20/25 · R.O. 104 · definition police escort",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Juvenile matters",
+    "difficulty": "Hard",
+    "prompt": "An ACS caseworker reports information suggesting drugs, guns, or violence in a household and requests a police escort. Where must the caseworker present to request the escort under PG 215-03?",
+    "choices": [
+      "The desk officer in the precinct of occurrence.",
+      "The borough command operations unit.",
+      "The Special Victims Squad office in every case.",
+      "The nearest Family Court."
+    ],
+    "correct": 0,
+    "explanation": "PG 215-03 states that ACS caseworkers in these circumstances present themselves to the desk officer in the precinct of occurrence and request a police escort.",
+    "why": [
+      "Correct. PG 215-03 states that ACS caseworkers in these circumstances present themselves to the desk officer in the precinct of occurrence and request a police escort.",
+      "Incorrect. This is the designated request point.",
+      "Incorrect. The procedure specifies the precinct of occurrence desk officer.",
+      "Incorrect. The Special Victims Squad may be involved but is not the required initial presentation point."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 215-03; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg215-03-076",
+    "source": "PG 215-03 · effective 10/20/25 · R.O. 104 · definition police escort",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Juvenile matters",
+    "difficulty": "Medium",
+    "prompt": "What is the primary responsibility of police assigned to escort ACS caseworkers under PG 215-03?",
+    "choices": [
+      "Ensure the safety of all concerned and investigate possible criminal activity.",
+      "Conduct the ACS caseworker's entire child-welfare investigation.",
+      "Remove the child from the home in every case.",
+      "Determine final Family Court custody arrangements."
+    ],
+    "correct": 0,
+    "explanation": "PG 215-03 states that police escort personnel ensure the safety of all concerned and investigate possible criminal activity.",
+    "why": [
+      "Correct. PG 215-03 states that police escort personnel ensure the safety of all concerned and investigate possible criminal activity.",
+      "Incorrect. This is the stated police escort role.",
+      "Incorrect. The child-welfare investigation remains an ACS function, with police investigating possible crimes.",
+      "Incorrect. Removal is not automatic in every case."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 215-03; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg215-03-077",
+    "source": "PG 215-03 · effective 10/20/25 · R.O. 104 · definition abused child",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Juvenile matters",
+    "difficulty": "Hard",
+    "prompt": "Under the quoted Family Court Act definition in PG 215-03, which circumstance can constitute an abused child?",
+    "choices": [
+      "A parent or legally responsible person inflicts or allows non-accidental physical injury creating a substantial risk of death or serious/protracted harm.",
+      "A child sustains an accidental minor scrape while playing.",
+      "A child is disciplined with a lawful, non-injurious consequence.",
+      "A child disagrees with a parent about household rules."
+    ],
+    "correct": 0,
+    "explanation": "PG 215-03's definition includes non-accidental injury or risk of injury by a parent or legally responsible person meeting the substantial-risk or serious/protracted-harm threshold.",
+    "why": [
+      "Correct. PG 215-03's definition includes non-accidental injury or risk of injury by a parent or legally responsible person meeting the substantial-risk or serious/protracted-harm threshold.",
+      "Incorrect. The described non-accidental injury/risk meets the definition's core threshold.",
+      "Incorrect. An accidental minor injury does not meet the quoted definition by itself.",
+      "Incorrect. A non-injurious lawful consequence is not the described injury."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 215-03; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg216-01-078",
+    "source": "PG 216-01 · effective 09/29/25 · R.O. 88 · definition",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Aided cases",
+    "difficulty": "Medium",
+    "prompt": "A uniformed member encounters a homeless individual who needs assistance. Is the individual included in PG 216-01's definition of an aided case?",
+    "choices": [
+      "Yes. A homeless individual is expressly included.",
+      "No. Homeless individuals are handled only under summons procedures.",
+      "Only if the individual is transported to a hospital.",
+      "Only if the individual is under 18."
+    ],
+    "correct": 0,
+    "explanation": "PG 216-01 expressly includes a homeless individual within its aided-case definition.",
+    "why": [
+      "Correct. PG 216-01 expressly includes a homeless individual within its aided-case definition.",
+      "Incorrect. The definition specifically lists a homeless individual.",
+      "Incorrect. Summons procedures do not replace the aided-case definition.",
+      "Incorrect. Hospital transport is not a condition for the listed category."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 216-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg216-01-079",
+    "source": "PG 216-01 · effective 09/29/25 · R.O. 88 · definition",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Aided cases",
+    "difficulty": "Medium",
+    "prompt": "Which person is excluded from PG 216-01's definition of an aided case?",
+    "choices": [
+      "A prisoner.",
+      "A lost person.",
+      "A person who is mentally ill.",
+      "A runaway child."
+    ],
+    "correct": 0,
+    "explanation": "PG 216-01 defines an aided case as requiring assistance to a person other than a prisoner.",
+    "why": [
+      "Correct. PG 216-01 defines an aided case as requiring assistance to a person other than a prisoner.",
+      "Incorrect. The definition expressly excludes prisoners.",
+      "Incorrect. Lost persons are included.",
+      "Incorrect. Mentally ill persons are included."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 216-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg216-01-080",
+    "source": "PG 216-01 · effective 09/29/25 · R.O. 88 · definition",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Aided cases",
+    "difficulty": "Medium",
+    "prompt": "Which situation is included in PG 216-01's aided-case definition?",
+    "choices": [
+      "A lost person requiring assistance.",
+      "A prisoner requesting medical treatment while in custody.",
+      "A vehicle collision victim, which is excluded from this aided-case definition.",
+      "A routine parking complaint."
+    ],
+    "correct": 0,
+    "explanation": "PG 216-01 includes a lost person among aided-case categories.",
+    "why": [
+      "Correct. PG 216-01 includes a lost person among aided-case categories.",
+      "Incorrect. A lost person is expressly listed.",
+      "Incorrect. Prisoners are excluded from the aided-case definition.",
+      "Incorrect. Vehicle and bicycle collision sick/injury cases are excluded from this definition."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 216-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg216-01-081",
+    "source": "PG 216-01 · effective 09/29/25 · R.O. 88 · note",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Aided cases",
+    "difficulty": "Hard",
+    "prompt": "A member conducts outreach contact with a homeless individual. How is the contact recorded under PG 216-01?",
+    "choices": [
+      "Select 'Other (Explain in Details)' on the AIDED REPORT and describe the circumstances in the Details section.",
+      "Prepare a complaint report in every instance.",
+      "Enter only a brief radio transmission and no written record.",
+      "Use the prisoner property invoice."
+    ],
+    "correct": 0,
+    "explanation": "PG 216-01 directs outreach contacts with homeless individuals to be recorded using the Other (Explain in Details) checkbox on the AIDED REPORT, with circumstances in Details.",
+    "why": [
+      "Correct. PG 216-01 directs outreach contacts with homeless individuals to be recorded using the Other (Explain in Details) checkbox on the AIDED REPORT, with circumstances in Details.",
+      "Incorrect. This is the specific recording instruction.",
+      "Incorrect. A complaint report is not required in every outreach contact.",
+      "Incorrect. The procedure specifies an AIDED REPORT entry."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 216-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg216-01-082",
+    "source": "PG 216-01 · effective 09/29/25 · R.O. 88 · routine sick at home note",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Aided cases",
+    "difficulty": "Hard",
+    "prompt": "A person is sick at home, conscious and properly identified. No other police service, notification, investigation, or dependent/uncared-for person is involved. What documentation does PG 216-01 require?",
+    "choices": [
+      "Only a digital Activity Log entry.",
+      "A full AIDED REPORT in every case.",
+      "A complaint report and an aided report.",
+      "A supervisor's complaint report."
+    ],
+    "correct": 0,
+    "explanation": "PG 216-01 states that a routine sick-at-home case meeting all listed conditions requires only a digital Activity Log entry.",
+    "why": [
+      "Correct. PG 216-01 states that a routine sick-at-home case meeting all listed conditions requires only a digital Activity Log entry.",
+      "Incorrect. This matches the limited documentation exception.",
+      "Incorrect. The procedure permits only an Activity Log entry when all conditions are met.",
+      "Incorrect. No complaint report is required under the described facts."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 216-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg217-01-083",
+    "source": "PG 217-01 · effective 05/05/26 · R.O. 33 · step 1(a)",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Vehicle collisions",
+    "difficulty": "Medium",
+    "prompt": "A vehicle collision occurs near a precinct boundary. Which unit has responsibility under PG 217-01 for interviewing motorists and witnesses and preparing the Police Crash Report if required?",
+    "choices": [
+      "The first responding unit, regardless of command, assignment, or boundary location.",
+      "Only a unit assigned to the precinct of occurrence.",
+      "Only Highway personnel.",
+      "The first unit dispatched by the precinct of occurrence, even if another unit arrived first."
+    ],
+    "correct": 0,
+    "explanation": "PG 217-01 assigns the first responding unit, regardless of command, assignment, or whether the collision is on a precinct boundary, to conduct interviews and prepare the Police Crash Report if required.",
+    "why": [
+      "Correct. PG 217-01 assigns the first responding unit, regardless of command, assignment, or whether the collision is on a precinct boundary, to conduct interviews and prepare the Police Crash Report if required.",
+      "Incorrect. This is the explicit first-responder rule.",
+      "Incorrect. The procedure does not restrict responsibility to the precinct of occurrence.",
+      "Incorrect. Highway personnel are not the exclusive reporting unit."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 217-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg217-01-084",
+    "source": "PG 217-01 · effective 05/05/26 · R.O. 33 · step 1(b)",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Vehicle collisions",
+    "difficulty": "Hard",
+    "prompt": "A collision is determined to be property-damage-only and no disqualifying condition exists. What must the officer advise motorists about an MV-104 when damage exceeds $1,000?",
+    "choices": [
+      "They must prepare and forward it to the New York State DMV within ten days.",
+      "They must submit it to the precinct within 48 hours.",
+      "They must file it with the District Attorney within five business days.",
+      "They may submit it only if an officer issues a summons."
+    ],
+    "correct": 0,
+    "explanation": "PG 217-01 directs officers to inform motorists that they must prepare and forward an MV-104 to NYS DMV within ten days for collisions resulting in damage over $1,000.",
+    "why": [
+      "Correct. PG 217-01 directs officers to inform motorists that they must prepare and forward an MV-104 to NYS DMV within ten days for collisions resulting in damage over $1,000.",
+      "Incorrect. This is the deadline and recipient stated in the procedure.",
+      "Incorrect. The procedure directs filing with NYS DMV, not the precinct.",
+      "Incorrect. The District Attorney is not the recipient."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 217-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg217-01-085",
+    "source": "PG 217-01 · effective 05/05/26 · R.O. 33 · step 1(c)",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Vehicle collisions",
+    "difficulty": "Hard",
+    "prompt": "A property-damage-only collision occurs, but the motorist asks the officer to wait for the precinct of occurrence or Highway personnel to prepare the report. What does PG 217-01 prohibit?",
+    "choices": [
+      "Instructing the motorist to wait for a response from the precinct of occurrence or Highway personnel for preparation of the Police Crash Report.",
+      "Providing the motorist with DMV reporting information.",
+      "Exchanging information between motorists.",
+      "Moving vehicles from the roadway when practical."
+    ],
+    "correct": 0,
+    "explanation": "PG 217-01 states that under no circumstances will a motorist be instructed to wait for a response from the precinct of occurrence or Highway personnel for preparation of a Police Crash Report.",
+    "why": [
+      "Correct. PG 217-01 states that under no circumstances will a motorist be instructed to wait for a response from the precinct of occurrence or Highway personnel for preparation of a Police Crash Report.",
+      "Incorrect. This is the express prohibition.",
+      "Incorrect. Providing DMV information is required.",
+      "Incorrect. Motorists are instructed to exchange pertinent information."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 217-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg217-01-086",
+    "source": "PG 217-01 · effective 05/05/26 · R.O. 33 · step 2(b)",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Vehicle collisions",
+    "difficulty": "Hard",
+    "prompt": "A collision causes serious physical injury and a serious traffic violation is identified. Which action does PG 217-01 direct regarding Preliminary Breath Tests?",
+    "choices": [
+      "Administer a PBT to all operators involved if qualified, unless an operator is removed for immediate medical attention.",
+      "Administer a PBT only to the operator suspected by a witness.",
+      "Wait until the collision investigation is completed before considering a PBT.",
+      "Administer a PBT only if all operators consent."
+    ],
+    "correct": 0,
+    "explanation": "PG 217-01 directs a qualified member to administer a PBT to all operators involved when serious physical injury and a serious traffic violation are present, subject to the immediate-medical-attention exception.",
+    "why": [
+      "Correct. PG 217-01 directs a qualified member to administer a PBT to all operators involved when serious physical injury and a serious traffic violation are present, subject to the immediate-medical-attention exception.",
+      "Incorrect. The procedure specifies all operators, with the stated exception.",
+      "Incorrect. The requirement is not limited to one operator selected by a witness.",
+      "Incorrect. The procedure directs testing as part of the immediate collision response."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 217-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg217-01-087",
+    "source": "PG 217-01 · effective 05/05/26 · R.O. 33 · definition",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Vehicle collisions",
+    "difficulty": "Medium",
+    "prompt": "Which vehicle qualifies as a 'qualifying vehicle' under PG 217-01?",
+    "choices": [
+      "A commercial truck with a Gross Weight Rating or Gross Combined Weight Rating greater than 10,000 pounds.",
+      "Any passenger car weighing more than 5,000 pounds.",
+      "Any vehicle with a New York City commercial plate.",
+      "Any vehicle towing a small trailer."
+    ],
+    "correct": 0,
+    "explanation": "PG 217-01 defines a qualifying vehicle to include a commercial truck with a Gross Weight Rating or Gross Combined Weight Rating more than 10,000 pounds.",
+    "why": [
+      "Correct. PG 217-01 defines a qualifying vehicle to include a commercial truck with a Gross Weight Rating or Gross Combined Weight Rating more than 10,000 pounds.",
+      "Incorrect. This matches the stated threshold and vehicle type.",
+      "Incorrect. A passenger car is not included by that criterion.",
+      "Incorrect. A commercial plate alone is not the definition."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 217-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg218-01-088",
+    "source": "PG 218-01 · effective 06/26/25 · R.O. 53 · purpose",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Property - general",
+    "difficulty": "Easy",
+    "prompt": "What is the purpose of PG 218-01?",
+    "choices": [
+      "To record and process property coming into police custody.",
+      "To govern only the return of property to claimants.",
+      "To establish procedures for towing abandoned vehicles.",
+      "To regulate the storage of Department-issued equipment."
+    ],
+    "correct": 0,
+    "explanation": "PG 218-01 governs recording and processing property coming into police custody.",
+    "why": [
+      "Correct. PG 218-01 governs recording and processing property coming into police custody.",
+      "Incorrect. This is the stated purpose.",
+      "Incorrect. Return of property is covered by a separate procedure.",
+      "Incorrect. Abandoned vehicle enforcement is not the stated purpose."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 218-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg218-01-089",
+    "source": "PG 218-01 · effective 06/26/25 · R.O. 53 · definitions",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Property - general",
+    "difficulty": "Hard",
+    "prompt": "Property is seized for investigation, and a COMPLAINT REPORT has been prepared but no ONLINE BOOKING SYSTEM ARREST WORKSHEET has been prepared. Which property category does PG 218-01 define?",
+    "choices": [
+      "Investigatory.",
+      "Arrest Evidence.",
+      "Found Property.",
+      "Safekeeping."
+    ],
+    "correct": 0,
+    "explanation": "PG 218-01 defines Investigatory property as property seized for investigation where a Complaint Report and no Online Booking System Arrest Worksheet has been prepared.",
+    "why": [
+      "Correct. PG 218-01 defines Investigatory property as property seized for investigation where a Complaint Report and no Online Booking System Arrest Worksheet has been prepared.",
+      "Incorrect. This matches the Investigatory definition.",
+      "Incorrect. Arrest Evidence is property seized for court presentation.",
+      "Incorrect. Found Property is non-contraband property found by a member or civilian."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 218-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg218-01-090",
+    "source": "PG 218-01 · effective 06/26/25 · R.O. 53 · definitions",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Property - general",
+    "difficulty": "Hard",
+    "prompt": "Property is seized for court presentation and contains potentially probative DNA evidence. Which category applies under PG 218-01?",
+    "choices": [
+      "DNA Arrest Evidence.",
+      "DNA Investigatory.",
+      "Found Property.",
+      "Decedent's Property."
+    ],
+    "correct": 0,
+    "explanation": "PG 218-01 defines DNA Arrest Evidence as property seized for court presentation containing potentially probative DNA evidence.",
+    "why": [
+      "Correct. PG 218-01 defines DNA Arrest Evidence as property seized for court presentation containing potentially probative DNA evidence.",
+      "Incorrect. This is the exact category for court-presentation DNA evidence.",
+      "Incorrect. DNA Investigatory concerns property seized for investigation under its stated conditions.",
+      "Incorrect. Found Property is non-contraband property found by a member or civilian."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 218-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg218-01-091",
+    "source": "PG 218-01 · effective 06/26/25 · R.O. 53 · definitions",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Property - general",
+    "difficulty": "Medium",
+    "prompt": "A member takes custody of non-contraband property found by a civilian. Which category is described in PG 218-01?",
+    "choices": [
+      "Found Property.",
+      "Arrest Evidence.",
+      "Forfeiture.",
+      "Peddler's Property."
+    ],
+    "correct": 0,
+    "explanation": "PG 218-01 defines Found Property as non-contraband property found by a member of the service or civilian.",
+    "why": [
+      "Correct. PG 218-01 defines Found Property as non-contraband property found by a member of the service or civilian.",
+      "Incorrect. This is the definition.",
+      "Incorrect. Arrest Evidence is seized for court presentation.",
+      "Incorrect. Forfeiture involves property connected to criminal activity or proceeds."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 218-01; source and effective date checked. Sergeant-level application."
+  },
+  {
+    "id": "pg218-01-092",
+    "source": "PG 218-01 · effective 06/26/25 · R.O. 53 · definitions",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Property - general",
+    "difficulty": "Hard",
+    "prompt": "Property is seized when probable cause exists to believe it was used to facilitate a crime or represents proceeds or substituted proceeds of a crime. Which category does PG 218-01 identify?",
+    "choices": [
+      "Forfeiture.",
+      "Safekeeping.",
+      "Decedent's Property.",
+      "Photo Release."
+    ],
+    "correct": 0,
+    "explanation": "PG 218-01 defines Forfeiture as arrest or investigatory evidence seized when probable cause exists to believe it facilitated a crime or represents proceeds or substituted proceeds.",
+    "why": [
+      "Correct. PG 218-01 defines Forfeiture as arrest or investigatory evidence seized when probable cause exists to believe it facilitated a crime or represents proceeds or substituted proceeds.",
+      "Incorrect. This matches the forfeiture definition.",
+      "Incorrect. Safekeeping is a distinct category.",
+      "Incorrect. Decedent's Property is personal property of a decedent."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Drafted against current published Department Manual text for PG 218-01; source and effective date checked. Sergeant-level application."
   }
 ]
