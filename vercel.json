@@ -1,1 +1,4 @@
-{"version":2,"functions":{"api/*.js":{"runtime":"nodejs22.x"}},"outputDirectory":"public"}
+{
+  "version": 2,
+  "outputDirectory": "public"
+}
