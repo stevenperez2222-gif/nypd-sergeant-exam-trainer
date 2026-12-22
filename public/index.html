@@ -22,6 +22,37 @@ async function enter(){qs=await api('/api/questions');$('count').textContent=qs.
 function apply(){let p=$('proc').value,d=$('diff').value;pool=qs.filter(q=>(p==='all'||q.source.startsWith(p))&&(d==='all'||q.difficulty===d));review=false;order=shuffle(pool.map((_,i)=>i));idx=0;$('filterNote').textContent=pool.length+' questions match.';render()}
 function render(){if(!pool.length){$('practice').classList.add('hidden');$('filterNote').textContent='No questions match.';return}$('practice').classList.remove('hidden');let q=pool[order[idx%order.length]];chosen=null;done=false;$('topic').textContent=q.topic;$('level').textContent=q.difficulty;$('prompt').textContent=q.prompt;$('source').innerHTML='Source: '+esc(q.source)+' · <a target="_blank" rel="noopener" href="'+esc(q.sourceUrl)+'">Open source</a>';$('choices').innerHTML='';q.choices.forEach((c,i)=>{let b=document.createElement('button');b.className='choice';b.textContent=String.fromCharCode(65+i)+'. '+c;b.onclick=()=>{if(done)return;chosen=i;[...$('choices').children].forEach((x,j)=>x.classList.toggle('selected',i===j));$('check').disabled=false};$('choices').append(b)});$('feedback').className='feedback hidden';$('feedback').innerHTML='';$('check').classList.remove('hidden');$('check').disabled=true;$('next').classList.add('hidden')}
 $('check').onclick=()=>{if(chosen===null||done)return;done=true;let q=pool[order[idx%order.length]],ok=chosen===q.correct;answered++;if(ok){correct++;missed.delete(q.id)}else missed.add(q.id);save();[...$('choices').children].forEach((b,i)=>{b.disabled=true;if(i===q.correct)b.classList.add('correct');else if(i===chosen)b.classList.add('wrong')});let f=$('feedback');f.className='feedback '+(ok?'good':'bad');let h=document.createElement('h3');h.textContent=ok?'Correct!':'Incorrect — review the explanation';f.append(h);let p=document.createElement('p');p.textContent='Correct answer: '+String.fromCharCode(65+q.correct)+'. '+q.choices[q.correct];f.append(p);let e=document.createElement('p');e.textContent=q.explanation;f.append(e);let t=document.createElement('h4');t.textContent='Why each choice is right or wrong';f.append(t);let ol=document.createElement('ol');q.why.forEach((v,i)=>{let li=document.createElement('li');li.textContent=String.fromCharCode(65+i)+': '+v;ol.append(li)});f.append(ol);let prompt=document.createElement('div');prompt.className='answer-next';let title=document.createElement('h3');title.textContent='What would you like to do next?';prompt.append(title);let note=document.createElement('p');note.textContent='Your explanation is complete. Continue practicing or return to your study dashboard.';prompt.append(note);f.append(prompt);$('next').classList.remove('hidden');$('check').classList.add('hidden')};
+let answerAudio=null;
+function playAnswerSound(isCorrect){
+ try{
+  const AudioCtx=window.AudioContext||window.webkitAudioContext;
+  if(!AudioCtx)return;
+  if(!answerAudio)answerAudio=new AudioCtx();
+  if(answerAudio.state==='suspended')answerAudio.resume();
+  const now=answerAudio.currentTime;
+  const osc=answerAudio.createOscillator(),gain=answerAudio.createGain();
+  osc.connect(gain);gain.connect(answerAudio.destination);
+  if(isCorrect){
+   osc.type='sine';
+   osc.frequency.setValueAtTime(660,now);
+   osc.frequency.setValueAtTime(880,now+0.13);
+   gain.gain.setValueAtTime(0.0001,now);
+   gain.gain.exponentialRampToValueAtTime(0.16,now+0.025);
+   gain.gain.setValueAtTime(0.14,now+0.16);
+   gain.gain.exponentialRampToValueAtTime(0.0001,now+0.34);
+   osc.start(now);osc.stop(now+0.35);
+  }else{
+   osc.type='triangle';
+   osc.frequency.setValueAtTime(260,now);
+   osc.frequency.setValueAtTime(185,now+0.16);
+   gain.gain.setValueAtTime(0.0001,now);
+   gain.gain.exponentialRampToValueAtTime(0.13,now+0.025);
+   gain.gain.setValueAtTime(0.11,now+0.18);
+   gain.gain.exponentialRampToValueAtTime(0.0001,now+0.38);
+   osc.start(now);osc.stop(now+0.39);
+  }
+ }catch(err){/* Audio is optional; never interrupt answering if unavailable. */}
+}
 function showQuestionPage(){ $('dashboardView').classList.add('hidden'); $('questionPage').classList.remove('hidden'); window.scrollTo({top:0,behavior:'smooth'}); }
 function showDashboard(){ $('questionPage').classList.add('hidden'); $('dashboardView').classList.remove('hidden'); window.scrollTo({top:0,behavior:'smooth'}); }
 function launchRandom(){ $('proc').value='all'; $('diff').value='all'; pool=qs.slice(); review=false; order=shuffle(pool.map((_,i)=>i)); idx=0; showQuestionPage(); render(); }
