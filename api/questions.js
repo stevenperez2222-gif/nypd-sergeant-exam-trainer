@@ -1,1 +1,7 @@
-const {authorized}=require('./_auth');let bank;async function load(){if(!bank){const r=await fetch('https://raw.githubusercontent.com/stevenperez2222-gif/nypd-sergeant-exam-trainer/main/questions.json');if(!r.ok)throw Error('Question bank unavailable');bank=await r.json()}return bank}module.exports=async(req,res)=>{if(!authorized(req))return res.status(401).json({error:'Access code required'});try{res.setHeader('Cache-Control','no-store');res.status(200).json(await load())}catch(e){res.status(502).json({error:e.message})}};
+const {authorized}=require('./_auth');
+const bank=require('../questions.json');
+module.exports=async(req,res)=>{
+ if(!authorized(req))return res.status(401).json({error:'Access code required'});
+ res.setHeader('Cache-Control','no-store');
+ return res.status(200).json(bank);
+};
