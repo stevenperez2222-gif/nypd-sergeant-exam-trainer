@@ -16119,10 +16119,10 @@
     "correct": 2,
     "explanation": "PG 215-03 permits the patrol supervisor to direct protective custody without permission when there is reasonable cause and insufficient time for a court order.",
     "why": [
-      "Incorrect. Wait for a court order in every circumstance, regardless of urgency. is not the rule in PG 215-03; the procedure requires Direct the member to take the child into protective custody without permission..",
-      "Incorrect. Leave the child at home and submit a report after the tour. is not the rule in PG 215-03; the procedure requires Direct the member to take the child into protective custody without permission..",
-      "Correct. PG 215-03 permits the patrol supervisor to direct protective custody without permission when there is reasonable cause and insufficient time for a court order.",
-      "Incorrect. Transfer the decision to the desk officer without responding. is not the rule in PG 215-03; the procedure requires Direct the member to take the child into protective custody without permission.."
+      "Incorrect. The emergency exception exists precisely because there may be insufficient time to obtain a court order when the child's life or health is in imminent danger and reasonable cause exists.",
+      "Incorrect. Leaving the child in the dangerous environment and deferring action until after the tour would not address the imminent danger.",
+      "Correct. Under the stated emergency conditions, PG 215-03 permits the patrol supervisor to direct protective custody without first obtaining permission or a court order.",
+      "Incorrect. The procedure assigns the emergency direction to the patrol supervisor; it does not permit the supervisor to transfer the decision to the desk officer and avoid responding."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 215-03; effective revision checked."
@@ -16143,10 +16143,10 @@
     "correct": 3,
     "explanation": "PG 215-03 directs service of PD377-156 when a child is removed without a court order.",
     "why": [
-      "Incorrect. A Complaint Revision. is not the rule in PG 215-03; the procedure requires NOTICE - TEMPORARY REMOVAL OF CHILD AND RIGHT TO HEARING (PD377-156)..",
-      "Incorrect. A Command Discipline Election Report. is not the rule in PG 215-03; the procedure requires NOTICE - TEMPORARY REMOVAL OF CHILD AND RIGHT TO HEARING (PD377-156)..",
-      "Incorrect. A Property Clerk Invoice Worksheet. is not the rule in PG 215-03; the procedure requires NOTICE - TEMPORARY REMOVAL OF CHILD AND RIGHT TO HEARING (PD377-156)..",
-      "Correct. PG 215-03 directs service of PD377-156 when a child is removed without a court order."
+      "Incorrect. A Complaint Revision is not the notice prescribed for temporary removal of a child without a court order.",
+      "Incorrect. A Command Discipline Election Report is unrelated to child-removal notice and hearing rights.",
+      "Incorrect. A Property Clerk Invoice Worksheet documents property, not the legal notice required when a child is temporarily removed.",
+      "Correct. PG 215-03 directs service of NOTICE - TEMPORARY REMOVAL OF CHILD AND RIGHT TO HEARING (PD377-156) when a child is removed without a court order."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 215-03; effective revision checked."
@@ -16167,10 +16167,10 @@
     "correct": 0,
     "explanation": "PG 215-03 directs transport to a Child Advocacy Center or command except when medical attention is required, in which case the child goes immediately to an appropriate hospital.",
     "why": [
-      "Correct. PG 215-03 directs transport to a Child Advocacy Center or command except when medical attention is required, in which case the child goes immediately to an appropriate hospital.",
-      "Incorrect. To the precinct and wait for ACS pickup. is not the rule in PG 215-03; the procedure requires Immediately to an appropriate hospital facility..",
-      "Incorrect. To the Child Advocacy Center first, regardless of medical need. is not the rule in PG 215-03; the procedure requires Immediately to an appropriate hospital facility..",
-      "Incorrect. To the nearest shelter without medical evaluation. is not the rule in PG 215-03; the procedure requires Immediately to an appropriate hospital facility.."
+      "Correct. The medical-need exception controls: the child is taken immediately to an appropriate hospital rather than first being taken to a Child Advocacy Center or command.",
+      "Incorrect. Waiting at the precinct for ACS pickup would delay the immediate medical attention required by the scenario.",
+      "Incorrect. The Child Advocacy Center/command route applies when immediate medical attention is not required; the hospital exception takes priority here.",
+      "Incorrect. A shelter is not an appropriate destination for a child requiring immediate medical attention."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 215-03; effective revision checked."
@@ -16191,10 +16191,10 @@
     "correct": 1,
     "explanation": "PG 215-03 requires notification of the State Central Registry and ACS.",
     "why": [
-      "Incorrect. The DMV and Property Clerk. is not the rule in PG 215-03; the procedure requires The New York State Child Abuse and Maltreatment Register and the Administration for Children's Services..",
-      "Correct. PG 215-03 requires notification of the State Central Registry and ACS.",
-      "Incorrect. CCRB and Taxi and Limousine Commission. is not the rule in PG 215-03; the procedure requires The New York State Child Abuse and Maltreatment Register and the Administration for Children's Services..",
-      "Incorrect. Only the local district attorney. is not the rule in PG 215-03; the procedure requires The New York State Child Abuse and Maltreatment Register and the Administration for Children's Services.."
+      "Incorrect. DMV and Property Clerk notifications are unrelated to the required child-abuse reporting agencies.",
+      "Correct. PG 215-03 requires notification of both the New York State Child Abuse and Maltreatment Register and the Administration for Children's Services.",
+      "Incorrect. CCRB and TLC are not the two child-abuse reporting agencies identified in the procedure.",
+      "Incorrect. Notification to the local District Attorney alone does not satisfy the two required notifications."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 215-03; effective revision checked."
@@ -16215,10 +16215,10 @@
     "correct": 2,
     "explanation": "PG 215-03 directs entry of the time and contact person's name in the Telephone Record if the Registry refuses the case.",
     "why": [
-      "Incorrect. Only the refusal in personal notes. is not the rule in PG 215-03; the procedure requires The time and name of the person contacted in the Telephone Record..",
-      "Incorrect. No entry if ACS accepts the case. is not the rule in PG 215-03; the procedure requires The time and name of the person contacted in the Telephone Record..",
-      "Correct. PG 215-03 directs entry of the time and contact person's name in the Telephone Record if the Registry refuses the case.",
-      "Incorrect. The desk officer's name in the Command Discipline Log. is not the rule in PG 215-03; the procedure requires The time and name of the person contacted in the Telephone Record.."
+      "Incorrect. A personal note does not satisfy the procedure's Telephone Record documentation requirement for a Registry refusal.",
+      "Incorrect. Acceptance by ACS does not remove the requirement to document the State Central Registry's refusal and the contact details.",
+      "Correct. If the State Central Registry refuses the case, PG 215-03 requires the time and name of the person contacted to be entered in the Telephone Record.",
+      "Incorrect. The procedure specifies the Telephone Record, not the Command Discipline Log, for documenting the Registry refusal."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 215-03; effective revision checked."
