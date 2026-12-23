@@ -7699,178 +7699,171 @@
   },
   {
     "id": "pg20201-03",
-    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · p.1 step 5",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "Stationhouse reporting",
-    "difficulty": "Easy",
-    "prompt": "Officer Jordan Lee enters the precinct stationhouse during his tour. What must he do?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · steps 3, 6, 9–12",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Post awareness and crime prevention",
+    "difficulty": "Hard",
+    "prompt": "Officer Nia Patel is assigned to a fixed post. She knows the normal routine of nearby businesses, notices a person repeatedly testing locked doors, and identifies a location where recent robberies have occurred. No crime is confirmed and no immediate emergency is apparent. Which response best reflects her combined responsibilities?",
     "choices": [
-      "No notification is required for a brief visit.",
-      "Report to the desk officer and indicate the reason for being there.",
-      "Make a personal Command Log entry before entering.",
-      "Notify only the radio dispatcher after leaving."
+      "Remain at the fixed post and take no action until a complainant reports an offense.",
+      "Investigate the suspicious circumstances, remain attentive to crime hazards, and continue inspecting the post for conditions requiring police attention; the absence of a confirmed offense does not eliminate those responsibilities.",
+      "Immediately report every observation to the telephone switchboard operator as an unusual crime requiring urgent attention.",
+      "Leave the assigned post to conduct an independent investigation elsewhere without regard to the assigned sector or supervisor’s direction."
     ],
     "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 5: “Report to desk officer when entering or leaving stationhouse/police service area/transit district during tour of duty indicating reason for presence therein.” The correct choice reflects this requirement.",
+    "explanation": "PG 202-01 requires active awareness of the post, familiarity with normal activity, investigation of suspicious circumstances, and attention to crime hazards. The duties apply before a crime is confirmed.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 5: “Report to desk officer when entering or leaving stationhouse/police service area/transit district during tour of duty indicating reason for presence therein.” This choice does not match the quoted PG requirement: “No notification is required for a brief visit.”.",
-      "Correct. PG 202-01, paragraph 5: “Report to desk officer when entering or leaving stationhouse/police service area/transit district during tour of duty indicating reason for presence therein.”",
-      "Incorrect. PG 202-01, paragraph 5: “Report to desk officer when entering or leaving stationhouse/police service area/transit district during tour of duty indicating reason for presence therein.” This choice does not match the quoted PG requirement: “Make a personal Command Log entry before entering.”.",
-      "Incorrect. PG 202-01, paragraph 5: “Report to desk officer when entering or leaving stationhouse/police service area/transit district during tour of duty indicating reason for presence therein.” This choice does not match the quoted PG requirement: “Notify only the radio dispatcher after leaving.”."
+      "Incorrect. The procedure requires proactive observation and investigation of suspicious conditions; it does not require waiting for a complaint.",
+      "Correct. Paragraphs 6 and 10–12 require inspection of the post, familiarity with everyday routines, investigation of suspicious conditions, and attention to crime hazards.",
+      "Incorrect. The facts do not establish an unusual crime or condition requiring immediate attention; paragraph 8 is for non-urgent conditions, while paragraph 7 addresses unusual crime/occurrences/conditions requiring immediate reporting.",
+      "Incorrect. The procedure requires proceeding to the post/sector as directed and rendering police service in the assigned area; it does not authorize abandoning the assignment for unrelated independent patrol."
     ],
-    "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as an integrated proactive-policing scenario; verified against current PG 202-01 paragraphs 3, 6 and 9–12."
   },
   {
     "id": "pg20201-04",
-    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · p.1 step 7",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "Reporting unusual conditions",
-    "difficulty": "Medium",
-    "prompt": "Officer Nia Patel observes an unusual condition requiring immediate attention. Whom must she notify?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · steps 13–16",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Dispatch, police service, and Activity Log",
+    "difficulty": "Hard",
+    "prompt": "The telephone switchboard operator dispatches Officer Erin Walsh to an assignment. During the response, she provides police service in another command and later completes her tour. Which combination of requirements is correct?",
     "choices": [
-      "The patrol supervisor and the platoon commander.",
-      "The next officer assigned to the post.",
-      "Only the telephone switchboard operator.",
-      "Only the desk officer at the end of tour."
+      "Keep the telephone switchboard operator informed of police services rendered on the dispatched assignment; report police service rendered in the other command to that command’s desk officer; maintain a digital Activity Log.",
+      "Notify only the radio dispatcher of the disposition, and report the other-command service to her own desk officer.",
+      "Report to the desk officer of the other command only if an arrest is made; the Activity Log is optional when dispatched by telephone.",
+      "Keep the telephone switchboard operator informed only if the assignment results in an arrest, and prepare a paper memo instead of a digital Activity Log."
     ],
     "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 7: “Report immediately to the patrol supervisor and the platoon commander any unusual crime, occurrence or condition.” The correct choice reflects this requirement.",
+    "explanation": "The procedure distinguishes the switchboard operator who dispatched the job from the desk officer of another command where police service is rendered, while separately requiring a digital Activity Log.",
     "why": [
-      "Correct. PG 202-01, paragraph 7: “Report immediately to the patrol supervisor and the platoon commander any unusual crime, occurrence or condition.”",
-      "Incorrect. PG 202-01, paragraph 7: “Report immediately to the patrol supervisor and the platoon commander any unusual crime, occurrence or condition.” This choice does not match the quoted PG requirement: “The next officer assigned to the post.”.",
-      "Incorrect. PG 202-01, paragraph 7: “Report immediately to the patrol supervisor and the platoon commander any unusual crime, occurrence or condition.” This choice does not match the quoted PG requirement: “Only the telephone switchboard operator.”.",
-      "Incorrect. PG 202-01, paragraph 7: “Report immediately to the patrol supervisor and the platoon commander any unusual crime, occurrence or condition.” This choice does not match the quoted PG requirement: “Only the desk officer at the end of tour.”."
+      "Correct. Paragraph 13 requires keeping the telephone switchboard operator informed of police services rendered when dispatched by that operator; paragraph 14 directs reporting service in another command to that command’s desk officer; paragraph 16 requires a digital Activity Log.",
+      "Incorrect. It changes both recipients: the telephone switchboard operator must be kept informed, and the other command’s desk officer must be notified.",
+      "Incorrect. Paragraph 14 is not limited to arrests, and paragraph 16 makes the digital Activity Log a required duty.",
+      "Incorrect. Paragraph 13 is not limited to arrests, and paragraph 16 requires a digital Activity Log."
     ],
-    "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten to test separate communication channels and ongoing log duty; verified against current PG 202-01 paragraphs 13, 14 and 16."
   },
   {
     "id": "pg20201-05",
-    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · p.1 step 8",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "Reporting conditions",
-    "difficulty": "Medium",
-    "prompt": "Officer Caleb Brooks identifies a condition that does not require immediate attention. Where should he report it?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · steps 4, 18",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Meal and post relief",
+    "difficulty": "Expert",
+    "prompt": "Officer Aisha Okafor is assigned a meal at 1400 hours. At 1350 hours she leaves her post to walk to the designated meal location. After the meal, she returns to the sector five minutes after the scheduled end of the meal. Which statement is correct?",
     "choices": [
-      "Only to the patrol supervisor and platoon commander immediately.",
-      "To the telephone switchboard operator.",
-      "No report is required if it is not urgent.",
-      "To the next tour desk officer only."
+      "Both actions are permitted because the designated meal location is part of the assigned post.",
+      "Leaving early is permitted if the officer remains within the command; returning late is permitted when travel time is needed.",
+      "She may not leave the post/sector until the meal actually commences and must be back on post when the meal is over; travel time is not authorized.",
+      "She may leave early with desk officer approval, but may return late if the meal location is outside the sector."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 8: “Report conditions not requiring immediate attention to the telephone switchboard operator.” The correct choice reflects this requirement.",
+    "correct": 2,
+    "explanation": "The rule specifically prohibits leaving before the meal actually commences and requires the member to be back on post when the meal ends, without travel time.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 8: “Report conditions not requiring immediate attention to the telephone switchboard operator.” This choice does not match the quoted PG requirement: “Only to the patrol supervisor and platoon commander immediately.”.",
-      "Correct. PG 202-01, paragraph 8: “Report conditions not requiring immediate attention to the telephone switchboard operator.”",
-      "Incorrect. PG 202-01, paragraph 8: “Report conditions not requiring immediate attention to the telephone switchboard operator.” This choice does not match the quoted PG requirement: “No report is required if it is not urgent.”.",
-      "Incorrect. PG 202-01, paragraph 8: “Report conditions not requiring immediate attention to the telephone switchboard operator.” This choice does not match the quoted PG requirement: “To the next tour desk officer only.”."
+      "Incorrect. The designated meal point does not create an exception to the timing rule.",
+      "Incorrect. The procedure does not authorize early departure or travel-time extensions based on remaining within the command.",
+      "Correct. Paragraph 18 expressly prohibits leaving the post/sector until the meal actually commences, requires return to post when the meal is over, and states that travel time is not authorized.",
+      "Incorrect. Paragraph 18 contains no desk-officer approval exception and does not authorize late return for travel."
     ],
-    "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten to test timing and the no-travel-time rule; verified against current PG 202-01 paragraphs 4 and 18."
   },
   {
     "id": "pg20201-06",
-    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · p.1 step 13",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "Communications",
-    "difficulty": "Medium",
-    "prompt": "A telephone switchboard operator dispatches Officer Amira Hassan to an assignment. What must she do?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · steps 1–3",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Assignment, uniform, and radio readiness",
+    "difficulty": "Hard",
+    "prompt": "At roll call, Officer Caleb Brooks is directed to a specific sector and told to perform duty in the uniform indicated on roll call. His assigned portable radio is defective. A nearby officer offers to lend him a personal radio, and another member invites him to remain at the stationhouse to discuss the assignment. Which action is consistent with PG 202-01?",
     "choices": [
-      "Report only to the precinct community affairs officer.",
-      "Notify the radio dispatcher only if an arrest is made.",
-      "Wait until tour end to notify the desk officer.",
-      "Keep the telephone switchboard operator informed of police services rendered."
+      "Accept the personal radio and remain at the stationhouse until the discussion ends.",
+      "Proceed to the directed sector, perform duty in the indicated uniform, obtain a portable radio from the desk officer, and avoid unnecessary congregation or conversation while on post absent police necessity.",
+      "Proceed to the sector without a radio and ask the telephone switchboard operator for a replacement if a call comes in.",
+      "Change into a preferred uniform, borrow the other officer’s radio, and report to the sector after the discussion."
     ],
-    "correct": 3,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 13: “When dispatched to an assignment by the telephone switchboard operator, keep the telephone switchboard operator informed of police services rendered.” The correct choice reflects this requirement.",
+    "correct": 1,
+    "explanation": "The question combines assignment compliance, uniform direction, the specified replacement-radio source, and the restriction on unnecessary conversation while on post.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 13: “When dispatched to an assignment by the telephone switchboard operator, keep the telephone switchboard operator informed of police services rendered.” This choice does not match the quoted PG requirement: “Report only to the precinct community affairs officer.”.",
-      "Incorrect. PG 202-01, paragraph 13: “When dispatched to an assignment by the telephone switchboard operator, keep the telephone switchboard operator informed of police services rendered.” This choice does not match the quoted PG requirement: “Notify the radio dispatcher only if an arrest is made.”.",
-      "Incorrect. PG 202-01, paragraph 13: “When dispatched to an assignment by the telephone switchboard operator, keep the telephone switchboard operator informed of police services rendered.” This choice does not match the quoted PG requirement: “Wait until tour end to notify the desk officer.”.",
-      "Correct. PG 202-01, paragraph 13: “When dispatched to an assignment by the telephone switchboard operator, keep the telephone switchboard operator informed of police services rendered.”"
+      "Incorrect. A personal radio is not the replacement route specified by the procedure, and remaining to socialize conflicts with proceeding to the assigned post.",
+      "Correct. Paragraphs 1–3 require the directed uniform and assignment, obtaining a replacement portable radio from the desk officer if the assigned radio is defective, and avoiding unnecessary conversation or congregation while on post absent police necessity.",
+      "Incorrect. The officer should obtain a portable radio from the desk officer when the assigned radio is defective; the telephone switchboard operator is not the designated source.",
+      "Incorrect. The officer must follow the uniform indicated on roll call or directed by competent authority, and the procedure does not authorize delaying the assignment for a discussion."
     ],
-    "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten to integrate uniform, deployment, radio replacement, and on-post conduct; verified against current PG 202-01 paragraphs 1–3."
   },
   {
     "id": "pg20201-07",
-    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · p.1 step 15",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "Court and tour completion",
-    "difficulty": "Medium",
-    "prompt": "Officer Ethan Price is detained at court and cannot return to the command by the scheduled end of tour. What is required?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · steps 15–17",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "End-of-tour accountability",
+    "difficulty": "Hard",
+    "prompt": "Officer Daniel Foster is detained at court and knows he cannot return to his command by the scheduled end of tour. Earlier, he completed several digital Activity Log entries. Which statement correctly describes his obligations?",
     "choices": [
-      "Call the desk officer.",
-      "Contact the switchboard operator after tour end.",
-      "Notify only the next tour patrol supervisor.",
-      "Make no notification because he is at court."
+      "He must call the desk officer because he cannot return by the scheduled end of tour, maintain the digital Activity Log, and preserve completed Activity Logs for production when required by competent authority.",
+      "He must notify the telephone switchboard operator only after the scheduled end of tour; completed Activity Logs may be deleted once submitted.",
+      "He must call the patrol supervisor, but no desk officer notification is required if the delay occurs at court; only paper logs must be preserved.",
+      "He must return to the command before the end of tour regardless of the court detention and need not preserve completed logs."
     ],
     "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 15: “Call the desk officer when detained at court or elsewhere and unable to return to command at scheduled end of tour.” The correct choice reflects this requirement.",
+    "explanation": "The procedure creates a specific notification obligation when detained at court or elsewhere and unable to return at scheduled tour end, alongside independent digital-log and preservation requirements.",
     "why": [
-      "Correct. PG 202-01, paragraph 15: “Call the desk officer when detained at court or elsewhere and unable to return to command at scheduled end of tour.”",
-      "Incorrect. PG 202-01, paragraph 15: “Call the desk officer when detained at court or elsewhere and unable to return to command at scheduled end of tour.” This choice does not match the quoted PG requirement: “Contact the switchboard operator after tour end.”.",
-      "Incorrect. PG 202-01, paragraph 15: “Call the desk officer when detained at court or elsewhere and unable to return to command at scheduled end of tour.” This choice does not match the quoted PG requirement: “Notify only the next tour patrol supervisor.”.",
-      "Incorrect. PG 202-01, paragraph 15: “Call the desk officer when detained at court or elsewhere and unable to return to command at scheduled end of tour.” This choice does not match the quoted PG requirement: “Make no notification because he is at court.”."
+      "Correct. Paragraph 15 requires calling the desk officer when detained at court or elsewhere and unable to return at scheduled tour end; paragraphs 16–17 require maintaining the digital Activity Log and preserving completed logs for production when required.",
+      "Incorrect. It names the wrong recipient, delays the notification, and contradicts the preservation requirement.",
+      "Incorrect. Paragraph 15 specifically identifies the desk officer, and paragraphs 16–17 address digital Activity Logs and completed log preservation.",
+      "Incorrect. The procedure anticipates detention preventing timely return and requires notification; it also requires preservation of completed logs."
     ],
-    "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten to combine delayed-return notification with log preservation; verified against current PG 202-01 paragraphs 15–17."
   },
   {
     "id": "pg20201-08",
-    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · p.1 step 18",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "Meal and post relief",
-    "difficulty": "Medium",
-    "prompt": "Officer Olivia Chen is assigned to a fixed post and scheduled for a meal. Which statement is correct?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · steps 6–8, 14",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Incorrectly stated duty",
+    "difficulty": "Expert",
+    "prompt": "A Sergeant is reviewing a roll-call training outline on PG 202-01. Which statement in the outline is INCORRECT?",
     "choices": [
-      "She may leave whenever another officer is nearby.",
-      "She may remain off post after the meal for travel time.",
-      "She may leave early to travel to the meal location.",
-      "She must not leave until the meal actually commences and must return when it ends; travel time is not authorized."
+      "A member must be aware of and inspect the assigned post or sector for conditions requiring police attention.",
+      "An unusual crime, occurrence, or condition must be reported immediately to the patrol supervisor and platoon commander.",
+      "A condition that does not require immediate attention is reported to the telephone switchboard operator.",
+      "Police service rendered in another command is reported to the member’s own command desk officer, rather than the desk officer of the command where the service occurred."
     ],
     "correct": 3,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 18: “Do not leave post/sector until meal actually commences and be back on post when meal is over. (Travel time is not authorized).” The correct choice reflects this requirement.",
+    "explanation": "The incorrect statement changes the desk officer to whom an officer must report police service rendered in another command.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 18: “Do not leave post/sector until meal actually commences and be back on post when meal is over. (Travel time is not authorized).” This choice does not match the quoted PG requirement: “She may leave whenever another officer is nearby.”.",
-      "Incorrect. PG 202-01, paragraph 18: “Do not leave post/sector until meal actually commences and be back on post when meal is over. (Travel time is not authorized).” This choice does not match the quoted PG requirement: “She may remain off post after the meal for travel time.”.",
-      "Incorrect. PG 202-01, paragraph 18: “Do not leave post/sector until meal actually commences and be back on post when meal is over. (Travel time is not authorized).” This choice does not match the quoted PG requirement: “She may leave early to travel to the meal location.”.",
-      "Correct. PG 202-01, paragraph 18: “Do not leave post/sector until meal actually commences and be back on post when meal is over. (Travel time is not authorized).”"
+      "Incorrect selection. This is the incorrectly stated duty. Paragraph 14 directs the member to report police services rendered in another command to the desk officer of that command, not the member’s own command.",
+      "This statement is correct under paragraph 6.",
+      "This statement is correct under paragraph 8.",
+      "This statement is incorrect because paragraph 14 names the desk officer of the other command where the service was rendered."
     ],
-    "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten in incorrectly-stated-duty format; verified against current PG 202-01 paragraphs 6–8 and 14."
   },
   {
     "id": "pg20201-09",
-    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · p.1 step 16–17",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "Activity Logs",
-    "difficulty": "Medium",
-    "prompt": "Officer Andre Lewis completes his digital Activity Log. What does PG 202-01 require regarding completed logs?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · steps 7–8, 15, 18",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Multi-statement tour responsibilities",
+    "difficulty": "Expert",
+    "prompt": "Which statements correctly describe a uniformed police officer’s responsibilities under PG 202-01? I. An unusual crime or condition requiring immediate attention is reported to both the patrol supervisor and platoon commander. II. A condition not requiring immediate attention is reported to the telephone switchboard operator. III. A member detained at court and unable to return by the scheduled end of tour calls the desk officer. IV. The member may leave the post before the meal begins if the meal location is within walking distance.",
     "choices": [
-      "Delete each log after the tour.",
-      "Forward every completed log directly to the district attorney.",
-      "Preserve completed Activity Logs and produce them as required by competent authority.",
-      "Retain only entries involving arrests."
+      "I, II and III only.",
+      "I and II only.",
+      "II, III and IV only.",
+      "I, II, III and IV."
     ],
-    "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 16: “Maintain digital Activity Log.” The correct choice reflects this requirement.",
+    "correct": 0,
+    "explanation": "Statements I–III accurately reflect distinct notification duties. Statement IV is false because the procedure prohibits leaving the post/sector until the meal actually commences and does not authorize travel time.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 16: “Maintain digital Activity Log.” This choice does not match the quoted PG requirement: “Delete each log after the tour.”.",
-      "Incorrect. PG 202-01, paragraph 16: “Maintain digital Activity Log.” This choice does not match the quoted PG requirement: “Forward every completed log directly to the district attorney.”.",
-      "Correct. PG 202-01, paragraph 16: “Maintain digital Activity Log.”",
-      "Incorrect. PG 202-01, paragraph 16: “Maintain digital Activity Log.” This choice does not match the quoted PG requirement: “Retain only entries involving arrests.”."
+      "Correct. I, II and III are supported by paragraphs 7, 8 and 15. IV is false under paragraph 18.",
+      "Incorrect. This omits statement III, which is expressly required by paragraph 15.",
+      "Incorrect. IV is false, and I is also a correct statement that should be included.",
+      "Incorrect. IV is false: the member cannot leave the post/sector until the meal actually commences."
     ],
-    "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as a multi-statement synthesis question; verified against current PG 202-01 paragraphs 7–8, 15 and 18."
   },
   {
     "id": "pg20202-01",
@@ -7922,53 +7915,51 @@
   },
   {
     "id": "pg20202-03",
-    "source": "PG 202-02 · effective 10/10/25 · R.O. 101 · p.1 step 7",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "RMP operations",
-    "difficulty": "Medium",
-    "prompt": "Officer Rachel Green approaches an electric blasting operation while operating an RMP. What restriction applies to transmitting?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101 · steps 8, 13",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "RMP readiness and securing the vehicle",
+    "difficulty": "Expert",
+    "prompt": "An RMP operator stops to obtain fuel within the assigned command, then later leaves the vehicle to answer a call. The operator leaves the keys in the ignition and the portable radio inside the locked vehicle. Which assessment is most accurate?",
     "choices": [
-      "Do not transmit within 500 feet.",
-      "Do not transmit within 150 feet of any electric blasting operation.",
-      "There is no distance restriction if stationary.",
-      "Do not transmit within 50 feet."
+      "Both actions are proper because the RMP remains within the assigned command and is locked.",
+      "The operator must leave the radio on and the vehicle ready for instant use while obtaining fuel in the assigned command; when leaving the car to answer a call, the operator must remove the keys, lock the car, and not leave the portable radio in it.",
+      "The operator must place the RMP out of service for fuel and leave the keys in the ignition during a call so the car can be moved.",
+      "The operator may leave the radio in the vehicle if the vehicle is locked, but must remove the keys only when outside the assigned command."
     ],
     "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 7: “Do not carry electric blasting caps in vehicles or transmit within 150 feet of any electric blasting operation.” The correct choice reflects this requirement.",
+    "explanation": "The procedure tests two separate readiness/security requirements that apply at different moments in the tour.",
     "why": [
-      "Incorrect. PG 202-02, paragraph 7: “Do not carry electric blasting caps in vehicles or transmit within 150 feet of any electric blasting operation.” This choice does not match the quoted PG requirement: “Do not transmit within 500 feet.”.",
-      "Correct. PG 202-02, paragraph 7: “Do not carry electric blasting caps in vehicles or transmit within 150 feet of any electric blasting operation.”",
-      "Incorrect. PG 202-02, paragraph 7: “Do not carry electric blasting caps in vehicles or transmit within 150 feet of any electric blasting operation.” This choice does not match the quoted PG requirement: “There is no distance restriction if stationary.”.",
-      "Incorrect. PG 202-02, paragraph 7: “Do not carry electric blasting caps in vehicles or transmit within 150 feet of any electric blasting operation.” This choice does not match the quoted PG requirement: “Do not transmit within 50 feet.”."
+      "Incorrect. Locking the car does not cure the failure to remove the portable radio and keys when answering a call; nor may the operator disregard the readiness rule while fueling.",
+      "Correct. Paragraph 8 requires the radio to remain on and the car ready for instant use during cleaning/fueling, and prohibits placing it out of service for fuel obtained in the assigned command; paragraph 13 requires removing keys, locking the car, and not leaving the portable radio in the car when answering a call.",
+      "Incorrect. Paragraph 8 expressly says not to place the car out of service for fuel obtained in the assigned command, and paragraph 13 requires removing the keys.",
+      "Incorrect. Paragraph 13 prohibits leaving the portable radio in the car and requires removing the keys and locking the car when answering a call, without the stated geographic exception."
     ],
-    "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten to combine vehicle readiness and unattended-vehicle security; verified against current PG 202-02 paragraphs 8 and 13."
   },
   {
     "id": "pg20202-04",
-    "source": "PG 202-02 · effective 10/10/25 · R.O. 101 · p.1 steps 8–9",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "RMP operations",
-    "difficulty": "Medium",
-    "prompt": "While the RMP is being cleaned and fueled in its assigned command, what must the operator do?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101 · steps 10, 14, 20–21",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Emergency response and safe vehicle operation",
+    "difficulty": "Hard",
+    "prompt": "A Sergeant reviews an RMP operator’s decisions during a tour. The operator used the siren continuously while approaching a reported crime, parked where the vehicle blocked arriving emergency apparatus, and drove at an excessive speed despite no exceptional circumstance or extreme emergency. Which assessment best applies PG 202-02?",
     "choices": [
-      "Leave the keys in the ignition and walk away.",
-      "Leave the radio on and keep the car ready for instant use; do not place it out of service for fuel obtained in the assigned command.",
-      "Turn off the radio and place the car out of service.",
-      "Remove the portable radio and store it in the trunk."
+      "The operator complied because siren use, positioning and speed are matters of individual discretion during any police response.",
+      "Only the vehicle positioning was improper; the procedure requires continuous siren use when responding to a reported crime.",
+      "The operator failed to proceed with due caution: siren use should not be unnecessary, a reported-crime scene should be approached quietly, the RMP should be positioned to avoid obstructing or being blocked by emergency apparatus, and speed must remain slow and consistent with the Vehicle and Traffic Law absent exceptional circumstances or extreme emergency.",
+      "The operator’s only violation was excessive speed; emergency apparatus positioning is the responsibility of the fire department."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 8: “Leave radio on and have the car ready for instant use when car is being cleaned or supplied with fuel. Do not put car out of service if fuel is to be obtained in assigned command.” The correct choice reflects this requirement.",
+    "correct": 2,
+    "explanation": "The procedure imposes linked operational-safety requirements: cautious approach, restrained siren use, safe positioning, and slow lawful driving subject to a narrow exception.",
     "why": [
-      "Incorrect. PG 202-02, paragraph 8: “Leave radio on and have the car ready for instant use when car is being cleaned or supplied with fuel. Do not put car out of service if fuel is to be obtained in assigned command.” This choice does not match the quoted PG requirement: “Leave the keys in the ignition and walk away.”.",
-      "Correct. PG 202-02, paragraph 8: “Leave radio on and have the car ready for instant use when car is being cleaned or supplied with fuel. Do not put car out of service if fuel is to be obtained in assigned command.”",
-      "Incorrect. PG 202-02, paragraph 8: “Leave radio on and have the car ready for instant use when car is being cleaned or supplied with fuel. Do not put car out of service if fuel is to be obtained in assigned command.” This choice does not match the quoted PG requirement: “Turn off the radio and place the car out of service.”.",
-      "Incorrect. PG 202-02, paragraph 8: “Leave radio on and have the car ready for instant use when car is being cleaned or supplied with fuel. Do not put car out of service if fuel is to be obtained in assigned command.” This choice does not match the quoted PG requirement: “Remove the portable radio and store it in the trunk.”."
+      "Incorrect. The procedure does not leave these matters to unrestricted discretion; it states specific safety expectations.",
+      "Incorrect. PG 202-02 directs that the siren not be used unnecessarily and that the scene of a reported crime be approached quietly.",
+      "Correct. Paragraph 10 requires due caution, no unnecessary siren use, and quiet approach to a reported crime; paragraph 14 addresses positioning around emergency apparatus; paragraph 21 requires slow speed and compliance with VTL except under exceptional circumstances or extreme emergency.",
+      "Incorrect. Paragraph 14 places responsibility on the RMP operator to position the car so it does not obstruct or become blocked by emergency apparatus."
     ],
-    "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten to test linked driving and scene-arrival rules; verified against current PG 202-02 paragraphs 10, 14 and 20–21."
   },
   {
     "id": "pg20203-01",
