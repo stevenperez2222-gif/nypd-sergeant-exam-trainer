@@ -14545,123 +14545,123 @@
   },
   {
     "id": "extra-ag-305-08-006",
-    "source": "AG 305-08 · effective 01/06/26 · R.O. — · steps 21-23",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Required equipment",
-    "difficulty": "Easy",
-    "prompt": "During roll call, Sergeant Alvarez checks readily available equipment. Which item is specifically required?",
+    "source": "AG 305-08 · effective 01/06/26 · R.O. 3",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=101",
+    "topic": "Reflective safety vest as readily available equipment",
+    "difficulty": "Hard",
+    "prompt": "During roll call, a uniformed patrol member has the required equipment on person but does not have a reflective safety vest readily available. The member argues that a vest is needed only when assigned to traffic duty. Which statement matches AG 305-08?",
     "choices": [
-      "A personally owned high-visibility jacket of any design.",
-      "A reflective safety vest.",
-      "A traffic radar unit assigned to every officer.",
-      "A portable breath-testing device."
+      "A reflective vest is required only for Highway District members.",
+      "A personally owned high-visibility jacket of any design is an authorized substitute.",
+      "A reflective safety vest is listed among the equipment required to be readily available.",
+      "A vest is optional whenever the member has a flashlight."
     ],
-    "correct": 1,
-    "explanation": "AG 305-08 lists a reflective safety vest among equipment required to be readily available.",
+    "correct": 2,
+    "explanation": "AG 305-08, step 22, lists a reflective safety vest under equipment readily available. The step does not limit the requirement to Highway District assignments or provide the stated personal-jacket or flashlight substitutions.",
     "why": [
-      "Incorrect. A personally owned high-visibility jacket of any design. is not the rule in AG 305-08; the procedure requires A reflective safety vest..",
-      "Correct. AG 305-08 lists a reflective safety vest among equipment required to be readily available.",
-      "Incorrect. A traffic radar unit assigned to every officer. is not the rule in AG 305-08; the procedure requires A reflective safety vest..",
-      "Incorrect. A portable breath-testing device. is not the rule in AG 305-08; the procedure requires A reflective safety vest.."
+      "Incorrect. The procedure does not limit the requirement to Highway District members.",
+      "Incorrect. The procedure specifies a reflective safety vest and does not identify any personally owned jacket as a substitute.",
+      "Correct. It identifies the vest as readily available equipment under step 22.",
+      "Incorrect. A flashlight is a separate equipment item and does not replace the vest."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 305-08; effective revision checked."
+    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 2, step 22."
   },
   {
     "id": "extra-ag-305-08-007",
-    "source": "AG 305-08 · effective 01/06/26 · R.O. — · step 25",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Required equipment",
-    "difficulty": "Medium",
-    "prompt": "Officer Brooks asks whether a Department-issued opioid antagonist must be carried. What does AG 305-08 provide?",
+    "source": "AG 305-08 · effective 01/06/26 · R.O. 3",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=101",
+    "topic": "Opioid antagonist: Department issuance and training conditions",
+    "difficulty": "Expert",
+    "prompt": "A member has not received Department training on an opioid antagonist and has not been issued one by the Department. A supervisor tells the member to purchase a personal device because every officer must carry one. What does AG 305-08 actually provide?",
     "choices": [
-      "Every member must purchase and carry a personal antagonist regardless of training.",
-      "It is required only for plainclothes duty.",
-      "It is required if the member has been trained and it has been issued by the Department.",
-      "It may be carried only by lieutenants and above."
+      "The Department-issued opioid antagonist is required if the member is trained and it has been issued by the Department.",
+      "Every member must purchase and carry a personal antagonist regardless of training or issuance.",
+      "The antagonist is required only for plainclothes duty.",
+      "The antagonist may be carried only by lieutenants and above."
     ],
-    "correct": 2,
-    "explanation": "The equipment list conditions the opioid antagonist requirement on Department issuance and training.",
+    "correct": 0,
+    "explanation": "AG 305-08, step 25, lists a Department-issued opioid antagonist as readily available equipment if the member is trained and the device has been issued by the Department. Both conditions matter; the procedure does not require personal purchase or universal carriage without training and issuance.",
     "why": [
-      "Incorrect. Every member must purchase and carry a personal antagonist regardless of training. is not the rule in AG 305-08; the procedure requires It is required if the member has been trained and it has been issued by the Department..",
-      "Incorrect. It is required only for plainclothes duty. is not the rule in AG 305-08; the procedure requires It is required if the member has been trained and it has been issued by the Department..",
-      "Correct. The equipment list conditions the opioid antagonist requirement on Department issuance and training.",
-      "Incorrect. It may be carried only by lieutenants and above. is not the rule in AG 305-08; the procedure requires It is required if the member has been trained and it has been issued by the Department.."
+      "Correct. It includes both stated conditions: Department training and Department issuance.",
+      "Incorrect. The procedure does not require members to purchase a personal device and conditions the listed requirement on training and issuance.",
+      "Incorrect. The step does not limit the equipment to plainclothes duty.",
+      "Incorrect. The provision does not impose a rank restriction of lieutenant or above."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 305-08; effective revision checked."
+    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 2, step 25."
   },
   {
     "id": "extra-ag-305-08-008",
-    "source": "AG 305-08 · effective 01/06/26 · R.O. — · step 27",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Required equipment",
-    "difficulty": "Medium",
-    "prompt": "A sergeant notices an officer has not been issued a Department trauma kit and has not been trained to use one. Which statement is accurate?",
+    "source": "AG 305-08 · effective 01/06/26 · R.O. 3",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=101",
+    "topic": "Department-issued trauma kit: training condition",
+    "difficulty": "Expert",
+    "prompt": "A member has not been issued a Department trauma kit and has not been trained to use one. The member is told that every uniformed patrol member must purchase and carry a personal trauma kit. Which statement is accurate under AG 305-08?",
     "choices": [
-      "The officer must purchase a private trauma kit.",
       "A trauma kit is mandatory for every member regardless of training or issuance.",
       "Only lieutenants may carry a Department trauma kit.",
-      "The Department-issued trauma kit is required if the member is trained; an untrained member is not required to carry an unissued kit."
+      "A member may carry any personal trauma kit as a substitute for Department issuance and training.",
+      "The Department-issued trauma kit is listed as readily available if the member is trained; the procedure does not require an untrained member to purchase a private kit."
     ],
     "correct": 3,
-    "explanation": "AG 305-08 conditions the trauma-kit requirement on Department issuance and training.",
+    "explanation": "AG 305-08, step 27, lists a Department-issued trauma kit as equipment readily available if the member is trained, with a note that a tourniquet may be worn on the belt. The procedure does not require a personal purchase or universal carriage by members who have not been trained or issued a kit.",
     "why": [
-      "Incorrect. The officer must purchase a private trauma kit. is not the rule in AG 305-08; the procedure requires The Department-issued trauma kit is required if the member is trained; an untrained member is not required to carry an unissued kit..",
-      "Incorrect. A trauma kit is mandatory for every member regardless of training or issuance. is not the rule in AG 305-08; the procedure requires The Department-issued trauma kit is required if the member is trained; an untrained member is not required to carry an unissued kit..",
-      "Incorrect. Only lieutenants may carry a Department trauma kit. is not the rule in AG 305-08; the procedure requires The Department-issued trauma kit is required if the member is trained; an untrained member is not required to carry an unissued kit..",
-      "Correct. AG 305-08 conditions the trauma-kit requirement on Department issuance and training."
+      "Incorrect. The requirement is expressly conditional on training; it is not universal regardless of training or issuance.",
+      "Incorrect. The step does not impose a lieutenant-only restriction.",
+      "Incorrect. The procedure identifies a Department-issued kit and does not authorize a personal kit as a substitute for Department issuance/training.",
+      "Correct. It preserves the Department-issuance and training condition and does not invent a personal-purchase requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 305-08; effective revision checked."
+    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 2, step 27."
   },
   {
     "id": "extra-ag-305-08-009",
-    "source": "AG 305-08 · effective 01/06/26 · R.O. — · additional data",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Supervisory inspections",
-    "difficulty": "Hard",
-    "prompt": "During roll call, Sergeant Hassan sees an officer wearing an unauthorized political slogan patch. What must the supervisor do?",
+    "source": "AG 305-08 · effective 01/06/26 · R.O. 3",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=102",
+    "topic": "Supervisory inspection of unauthorized uniform adornments",
+    "difficulty": "Expert",
+    "prompt": "During roll call, Sergeant Hassan sees an officer wearing an unauthorized political slogan patch. Later in the tour, the Sergeant sees another member wearing unauthorized command-related merchandise. What supervisory responsibility does AG 305-08 impose?",
     "choices": [
-      "Ensure compliance with the prohibition on unauthorized patches, emblems, insignias, and adornments during roll call and at other times during the tour.",
-      "Allow it if removed before leaving the command.",
-      "Address it only if a member of the public complains.",
-      "Refer it only to the uniform supplier; supervisors have no inspection role."
+      "Address the issue only if a member of the public complains.",
+      "Ensure compliance with the prohibition on unauthorized patches, emblems, insignias, and adornments during roll-call inspection and at other times during the tour.",
+      "Allow the item if the member removes it before leaving the command.",
+      "Refer the issue only to the uniform supplier; patrol supervisors have no inspection role."
     ],
-    "correct": 0,
-    "explanation": "AG 305-08 assigns patrol/unit supervisors responsibility for ensuring compliance during roll call and throughout the tour.",
+    "correct": 1,
+    "explanation": "AG 305-08's Additional Data reminds members that unauthorized patches, emblems, insignias, and other adornments are prohibited with the uniform, including command merchandise and political slogans. It assigns patrol supervisors/unit supervisors responsibility for ensuring compliance during roll-call inspection and at other times during the tour.",
     "why": [
-      "Correct. AG 305-08 assigns patrol/unit supervisors responsibility for ensuring compliance during roll call and throughout the tour.",
-      "Incorrect. Allow it if removed before leaving the command. is not the rule in AG 305-08; the procedure requires Ensure compliance with the prohibition on unauthorized patches, emblems, insignias, and adornments during roll call and at other times during the tour..",
-      "Incorrect. Address it only if a member of the public complains. is not the rule in AG 305-08; the procedure requires Ensure compliance with the prohibition on unauthorized patches, emblems, insignias, and adornments during roll call and at other times during the tour..",
-      "Incorrect. Refer it only to the uniform supplier; supervisors have no inspection role. is not the rule in AG 305-08; the procedure requires Ensure compliance with the prohibition on unauthorized patches, emblems, insignias, and adornments during roll call and at other times during the tour.."
+      "Incorrect. The supervisor's duty is proactive and not complaint-dependent.",
+      "Correct. It states both the prohibition and the supervisor's ongoing inspection responsibility.",
+      "Incorrect. The prohibition applies while the member is wearing the uniform; removing the item later does not make the earlier violation acceptable.",
+      "Incorrect. The Additional Data expressly assigns compliance oversight to patrol/unit supervisors."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 305-08; effective revision checked."
+    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 3, Additional Data."
   },
   {
     "id": "extra-ag-305-08-010",
-    "source": "AG 305-08 · effective 01/06/26 · R.O. — · steps 28-38",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Civilian-clothes enforcement",
-    "difficulty": "Hard",
-    "prompt": "Officer O'Neill is assigned to civilian-clothes enforcement, not undercover duty. Which item is specifically listed?",
+    "source": "AG 305-08 · effective 01/06/26 · R.O. 3",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=101",
+    "topic": "Civilian-clothes enforcement: additional magazine and other required items",
+    "difficulty": "Expert",
+    "prompt": "Officer O'Neill is assigned to civilian-clothes enforcement, not undercover duty. The officer carries an authorized firearm and holster but has no extra magazine, no charged Department smartphone, and no Right to Know Business Cards. Which statement best applies AG 305-08?",
     "choices": [
-      "A uniform patrol cap and uniform shirt.",
-      "A minimum of one extra fully loaded magazine.",
-      "A personally owned recording device in place of assigned BWC.",
-      "A single handcuff without a key."
+      "Only the firearm and holster are required because the officer is not in uniform.",
+      "A spare magazine is optional for civilian-clothes enforcement, but a personal smartphone may replace the Department phone.",
+      "The officer must carry at least one extra fully loaded magazine, the assigned Department smartphone charged, an appropriate amount of both types of Right to Know Business Cards, and the Color of the Day head/arm band on their person.",
+      "The officer must carry two extra magazines and a uniform patrol cap; Right to Know cards are not required."
     ],
-    "correct": 1,
-    "explanation": "AG 305-08 lists a minimum of one extra fully loaded magazine for civilian-clothes enforcement, except undercover duty.",
+    "correct": 2,
+    "explanation": "AG 305-08, steps 28-33, identifies required equipment for civilian-clothes enforcement, except undercover duty. The listed items include authorized firearm(s) and holster(s), at least one extra fully loaded magazine, regulation handcuffs with key, assigned Department smartphone charged, an appropriate amount of both Right to Know Business Card types, and the Color of the Day head/arm band. The scenario omits several required items.",
     "why": [
-      "Incorrect. A uniform patrol cap and uniform shirt. is not the rule in AG 305-08; the procedure requires A minimum of one extra fully loaded magazine..",
-      "Correct. AG 305-08 lists a minimum of one extra fully loaded magazine for civilian-clothes enforcement, except undercover duty.",
-      "Incorrect. A personally owned recording device in place of assigned BWC. is not the rule in AG 305-08; the procedure requires A minimum of one extra fully loaded magazine..",
-      "Incorrect. A single handcuff without a key. is not the rule in AG 305-08; the procedure requires A minimum of one extra fully loaded magazine.."
+      "Incorrect. The procedure lists multiple required items beyond the firearm and holster for civilian-clothes enforcement.",
+      "Incorrect. The extra magazine is expressly required, and the assigned Department smartphone is not replaced by a personal phone.",
+      "Correct. It identifies the additional magazine, charged Department smartphone, both card types, and Color of the Day item among the listed civilian-clothes enforcement equipment.",
+      "Incorrect. The procedure requires a minimum of one extra fully loaded magazine, not two, and includes the other listed items rather than a uniform patrol cap."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 305-08; effective revision checked."
+    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 2, steps 28-33."
   },
   {
     "id": "extra-ag-318-02-011",
