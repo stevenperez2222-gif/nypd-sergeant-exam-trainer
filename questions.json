@@ -7147,27 +7147,27 @@
   },
   {
     "id": "pg20228-04",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 9",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=48",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "After roll call, what resource information must you provide to the communications dispatcher?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=29",
+    "topic": "Post-roll-call command resource rundown and in-tour updates",
+    "difficulty": "Expert",
+    "prompt": "After roll call, the desk officer gives Communications a rundown of the command's resources. Later, one sector unit is reassigned and an additional unit is added. The desk officer plans to wait until the next roll call to update Communications. What does PG 202-18 require?",
     "choices": [
-      "A complete rundown of command resources listed in the CPR System Roll Call.",
-      "Only resources reassigned since the prior tour.",
-      "Only RMPs assigned to the first platoon.",
-      "An estimate of available personnel without using CPR System Roll Call."
+      "Provide only the number of available RMPs after roll call; all later changes are entered in the Command Log at tour end.",
+      "Provide the rundown to the patrol supervisor, who decides whether Communications needs an update.",
+      "Provide a complete rundown of command resources listed in the CPR System Roll Call after roll call, then notify the communications dispatcher of resource changes as they occur throughout the tour.",
+      "Provide a complete rundown only at the start of the first platoon; later changes are reported by the assigned sector supervisor."
     ],
-    "correct": 0,
-    "explanation": "202-18, 9, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “A complete rundown of command resources listed in the CPR System Roll Call.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 2,
+    "explanation": "PG 202-18, steps 9 and 9(a), requires a complete CPR System Roll Call resource rundown to the communications dispatcher after roll call and updates to the dispatcher as resource changes occur throughout the tour. A later Command Log entry does not replace the dispatcher update.",
     "why": [
-      "Correct. Step 9 requires a complete rundown of command resources listed in CPR System Roll Call.",
-      "Incorrect. The initial rundown is complete; changes are reported separately as they occur.",
-      "Incorrect. The rundown is not limited to RMPs or one platoon.",
-      "Incorrect. CPR System Roll Call is the source for the required rundown."
+      "Incorrect. The rundown covers command resources, not only RMPs, and changes must be reported as they occur.",
+      "Incorrect. The specified recipient is the communications dispatcher.",
+      "Correct. It combines the source, recipient, timing, and in-tour update requirement.",
+      "Incorrect. The procedure assigns the responsibility to the desk officer throughout the tour."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official PG 202-18; replaces lieutenant-role memorization."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 1, steps 9 and 9(a)."
   },
   {
     "id": "pg20228-05",
@@ -7483,51 +7483,51 @@
   },
   {
     "id": "pg20228-15",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 21",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=48",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "The desk officer discovers that an Automatic Vehicle Location device is not functioning. What is the required response?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "topic": "Non-functioning AVL device: ITB, Telephone Record, and supervisor notification",
+    "difficulty": "Expert",
+    "prompt": "The desk officer discovers that an RMP's Automatic Vehicle Location device is not functioning. The desk officer radios the patrol supervisor but does not contact ITB or document the notification. Which additional actions are required under PG 202-18?",
     "choices": [
-      "Notify the patrol supervisor only; no ITB contact or record is required.",
-      "Notify Communications Section and wait until the next tour to contact ITB.",
-      "Notify the ITB Service Desk and follow its instructions, make a Telephone Record entry, and inform the patrol supervisor.",
-      "Notify only the operations coordinator and remove the vehicle from service."
+      "Notify the ITB Service Desk and follow its instructions, make an entry in the Telephone Record regarding the notification, and inform the patrol supervisor.",
+      "Notify Fleet Services only and place the RMP out of service without further instructions.",
+      "Email the commanding officer and wait until the next tour to make a Telephone Record entry.",
+      "Notify the communications dispatcher only; ITB is contacted only if the radio also fails."
     ],
-    "correct": 2,
-    "explanation": "202-18, 21, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Notify the ITB Service Desk and follow its instructions, make a Telephone Record entry, and inform the patrol supervisor.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 0,
+    "explanation": "PG 202-18, step 21 and 21(a), requires ITB Service Desk notification for a non-functioning AVL device, compliance with its instructions, a Telephone Record entry, and notification to the patrol supervisor. Informing the supervisor alone is incomplete.",
     "why": [
-      "Incorrect. The required ITB contact and Telephone Record entry are omitted.",
-      "Incorrect. Notification must be made to ITB during the tour; it is not deferred.",
-      "Correct. Step 21 requires ITB Service Desk notification, compliance with its instructions, a Telephone Record entry, and notification to the patrol supervisor.",
-      "Incorrect. The ITB Service Desk is the specified contact, and vehicle removal is not automatic."
+      "Correct. It includes all required actions and the specified technical contact.",
+      "Incorrect. ITB is the specified contact; automatic out-of-service status is not the direction in this step.",
+      "Incorrect. Notification and documentation occur when the malfunction is identified, not at the next tour.",
+      "Incorrect. The ITB notification is specifically required for AVL malfunction; radio failure is not a prerequisite."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official PG 202-18; replaces Operations Coordinator memorization."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, steps 21 and 21(a)."
   },
   {
     "id": "pg20228-16",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 22",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=48",
-    "topic": "Personnel administration",
-    "difficulty": "Medium",
-    "prompt": "When must the desk officer notify the Intelligence Division’s Criminal Intelligence Section of a major incident or special circumstance?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "topic": "Criminal Intelligence Section notification threshold",
+    "difficulty": "Expert",
+    "prompt": "A major incident occurs in the precinct. The desk officer believes every major incident must automatically be reported to the Intelligence Division's Criminal Intelligence Section, regardless of command direction. Which statement best reflects PG 202-18?",
     "choices": [
-      "When deemed appropriate by the Commanding Officer, Intelligence Division and/or the precinct, PSA, or transit district commanding officer.",
-      "Only after approval from the operations coordinator.",
-      "After every arrest, without exception.",
-      "Only when the patrol borough commander personally requests it."
+      "Notify the Criminal Intelligence Section after every arrest, regardless of the nature of the incident.",
+      "Notify only after the District Attorney requests intelligence support.",
+      "Notify the patrol borough commander instead; the Criminal Intelligence Section is not a listed recipient.",
+      "Notify the Criminal Intelligence Section of major incidents and/or special circumstances deemed appropriate by the Commanding Officer, Intelligence Division and/or the precinct/PSA/Transit District commanding officer."
     ],
-    "correct": 0,
-    "explanation": "202-18, 22, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “When deemed appropriate by the Commanding Officer, Intelligence Division and/or the precinct, PSA, or transit district commanding officer.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 3,
+    "explanation": "PG 202-18, step 22, requires notification of the Intelligence Division's Criminal Intelligence Section for major incidents and/or special circumstances deemed appropriate by the Commanding Officer, Intelligence Division and/or the precinct, PSA, or Transit District commanding officer. It is not an automatic referral for every arrest.",
     "why": [
-      "Correct. Step 22 ties the notification to circumstances deemed appropriate by the specified commanding officer(s).",
-      "Incorrect. The specified discretion belongs to the Commanding Officer, Intelligence Division and/or command CO, not the operations coordinator.",
-      "Incorrect. The procedure does not require notification after every arrest.",
-      "Incorrect. The procedure does not make the patrol borough commander the sole trigger."
+      "Incorrect. The step is not a blanket referral for every arrest.",
+      "Incorrect. A prosecutor request is not the specified trigger.",
+      "Incorrect. The Criminal Intelligence Section is expressly named as the recipient.",
+      "Correct. It states the recipient, incident types, and command authorities whose appropriateness determination controls."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official PG 202-18; replaces Operations Coordinator memorization."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 22."
   },
   {
     "id": "pg20228-17",
@@ -7603,51 +7603,51 @@
   },
   {
     "id": "pg20228-20",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 43",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=48",
-    "topic": "Human relations program",
-    "difficulty": "Medium",
-    "prompt": "Before being relieved at the end of tour, what must the desk officer include in the final Command Log entry?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=33",
+    "topic": "End-of-tour Command Log: operational handoff content",
+    "difficulty": "Expert",
+    "prompt": "A desk officer is preparing to be relieved. During the tour, there was a confirmed shots-fired job, a 10-13 run, an open missing-person case, a hospitalized prisoner, a fixed post requiring relief, and several reports pending sign-off. The desk officer plans to write only 'No unusual conditions.' What must the Sergeant ensure?",
     "choices": [
-      "Only the names of members who worked overtime.",
-      "Only the total number of arrests and summonses for the tour.",
-      "Only equipment defects, with all incidents left for the incoming desk officer to discover.",
-      "Pertinent information such as injured members and their condition/location, confirmed shots fired, 10-13/10-85 runs, open missing persons, hospitalized prisoners, fixed posts needing relief, pending report sign-offs, and other required information."
+      "Enter only the number of arrests and summonses; the relieving desk officer can retrieve the other details from CAD.",
+      "Make the required end-of-tour Command Log entry before relief, including the applicable incident locations/times, missing-person identity/age/residence, hospitalized prisoner's location, fixed post needing relief, and counts of pending specified reports.",
+      "Make a separate Activity Log entry and leave the Command Log blank if no member was injured.",
+      "Report only the shots-fired and 10-13 events; missing persons, hospitalized prisoners, fixed posts, and pending sign-offs are recorded elsewhere."
     ],
-    "correct": 3,
-    "explanation": "202-18, 43, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Pertinent information such as injured members and their condition/location, confirmed shots fired, 10-13/10-85 runs, open missing persons, hospitalized prisoners, fixed posts needing relief, pending report sign-offs, and other required information.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 1,
+    "explanation": "PG 202-18, step 43, requires a Command Log entry before relief. It is a written resource for the relieving desk officer and includes, as applicable, injured members, confirmed shots-fired locations/times, 10-13/10-85 locations/times, open missing-person identity/age/residence, hospitalized prisoners and locations, fixed posts requiring relief, and counts of specified reports pending sign-off.",
     "why": [
-      "Incorrect. Overtime names are not the specified final-entry content.",
-      "Incorrect. Arrest and summons totals alone omit the required operational handoff details.",
-      "Incorrect. The final entry must communicate important incidents, conditions, and postings; it is not limited to equipment defects.",
-      "Correct. Step 43 lists these operational details so the relieving desk officer has a written resource for notable incidents and deployment needs."
+      "Incorrect. Arrest and summons totals do not replace the listed incident, prisoner, post, and pending-report details.",
+      "Correct. It captures the required timing and the operational handoff details relevant to the scenario.",
+      "Incorrect. The procedure requires a Command Log entry before relief, not an Activity Log substitute.",
+      "Incorrect. The required entry includes all listed categories, not only major radio events."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official PG 202-18; replaces Operations Coordinator memorization."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 5, step 43 and Additional Data."
   },
   {
     "id": "pg20228-21",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 35",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=48",
-    "topic": "Facilities and custodial coordination",
-    "difficulty": "Medium",
-    "prompt": "The civilian patrolwagon operator is unavailable for the tour. No qualified civilian operator can be assigned. What must you do as desk officer?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "topic": "Patrolwagon operator assignment and outside-stationhouse restrictions",
+    "difficulty": "Expert",
+    "prompt": "No civilian patrolwagon operator is available for the tour. A qualified uniformed member is available in the command, but the desk officer says the member may be assigned only after requesting Patrol Borough assistance. Later, the member is asked to perform a duty outside the stationhouse without borough court section approval. Which direction is correct under PG 202-18?",
     "choices": [
-      "Assign a qualified member of the service to operate the patrolwagon; if none is available in the command, request the patrol borough command to assign an operator.",
-      "Leave the patrolwagon unstaffed until the next tour.",
-      "Assign any available member, regardless of qualification, and notify the operations coordinator later.",
-      "Request the borough court section to provide a civilian operator in every instance."
+      "Request Patrol Borough command in every case and permit the operator to perform outside duties if the desk officer approves.",
+      "Assign any uniformed member regardless of qualification and allow outside duties when no prisoners are being transported.",
+      "Assign a qualified member to operate the patrolwagon when a civilian operator is unavailable; request Patrol Borough command to assign an operator only if neither a civilian nor qualified command member is available. Do not assign the operator duties outside the stationhouse without prior approval from the borough court section concerned, whose assignments have priority.",
+      "Keep the patrolwagon out of service for the entire tour; borough court section approval is required only for repairs."
     ],
-    "correct": 0,
-    "explanation": "202-18, 35, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Assign a qualified member of the service to operate the patrolwagon; if none is available in the command, request the patrol borough command to assign an operator.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 2,
+    "explanation": "PG 202-18, step 35 and 35(a), requires a qualified command member to be assigned when a civilian operator is unavailable; if neither is available in the command, request Patrol Borough command to assign an operator. The operator may not be assigned duties outside the stationhouse without prior approval from the borough court section concerned, and those assignments have priority.",
     "why": [
-      "Correct. Step 35 authorizes assignment of a qualified member when a civilian operator is unavailable; if neither is available in the command, request an operator from patrol borough command.",
-      "Incorrect. The desk officer must seek a qualified member and then request patrol borough assistance if none is available.",
-      "Incorrect. The member must be qualified, and the notification/assignment sequence is specified.",
-      "Incorrect. The procedure directs a request to patrol borough command when no operator is available in the command."
+      "Incorrect. Patrol Borough assistance is requested only if neither a civilian nor qualified command member is available; desk officer approval does not satisfy the outside-duty restriction.",
+      "Incorrect. The procedure requires a qualified member and prior borough court section approval for outside-stationhouse duties.",
+      "Correct. It preserves the qualification requirement, staffing sequence, prior-approval restriction, and borough court section priority.",
+      "Incorrect. The procedure provides a staffing alternative and specifies the approval requirement; it does not direct automatic out-of-service status."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official PG 202-18; replaces Operations Coordinator custodial-duty memorization."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, steps 35 and 35(a)."
   },
   {
     "id": "pg20201-01",
@@ -11491,27 +11491,27 @@
   },
   {
     "id": "pg20218-23",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · step 38",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer",
-    "difficulty": "Medium",
-    "prompt": "May the desk officer deploy specialized unit personnel if no specialized unit supervisor is assigned directly and totally to supervise them?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "topic": "Specialized unit deployment: direct and total supervisory assignment",
+    "difficulty": "Expert",
+    "prompt": "A specialized unit member is available to assist with an urgent command operation. The specialized unit supervisor is not assigned directly and totally to supervise the unit during the proposed deployment. The desk officer believes the urgency and member seniority permit deployment. What does PG 202-18 prohibit?",
     "choices": [
-      "Yes, if the deployment lasts less than one hour.",
-      "Yes, if the personnel are all senior officers.",
-      "No. Specialized unit personnel must not be deployed unless a specialized unit supervisor is assigned directly and totally to their supervision.",
-      "Yes, if the desk officer personally approves the deployment."
+      "Do not deploy specialized unit personnel unless a specialized unit supervisor is assigned directly and totally to their supervision.",
+      "Deploy the personnel if the desk officer personally monitors them by radio.",
+      "Deploy for a short period if the members are senior and experienced.",
+      "Deploy after obtaining approval from the operations coordinator, even if no specialized unit supervisor is assigned."
     ],
-    "correct": 2,
-    "explanation": "A specialized unit cannot be deployed unless a specialized unit supervisor is assigned directly and totally to supervise its personnel. Neither a short deployment nor the seniority of the members replaces this required supervision.",
+    "correct": 0,
+    "explanation": "PG 202-18, step 38, prohibits deployment of specialized unit personnel unless a specialized unit supervisor is assigned directly and totally to their supervision. The procedure does not create an exception based on urgency, short duration, seniority, or desk officer monitoring.",
     "why": [
-      "Incorrect. PG 202-18 step 38 does not provide a short-duration exception to the direct-and-total-supervision requirement.",
-      "Incorrect. Member seniority does not replace assignment of a specialized unit supervisor.",
-      "Correct. Step 38 expressly prohibits deployment unless a specialized unit supervisor is assigned directly and totally to supervise the personnel.",
-      "Incorrect. Desk officer approval does not substitute for the specifically required specialized unit supervisor."
+      "Correct. It states the direct-and-total-supervision condition required before deployment.",
+      "Incorrect. Desk officer radio monitoring does not replace assignment of the specialized unit supervisor.",
+      "Incorrect. The procedure does not provide a short-duration or seniority exception.",
+      "Incorrect. Operations Coordinator approval does not substitute for the specifically required specialized unit supervisor."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified and updated against official NYPD PG 202-18, effective 06/02/26, R.O.48. Desk officer is a uniformed Sergeant or above; includes direct CO notification under step 20 and Operations Coordinator notification under step 6(d)."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 38."
   },
   {
     "id": "pg20218-24",
