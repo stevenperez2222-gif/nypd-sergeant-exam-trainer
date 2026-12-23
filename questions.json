@@ -3831,27 +3831,27 @@
   },
   {
     "id": "pgx042-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 1, para. 2",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner placement",
-    "difficulty": "Medium",
-    "prompt": "If a prisoner must be briefly detained in a facility not activated by the borough court section, what information must the desk officer provide?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
+    "topic": "Brief detention in a facility not activated by borough court section",
+    "difficulty": "Expert",
+    "prompt": "A prisoner must be lodged briefly in a detention facility that has not been activated by the borough court section concerned. The desk officer notifies the borough court section but provides only the prisoner's name and charge. Which additional information must be included in that notification under PG 210-01?",
     "choices": [
-      "Provide only the prisoner’s name and arrest number.",
-      "Obtain CO approval before notifying the borough court section.",
-      "Notify only the receiving command desk officer and omit the charge.",
-      "Notify the borough court section of the reason and expected duration, charge, and prisoner’s name, gender, and age."
+      "The prisoner's name, arrest number, and next court date only.",
+      "The arresting officer's name, shield number, and expected overtime cost.",
+      "The reason and amount of time the prisoner is to be lodged, the charge, and the prisoner's name, gender, and age.",
+      "The receiving command's name and the prisoner's medical history only."
     ],
-    "correct": 3,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: The reason and amount of time, charge, and prisoner’s name, gender, and age. See page 1, para. 2.",
+    "correct": 2,
+    "explanation": "PG 210-01, step 2, requires the desk officer to notify the borough court section concerned when a prisoner must be detained briefly in a facility not activated by that section. The notification includes the reason and amount of time the prisoner is to be lodged, the charge, and the prisoner's name, gender, and age. The information differs from the step 1 request for cell space at an activated facility.",
     "why": [
-      "Incorrect. This omits the reason, duration, charge, gender, and age.",
-      "Incorrect. The procedure does not add a CO-approval prerequisite.",
-      "Incorrect. The required notification is to the borough court section concerned.",
-      "Correct. Step 2 requires all listed information for brief detention at a facility not activated by the borough court section."
+      "Incorrect. It substitutes some step 1 information and omits the reason, duration, gender, and age required by step 2.",
+      "Incorrect. These are not the categories specified by step 2 and do not replace the required prisoner and lodging details.",
+      "Correct. It includes each category required by step 2 and distinguishes this brief, non-activated-facility notification from the activated-facility request.",
+      "Incorrect. The required notification is broader than a command name and medical history; it specifies the reason, duration, charge, and prisoner identifiers."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/ranking-supervisor scenario; verified against official NYPD PG 210-01, page 1, steps 2 and prisoner security definition, effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, step 2(a)-(c)."
   },
   {
     "id": "pgx042-2",
@@ -4095,27 +4095,27 @@
   },
   {
     "id": "pgx047-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · Additional Data, CPCRC",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner access",
-    "difficulty": "Medium",
-    "prompt": "A member of the Citizen’s Policy and Complaint Review Council arrives to inspect precinct detention cells and records pertaining to those cells. What does PG 210-01 permit?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=6",
+    "topic": "Citizen's Policy and Complaint Review Council access to detention cells",
+    "difficulty": "Hard",
+    "prompt": "A properly identified member of the Citizen's Policy and Complaint Review Council arrives at a precinct outside normal business hours and requests access to inspect the detention cells and related records. The desk officer proposes limiting access to business hours and allowing inspection of cells only. What does PG 210-01 provide?",
     "choices": [
-      "They may inspect only with a judicial warrant.",
-      "The Council members may enter and inspect detention cells and related books or records at any and all times.",
-      "They may inspect cells but not books or records.",
-      "They may inspect only during the first platoon."
+      "Council members may inspect cells only during the first platoon and may not inspect records.",
+      "Access requires a judicial warrant and the presence of the commanding officer.",
+      "Council members may enter and inspect precinct detention cells and any books or records pertaining to those cells at any and all times.",
+      "Council members may inspect records but not enter the detention cells."
     ],
-    "correct": 1,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Specified officials such as Department supervisors, detectives, prosecutors, medical examiner representatives, legal representatives, qualifying City officials, federal officers, clergy at the prisoner’s request, DOCCS officers, and foreign consular/embassy officers. See page 2, para. 8.",
+    "correct": 2,
+    "explanation": "PG 210-01, Additional Data, expressly permits members of the Citizen's Policy and Complaint Review Council to enter and inspect precinct detention cells and any books or records pertaining to those cells at any and all times. The provision is not limited to normal business hours and does not restrict access to the cells alone.",
     "why": [
-      "Incorrect. The procedure does not impose a warrant prerequisite.",
-      "Correct. The Additional Data expressly permits Council members to enter and inspect cells and related books/records at any and all times.",
-      "Incorrect. The access expressly includes books and records pertaining to the cells.",
-      "Incorrect. The access is not restricted to a particular platoon."
+      "Incorrect. The procedure does not impose a first-platoon or records-access restriction.",
+      "Incorrect. The provision does not state a judicial-warrant prerequisite or a requirement that the commanding officer be present.",
+      "Correct. It includes both detention cells and related books or records, and preserves the 'at any and all times' language.",
+      "Incorrect. The express access includes both the cells and any books or records pertaining to them."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer detention oversight scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 6, Additional Data, Citizen's Policy and Complaint Review Council."
   },
   {
     "id": "pgx048-1",
@@ -4143,27 +4143,27 @@
   },
   {
     "id": "pgx048-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · Additional Data, LEP/Deaf/hard of hearing",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Attorney access",
-    "difficulty": "Hard",
-    "prompt": "A prisoner appears to have difficulty communicating in English or appears Deaf/hard of hearing. Interpretation services are used. What must the command document?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=6",
+    "topic": "LEP/Deaf prisoner interpretation and Command Log documentation",
+    "difficulty": "Expert",
+    "prompt": "A prisoner appears unable to understand questions in English and also appears to have a hearing impairment. The command uses a bilingual employee to interpret. The desk officer argues that no documentation is needed because the interpreter is a Department employee. Which response is correct under PG 210-01?",
     "choices": [
-      "An appropriate Command Log entry noting use of interpretation services.",
-      "Only an entry in the arresting officer’s personal memo book.",
-      "No entry if a bilingual employee provides the interpretation.",
-      "Only a note on the Prisoner Transport Dispatch."
+      "Use the appropriate interaction procedures for LEP and Deaf/hard-of-hearing persons; a bilingual employee or Language Initiative Program member is the preferential interpretation method, and make an appropriate Command Log entry whenever interpretation services are used.",
+      "Use any available member to interpret, but make a Command Log entry only if the prisoner refuses to answer.",
+      "Use a family member as the preferred interpreter and record the interpreter's name only on the Prisoner Roster.",
+      "Use a certified Language Initiative Program member only for routine conversations; no Command Log entry is needed for custodial questioning."
     ],
     "correct": 0,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: In the muster room only. See page 2, para. 8(e).",
+    "explanation": "PG 210-01, Additional Data, directs members to comply with PG 212-90 when a prisoner appears to have difficulty understanding or communicating in English and PG 212-104 when the prisoner appears Deaf or hard of hearing. A bilingual employee or Language Initiative Program member is the preferential interpretation method; certified Language Initiative Program members are recommended for custodial interrogations. Appropriate Command Log entries must be made whenever interpretation services are utilized.",
     "why": [
-      "Correct. The Additional Data directs appropriate Command Log entries when interpretation services are utilized.",
-      "Incorrect. A personal memo book does not replace the command-level entry.",
-      "Incorrect. The requirement applies when interpretation services are used, including a bilingual employee.",
-      "Incorrect. The Transport Dispatch is not the specified record."
+      "Correct. It combines the two related procedures, the preferred interpretation resources, the custodial-interrogation recommendation, and the Command Log requirement.",
+      "Incorrect. The log entry is required when interpretation services are used, not only when a prisoner refuses to answer.",
+      "Incorrect. The procedure identifies bilingual employees or Language Initiative Program members as preferred and requires a Command Log entry; it does not identify family as the preferred method.",
+      "Incorrect. Certified Language Initiative Program members are recommended for custodial interrogations, and the Command Log entry is required when interpretation services are used."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer detention oversight scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 6, Additional Data, LEP/Deaf or hard-of-hearing prisoners."
   },
   {
     "id": "pgx049-1",
@@ -4455,27 +4455,27 @@
   },
   {
     "id": "pgx055-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 2, para. 14",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner welfare",
-    "difficulty": "Hard",
-    "prompt": "How does PG 210-01 address a female prisoner with a nursing baby?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
+    "topic": "Female prisoner with nursing baby: cell prohibition and guard assignment",
+    "difficulty": "Expert",
+    "prompt": "A female prisoner arrives at a precinct with a nursing baby. The cellblock is otherwise secure, but no female police attendant is currently available. A member proposes placing the mother and baby in a cell until a female attendant reports. What does PG 210-01 require?",
     "choices": [
-      "Confine the baby separately while the mother remains in the cell.",
-      "Place the mother and baby in a cell with another prisoner if a female attendant is unavailable.",
-      "Leave the mother unguarded in a public area.",
-      "Do not confine the female prisoner with a nursing baby in a cell; assign a female attendant or female uniformed member as guard if available within the command."
+      "Permit cell confinement temporarily if a male uniformed member maintains constant observation.",
+      "Place the baby in a separate cell and confine the mother alone.",
+      "Allow confinement only after the desk officer obtains written approval from the borough court section.",
+      "Do not confine the female prisoner with a nursing baby in a cell; assign a female police attendant or female uniformed member as guard if available within the command."
     ],
     "correct": 3,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Do not confine the female prisoner with a nursing baby in a cell; assign a female police attendant or female uniformed member as guard if available within the command. See page 2, para. 14.",
+    "explanation": "PG 210-01, step 14, expressly prohibits confining a female prisoner with a nursing baby in a cell. It directs assignment of a female police attendant or female uniformed member as guard if available within the command. The availability qualifier applies to the guard assignment; it does not create an exception to the prohibition on cell confinement with the baby.",
     "why": [
-      "Incorrect. The procedure does not direct separate cell confinement of the baby.",
-      "Incorrect. The prohibition is not waived because another prisoner is present.",
-      "Incorrect. The procedure calls for an appropriate guard assignment, not leaving the mother unguarded.",
-      "Correct. Step 14 prohibits confining the female prisoner with a nursing baby in a cell and provides the guard assignment when a female member is available."
+      "Incorrect. The procedure does not create a temporary confinement exception based on male-member observation.",
+      "Incorrect. The step prohibits confining the female prisoner with the nursing baby in a cell; separating the baby does not answer the prescribed handling.",
+      "Incorrect. The procedure does not authorize cell confinement with the baby after written approval.",
+      "Correct. It preserves the absolute cell-confinement prohibition and the conditional guard assignment."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer scenario; verified against official NYPD PG 210-01, page 2, steps 11–15, effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 14(a)."
   },
   {
     "id": "pgx055-2",
@@ -4503,27 +4503,27 @@
   },
   {
     "id": "pgx056-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 2, para. 15",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner welfare",
-    "difficulty": "Medium",
-    "prompt": "If a mother in custody is unable to provide care for her child, what must be arranged?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
+    "topic": "Care arrangements when a detained mother cannot care for her child",
+    "difficulty": "Hard",
+    "prompt": "A mother is taken into custody with her child. After assessing the situation, the desk officer determines that the mother is unable to provide care for the child. Which arrangement does PG 210-01 direct?",
     "choices": [
-      "Leave the child in the cellblock until the mother is released.",
-      "Transfer the child to the arresting officer’s home.",
-      "Place the child in an interview room without further action.",
-      "Arrange for the child to be delivered to a responsible family member or to a hospital."
+      "Keep the child in the cellblock until the mother is released.",
+      "Have the child delivered to a responsible member of the family or to a hospital.",
+      "Transfer the child to the arresting officer's residence until court.",
+      "Place the child in an interview room and wait for the next tour to decide."
     ],
-    "correct": 3,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Have the child delivered to a responsible family member or to a hospital. See page 2, para. 15.",
+    "correct": 1,
+    "explanation": "PG 210-01, step 15, directs that if the mother is unable to provide care, the child is to be delivered to a responsible member of the family or to a hospital. The procedure does not authorize leaving the child in the cellblock, transferring the child to an officer's home, or deferring the arrangement until another tour.",
     "why": [
-      "Incorrect. The child cannot simply be left in the cellblock.",
-      "Incorrect. The procedure does not authorize transfer to an officer’s home.",
-      "Incorrect. An interview room does not provide the required arrangement.",
-      "Correct. Step 15 specifies a responsible family member or a hospital when the mother cannot provide care."
+      "Incorrect. The cellblock is not an authorized temporary childcare location under this step.",
+      "Correct. It states the two destinations specified by the procedure.",
+      "Incorrect. The procedure does not authorize transfer to an officer's residence.",
+      "Incorrect. The required arrangement is made when the mother is unable to provide care, not deferred to the next tour."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer scenario; verified against official NYPD PG 210-01, page 2, steps 11–15, effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 15."
   },
   {
     "id": "pgx056-2",
