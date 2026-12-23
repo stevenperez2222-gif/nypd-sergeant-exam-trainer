@@ -18127,16 +18127,16 @@
     "difficulty": "Expert",
     "prompt": "Sergeant Morales is performing desk officer duties. During the opening property inspection, she finds three PROPERTY CLERK INVOICES stored for more than 30 days. Later, an unusual arrest occurs that requires the Commanding Officer’s personal attention. Which notification plan complies with PG 202-18?",
     "choices": [
-      "Notify the Commanding Officer about the overdue invoices and the unusual arrest; no Operations Coordinator notification is required.",
       "Make the separate Command Log entry for the overdue invoices, notify the Operations Coordinator of their number and expedite final storage; separately notify the Commanding Officer of the unusual arrest.",
+      "Notify the Commanding Officer about the overdue invoices and the unusual arrest; no Operations Coordinator notification is required.",
       "Notify the Operations Coordinator about both matters because that officer coordinates command operations.",
       "Enter both matters in the Command Log and wait for the next tour to decide whether notification is necessary."
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": "The procedure assigns different recipients for these distinct issues. Step 6(c)–(d) requires a separate Command Log entry, notice to the Operations Coordinator of the number of invoices stored over 30 days, and expedited delivery to final storage. Step 20 independently requires the desk officer to notify the CO of an unusual arrest or other important matter requiring personal attention.",
     "why": [
-      "Incorrect. The overdue-invoice notification is specifically directed to the Operations Coordinator, not substituted with CO notification.",
       "Correct. It preserves both separate requirements and does not treat one notification as a substitute for the other.",
+      "Incorrect. The overdue-invoice notification is specifically directed to the Operations Coordinator, not substituted with CO notification.",
       "Incorrect. Step 20 expressly identifies the CO for unusual arrests and important matters requiring personal attention.",
       "Incorrect. Both requirements call for action during the desk officer’s tour; merely logging and deferring notification does not comply."
     ],
@@ -18151,16 +18151,16 @@
     "difficulty": "Hard",
     "prompt": "At the start of the tour, the desk officer discovers that Officer Chen is unaccounted for. After roll call, the desk officer provides the dispatcher with the command’s CPR System Roll Call resource rundown. During the tour, two units are reassigned and another unit is added. Which course of action is required?",
     "choices": [
-      "Immediately investigate the missing member, provide the complete rundown after roll call, and notify the dispatcher of resource changes as they occur; if the member remains unaccounted for after two hours, comply with AG 324-17.",
       "Wait two hours before beginning any inquiry, then report only the final staffing total to the dispatcher.",
+      "Immediately investigate the missing member, provide the complete rundown after roll call, and notify the dispatcher of resource changes as they occur; if the member remains unaccounted for after two hours, comply with AG 324-17.",
       "Notify the CO of the missing member and send one updated rundown at the end of the tour; no further dispatcher updates are needed.",
       "Have the patrol supervisor investigate the missing member and notify the dispatcher only if a unit becomes unavailable."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "Three separate desk-officer responsibilities are implicated: an immediate investigation when a member is unaccounted for at tour start (step 10), the complete post-roll-call resource rundown (step 9), and dispatcher notification of resource changes throughout the tour (step 9(a)). AG 324-17 applies if the member remains unaccounted for after two hours.",
     "why": [
-      "Correct. It follows the immediate-investigation trigger, the post-roll-call rundown requirement, and the ongoing update requirement, while applying the two-hour AWOL direction at the proper point.",
       "Incorrect. The two-hour period is not a waiting period before investigating; the investigation is immediate.",
+      "Correct. It follows the immediate-investigation trigger, the post-roll-call rundown requirement, and the ongoing update requirement, while applying the two-hour AWOL direction at the proper point.",
       "Incorrect. An end-of-tour update does not replace notifying the dispatcher as changes occur, and the missing-member inquiry cannot be deferred.",
       "Incorrect. Step 10 places the immediate investigation on the desk officer; dispatcher updates are not limited to unavailable units."
     ],
@@ -18175,17 +18175,17 @@
     "difficulty": "Expert",
     "prompt": "During a desk officer tour, Sgt. Alvarez reviews ICAD history and identifies a dispatched job closed with a listed 10-90J1 disposition. At the same time, several prisoners are being processed. Which combination correctly states the Sergeant’s separate review and supervisory responsibilities?",
     "choices": [
-      "Ensure a New York State Domestic Incident Report was prepared for the specified disposition, and periodically inspect the arrest processing area to ascertain the number of prisoners on hand and how long they have been in the command.",
       "Ensure a Domestic Incident Report only if the complainant returns to the command, and inspect the arrest area only when the number of prisoners exceeds five.",
       "Prepare the Domestic Incident Report personally and determine only whether each prisoner has been fingerprinted.",
+      "Ensure a New York State Domestic Incident Report was prepared for the specified disposition, and periodically inspect the arrest processing area to ascertain the number of prisoners on hand and how long they have been in the command.",
       "Refer the ICAD disposition to the Operations Coordinator and rely on the arrest processing officer to track prisoner count and time."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "Step 12 requires frequent review of ICAD history and ensuring a New York State Domestic Incident Report was prepared for the listed dispositions, including 10-90J1. Step 14(e)(1) separately requires the desk officer, in conjunction with the Operations Coordinator, to periodically inspect the arrest processing area and ascertain both the prisoner count and length of time in the command.",
     "why": [
-      "Correct. It captures the required report check and both components of prisoner oversight without confusing one responsibility with the other.",
       "Incorrect. Step 12 does not make the report requirement contingent on a later return, and step 14(e)(1) contains no five-prisoner threshold.",
       "Incorrect. The procedure requires ensuring the report was prepared, not automatically preparing it personally; prisoner monitoring includes count and time in command.",
+      "Correct. It captures the required report check and both components of prisoner oversight without confusing one responsibility with the other.",
       "Incorrect. The ICAD review and Domestic Incident Report check are desk-officer responsibilities, and prisoner monitoring is not delegated away from the desk officer."
     ],
     "reviewStatus": "source-reviewed",
@@ -18200,17 +18200,17 @@
     "prompt": "During the required command-facility visit, Sgt. Brooks notices a gap in a locker-room partition that permits someone outside the room to see inside. The Sergeant also finds an obstructed ADA-accessible path and an illegally parked Department vehicle blocking a pedestrian ramp. Which response best follows PG 202-18?",
     "choices": [
       "Document all three conditions at the end of the tour; immediate action is required only for the vehicle.",
-      "Personally check restroom and locker-room privacy defects and take immediate corrective action when circumstances dictate; ensure the accessible path is clear, address the parking violation, and document the inspection and corrective action in the Command Log.",
       "Refer the privacy defect to the building manager and record only the vehicle violation in the Command Log.",
-      "Correct the ADA obstruction but leave the privacy defect for the next tour because step 16 requires only a visual inspection."
+      "Correct the ADA obstruction but leave the privacy defect for the next tour because step 16 requires only a visual inspection.",
+      "Personally check restroom and locker-room privacy defects and take immediate corrective action when circumstances dictate; ensure the accessible path is clear, address the parking violation, and document the inspection and corrective action in the Command Log."
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": "Step 16(a) specifically requires the desk officer personally to check restrooms and locker rooms for structural defects permitting outside visual access and take immediate corrective action when circumstances dictate. Step 17 requires inspection of parking facilities and surrounding streets/sidewalks for illegal parking and accessible routes, ensuring public-access paths are clear and documenting the inspection and any corrective action in the Command Log.",
     "why": [
       "Incorrect. The privacy defect may require immediate corrective action; the procedure does not permit routinely deferring all findings until tour end.",
-      "Correct. It distinguishes the personal privacy inspection and its corrective-action trigger from the broader parking/accessibility inspection and documentation duties.",
       "Incorrect. The procedure assigns the inspection to the desk officer and does not limit Command Log documentation to vehicle violations.",
-      "Incorrect. Step 16(a) requires immediate corrective action when circumstances dictate, not merely recording the condition for the next tour."
+      "Incorrect. Step 16(a) requires immediate corrective action when circumstances dictate, not merely recording the condition for the next tour.",
+      "Correct. It distinguishes the personal privacy inspection and its corrective-action trigger from the broader parking/accessibility inspection and documentation duties."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Cross-checked current official PG 202-18, effective 06/02/26, R.O.48, steps 16(a) and 17(a)–(b)."
@@ -18248,16 +18248,16 @@
     "prompt": "A command has prisoners lodged in its cellblock while the arrest processing area is busy. The police attendant asks to leave the cellblock briefly to assist with paperwork, and the arrest processing officer reports that the queue is growing. What must the desk officer do?",
     "choices": [
       "Permit the attendant to leave if another uniformed officer is somewhere in the stationhouse, and inspect the arrest area only after the queue clears.",
-      "Ensure the police attendant is not assigned duties requiring departure from the cellblock while prisoners are lodged there, and periodically inspect the arrest processing area to ascertain prisoner count and time in the command.",
       "Reassign the attendant to arrest processing and have the Operations Coordinator independently monitor the cellblock.",
+      "Ensure the police attendant is not assigned duties requiring departure from the cellblock while prisoners are lodged there, and periodically inspect the arrest processing area to ascertain prisoner count and time in the command.",
       "Allow the attendant to leave after notifying the dispatcher, because the desk officer’s responsibility is limited to prisoner count."
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": "Step 14(b)(1) prohibits assigning the police attendant duties that require leaving the cellblock while prisoners are lodged there. Separately, step 14(e)(1) requires the desk officer, in conjunction with the Operations Coordinator, to periodically inspect the arrest processing area and ascertain the number of prisoners on hand and how long they have been in the command.",
     "why": [
       "Incorrect. The procedure does not create an exception based on another officer being elsewhere in the stationhouse, and the inspection cannot be postponed until the queue clears.",
-      "Correct. It applies the cellblock staffing restriction and the desk officer’s separate periodic arrest-processing oversight.",
       "Incorrect. Reassigning the attendant to duties requiring departure from the cellblock violates step 14(b)(1), and the desk officer retains the inspection responsibility.",
+      "Correct. It applies the cellblock staffing restriction and the desk officer’s separate periodic arrest-processing oversight.",
       "Incorrect. Dispatcher notification does not create an exception to the cellblock restriction, and the desk officer’s monitoring duty includes both count and time in command."
     ],
     "reviewStatus": "source-reviewed",
@@ -18271,18 +18271,18 @@
     "difficulty": "Hard",
     "prompt": "During the tour, several MOS enter the command while assigned to patrol, and the Telephone Dispatch Log is maintained. At relief, the desk officer must also brief the incoming desk officer about unresolved conditions. Which recordkeeping combination is required?",
     "choices": [
-      "Enter the identity of all MOS entering the command in the Interrupted Patrol Log; sign the Telephone Dispatch Log after the fourth hour and at tour end; and make the required final Command Log entry before relief, including specified open matters.",
       "Record only MOS who enter the command for more than 15 minutes, sign the Telephone Dispatch Log once at tour end, and give the incoming desk officer an oral briefing instead of a final entry.",
       "Enter all MOS in the Command Log only, sign the Telephone Dispatch Log at the start and end of tour, and include only arrests in the final entry.",
-      "Use the Interrupted Patrol Log for members entering the command, but sign the Telephone Dispatch Log only after the fourth hour; the final Command Log entry may be made by the relieving desk officer."
+      "Use the Interrupted Patrol Log for members entering the command, but sign the Telephone Dispatch Log only after the fourth hour; the final Command Log entry may be made by the relieving desk officer.",
+      "Enter the identity of all MOS entering the command in the Interrupted Patrol Log; sign the Telephone Dispatch Log after the fourth hour and at tour end; and make the required final Command Log entry before relief, including specified open matters."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "Step 24 requires the identity of all MOS entering the command for any reason to be entered in the Interrupted Patrol Log. Step 25 requires the desk officer to certify the Telephone Dispatch Log by signing after the fourth hour and at the end of tour. Step 43 requires a Command Log entry before being relieved, including the listed categories of important outstanding information.",
     "why": [
-      "Correct. It preserves the separate purpose and timing of all three records and places the final Command Log entry before relief.",
       "Incorrect. Step 24 contains no 15-minute threshold; step 25 requires two signatures, and the final entry is mandatory.",
       "Incorrect. It substitutes the Command Log for the Interrupted Patrol Log, gives incorrect Telephone Dispatch Log timing, and improperly narrows the final entry.",
-      "Incorrect. The end-of-tour signature is also required, and step 43 places the final Command Log entry on the desk officer before relief."
+      "Incorrect. The end-of-tour signature is also required, and step 43 places the final Command Log entry on the desk officer before relief.",
+      "Correct. It preserves the separate purpose and timing of all three records and places the final Command Log entry before relief."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Cross-checked current official PG 202-18, effective 06/02/26, R.O.48, steps 24, 25 and 43."
@@ -18295,16 +18295,16 @@
     "difficulty": "Expert",
     "prompt": "A specialized unit’s supervisor is assigned directly and totally to supervise the unit. The desk officer is considering deploying the unit while the only patrol supervisor on duty is scheduled for a meal. Which action complies with PG 202-18?",
     "choices": [
-      "Deploy the specialized unit and allow the patrol supervisor to take the scheduled meal because step 38 is satisfied.",
       "Do not deploy the specialized unit unless a specialized unit supervisor is assigned directly and totally to supervise it; separately schedule supervising officers’ meals so a supervisor is on patrol at all times, and recognize that meal relief for the desk officer is not considered an emergency.",
+      "Deploy the specialized unit and allow the patrol supervisor to take the scheduled meal because step 38 is satisfied.",
       "Deploy the unit only if the desk officer personally accompanies it, and suspend all supervisor meals for the tour.",
       "Have the Operations Coordinator approve the deployment and schedule all supervisors’ meals simultaneously."
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": "Step 38 sets a specific condition for deploying specialized unit personnel: a specialized unit supervisor must be assigned directly and totally to supervise them. Step 39 separately requires meals for supervising officers to be scheduled so a supervisor is on patrol at all times. The Additional Data also states that when more than one patrol supervisor is working on patrol, one will relieve the desk officer for meal, and meal relief is not considered an emergency.",
     "why": [
-      "Incorrect. Meeting step 38 does not eliminate the independent requirement to maintain a supervisor on patrol at all times during supervisory meals.",
       "Correct. It treats specialized-unit supervision, patrol supervisory coverage, and desk-officer meal relief as separate requirements.",
+      "Incorrect. Meeting step 38 does not eliminate the independent requirement to maintain a supervisor on patrol at all times during supervisory meals.",
       "Incorrect. The procedure does not require the desk officer to accompany the unit or prohibit all supervisor meals.",
       "Incorrect. Operations Coordinator approval is not a substitute for the direct-and-total specialized supervisor requirement, and simultaneous supervisor meals would undermine continuous patrol supervision."
     ],
@@ -18319,17 +18319,17 @@
     "difficulty": "Expert",
     "prompt": "At the beginning of the tour, Sgt. Patel learns that two officers have been reassigned and one is operating a different Department vehicle. Later, an ICAD-dispatched domestic job closes with a 10-92J disposition. Which combination of actions is required of the desk officer?",
     "choices": [
-      "Enter the members’ tax numbers, tour assignments and assigned-vehicle information in DAS, and continue frequent ICAD-history reviews to ensure the required New York State Domestic Incident Report was prepared for the 10-92J disposition.",
       "Update only the CPR System Roll Call; the DAS entry is required only when a member is absent, and the domestic report is checked at end of tour.",
       "Notify the Operations Coordinator of the vehicle change and assume the responding officer is responsible for verifying the domestic report.",
+      "Enter the members’ tax numbers, tour assignments and assigned-vehicle information in DAS, and continue frequent ICAD-history reviews to ensure the required New York State Domestic Incident Report was prepared for the 10-92J disposition.",
       "Make a Command Log entry for the reassignment and prepare the New York State Domestic Incident Report personally."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "Step 11 requires the desk officer to log into DAS and enter each resource’s tax number, tour assignment and assigned vehicle information, if applicable. Step 12 requires frequent ICAD-history review throughout the tour and verification that a New York State Domestic Incident Report has been prepared for the listed dispositions, including 10-92J.",
     "why": [
-      "Correct. It applies both the DAS resource-entry requirement and the separate ongoing ICAD/report verification requirement.",
       "Incorrect. Step 11 is not limited to absent members, and step 12 requires frequent review throughout the tour rather than a single end-of-tour check.",
       "Incorrect. Neither notification to the Operations Coordinator nor reliance on the responding officer replaces the desk officer’s express duties.",
+      "Correct. It applies both the DAS resource-entry requirement and the separate ongoing ICAD/report verification requirement.",
       "Incorrect. A Command Log entry does not replace the DAS entries, and step 12 requires ensuring the report was prepared, not personally preparing it in every case."
     ],
     "reviewStatus": "source-reviewed",
@@ -18345,16 +18345,16 @@
     "choices": [
       "Both officers may enter because all non-local law enforcement personnel are permitted behind the desk.",
       "Neither officer may enter because non-local law enforcement personnel are categorically prohibited from entering any non-public city property.",
-      "The first officer may be within the cooperative-agreement exception; the second is not permitted access absent a warrant or another stated exception, and desk access remains limited to persons performing official duties.",
-      "Both officers may enter if the desk officer records their names in the Command Log."
+      "Both officers may enter if the desk officer records their names in the Command Log.",
+      "The first officer may be within the cooperative-agreement exception; the second is not permitted access absent a warrant or another stated exception, and desk access remains limited to persons performing official duties."
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": "Step 13 prohibits unauthorized persons behind the desk and lists limited categories permitted when performing official duties. Its note addresses Local Laws 228 and 246: non-local law enforcement personnel generally may not enter non-public city property absent a judicial warrant, but exceptions include cooperative agreements such as task forces, legal authorization, access furthering Department public-safety purposes, or exigent circumstances.",
     "why": [
       "Incorrect. The rule is not an unrestricted authorization for every non-local officer; the official-duty and statutory exception conditions matter.",
       "Incorrect. The note expressly recognizes exceptions, including cooperative agreements such as task forces.",
-      "Correct. It distinguishes the task-force cooperative-agreement exception from an unsupported access request and retains the official-duty limitation.",
-      "Incorrect. Logging a visitor does not itself create legal authority or an exception to the access restriction."
+      "Incorrect. Logging a visitor does not itself create legal authority or an exception to the access restriction.",
+      "Correct. It distinguishes the task-force cooperative-agreement exception from an unsupported access request and retains the official-duty limitation."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Checked against current PG 202-18, effective 06/02/26, R.O.48, step 13(g) and its Local Laws 228/246 note."
@@ -18367,16 +18367,16 @@
     "difficulty": "Hard",
     "prompt": "Sgt. Kim is desk officer on the first platoon. The prior 24 hours’ summonses and reports are awaiting review, and the current month’s Daily Vehicle Assignment Sheets are kept behind the desk. Which statement correctly describes the Sergeant’s responsibilities?",
     "choices": [
-      "Review the prior 24 hours’ reports only if a complaint is made and verify vehicle sheets at the end of every tour.",
       "Prepare the Daily Vehicle Assignment Sheet on each tour, verify it when performing first-platoon duty, and examine/process forms, reports and summonses prepared or issued during the previous 24 hours.",
+      "Review the prior 24 hours’ reports only if a complaint is made and verify vehicle sheets at the end of every tour.",
       "Have the Operations Coordinator prepare the Daily Vehicle Assignment Sheet and review only summonses issued during the current tour.",
       "Prepare one vehicle assignment sheet per month and process only reports that remain unsigned for more than 24 hours."
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": "Step 15 requires a Daily Vehicle Assignment Sheet on each tour, with current-month sheets maintained on a clipboard behind the desk; the first platoon verifies the sheet and completed sheets are filed after each month. Step 42 requires the first-platoon desk officer to examine and process forms/reports and summonses prepared or issued during the previous 24 hours.",
     "why": [
-      "Incorrect. The review is not complaint-triggered, and verification is specifically assigned when performing first-platoon duty.",
       "Correct. It states the each-tour preparation, first-platoon verification and prior-24-hour processing requirements.",
+      "Incorrect. The review is not complaint-triggered, and verification is specifically assigned when performing first-platoon duty.",
       "Incorrect. The procedure assigns preparation to the desk officer and requires review of both forms/reports and summonses.",
       "Incorrect. The sheet is prepared each tour, not monthly, and step 42 covers the prior 24 hours rather than only items older than 24 hours."
     ],
@@ -18391,16 +18391,16 @@
     "difficulty": "Expert",
     "prompt": "During the tour, a member returns from court and is reassigned to a different post. The desk officer records the adjustment in CPR System Roll Call and the Command Log but does not notify anyone else. At the end of the tour, the incoming platoon is about to begin. What additional action is required?",
     "choices": [
-      "Notify the telephone switchboard operator of all post changes, notify the patrol supervisor when a member returning from court or another detail is reassigned, and make required CPR System Roll Call entries/changes before the incoming platoon starts.",
       "Notify only the Operations Coordinator and make the CPR changes after the incoming platoon begins.",
+      "Notify the telephone switchboard operator of all post changes, notify the patrol supervisor when a member returning from court or another detail is reassigned, and make required CPR System Roll Call entries/changes before the incoming platoon starts.",
       "Notify the dispatcher of the reassignment and leave the telephone switchboard operator and patrol supervisor to check the Command Log.",
       "No further action is required because the Command Log and CPR System Roll Call were updated."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "Step 18 requires recording post adjustments/changes in CPR System Roll Call and the Command Log as they occur, notifying the telephone switchboard operator of all post changes, and notifying the patrol supervisor when members returning from court or other details are reassigned. Step 41 requires the required CPR System Roll Call entries and changes before the incoming platoon starts.",
     "why": [
-      "Correct. It includes both required notifications and the deadline for completing incoming-platoon roll-call changes.",
       "Incorrect. The specified recipients are not replaced by the Operations Coordinator, and step 41 sets a before-start deadline.",
+      "Correct. It includes both required notifications and the deadline for completing incoming-platoon roll-call changes.",
       "Incorrect. Dispatcher notification and relying on others to read the Command Log do not satisfy the named notifications.",
       "Incorrect. The two records do not replace the separate switchboard-operator and patrol-supervisor notifications."
     ],
@@ -18415,18 +18415,18 @@
     "difficulty": "Hard",
     "prompt": "A desk officer discovers that an RMP’s Automatic Vehicle Location device is not functioning. The officer calls the ITB Service Desk and receives instructions. Which additional recordkeeping and notification steps are required?",
     "choices": [
-      "Enter the ITB notification in the Telephone Record and inform the patrol supervisor; continue maintaining the Telephone Record as required.",
       "Enter the malfunction only in the Command Log and notify the Operations Coordinator at the end of the tour.",
       "Notify Fleet Services Division, Fuel Control, and make an entry in the Telephone Dispatch Log.",
-      "Enter the notification in the Interrupted Patrol Log and inform the communications dispatcher."
+      "Enter the notification in the Interrupted Patrol Log and inform the communications dispatcher.",
+      "Enter the ITB notification in the Telephone Record and inform the patrol supervisor; continue maintaining the Telephone Record as required."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "Step 21 directs the desk officer to notify the ITB Service Desk for a non-functioning AVL device and follow its instructions. Step 21(a) requires a Telephone Record entry regarding the notification and informing the patrol supervisor. Step 26 separately requires the desk officer to maintain the Telephone Record.",
     "why": [
-      "Correct. It follows the specific AVL reporting path and the additional record/notification requirements.",
       "Incorrect. The procedure specifies the Telephone Record and patrol supervisor, not merely a Command Log entry and end-of-tour Operations Coordinator notice.",
       "Incorrect. Fleet Services Division, Fuel Control is the recipient for defective gas pumping equipment under step 40, not a defective AVL device.",
-      "Incorrect. The Interrupted Patrol Log tracks members entering the command; it is not the record for the ITB notification."
+      "Incorrect. The Interrupted Patrol Log tracks members entering the command; it is not the record for the ITB notification.",
+      "Correct. It follows the specific AVL reporting path and the additional record/notification requirements."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Checked against current PG 202-18, effective 06/02/26, R.O.48, steps 21(a) and 26; distinguished step 40 fuel-equipment reporting."
@@ -18463,16 +18463,16 @@
     "difficulty": "Expert",
     "prompt": "A school safety agent is processing an arrest in a Department facility. At the same time, the civilian patrol-wagon operator is unavailable, and no qualified member in the command is available to operate the wagon. A member of the command also needs to receive a required notification. Which course of action is correct?",
     "choices": [
-      "Assign a uniformed MOS to assist the school safety agent; request the patrol borough command to assign a patrol-wagon operator when neither the civilian nor a qualified command member is available; and make the required notification to the member.",
       "Have the school safety agent wait for a patrol supervisor, assign any available member to operate the wagon, and notify the member only through the next roll call.",
+      "Assign a uniformed MOS to assist the school safety agent; request the patrol borough command to assign a patrol-wagon operator when neither the civilian nor a qualified command member is available; and make the required notification to the member.",
       "Request the borough court section to assign a patrol-wagon operator whenever the civilian operator is absent, and ask the Operations Coordinator to assist the school safety agent.",
       "Assign a uniformed MOS to assist only if the arrest occurs outside the command, and leave the wagon out of service without requesting an operator."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "Step 33 requires required notifications to members assigned to or residing within the command. Step 34 requires assigning and directing a uniformed MOS to assist a school safety agent processing an arrest in a Department facility. Step 35 requires assigning a qualified member when the civilian operator is unavailable, and requesting the patrol borough command to assign an operator if neither is available in the command.",
     "why": [
-      "Correct. It follows all three distinct responsibilities and uses the patrol borough command as the fallback when no eligible operator is available in the command.",
       "Incorrect. Step 34 requires the desk officer to assign assistance; step 35 requires a qualified operator and a request to the patrol borough command when neither option is available.",
+      "Correct. It follows all three distinct responsibilities and uses the patrol borough command as the fallback when no eligible operator is available in the command.",
       "Incorrect. The borough court section is relevant to prior approval for assigning a patrol-wagon operator to duties outside the stationhouse, not to the stated fallback for an unavailable operator.",
       "Incorrect. Step 34 applies when the school safety agent is processing an arrest in a Department facility, and step 35 requires requesting an operator from the patrol borough command."
     ],
@@ -18487,17 +18487,17 @@
     "difficulty": "Hard",
     "prompt": "During a tour, the desk officer verifies the command receptionist’s arrival and departure. Later, defective gas pumping equipment is discovered at the command. Which combination of actions is required?",
     "choices": [
-      "Sign the Personnel Schedule and Time Sheet to verify the receptionist’s arrival/departure, forward command receptionist program reports as required, and report the defective gas pumping equipment to Fleet Services Division, Fuel Control.",
       "Enter the receptionist’s hours only in the Command Log, notify the ITB Service Desk about the gas equipment, and retain all program reports at the command.",
       "Have the Operations Coordinator sign the Personnel Schedule and Time Sheet and report the fuel equipment defect to the patrol borough.",
+      "Sign the Personnel Schedule and Time Sheet to verify the receptionist’s arrival/departure, forward command receptionist program reports as required, and report the defective gas pumping equipment to Fleet Services Division, Fuel Control.",
       "Forward receptionist reports only when requested by the CO and enter the fuel defect in the Telephone Record without notification."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "Steps 36 and 37 require the desk officer to verify the command receptionist’s arrival and departure by signing the Personnel Schedule and Time Sheet and to forward command receptionist program reports as required. Step 40 directs defective gas pumping equipment to Fleet Services Division, Fuel Control.",
     "why": [
-      "Correct. It accurately matches each issue to the prescribed verification, reporting and notification action.",
       "Incorrect. The required personnel record is the Personnel Schedule and Time Sheet; ITB handles AVL malfunctions, not defective gas pumping equipment.",
       "Incorrect. The procedure assigns verification to the desk officer and names Fleet Services Division, Fuel Control for the fuel-equipment defect.",
+      "Correct. It accurately matches each issue to the prescribed verification, reporting and notification action.",
       "Incorrect. The procedure requires forwarding program reports as required and reporting defective gas pumping equipment to the named Fleet Services unit."
     ],
     "reviewStatus": "source-reviewed",
