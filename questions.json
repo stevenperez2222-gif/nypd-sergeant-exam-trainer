@@ -16359,10 +16359,10 @@
     "correct": 0,
     "explanation": "PG 217-01 lists any City-involved collision among circumstances that disqualify property-damage-only classification.",
     "why": [
-      "Correct. PG 217-01 lists any City-involved collision among circumstances that disqualify property-damage-only classification.",
-      "Incorrect. Yes. City vehicles are exempt when no one is injured. is not the rule in PG 217-01; the procedure requires No. A City-involved collision is a disqualifier and requires a Police Crash Report..",
-      "Incorrect. Yes, if both drivers agree not to file a report. is not the rule in PG 217-01; the procedure requires No. A City-involved collision is a disqualifier and requires a Police Crash Report..",
-      "Incorrect. Only if the City vehicle is privately owned by the member. is not the rule in PG 217-01; the procedure requires No. A City-involved collision is a disqualifier and requires a Police Crash Report.."
+      "Incorrect. The general rule is to notify the District Attorney's Office; a direct notification to the Police Commissioner is not the ordinary route for this report.",
+      "Correct. PG 217-01 directs the member to notify the District Attorney's Office of the unusual occurrence report as required by the procedure.",
+      "Incorrect. The CCRB is not the designated recipient of the unusual occurrence report under this provision.",
+      "Incorrect. The Property Clerk Division handles property, not the District Attorney notification for the unusual occurrence."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 217-01; effective revision checked."
@@ -16383,10 +16383,10 @@
     "correct": 1,
     "explanation": "PG 217-01 directs the first cone to be placed at least 200 feet away on high-speed highways, bridges, and similar locations.",
     "why": [
-      "Incorrect. Within 10 feet of the nearest damaged vehicle. is not the rule in PG 217-01; the procedure requires At least 200 feet from the collision..",
-      "Correct. PG 217-01 directs the first cone to be placed at least 200 feet away on high-speed highways, bridges, and similar locations.",
-      "Incorrect. Exactly 50 feet away in all locations. is not the rule in PG 217-01; the procedure requires At least 200 feet from the collision..",
-      "Incorrect. Only after a supervisor arrives. is not the rule in PG 217-01; the procedure requires At least 200 feet from the collision.."
+      "Incorrect. The report is not sent only to the desk officer; the procedure requires notification to the District Attorney's Office and the specified report routing.",
+      "Incorrect. The Command Discipline Review Panel has no role in receiving or reviewing this unusual occurrence report.",
+      "Correct. The report is forwarded through the required command channels, including the Chief of Department and Chief of Detectives, as specified by PG 217-01.",
+      "Incorrect. The Medical Division does not replace the required command-level report routing."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 217-01; effective revision checked."
@@ -16407,10 +16407,10 @@
     "correct": 2,
     "explanation": "PG 217-01 lists the MV104, Collision Information Exchange, and What You Should Know About Vehicle Collisions card for each motorist.",
     "why": [
-      "Incorrect. Only the Police Crash Report MV104P. is not the rule in PG 217-01; the procedure requires MV104, COLLISION INFORMATION EXCHANGE (PD301-157), and WHAT YOU SHOULD KNOW ABOUT VEHICLE COLLISIONS (PD571-111)..",
-      "Incorrect. A Complaint Revision and Parking Summons. is not the rule in PG 217-01; the procedure requires MV104, COLLISION INFORMATION EXCHANGE (PD301-157), and WHAT YOU SHOULD KNOW ABOUT VEHICLE COLLISIONS (PD571-111)..",
-      "Correct. PG 217-01 lists the MV104, Collision Information Exchange, and What You Should Know About Vehicle Collisions card for each motorist.",
-      "Incorrect. A Command Discipline Report and Property Clerk Invoice. is not the rule in PG 217-01; the procedure requires MV104, COLLISION INFORMATION EXCHANGE (PD301-157), and WHAT YOU SHOULD KNOW ABOUT VEHICLE COLLISIONS (PD571-111).."
+      "Incorrect. The procedure requires notification of the commanding officer/duty captain; an Activity Log entry alone does not satisfy the notification.",
+      "Incorrect. The Operations Coordinator is not the sole required recipient for the event described.",
+      "Correct. PG 217-01 requires notification of the commanding officer/duty captain when the specified unusual occurrence takes place.",
+      "Incorrect. The desk officer cannot defer the required notification until the next tour."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 217-01; effective revision checked."
@@ -16431,10 +16431,10 @@
     "correct": 3,
     "explanation": "PG 217-01 directs the member to provide code 10-99T3 - Referred to DMV, then resume patrol or assignment.",
     "why": [
-      "Incorrect. 10-97S - Shelter transport. is not the rule in PG 217-01; the procedure requires 10-99T3 - Referred to DMV..",
-      "Incorrect. 10-13 - Emergency assistance. is not the rule in PG 217-01; the procedure requires 10-99T3 - Referred to DMV..",
-      "Incorrect. 10-85 - Prisoner transport. is not the rule in PG 217-01; the procedure requires 10-99T3 - Referred to DMV..",
-      "Correct. PG 217-01 directs the member to provide code 10-99T3 - Referred to DMV, then resume patrol or assignment."
+      "Correct. The member must report the unusual occurrence immediately through the required supervisory notification process; an end-of-tour entry alone is insufficient.",
+      "Incorrect. The procedure does not permit deferring immediate notification until the next roll call.",
+      "Incorrect. A Command Log entry supplements but does not replace the required immediate notification.",
+      "Incorrect. The procedure does not assign this initial reporting duty to the desk officer alone."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 217-01; effective revision checked."
@@ -16455,10 +16455,10 @@
     "correct": 0,
     "explanation": "PG 217-01 requires MV104S when a qualifying vehicle is involved and a listed severity condition occurs, including immediate medical-treatment transport.",
     "why": [
-      "Correct. PG 217-01 requires MV104S when a qualifying vehicle is involved and a listed severity condition occurs, including immediate medical-treatment transport.",
-      "Incorrect. A Property Clerk Invoice Worksheet. is not the rule in PG 217-01; the procedure requires Truck and Bus Supplemental Police Crash Report (MV104S)..",
-      "Incorrect. A Complaint Revision. is not the rule in PG 217-01; the procedure requires Truck and Bus Supplemental Police Crash Report (MV104S)..",
-      "Incorrect. A Notice - Temporary Removal of Child. is not the rule in PG 217-01; the procedure requires Truck and Bus Supplemental Police Crash Report (MV104S).."
+      "Incorrect. The procedure does not limit the report to events involving a uniformed member; the specified unusual occurrence reporting rules apply based on the incident.",
+      "Correct. PG 217-01 requires the designated unusual occurrence reporting and notification even when the incident does not involve a uniformed member, if the procedure's trigger is met.",
+      "Incorrect. The procedure does not make the requirement dependent on a media inquiry.",
+      "Incorrect. The report is not replaced by a routine Activity Log entry."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 217-01; effective revision checked."
