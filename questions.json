@@ -10963,51 +10963,51 @@
   },
   {
     "id": "pg20218-01",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · scope",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · scope; steps 2–4",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer",
-    "difficulty": "Medium",
-    "prompt": "Which member may perform desk officer duties under PG 202-18?",
+    "topic": "Eligibility and assumption",
+    "difficulty": "Hard",
+    "prompt": "A Sergeant takes over the desk midway through a tour. The prior desk officer inspected the arrest-processing area but not the prisoner-detention areas. What must occur before the Sergeant assumes duties?",
     "choices": [
-      "Any member of the service assigned to the telephone switchboard.",
-      "A uniformed member of the service in the rank of sergeant or above.",
-      "Any civilian employee designated by the commanding officer.",
-      "Any police officer regardless of rank."
+      "Assume the desk because only the arrest-processing area requires inspection; sign the Command Log at tour end.",
+      "Confirm uniformed MOS status at sergeant rank or above, inspect all arrest-processing and prisoner-detention areas before assuming duties, and sign name/time in the Command Log upon assumption.",
+      "Delegate the missing inspection to the police attendant and assume duties once the attendant confirms the cellblock is clear.",
+      "Inspect every room in the command, but make no Command Log entry unless leaving the building."
     ],
     "correct": 1,
-    "explanation": "The scope states that desk officers must be uniformed members of the service in the rank of sergeant or above.",
+    "explanation": "The scope requires a uniformed MOS of sergeant rank or above. Step 3 requires inspection of all arrest-processing and prisoner-detention areas before assuming duties. Step 4(a) requires the desk officer to enter name and time in the Command Log when assuming duties.",
     "why": [
-      "Incorrect. Switchboard assignment alone does not qualify.",
-      "Correct. Both uniformed status and rank requirement apply.",
-      "Incorrect. Civilian employees do not meet the stated definition.",
-      "Incorrect. The rank requirement is sergeant or above."
+      "Incorrect. Both listed areas must be inspected before assumption, and the sign-in is made when duties are assumed.",
+      "Correct. It combines the rank/status qualification, complete pre-assumption inspection, and required Command Log sign-in.",
+      "Incorrect. The procedure assigns the inspection to the desk officer; an attendant's confirmation is not a substitute.",
+      "Incorrect. The specified pre-assumption inspection covers the arrest-processing and prisoner-detention areas, while sign-in is mandatory at assumption."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified and updated against official NYPD PG 202-18, effective 06/02/26, R.O.48. Desk officer is a uniformed Sergeant or above; includes direct CO notification under step 20 and Operations Coordinator notification under step 6(d)."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, scope; steps 2–4."
   },
   {
     "id": "pg20218-02",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · step 2",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 2, 4–5, 20",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer",
-    "difficulty": "Medium",
-    "prompt": "What is the desk officer responsible for during the tour?",
+    "topic": "Desk responsibility and notifications",
+    "difficulty": "Hard",
+    "prompt": "Sgt. Lewis leaves the desk area briefly to address an operational issue elsewhere in the command. During the absence, an unusual arrest occurs and an important message requires the CO's personal attention. Which course correctly applies PG 202-18?",
     "choices": [
-      "All police operations within the command.",
-      "Only prisoner meals and detention areas.",
-      "Only radio communications.",
-      "Only the arrest processing area."
+      "Remain responsible for command police operations, sign out in the Command Log when leaving the desk area for any reason, operate and monitor the base radio, and notify the CO of the important matter.",
+      "Transfer responsibility for all operations to the Operations Coordinator, sign out only when leaving the building, and notify the patrol supervisor instead of the CO.",
+      "Make a departure entry only if the absence exceeds fifteen minutes; base-radio monitoring is optional while away.",
+      "Notify the CO only if the arrest results in an injury, and record the departure in the Telephone Record."
     ],
     "correct": 0,
-    "explanation": "Step 2 makes the desk officer responsible for all police operations within the command during the tour.",
+    "explanation": "Step 2 makes the desk officer responsible for all police operations within the command during the tour. Step 4(b) requires sign-out whenever leaving the desk area for any reason. Steps 5 and 20 require base-radio operation/monitoring and CO notification of important matters such as unusual arrests or conditions requiring personal attention.",
     "why": [
-      "Correct. The responsibility covers all command police operations.",
-      "Incorrect. These are only parts of command operations.",
-      "Incorrect. Radio communications alone are not the full responsibility.",
-      "Incorrect. The responsibility is not limited to arrest processing."
+      "Correct. It preserves continuing command responsibility and applies the separate departure log, base-radio, and direct CO-notification duties.",
+      "Incorrect. Responsibility is not transferred wholesale, and the sign-out trigger is leaving the desk area, not the building.",
+      "Incorrect. No fifteen-minute threshold exists, and radio monitoring is not optional.",
+      "Incorrect. CO notification is not limited to injury cases, and the departure belongs in the Command Log."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified and updated against official NYPD PG 202-18, effective 06/02/26, R.O.48. Desk officer is a uniformed Sergeant or above; includes direct CO notification under step 20 and Operations Coordinator notification under step 6(d)."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, steps 2, 4–5, 20."
   },
   {
     "id": "pg20218-03",
@@ -11083,51 +11083,51 @@
   },
   {
     "id": "pg20218-06",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · step 7",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 7–8",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer",
-    "difficulty": "Medium",
-    "prompt": "Which system must the desk officer query at the start of tour to determine members on sick report or not on full duty?",
+    "topic": "Medical status and court appearance checks",
+    "difficulty": "Hard",
+    "prompt": "At the beginning of the tour, the desk officer learns that two members are not at their regular assignments. One may be on restricted duty; the other is scheduled for court. Which system checks are required?",
     "choices": [
-      "Medical Division Sick Reporting System.",
-      "ECMS.",
-      "FORMS “B” Summons.",
-      "TACTICS."
+      "Check command email and Interrupted Patrol Log; neither Medical Division nor CPR queries are required until the members are located.",
+      "Query CPR Court Appearances for sick status and Medical Division Sick Reporting for court notification.",
+      "Query the Medical Division Sick Reporting System at tour start for members on sick report/not full duty, and query CPR Court Appearances to ensure required court members were notified and are attending.",
+      "Ask the Operations Coordinator verbally and make one Command Log entry; no separate system queries are required."
     ],
-    "correct": 0,
-    "explanation": "Step 7 requires querying the Medical Division Sick Reporting System at the start of tour.",
+    "correct": 2,
+    "explanation": "Step 7 requires a start-of-tour Medical Division Sick Reporting System query for members on sick report or not full duty. Step 8 requires a CPR Court Appearances query to ensure members required in court were properly notified and are attending.",
     "why": [
-      "Correct. This is the designated system.",
-      "Incorrect. ECMS is for case management.",
-      "Incorrect. The “B” Summons application is unrelated.",
-      "Incorrect. TACTICS is used for training records."
+      "Incorrect. These records do not replace the two required system queries.",
+      "Incorrect. The purposes are reversed: Medical Division addresses sick/full-duty status; CPR Court Appearances addresses court notification and attendance.",
+      "Correct. It matches each system to its purpose and preserves the start-of-tour timing for the Medical Division query.",
+      "Incorrect. The procedure assigns both queries to the desk officer; verbal confirmation is not a substitute."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified and updated against official NYPD PG 202-18, effective 06/02/26, R.O.48. Desk officer is a uniformed Sergeant or above; includes direct CO notification under step 20 and Operations Coordinator notification under step 6(d)."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, steps 7–8."
   },
   {
     "id": "pg20218-07",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · step 8",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 9–11",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer",
-    "difficulty": "Medium",
-    "prompt": "What must the desk officer check in the CPR System “Court Appearances”?",
+    "topic": "Resource rundown and updates",
+    "difficulty": "Hard",
+    "prompt": "After roll call, the desk officer gives Communications the complete CPR System Roll Call resource rundown. Later, one RMP is reassigned, another unit is added, and a resource's assigned vehicle changes. What additional action is required?",
     "choices": [
-      "That all prisoners have been fingerprinted.",
-      "That members required to appear in court have been properly notified and are attending.",
-      "That all vehicles have passed inspection.",
-      "That all summonses have been entered into FORMS."
+      "Wait until the next roll call to report the changes, then enter only the new vehicle number in DAS.",
+      "Notify the communications dispatcher of resource changes as they occur, and enter applicable tax number(s), tour assignment, and assigned vehicle information in DAS.",
+      "Notify only the patrol supervisor; DAS is used solely for the command's total number of vehicles.",
+      "Revise the original rundown in the Command Log but do not contact Communications again unless a unit becomes unavailable."
     ],
     "correct": 1,
-    "explanation": "Step 8 requires checking the CPR System Court Appearances to ensure required members have been properly notified and are attending.",
+    "explanation": "Step 9 requires a complete resource rundown after roll call and step 9(a) requires updates to Communications as changes occur. Step 11 separately requires DAS entry of resource tax number(s), tour assignment, and assigned vehicle information, if applicable.",
     "why": [
-      "Incorrect. Fingerprinting is unrelated to this court appearance check.",
-      "Correct. This is the purpose of the query.",
-      "Incorrect. Vehicle inspection is unrelated.",
-      "Incorrect. Summons entry is unrelated."
+      "Incorrect. Changes are reported as they occur, not deferred until the next roll call.",
+      "Correct. It distinguishes real-time dispatcher updates from the separate resource data entered in DAS.",
+      "Incorrect. Communications must be notified, and DAS requires the listed resource-specific fields.",
+      "Incorrect. A Command Log entry does not replace the dispatcher notification required when resources change."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified and updated against official NYPD PG 202-18, effective 06/02/26, R.O.48. Desk officer is a uniformed Sergeant or above; includes direct CO notification under step 20 and Operations Coordinator notification under step 6(d)."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, steps 9–11."
   },
   {
     "id": "pg20218-08",
@@ -11203,27 +11203,27 @@
   },
   {
     "id": "pg20218-11",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · step 13",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · step 13 and note",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer",
-    "difficulty": "Medium",
-    "prompt": "Which person is permitted behind the desk while performing official duties under PG 202-18?",
+    "topic": "Access behind the desk",
+    "difficulty": "Hard",
+    "prompt": "A non-local officer arrives under a joint-task-force cooperative agreement and requests access behind the desk while performing official task-force duties. A second non-local officer, with no warrant, agreement, legal authorization, public-safety purpose, or exigency, requests entry into a non-public city area. Which statement is most accurate?",
     "choices": [
-      "A member of the public waiting for a report.",
-      "A private attorney representing a complainant.",
-      "A judicial officer.",
-      "A family member of a prisoner."
+      "Both must be denied because non-local officers are never permitted behind the desk or in non-public city areas.",
+      "The first officer may enter any command area without restriction because a task-force agreement removes all limits; the second may enter after showing identification.",
+      "The first may enter only with personal desk-officer approval, while the second may enter if escorted by an NYPD member.",
+      "The first falls within the cooperative-agreement exception when performing official duties; the second has no stated basis for access to the non-public city area."
     ],
-    "correct": 2,
-    "explanation": "Step 13 lists authorized categories, including judicial officers, for access behind the desk while performing official duties.",
+    "correct": 3,
+    "explanation": "Step 13 lists persons permitted behind the desk when performing official duties, including non-local law enforcement personnel. Its note generally bars non-local law enforcement from non-public city property absent a warrant, while identifying exceptions including cooperative agreements, access required by law, access furthering the Department's mission, or exigent circumstances.",
     "why": [
-      "Incorrect. Members of the public are not listed as authorized.",
-      "Incorrect. Private attorneys are not among the listed categories.",
-      "Correct. Judicial officers are expressly listed.",
-      "Incorrect. A prisoner’s family member is not listed."
+      "Incorrect. It ignores the express cooperative-agreement exception.",
+      "Incorrect. The exception is not blanket access to every area, and identification alone is not a listed exception.",
+      "Incorrect. An escort is not a listed exception; the procedure identifies specific legal, cooperative, mission-related, and exigent grounds.",
+      "Correct. It distinguishes the officer acting under a cooperative agreement from the second officer who has no identified exception."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified and updated against official NYPD PG 202-18, effective 06/02/26, R.O.48. Desk officer is a uniformed Sergeant or above; includes direct CO notification under step 20 and Operations Coordinator notification under step 6(d)."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, step 13 and note."
   },
   {
     "id": "pg20218-12",
@@ -11251,27 +11251,27 @@
   },
   {
     "id": "pg20218-13",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · step 15",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 15 and 42",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer",
-    "difficulty": "Medium",
-    "prompt": "How often must the desk officer prepare the DAILY VEHICLE ASSIGNMENT SHEET?",
+    "topic": "Vehicle assignment and first-platoon review",
+    "difficulty": "Hard",
+    "prompt": "Sgt. Nguyen is desk officer on the first platoon. The prior 24 hours' forms, reports, and summonses await review, and the current month's Daily Vehicle Assignment Sheets are behind the desk. Which statement is correct?",
     "choices": [
-      "On each tour.",
-      "Once each month.",
-      "Only when a vehicle is out of service.",
-      "Once each week."
+      "Prepare one sheet per calendar day and review only summonses issued during the first platoon.",
+      "Prepare the sheet only on the first platoon and review forms/reports from the previous tour only.",
+      "Prepare the sheet on each tour, maintain current-month sheets on a clipboard, verify the sheet when on first platoon, and examine/process forms, reports, and summonses from the previous 24 hours.",
+      "Prepare the sheet on each tour, but first-platoon review excludes summonses."
     ],
-    "correct": 0,
-    "explanation": "Step 15 requires preparation of the DAILY VEHICLE ASSIGNMENT SHEET on each tour.",
+    "correct": 2,
+    "explanation": "Step 15 requires a Daily Vehicle Assignment Sheet each tour, current-month sheets on a clipboard behind the desk, and verification during first-platoon duty. Step 42 requires the first-platoon desk officer to examine/process forms and reports, plus summonses, from the previous 24 hours.",
     "why": [
-      "Correct. Each tour is the required frequency.",
-      "Incorrect. Monthly preparation is insufficient.",
-      "Incorrect. Preparation is routine, not only when a vehicle is out of service.",
-      "Incorrect. Weekly preparation is insufficient."
+      "Incorrect. The sheet is tour-based, and the first-platoon review is not limited to summonses from one platoon.",
+      "Incorrect. The sheet is required each tour, and the review covers the previous 24 hours.",
+      "Correct. It combines the tour-by-tour sheet requirement with first-platoon verification and the full 24-hour paperwork/summons review.",
+      "Incorrect. Step 42(b) expressly includes summonses issued during the previous 24 hours."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified and updated against official NYPD PG 202-18, effective 06/02/26, R.O.48. Desk officer is a uniformed Sergeant or above; includes direct CO notification under step 20 and Operations Coordinator notification under step 6(d)."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, steps 15 and 42."
   },
   {
     "id": "pg20218-14",
@@ -11323,27 +11323,27 @@
   },
   {
     "id": "pg20218-16",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · step 19(a)",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 20–22",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer",
-    "difficulty": "Medium",
-    "prompt": "When must the desk officer check the command email account?",
+    "topic": "CO versus Intelligence notification",
+    "difficulty": "Hard",
+    "prompt": "The desk officer learns of an unusual arrest requiring the CO's personal attention. The incident may also qualify for Criminal Intelligence Section notification, but no determination has been made by the specified commanding officer(s). What is the correct approach?",
     "choices": [
-      "Only when the radio dispatcher requests it.",
-      "Only at the end of tour.",
-      "Once during the second hour.",
-      "Immediately upon start of tour and again during the fourth hour of tour."
+      "Notify the CO of the unusual arrest; notify Criminal Intelligence Section for major incidents/special circumstances deemed appropriate by the Commanding Officer, Intelligence Division and/or the precinct, PSA, or transit district CO.",
+      "Automatically notify Criminal Intelligence after every unusual arrest, but contact the CO only after Operations Coordinator approval.",
+      "Notify the CO only if Intelligence requests it; the desk officer independently decides whether every major incident must be sent to Intelligence.",
+      "Notify only the patrol supervisor, who decides whether either recipient should be contacted."
     ],
-    "correct": 3,
-    "explanation": "Step 19(a) requires checking command email immediately at the start of tour and again during the fourth hour, with checks recorded in the Command Log.",
+    "correct": 0,
+    "explanation": "Step 20 independently requires CO notification of important matters, including unusual arrests and conditions requiring personal attention. Step 22 requires Criminal Intelligence Section notification for major incidents/special circumstances deemed appropriate by the specified commanding officer(s).",
     "why": [
-      "Incorrect. The checks are required, not request-dependent.",
-      "Incorrect. End-of-tour-only review is insufficient.",
-      "Incorrect. The procedure specifies the start and fourth hour.",
-      "Correct. Both required times are stated."
+      "Correct. It separates the direct CO notification duty from the specifically conditioned Intelligence notification.",
+      "Incorrect. Intelligence notification is not automatic after every unusual arrest, and CO notification is not conditioned on Operations Coordinator approval.",
+      "Incorrect. Step 20 places CO notification on the desk officer; the specified commanding officer(s), not the desk officer alone, determine appropriateness under step 22.",
+      "Incorrect. It improperly routes direct CO notification through another supervisor and changes who determines Intelligence notification."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified and updated against official NYPD PG 202-18, effective 06/02/26, R.O.48. Desk officer is a uniformed Sergeant or above; includes direct CO notification under step 20 and Operations Coordinator notification under step 6(d)."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, steps 20–22."
   },
   {
     "id": "pg20218-17",
@@ -11419,27 +11419,27 @@
   },
   {
     "id": "pg20218-20",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · step 24",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 24–25",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer",
-    "difficulty": "Medium",
-    "prompt": "Whose identity must the desk officer enter in the Interrupted Patrol Log?",
+    "topic": "Interrupted Patrol and Telephone Dispatch Logs",
+    "difficulty": "Hard",
+    "prompt": "Several platoon members enter the command for different reasons, including one who briefly retrieves equipment. The Telephone Dispatch Log is also maintained. Which recordkeeping plan is correct?",
     "choices": [
-      "Only members entering during meal periods.",
-      "All members of the platoon entering the command for any reason.",
-      "Only members entering to make an arrest.",
-      "Only civilian employees entering the command."
+      "Enter only members who remain inside more than fifteen minutes in the Interrupted Patrol Log; sign the Telephone Dispatch Log at tour end only.",
+      "Enter the identity of every platoon member who enters the command for any reason in the Interrupted Patrol Log, and sign the Telephone Dispatch Log after the fourth hour and at tour end.",
+      "Record every visitor in the Telephone Dispatch Log and sign the Interrupted Patrol Log after the fourth hour.",
+      "Enter only members who interrupt a patrol assignment in the Command Log; certify the Telephone Dispatch Log when the next desk officer assumes duty."
     ],
     "correct": 1,
-    "explanation": "Step 24 requires entering the identity of all platoon members who enter the command for any reason.",
+    "explanation": "Step 24 requires the identity of all platoon members entering the command for any reason to be entered in the Interrupted Patrol Log. Step 25 requires certification of the Telephone Dispatch Log by signing after the fourth hour and at the end of tour.",
     "why": [
-      "Incorrect. It is not limited to meal periods.",
-      "Correct. The requirement applies to all platoon members and any reason.",
-      "Incorrect. It is not limited to arrests.",
-      "Incorrect. The step concerns members of the platoon."
+      "Incorrect. Step 24 contains no minimum duration or purpose threshold.",
+      "Correct. It applies the broad Interrupted Patrol Log trigger and the two separate Telephone Dispatch Log signature times.",
+      "Incorrect. It reverses the records and assigns the fourth-hour signature to the wrong log.",
+      "Incorrect. The required member entries belong in the Interrupted Patrol Log, and the Telephone Dispatch Log has specified signature times."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified and updated against official NYPD PG 202-18, effective 06/02/26, R.O.48. Desk officer is a uniformed Sergeant or above; includes direct CO notification under step 20 and Operations Coordinator notification under step 6(d)."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, steps 24–25."
   },
   {
     "id": "pg20218-21",
@@ -11467,27 +11467,27 @@
   },
   {
     "id": "pg20218-22",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · step 27",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 27 and 39",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer",
-    "difficulty": "Medium",
-    "prompt": "What is the desk officer responsible for arranging for personnel assigned to duty in the command facility?",
+    "topic": "Meal relief and patrol supervisor coverage",
+    "difficulty": "Hard",
+    "prompt": "The desk officer is arranging meal relief for command-facility personnel while two supervising officers are scheduled for meals. The Operations Coordinator proposes scheduling both supervisors' meals together. What response complies with PG 202-18?",
     "choices": [
-      "Meals and reliefs.",
-      "Annual vacation selections.",
-      "Outside employment details.",
-      "Promotion examinations."
+      "Approve because command-facility meal relief is separate from patrol supervisor coverage.",
+      "Arrange meals only for uniformed personnel and leave civilian command-facility personnel to arrange their own relief.",
+      "Arrange meals and reliefs for command-facility personnel, and schedule supervising officers' meals so a supervisor remains on patrol at all times.",
+      "Permit both supervisors to take meals together if the desk officer monitors the base radio."
     ],
-    "correct": 0,
-    "explanation": "Step 27 assigns the desk officer responsibility for arranging meals and reliefs for personnel assigned to duty in the command facility.",
+    "correct": 2,
+    "explanation": "Step 27 assigns meal and relief arrangements for personnel assigned to duty in the command facility. Step 39 separately requires supervising officers' meals to be scheduled so that a supervisor is on patrol at all times.",
     "why": [
-      "Correct. Meals and reliefs are expressly stated.",
-      "Incorrect. Vacation selections are not part of this step.",
-      "Incorrect. Outside employment details are unrelated.",
-      "Incorrect. Promotion exams are unrelated."
+      "Incorrect. Step 39 expressly protects continuous supervisor presence on patrol.",
+      "Incorrect. Step 27 applies to personnel assigned to duty in the command facility and does not create this exclusion.",
+      "Correct. It applies both meal/relief responsibilities while preserving continuous supervisor coverage on patrol.",
+      "Incorrect. Base-radio monitoring does not replace the requirement that a supervisor remain on patrol at all times."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified and updated against official NYPD PG 202-18, effective 06/02/26, R.O.48. Desk officer is a uniformed Sergeant or above; includes direct CO notification under step 20 and Operations Coordinator notification under step 6(d)."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, steps 27 and 39."
   },
   {
     "id": "pg20218-23",
@@ -11515,27 +11515,27 @@
   },
   {
     "id": "pg20218-24",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · step 39",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 27–28, 39",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer",
-    "difficulty": "Medium",
-    "prompt": "How must meals for supervising officers performing duty be scheduled?",
+    "topic": "Command trend conferences and meal coverage",
+    "difficulty": "Hard",
+    "prompt": "During a tour, the desk officer observes a recurring operational problem affecting several posts. Meal schedules are also being prepared for command-facility personnel and supervising officers. Which combination correctly applies the desk officer's responsibilities?",
     "choices": [
-      "So that a supervisor is on patrol at all times.",
-      "Only after the patrol supervisor has left the command.",
-      "So that all supervisors take meals simultaneously.",
-      "Only during the first hour of each tour."
+      "Confer only with the Operations Coordinator and schedule all supervisors' meals together so the desk remains staffed.",
+      "Confer with the CO, XO, and Operations Coordinator about observed trends or important matters; arrange meals/reliefs for command-facility personnel; and ensure supervisor meals are staggered so a supervisor remains on patrol at all times.",
+      "Send the trend directly to Intelligence without consulting command leadership and assign all meal scheduling to the patrol supervisor.",
+      "Discuss the trend with the CO only at month's end; arrange meals for supervisors but not other command-facility personnel."
     ],
-    "correct": 0,
-    "explanation": "Meals for supervising officers must be scheduled so that a supervisor remains on patrol at all times. Simultaneous meals would defeat that coverage requirement.",
+    "correct": 1,
+    "explanation": "Step 28 names the CO, XO, and Operations Coordinator as the personnel with whom the desk officer confers about observed trends or other important matters. Step 27 assigns command-facility meal/relief arrangements, while step 39 requires supervisor meal schedules to preserve a supervisor on patrol at all times.",
     "why": [
-      "Correct. PG 202-18 step 39 requires scheduling meals so that a supervisor is on patrol at all times.",
-      "Incorrect. The procedure does not require waiting until the patrol supervisor leaves the command.",
-      "Incorrect. Simultaneous meals could leave no supervisor on patrol, contrary to the stated requirement.",
-      "Incorrect. The procedure sets a coverage objective, not a fixed first-hour meal window."
+      "Incorrect. It omits the CO and XO and risks leaving no supervisor on patrol.",
+      "Correct. It combines the named command-level consultation with both distinct meal-scheduling responsibilities.",
+      "Incorrect. The procedure names command leadership for these conferences and does not transfer all meal scheduling to the patrol supervisor.",
+      "Incorrect. The procedure sets no month-end-only conference and does not exclude command-facility personnel from meal/relief arrangements."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified and updated against official NYPD PG 202-18, effective 06/02/26, R.O.48. Desk officer is a uniformed Sergeant or above; includes direct CO notification under step 20 and Operations Coordinator notification under step 6(d)."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, steps 27–28, 39."
   },
   {
     "id": "pg20215-07",
