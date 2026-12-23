@@ -4551,27 +4551,27 @@
   },
   {
     "id": "pgx057-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 3, para. 16",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
-    "difficulty": "Medium",
-    "prompt": "Who assigns escort officers to guard prisoners being transported to detention facilities?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
+    "topic": "Escort assignment responsibility and prisoner movement",
+    "difficulty": "Hard",
+    "prompt": "Three prisoners are ready to be moved from a command to a detention facility. The arresting officer begins selecting escort personnel and tells the desk officer that the escort assignment is already handled. Under PG 210-01, who is responsible for assigning the escort officer(s)?",
     "choices": [
-      "Have the arresting officer select escorts without desk-officer involvement.",
-      "Assign the police attendant to transport all prisoners.",
-      "Assign escorting members to guard prisoners being transported to detention facilities.",
-      "Defer escort assignments to the receiving court facility."
+      "The arresting officer, in every case, without desk-officer involvement.",
+      "The police attendant who prepares the transport dispatch.",
+      "The desk officer or borough court section supervisor.",
+      "The receiving detention-facility supervisor after the prisoners arrive."
     ],
     "correct": 2,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: The desk officer or borough court section supervisor. See page 3, para. 16.",
+    "explanation": "PG 210-01, step 16, assigns the desk officer or borough court section supervisor responsibility to assign escort officer(s) to guard prisoners being transported to detention facilities. The arresting officer may provide relevant information, but does not replace the designated assignment authority. The police attendant has a separate dispatch-preparation role.",
     "why": [
-      "Incorrect. The procedure places the assignment responsibility on the designated supervisor.",
-      "Incorrect. The attendant has separate detention duties and is not automatically the escort.",
-      "Correct. Step 16 assigns this to the desk officer or borough court section supervisor.",
-      "Incorrect. Escort assignments are made before transport."
+      "Incorrect. The procedure does not give the arresting officer sole assignment authority.",
+      "Incorrect. The attendant prepares the transport dispatch; escort assignment is a separate supervisory duty.",
+      "Correct. Step 16 places the escort assignment with the desk officer or borough court section supervisor.",
+      "Incorrect. Escort personnel must be assigned before the transport, not after arrival."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Desk-officer/Sergeant scenario; verified against official NYPD PG 210-01, page 3, steps 16 and 16(a)–(b), effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, step 16."
   },
   {
     "id": "pgx057-2",
@@ -4599,27 +4599,27 @@
   },
   {
     "id": "pgx058-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 3, para. 16(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
-    "difficulty": "Hard",
-    "prompt": "At change of tour, when should a member of the outgoing platoon be assigned to guard and transport prisoners?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
+    "topic": "Change-of-tour escort assignment and overtime",
+    "difficulty": "Expert",
+    "prompt": "At change of tour, a prisoner must be transported to a detention facility. Assigning a separate escort from the incoming platoon would result in overtime. The outgoing platoon still has a member available. What assignment does PG 210-01 specifically provide for this circumstance?",
     "choices": [
-      "Always assign the incoming platoon, regardless of overtime.",
+      "Assign a member of the outgoing platoon to guard and transport the prisoner when a separate escort assignment would result in overtime.",
       "Keep the prisoner in the cell until the next tour begins.",
-      "Assign a member of the outgoing platoon when a separate escort assignment would result in overtime.",
-      "Assign the arresting officer in every case, even if it creates overtime."
+      "Assign the arresting officer regardless of overtime consequences.",
+      "Allow the police attendant to transport the prisoner alone."
     ],
-    "correct": 2,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: When assigning an escorting officer would result in overtime. See page 3, para. 16(a).",
+    "correct": 0,
+    "explanation": "PG 210-01, step 16(a), addresses the change-of-tour situation: assign a member of the outgoing platoon to guard and transport the prisoner if assigning an escorting officer would result in overtime. This is a specific staffing rule, not an authorization to leave the prisoner in the cell or transfer the escort function to the attendant.",
     "why": [
-      "Incorrect. The rule identifies an outgoing-platoon member in the stated circumstance.",
-      "Incorrect. The procedure directs an escort assignment, not automatic detention until the next tour.",
-      "Correct. Step 16(a) provides this change-of-tour solution when an escort assignment would cause overtime.",
-      "Incorrect. The rule does not require the arresting officer in every case."
+      "Correct. It states the outgoing-platoon assignment and the condition that triggers it.",
+      "Incorrect. The procedure directs an escort assignment and provides a specific way to avoid the overtime consequence.",
+      "Incorrect. The rule does not require the arresting officer in every case; it identifies the outgoing platoon member in the stated circumstance.",
+      "Incorrect. The attendant does not replace the assigned escorting member."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Desk-officer/Sergeant scenario; verified against official NYPD PG 210-01, page 3, steps 16 and 16(a)–(b), effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, step 16(a)."
   },
   {
     "id": "pgx058-2",
@@ -4647,27 +4647,27 @@
   },
   {
     "id": "pgx059-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 3, para. 16(b)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
-    "difficulty": "Hard",
-    "prompt": "When must separate escort officers be assigned?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
+    "topic": "Separate escort officers for prisoners with different destinations",
+    "difficulty": "Expert",
+    "prompt": "A desk officer is arranging transport for three prisoners. Two are going to the same detention facility, while the third must be taken to a hospital. The desk officer proposes assigning one escort to all three because they were arrested in the same command. What does PG 210-01 require?",
     "choices": [
-      "Allow the police attendant to decide whether separate escorts are needed.",
-      "Use one escort for all prisoners from the same command.",
-      "Assign separate escort officers to prisoners who have different destinations, such as female cells or a hospital.",
-      "Assign separate escorts only when charges differ."
+      "One escort may handle all three because common arrest location controls the assignment.",
+      "Separate escorts are required only if the prisoners have different charges.",
+      "The police attendant decides whether separate escorts are necessary after the patrolwagon is loaded.",
+      "Separate escort officer(s) must be assigned to prisoners having different destinations; the shared command of arrest does not remove that requirement."
     ],
-    "correct": 2,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: For prisoners having different destinations, such as female cells or a hospital. See page 3, para. 16(b).",
+    "correct": 3,
+    "explanation": "PG 210-01, step 16(b), requires separate escort officer(s) for prisoners having different destinations, with female cells and a hospital given as examples. The destination—not the command of arrest or similarity of charges—controls this assignment requirement.",
     "why": [
-      "Incorrect. The assignment is made by the desk officer/borough court section supervisor.",
-      "Incorrect. A common origin does not override different destinations.",
-      "Correct. Step 16(b) requires separate escorts for different destinations.",
-      "Incorrect. The trigger is destination, not charge."
+      "Incorrect. A common arrest location does not override the different-destination rule.",
+      "Incorrect. The procedure identifies different destinations, not different charges, as the trigger.",
+      "Incorrect. The desk officer or borough court section supervisor assigns escort personnel before transport; this is not left to the attendant after loading.",
+      "Correct. It applies the express separate-escort requirement to the hospital destination."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Desk-officer/Sergeant scenario; verified against official NYPD PG 210-01, page 3, steps 16 and 16(a)–(b), effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, step 16(b)."
   },
   {
     "id": "pgx059-2",
@@ -4695,27 +4695,27 @@
   },
   {
     "id": "pgx060-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 3, para. 17",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
-    "difficulty": "Hard",
-    "prompt": "Which circumstance requires additional escort officers under paragraph 17?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
+    "topic": "Additional escort staffing: multiple independent triggers",
+    "difficulty": "Expert",
+    "prompt": "A Sergeant reviews a proposed transport plan involving ten prisoners secured on transport chains, two separate detention stops, and one prisoner previously designated a high-risk escape threat. The desk officer argues that additional escorts are unnecessary because transport chains are being used. Which statement correctly applies PG 210-01?",
     "choices": [
-      "Assign additional escorts only when a prisoner is charged with a felony.",
-      "Assign additional escorts only when more than nine prisoners are transported without chains.",
-      "Assign additional escorts whenever requested, regardless of circumstances.",
-      "Assign additional escort officers when any listed trigger applies: prisoner-count/chain limits, several stops, different destinations, or a high-risk escape designation."
+      "Additional escort officers are required only when more than nine prisoners are transported without chains.",
+      "Additional escort officers must be assigned when any listed trigger applies, including more than nine prisoners on chains, several detention stops, different destinations, or a high-risk escape designation.",
+      "Additional escorts are required only if more than two prisoners are transported without chains; the other facts do not matter when chains are available.",
+      "Additional escorts are discretionary and depend solely on the arresting officer's preference."
     ],
-    "correct": 3,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: More than two prisoners without transport chains; more than nine prisoners using transport chains; several detention stops; different prisoner destinations; or a high-risk escape designation. See page 3, para. 17.",
+    "correct": 1,
+    "explanation": "PG 210-01, step 17, lists independent triggers for additional escort officers: more than two prisoners when transport chains are not available; more than nine prisoners transported by chains; several detention stops; more than one prisoner with different destinations; or a prisoner designated a high-risk escape threat. The presence of transport chains does not cancel the other triggers.",
     "why": [
-      "Incorrect. A felony charge alone is not the stated automatic trigger; high-risk status is assessed separately.",
-      "Incorrect. This reverses the chain condition and omits the other triggers.",
-      "Incorrect. The procedure specifies operational triggers, not an unrestricted request-based rule.",
-      "Correct. Step 17 lists each of these independent circumstances for additional escorts."
+      "Incorrect. The threshold of more than nine applies when prisoners are transported by chains, not without chains.",
+      "Correct. It recognizes that any one of the listed conditions can require additional escort officers.",
+      "Incorrect. This describes only one trigger and ignores the separate chain-count, multiple-stop, different-destination, and high-risk triggers.",
+      "Incorrect. The procedure establishes objective operational triggers rather than leaving the decision solely to arresting-officer preference."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Desk-officer/Sergeant scenario; verified against official NYPD PG 210-01, page 3, steps 17 and 20 plus Additional Data on leg restraints, effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, step 17(a)-(e)."
   },
   {
     "id": "pgx060-2",
@@ -4743,27 +4743,27 @@
   },
   {
     "id": "pgx061-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 3, para. 20",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
-    "difficulty": "Hard",
-    "prompt": "When does the procedure direct leg restraints to be placed on a prisoner before transport?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
+    "topic": "Leg restraints: escape-risk assessment and mandatory circumstances",
+    "difficulty": "Expert",
+    "prompt": "Before transport, the desk officer confers with the arresting officer and determines that a prisoner presents a potential escape risk. A second prisoner has refused fingerprinting, and a third is being transported to a hospital for medical treatment. Which instruction correctly applies PG 210-01?",
     "choices": [
-      "Use leg restraints only for a prisoner charged with a violent felony.",
-      "Use leg restraints as punishment for disruptive behavior.",
-      "Use leg restraints when the desk officer determines the prisoner is a potential escape risk; they are also mandatory for a prisoner who refused fingerprinting and for all prisoners transported to a hospital for medical treatment.",
-      "Use leg restraints only if the arresting officer requests them."
+      "Leg restraints are used only for the prisoner designated a potential escape risk; fingerprint refusal and hospital transport are discretionary.",
+      "Leg restraints replace rear handcuffs for all three prisoners and may be used as punishment for disruptive conduct.",
+      "Leg restraints are used for the escape-risk prisoner and are also required for the prisoner who refused fingerprinting and the prisoner transported to the hospital; the restraints do not replace rear handcuffing.",
+      "Leg restraints may be applied only if the arresting officer requests them; the desk officer does not make an escape-risk determination."
     ],
     "correct": 2,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: When the prisoner is determined to be a potential escape risk, refused fingerprinting, or is being transported to a hospital for medical treatment. See page 3, para. 20.",
+    "explanation": "PG 210-01, step 20 and Additional Data, establish that the desk officer determines potential escape risk after conferring with the arresting officer and directs leg restraints before transport when the prisoner is a potential escape risk, refused fingerprinting, or is being transported to a hospital for medical treatment. Additional Data makes leg restraints mandatory for fingerprint refusal and hospital transport, subject to a documented extenuating-circumstances exception. Leg restraints do not replace rear handcuffing.",
     "why": [
-      "Incorrect. A violent-felony charge is not the sole test.",
-      "Incorrect. Leg restraints may not be used for punitive purposes.",
-      "Correct. Step 20 and Additional Data distinguish case-by-case escape-risk determinations from mandatory use after fingerprint refusal and for hospital transports.",
-      "Incorrect. The desk officer makes the escape-risk determination after conferring with the arresting officer; mandatory conditions do not depend on a request."
+      "Incorrect. The procedure separately identifies fingerprint refusal and hospital transport as circumstances requiring leg restraints, not merely discretionary factors.",
+      "Incorrect. The procedure expressly states that leg restraints do not replace rear handcuffing and prohibits punitive use.",
+      "Correct. It combines the escape-risk assessment with the two mandatory circumstances and preserves the rule that leg restraints do not replace rear handcuffing.",
+      "Incorrect. The desk officer makes the escape-risk determination after conferring with the arresting officer; the listed mandatory circumstances do not depend on a request."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Desk-officer/Sergeant scenario; verified against official NYPD PG 210-01, page 3, steps 17 and 20 plus Additional Data on leg restraints, effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, steps 20 and Additional Data, Use of Leg Restraints, page 5."
   },
   {
     "id": "pgx061-2",
