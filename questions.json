@@ -1141,27 +1141,27 @@
   },
   {
     "id": "pg21320-09",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · page 4, steps 39–41",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Detention facility supervisory inspection",
-    "difficulty": "Hard",
-    "prompt": "A command’s detention area is being opened for use. What must the supervisory officer concerned do?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=4",
+    "topic": "Detention area activation: integrated supervisory inspection sequence",
+    "difficulty": "Expert",
+    "prompt": "A command's detention area is being opened for use. The supervisor observes the opening and inspects the cells, but plans to make no Command Log entry because no unauthorized items were found. Which complete sequence does PG 210-01 require of the supervisory officer concerned?",
     "choices": [
-      "Observe the opening, inspect each cell for cleanliness and unauthorized items, and make a Command Log entry noting the time the first prisoner is lodged and the condition of the cells.",
-      "Have the desk officer certify the cellblock by telephone without a physical inspection.",
-      "Inspect only the cell that will hold the first prisoner and make no Command Log entry unless contraband is found.",
-      "Allow the police attendant to open the area and report any problems at the end of the tour."
+      "Observe the opening and inspect only the first cell; make a Command Log entry only if contraband is discovered.",
+      "Have the police attendant inspect the cells and enter the time of activation in the Prisoner Roster.",
+      "Observe the opening, inspect each cell for cleanliness and unauthorized items, and enter in the Command Log the time the first prisoner is lodged and the condition of the cells.",
+      "Inspect the cells after the first prisoner is lodged and report the results to the desk officer at the end of tour."
     ],
-    "correct": 0,
-    "explanation": "PG 210-01, steps 39–41, requires the supervisory officer concerned to observe the opening, inspect each cell for cleanliness and unauthorized items, and enter the time the first prisoner is lodged and the cell condition in the Command Log.",
+    "correct": 2,
+    "explanation": "PG 210-01, steps 39-41, assigns three connected duties to the supervisory officer concerned: observe the opening of the detention area, inspect each cell to ensure it is clean and free of unauthorized items, and make a Command Log entry indicating the time the first prisoner was lodged and the condition of the cells. The log entry is required even when the inspection reveals no unauthorized items.",
     "why": [
-      "Correct. This combines all three supervisory actions required by steps 39–41.",
-      "Incorrect. The procedure requires an in-person inspection, not telephone certification.",
-      "Incorrect. Every cell must be inspected and the Command Log entry is required regardless of whether contraband is found.",
-      "Incorrect. The supervisory officer must personally observe and inspect the detention area; an end-of-tour report is insufficient."
+      "Incorrect. Every cell must be inspected, and the Command Log entry is not conditioned on finding contraband.",
+      "Incorrect. These are supervisory duties, and the specified Command Log entry is not replaced by an attendant's Prisoner Roster entry.",
+      "Correct. It includes the observation, every-cell inspection, and required Command Log information.",
+      "Incorrect. The supervisor must observe the opening and inspect each cell as part of activation; the required log entry is not deferred to an end-of-tour report."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced protest-liaison duty with a Sergeant-facing detention-facility supervisory inspection requirement; verified against current public PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 4, steps 39-41."
   },
   {
     "id": "pg21320-10",
@@ -3759,27 +3759,27 @@
   },
   {
     "id": "pgx040-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · step 39",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner security",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=4",
+    "topic": "Supervisory observation of detention-area opening",
     "difficulty": "Hard",
-    "prompt": "You are the supervisory officer assigned when a command detention area is activated. What must you personally observe?",
+    "prompt": "A detention area is being activated. The desk officer tells the supervisor that the police attendant can open the area and that the supervisor need only inspect it later. What must the supervisor personally observe under PG 210-01?",
     "choices": [
-      "Only the transfer of prisoners to court.",
-      "Only the police attendant’s roster entry.",
       "The opening of the detention area.",
-      "Only the first prisoner’s arrival."
+      "Only the first prisoner's arrival at the cellblock.",
+      "Only the attendant's completion of the Prisoner Roster.",
+      "The removal of the first prisoner for court."
     ],
-    "correct": 2,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Before departure from the location and upon arrival at the transport destination. See page 1, definition.",
+    "correct": 0,
+    "explanation": "PG 210-01, step 39, assigns the supervisory officer concerned the responsibility to observe the opening of the detention area. The supervisor's role is not limited to reviewing a later roster entry or observing a subsequent prisoner movement.",
     "why": [
-      "Incorrect. Court transfer occurs later and is not the required observation.",
-      "Incorrect. The roster entry is a separate requirement.",
-      "Correct. Step 39 assigns the supervisory officer the responsibility to observe the opening of the detention area.",
-      "Incorrect. The supervisor must observe the opening, not merely the first prisoner’s arrival."
+      "Correct. Step 39 specifically requires the supervisory officer to observe the opening of the detention area.",
+      "Incorrect. The required observation occurs at opening, not merely when the first prisoner arrives.",
+      "Incorrect. Roster completion is a separate recordkeeping function and does not replace the step 39 observation.",
+      "Incorrect. Court removal occurs later and is not the event the supervisory officer is directed to observe under step 39."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/supervisory-officer detention-cell inspection scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 4, step 39."
   },
   {
     "id": "pgx041-1",
@@ -3807,32 +3807,32 @@
   },
   {
     "id": "pgx041-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · step 40",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner placement",
-    "difficulty": "Medium",
-    "prompt": "After observing the opening of a detention area, what must the supervisory officer inspect?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=4",
+    "topic": "Inspection of every cell during detention-area activation",
+    "difficulty": "Hard",
+    "prompt": "After observing the opening of a detention area, a supervisor inspects the cell assigned to the first prisoner but skips the remaining cells because they will not be occupied during the tour. What does PG 210-01 require?",
     "choices": [
-      "Only the cell used for high-risk prisoners.",
-      "Only the cellblock doors and locks.",
-      "Each cell, to ensure it is clean and free of unauthorized items.",
-      "Only cells that will be occupied during the tour."
+      "Inspect only cells that will be occupied during the current tour.",
+      "Inspect only the cell assigned to the first prisoner and rely on the attendant for the rest.",
+      "Inspect the remaining cells only if a prisoner reports an unauthorized item.",
+      "Inspect each cell to ascertain that the cells are clean and free of unauthorized items."
     ],
-    "correct": 2,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Prisoner’s name, gender, physical condition, precinct of arrest and arrest number, processing status, and next destination. See page 1, para. 1.",
+    "correct": 3,
+    "explanation": "PG 210-01, step 40, requires the supervisory officer to inspect each cell to ascertain that the cells are clean and free of unauthorized items. The inspection is not limited to currently occupied or immediately assigned cells.",
     "why": [
-      "Incorrect. The requirement is not limited to high-risk prisoners.",
-      "Incorrect. Doors and locks do not replace the cell inspection.",
-      "Correct. Step 40 requires inspection of each cell for cleanliness and unauthorized items.",
-      "Incorrect. The inspection applies to each cell, not only occupied cells."
+      "Incorrect. The procedure says each cell, not only cells expected to be occupied.",
+      "Incorrect. The step assigns the inspection to the supervisory officer and does not permit substitution by the attendant.",
+      "Incorrect. The inspection is proactive and is not triggered only by a prisoner's complaint.",
+      "Correct. Step 40 applies to each cell and identifies the cleanliness and unauthorized-item criteria."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/supervisory-officer detention-cell inspection scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 4, step 40."
   },
   {
     "id": "pgx042-1",
     "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=1",
     "topic": "Brief detention in a facility not activated by borough court section",
     "difficulty": "Expert",
     "prompt": "A prisoner must be lodged briefly in a detention facility that has not been activated by the borough court section concerned. The desk officer notifies the borough court section but provides only the prisoner's name and charge. Which additional information must be included in that notification under PG 210-01?",
@@ -3879,75 +3879,75 @@
   },
   {
     "id": "pgx043-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 1, para. 3–4",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Command records",
-    "difficulty": "Easy",
-    "prompt": "The borough court section gives the desk officer instructions concerning a prisoner’s detention and transport. What must the desk officer do?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=1",
+    "topic": "Borough court section instructions: compliance and Command Log",
+    "difficulty": "Expert",
+    "prompt": "The borough court section gives the desk officer instructions concerning a prisoner's detention and transportation. The desk officer follows the instructions but records only the prisoner's name and arrest number in the Prisoner Roster. Which additional action is required by PG 210-01?",
     "choices": [
-      "Comply and enter the facts and instructions received in the Command Log.",
-      "Notify the CO and wait for approval before acting.",
-      "Relay the instructions to the arresting officer and defer the log entry.",
-      "Record only the prisoner’s name and arrest number on the Prisoner Roster."
+      "Notify the commanding officer and wait for written approval before acting on the instructions.",
+      "Make a Command Log entry of the facts and instructions received; compliance with the borough court section's directions and the Command Log entry are separate requirements.",
+      "Enter the instructions only in the arresting officer's Activity Log.",
+      "No additional entry is required once the Prisoner Roster has been completed."
     ],
-    "correct": 0,
-    "explanation": "PG 210-01, page 1, steps 3–4, requires compliance with instructions and a Command Log entry.",
+    "correct": 1,
+    "explanation": "PG 210-01, steps 3-5, requires the desk officer to comply with instructions given by the borough court section, make a Command Log entry of the facts and instructions received, and have appropriate entries made on the Prisoner Roster if the prisoner is detained. The roster does not replace the Command Log entry.",
     "why": [
-      "Correct. it states both required actions.",
-      "Incorrect. the procedure directs compliance; it adds no CO approval prerequisite.",
-      "Incorrect. the desk officer may not defer the required Command Log entry.",
-      "Incorrect. the Prisoner Roster does not replace the Command Log entry."
+      "Incorrect. The procedure directs compliance with the borough court section's instructions and does not add the stated written CO-approval prerequisite.",
+      "Correct. It states the separate Command Log requirement and distinguishes it from compliance and Prisoner Roster entries.",
+      "Incorrect. The designated record is the Command Log, not solely the arresting officer's Activity Log.",
+      "Incorrect. The Prisoner Roster is an additional record when detention occurs; it does not replace the Command Log entry."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rewritten as Sergeant/desk-officer scenario; verified against official PG 210-01, page 1, steps 1 and 3–4, effective 05/10/22, I.O. 49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, steps 3-5."
   },
   {
     "id": "pgx043-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · step 41",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Command records",
-    "difficulty": "Easy",
-    "prompt": "When the first prisoner is lodged in an activated detention area, what Command Log entry must the supervisory officer make?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=4",
+    "topic": "First prisoner lodging: detention-area Command Log entry",
+    "difficulty": "Expert",
+    "prompt": "A supervisor observes the detention-area opening and inspects each cell. The first prisoner is then lodged. The supervisor enters the prisoner's name and arrest number in the Command Log but omits the time of lodging and the condition of the cells. What must be corrected?",
     "choices": [
-      "Only the prisoner’s name and arrest number.",
-      "The time the first prisoner was lodged and the condition of the cells.",
-      "Only the number of cells occupied.",
-      "Only the time the borough court section was notified."
+      "The Command Log must contain only the number of occupied cells; the prisoner's admission time belongs only on the Prisoner Roster.",
+      "The supervisor must record the time the borough court section was notified, but not the cell condition.",
+      "The Command Log entry must indicate the time the first prisoner was lodged and the condition of the cells.",
+      "No correction is needed because the supervisor completed the physical inspection."
     ],
-    "correct": 1,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Comply with the instructions and make a Command Log entry of the facts and instructions received. See page 1, para. 3–4.",
+    "correct": 2,
+    "explanation": "PG 210-01, step 41, specifies the content of the supervisory officer's Command Log entry: the time the first prisoner was lodged and the condition of the cells. The fact that the supervisor performed the physical inspection does not eliminate the separate documentation requirement.",
     "why": [
-      "Incorrect. The required entry concerns the opening and condition of the detention area, not only prisoner identifiers.",
-      "Correct. Step 41 requires a Command Log entry stating the time the first prisoner was lodged and the condition of the cells.",
-      "Incorrect. Occupancy count alone omits the required time and cell condition.",
-      "Incorrect. Borough court notification is a separate matter."
+      "Incorrect. Step 41 specifically requires the first-prisoner lodging time and cell condition; a general occupancy count is insufficient.",
+      "Incorrect. The required entry is tied to the first prisoner's lodging and the condition of the cells, not merely the notification time.",
+      "Correct. It identifies both required details for the Command Log entry under step 41.",
+      "Incorrect. The physical inspection and the Command Log entry are separate duties; completing one does not replace the other."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/supervisory-officer detention-cell inspection scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 4, step 41."
   },
   {
     "id": "pgx044-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 1, para. 5",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner records",
-    "difficulty": "Easy",
-    "prompt": "What roster must have appropriate entries made when a prisoner is detained?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=1",
+    "topic": "Prisoner detention roster: timing and record",
+    "difficulty": "Hard",
+    "prompt": "A prisoner is lodged in a command detention cell. The desk officer proposes relying on the transport dispatch and the arresting officer's Activity Log rather than making the detention roster entry. Which action does PG 210-01 require?",
     "choices": [
-      "Ensure appropriate entries are made on the PRISONER ROSTER (PD244-145) when a prisoner is detained.",
-      "Use the transport dispatch as the sole detention record.",
-      "Record detention only in the arresting officer’s Activity Log.",
-      "Wait until transfer to court before making a roster entry."
+      "Have appropriate entries made on the PRISONER ROSTER (PD244-145) when the prisoner is detained.",
+      "Use the Prisoner Transport Dispatch as the only detention record.",
+      "Record the detention only in the arresting officer's Activity Log.",
+      "Wait until the prisoner is transferred to court before making a roster entry."
     ],
     "correct": 0,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: PRISONER ROSTER (PD244-145). See page 1, para. 5.",
+    "explanation": "PG 210-01, step 5, requires appropriate entries on the PRISONER ROSTER (PD244-145) when a prisoner is detained. The roster is a specific detention record and is not replaced by a transport dispatch or an individual member's Activity Log. The entry is tied to detention, not deferred until court transfer.",
     "why": [
-      "Correct. Step 5 requires appropriate entries on the Prisoner Roster when the prisoner is detained.",
-      "Incorrect. The dispatch serves a transport function and does not replace the roster.",
-      "Incorrect. The Activity Log does not replace the required detention roster.",
-      "Incorrect. The roster entry is required upon detention, not deferred until court transfer."
+      "Correct. It identifies the required form and the timing when the prisoner is detained.",
+      "Incorrect. The dispatch documents transport and does not replace the Prisoner Roster.",
+      "Incorrect. An Activity Log does not replace the designated detention roster.",
+      "Incorrect. The procedure requires the roster entry when the prisoner is detained, not only after court transfer."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer scenario; verified against official NYPD PG 210-01, page 1, steps 5–7, effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, step 5."
   },
   {
     "id": "pgx044-2",
@@ -3975,27 +3975,27 @@
   },
   {
     "id": "pgx045-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 1, para. 6",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Cellblock supervision",
-    "difficulty": "Medium",
-    "prompt": "What must be ensured when a prisoner is placed alone in a cell due to threats, fighting, disruption, or another reason?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=1",
+    "topic": "Close monitoring of a prisoner isolated in a cell",
+    "difficulty": "Expert",
+    "prompt": "A prisoner is placed alone in a cell after threatening another prisoner and causing a disruption. The desk officer believes the isolation itself resolves the security concern and schedules the next observation for the routine inspection. What must the Sergeant ensure under PG 210-01?",
     "choices": [
-      "Allow the prisoner to remain unobserved until the next scheduled inspection.",
-      "Transfer the prisoner automatically to another command.",
-      "Require monitoring only if the prisoner requests assistance.",
-      "Ensure a member of the service continues to monitor the prisoner closely while alone in a cell."
+      "The prisoner may remain unobserved until the next scheduled inspection because no other prisoner is present.",
+      "Transfer the prisoner automatically to another command instead of monitoring.",
+      "Monitoring is required only if the prisoner asks for assistance.",
+      "A member of the service continues to monitor the prisoner closely while the prisoner is alone in the cell."
     ],
     "correct": 3,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: A member of the service continues to monitor the prisoner closely. See page 1, para. 6.",
+    "explanation": "PG 210-01, step 6(a), requires a member of the service to continue monitoring a prisoner closely when the prisoner is placed alone in a cell because of threats or fighting with another prisoner, disruption, or any other reason. Isolation does not suspend the monitoring requirement.",
     "why": [
-      "Incorrect. Isolation does not suspend the monitoring requirement.",
-      "Incorrect. The procedure requires monitoring, not automatic transfer.",
-      "Incorrect. Monitoring is based on the circumstances, not a prisoner request.",
-      "Correct. Step 6(a) requires close monitoring when a prisoner is isolated for threats, fighting, disruption, or another reason."
+      "Incorrect. The procedure specifically requires close monitoring; isolation is not a substitute for observation.",
+      "Incorrect. The procedure requires monitoring and does not direct automatic transfer to another command.",
+      "Incorrect. The monitoring duty is based on the circumstances of isolation, not a request from the prisoner.",
+      "Correct. It states the continuing close-monitoring requirement for a prisoner isolated for the listed reasons."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer scenario; verified against official NYPD PG 210-01, page 1, steps 5–7, effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, step 6(a)."
   },
   {
     "id": "pgx045-2",
@@ -4023,27 +4023,27 @@
   },
   {
     "id": "pgx046-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 1, para. 7",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Custody records",
-    "difficulty": "Easy",
-    "prompt": "Where must any change of custody be recorded?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=1",
+    "topic": "Change-of-custody documentation",
+    "difficulty": "Hard",
+    "prompt": "A prisoner is transferred from one member's custody to another during a detention movement. The receiving member signs the transport paperwork, but the desk officer makes no Command Log entry because the movement is otherwise documented. What record does PG 210-01 expressly require for any change of custody?",
     "choices": [
-      "Record it only in the escorting officer’s memo book.",
-      "Record it only on the Prisoner Roster.",
-      "Record it only on the Prisoner Transport Dispatch.",
-      "Record the change of custody in the Command Log."
+      "Record the change only in the escorting officer's memo book.",
+      "Record the change of custody in the Command Log.",
+      "Record the change only on the Prisoner Roster.",
+      "Record the change only on the Prisoner Transport Dispatch."
     ],
-    "correct": 3,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: In the Command Log. See page 1, para. 7.",
+    "correct": 1,
+    "explanation": "PG 210-01, step 7, expressly requires any change of custody to be recorded in the Command Log. A signature or notation on a roster or transport dispatch does not replace this specific command-level record.",
     "why": [
-      "Incorrect. A personal memo book is not the designated record.",
-      "Incorrect. The roster does not replace the required Command Log entry.",
-      "Incorrect. The dispatch is not the specified custody-change record.",
-      "Correct. Step 7 expressly requires any change of custody to be recorded in the Command Log."
+      "Incorrect. A personal memo book is not the designated command record.",
+      "Correct. Step 7 identifies the Command Log as the required record for any change of custody.",
+      "Incorrect. The Prisoner Roster serves a separate detention-record function and does not replace the Command Log entry.",
+      "Incorrect. The transport dispatch documents movement but is not the specific record required for a custody change."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer scenario; verified against official NYPD PG 210-01, page 1, steps 5–7, effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, step 7."
   },
   {
     "id": "pgx046-2",
@@ -4719,27 +4719,27 @@
   },
   {
     "id": "pgx060-2",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 3, step 22",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
-    "difficulty": "Hard",
-    "prompt": "A desk officer is supervising the removal of prisoners from a precinct for transport. What must the desk officer do regarding the prisoners’ restraints?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
+    "topic": "Desk officer restraint verification: chains, rear handcuffs, and personal inspection",
+    "difficulty": "Expert",
+    "prompt": "Three prisoners are being removed from a precinct. The attendant reports that all three are secured, but the desk officer has not checked them. The escorting officer proposes using rear handcuffs for all three because the transport is short. Which supervisory action and restraint rule apply under PG 210-01?",
     "choices": [
-      "Treat completion of the transport dispatch form as confirmation that restraints are secure.",
-      "Ask the arresting officer to certify the restraints after the patrolwagon has departed.",
-      "Step from behind the desk and personally check that each prisoner is secured to transport chains or rear handcuffed, as appropriate.",
-      "Rely on the escorting officer’s verbal assurance and remain at the desk."
+      "Accept the attendant's verbal assurance and permit rear handcuffs for any number of prisoners if the trip is short.",
+      "Use chains only when more than nine prisoners are transported; the desk officer may verify restraints after departure.",
+      "Ensure transport chains are used for more than two prisoners, double-lock the chains when utilized, and step from behind the desk to personally check that all prisoners are secured to chains or rear-handcuffed, as appropriate, during removal.",
+      "Require the escorting officer to check only the first prisoner and record the group's status in the Command Log."
     ],
     "correct": 2,
-    "explanation": "PG 210-01, page 3, step 22, requires the desk officer/borough court section supervisor to step from behind the desk and personally check that prisoners are secured to transport chains or rear handcuffed, if appropriate, when they are being removed.",
+    "explanation": "PG 210-01, steps 21(a)-(b) and 22, requires transport chains for more than two prisoners, double-locking when chains are used, and a personal check by the desk officer or borough court section supervisor while prisoners are being removed to ensure each is secured to transport chains or rear-handcuffed, as appropriate. A short trip or verbal assurance does not waive these requirements.",
     "why": [
-      "Incorrect. A dispatch form does not replace physical verification of the restraints.",
-      "Incorrect. The check is required when prisoners are removed, not after departure.",
-      "Correct. This is the required personal verification by the desk officer/supervisor at the time of removal.",
-      "Incorrect. A verbal assurance does not satisfy the personal check."
+      "Incorrect. Rear handcuffs are not an authorized alternative for more than two prisoners when chains are required; verbal assurance and short-trip exceptions are not provided.",
+      "Incorrect. The more-than-nine threshold concerns additional escort staffing when chains are used, not the chain requirement; verification occurs during removal, before departure.",
+      "Correct. It integrates the chain threshold, double-lock requirement, and the desk officer's personal verification duty.",
+      "Incorrect. The personal check applies to all prisoners being removed, not just a sample, and is performed before departure."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced near-duplicate with distinct desk-officer supervisory verification scenario; verified against official PG 210-01, page 3, step 22."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, steps 21(a)-(b) and 22."
   },
   {
     "id": "pgx061-1",
