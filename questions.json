@@ -15759,9 +15759,9 @@
     "correct": 3,
     "explanation": "PG 211-09 covers members acting in an official capacity and members providing character, opinion, or expert testimony in the specified circumstances.",
     "why": [
-      "Incorrect. No. It applies only to uniformed members subpoenaed by a court. is not the rule in PG 211-09; the procedure requires Yes. It covers official-capacity testimony and covered character, opinion, or expert testimony..",
-      "Incorrect. No. Private organizations are excluded. is not the rule in PG 211-09; the procedure requires Yes. It covers official-capacity testimony and covered character, opinion, or expert testimony..",
-      "Incorrect. Only civilian members are covered. is not the rule in PG 211-09; the procedure requires Yes. It covers official-capacity testimony and covered character, opinion, or expert testimony..",
+      "Incorrect. PG 211-09 is not limited to uniformed members subpoenaed by a court; its scope includes members appearing in an official capacity and covered character, opinion, or expert testimony.",
+      "Incorrect. The procedure is not categorically limited to court appearances; it covers the specified official-capacity and testimony circumstances, including covered appearances before private organizations.",
+      "Incorrect. The procedure applies to members of the service generally, not only civilian members.",
       "Correct. PG 211-09 covers members acting in an official capacity and members providing character, opinion, or expert testimony in the specified circumstances."
     ],
     "reviewStatus": "source-reviewed",
@@ -15783,10 +15783,10 @@
     "correct": 0,
     "explanation": "PG 211-09 lists the member/proceeding identifiers and requires a synopsis of the subject matter.",
     "why": [
-      "Correct. PG 211-09 lists the member/proceeding identifiers and requires a synopsis of the subject matter.",
-      "Incorrect. Only the member's name and appearance date. is not the rule in PG 211-09; the procedure requires The member's rank, name, tax registry number, command, organization details, appearance date/location, proceeding type, subpoena/invitation receipt date, and synopsis..",
-      "Incorrect. Only the organization's name and subpoena copy. is not the rule in PG 211-09; the procedure requires The member's rank, name, tax registry number, command, organization details, appearance date/location, proceeding type, subpoena/invitation receipt date, and synopsis..",
-      "Incorrect. The member's home address and personal telephone number, without a synopsis. is not the rule in PG 211-09; the procedure requires The member's rank, name, tax registry number, command, organization details, appearance date/location, proceeding type, subpoena/invitation receipt date, and synopsis.."
+      "Correct. The request must identify the member and command, the organization and proceeding, the appearance date/location, the date the subpoena or invitation was received, and a synopsis of the subject matter.",
+      "Incorrect. Rank, tax registry number, command, organization/proceeding details, receipt date, and synopsis are also required; name and appearance date alone are incomplete.",
+      "Incorrect. The organization and subpoena copy do not replace the required member identifiers, appearance details, receipt date, and synopsis.",
+      "Incorrect. The procedure calls for Department/member and proceeding information and a synopsis; it does not substitute home address and personal phone for those required details."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 211-09; effective revision checked."
@@ -15807,10 +15807,10 @@
     "correct": 1,
     "explanation": "PG 211-09 directs the original to the Police Commissioner direct, with copies routed separately.",
     "why": [
-      "Incorrect. To the commanding officer only. is not the rule in PG 211-09; the procedure requires To the Police Commissioner direct..",
-      "Correct. PG 211-09 directs the original to the Police Commissioner direct, with copies routed separately.",
-      "Incorrect. To the Deputy Commissioner, Public Information direct as the original. is not the rule in PG 211-09; the procedure requires To the Police Commissioner direct..",
-      "Incorrect. To the Command Discipline Review Panel. is not the rule in PG 211-09; the procedure requires To the Police Commissioner direct.."
+      "Incorrect. The commanding officer receives a copy through the prescribed routing; the original is directed to the Police Commissioner.",
+      "Correct. PG 211-09 directs the original written request/notification to the Police Commissioner, with copies routed separately as specified.",
+      "Incorrect. The Deputy Commissioner, Public Information is not the destination for the original request under the procedure.",
+      "Incorrect. The Command Discipline Review Panel has no role in the testimony-request routing."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 211-09; effective revision checked."
@@ -15831,10 +15831,10 @@
     "correct": 2,
     "explanation": "PG 211-09 excludes members appearing in the normal course of duties before the Grand Jury and other listed routine forums.",
     "why": [
-      "Incorrect. The sergeant must submit a triplicate request 60 business days in advance in every instance. is not the rule in PG 211-09; the procedure requires The special PG 211-09 procedure does not apply to normal-course Grand Jury appearances..",
-      "Incorrect. The sergeant must seek approval from the Command Discipline Review Panel. is not the rule in PG 211-09; the procedure requires The special PG 211-09 procedure does not apply to normal-course Grand Jury appearances..",
-      "Correct. PG 211-09 excludes members appearing in the normal course of duties before the Grand Jury and other listed routine forums.",
-      "Incorrect. The sergeant is prohibited from testifying. is not the rule in PG 211-09; the procedure requires The special PG 211-09 procedure does not apply to normal-course Grand Jury appearances.."
+      "Incorrect. The procedure's special advance-request process does not apply to a member appearing in the normal course of duties before the Grand Jury.",
+      "Incorrect. The Command Discipline Review Panel is not involved in the member's routine Grand Jury appearance.",
+      "Correct. PG 211-09 excludes members appearing in the normal course of duties before the Grand Jury and other listed routine forums from the special procedure.",
+      "Incorrect. The procedure does not prohibit the member from testifying; it excludes this routine-duty appearance from the special request process."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 211-09; effective revision checked."
@@ -15855,9 +15855,9 @@
     "correct": 3,
     "explanation": "PG 211-09 excludes certain non-official, non-confidential statements by members who volunteer, are invited, or subpoenaed.",
     "why": [
-      "Incorrect. An official triplicate request is required regardless of capacity. is not the rule in PG 211-09; the procedure requires The special procedure does not apply to the described non-official, non-confidential statement..",
-      "Incorrect. The member is automatically prohibited from speaking. is not the rule in PG 211-09; the procedure requires The special procedure does not apply to the described non-official, non-confidential statement..",
-      "Incorrect. The procedure applies only if the member receives compensation. is not the rule in PG 211-09; the procedure requires The special procedure does not apply to the described non-official, non-confidential statement..",
+      "Incorrect. The described appearance is non-official and non-confidential; it does not automatically trigger the special triplicate request process.",
+      "Incorrect. The procedure does not automatically prohibit the member from making a non-official, non-confidential statement of the type described.",
+      "Incorrect. Compensation is not the controlling distinction in the described exception; the relevant facts are the non-official capacity and non-confidential nature of the statement.",
       "Correct. PG 211-09 excludes certain non-official, non-confidential statements by members who volunteer, are invited, or subpoenaed."
     ],
     "reviewStatus": "source-reviewed",
