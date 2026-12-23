@@ -15639,10 +15639,10 @@
     "correct": 2,
     "explanation": "PG 209-07 lists plate number, plate type, expiration date, make, and model as mandatory elements.",
     "why": [
-      "Incorrect. The summons remains valid if make and model are present. is not the rule in PG 209-07; the procedure requires The omission of a mandatory identification element will result in dismissal of the summons..",
-      "Incorrect. The omission may be corrected verbally at court. is not the rule in PG 209-07; the procedure requires The omission of a mandatory identification element will result in dismissal of the summons..",
-      "Correct. PG 209-07 lists plate number, plate type, expiration date, make, and model as mandatory elements.",
-      "Incorrect. Only expiration date is mandatory. is not the rule in PG 209-07; the procedure requires The omission of a mandatory identification element will result in dismissal of the summons.."
+      "Incorrect. Make and model alone do not supply all mandatory vehicle-identification information; the procedure identifies plate number, plate type, expiration date, make, and model as required elements.",
+      "Incorrect. The procedure does not provide a verbal-at-court correction as a substitute for completing the mandatory identification fields when issuing the summons.",
+      "Correct. PG 209-07 identifies plate number, plate type, expiration date, make, and model as mandatory vehicle information; omission of a required element can result in dismissal.",
+      "Incorrect. Expiration date is only one of the required vehicle-identification elements; plate number, plate type, make, and model are also required."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 209-07; effective revision checked."
@@ -15663,10 +15663,10 @@
     "correct": 3,
     "explanation": "PG 209-07 directs members to enter only one offense on each summons.",
     "why": [
-      "Incorrect. All observed offenses must be listed on one summons. is not the rule in PG 209-07; the procedure requires Only one offense per summons..",
-      "Incorrect. Up to three offenses may be entered on one summons. is not the rule in PG 209-07; the procedure requires Only one offense per summons..",
-      "Incorrect. One offense may be entered only if the vehicle is occupied. is not the rule in PG 209-07; the procedure requires Only one offense per summons..",
-      "Correct. PG 209-07 directs members to enter only one offense on each summons."
+      "Incorrect. A separate summons is required for each offense; listing multiple violations on one summons conflicts with the one-offense rule.",
+      "Incorrect. The procedure does not allow three offenses on one summons; the one-offense-per-summons rule still applies.",
+      "Incorrect. Whether the vehicle is occupied does not change the number of offenses permitted on one summons.",
+      "Correct. PG 209-07 directs members to enter only one offense on each Notice of Parking Violation."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 209-07; effective revision checked."
@@ -15687,10 +15687,10 @@
     "correct": 0,
     "explanation": "PG 209-07 prohibits additional summonses when three or more are already displayed from that location.",
     "why": [
-      "Correct. PG 209-07 prohibits additional summonses when three or more are already displayed from that location.",
-      "Incorrect. Yes, if the new violation is different. is not the rule in PG 209-07; the procedure requires No. Do not issue additional summonses to a vehicle displaying three or more summonses already issued at that location..",
-      "Incorrect. Yes, but only one additional summons. is not the rule in PG 209-07; the procedure requires No. Do not issue additional summonses to a vehicle displaying three or more summonses already issued at that location..",
-      "Incorrect. Only if the vehicle has New York plates. is not the rule in PG 209-07; the procedure requires No. Do not issue additional summonses to a vehicle displaying three or more summonses already issued at that location.."
+      "Correct. When a vehicle displays three or more summonses already issued at that location, PG 209-07 prohibits issuing additional summonses there.",
+      "Incorrect. The rule is based on the number of summonses already displayed at that location, not whether the new violation is different.",
+      "Incorrect. The procedure does not permit one additional summons after the three-summons threshold has been reached.",
+      "Incorrect. The restriction applies based on the displayed summonses and location, not the state of plate registration."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 209-07; effective revision checked."
@@ -15711,10 +15711,10 @@
     "correct": 1,
     "explanation": "PG 209-07 limits issuance to three summonses and directs selection of the three most serious when more violations are evident.",
     "why": [
-      "Incorrect. Issue all four violations on one summons. is not the rule in PG 209-07; the procedure requires Issue summonses for the three most serious violations..",
-      "Correct. PG 209-07 limits issuance to three summonses and directs selection of the three most serious when more violations are evident.",
-      "Incorrect. Issue four separate summonses because each violation is distinct. is not the rule in PG 209-07; the procedure requires Issue summonses for the three most serious violations..",
-      "Incorrect. Issue only the least serious violation. is not the rule in PG 209-07; the procedure requires Issue summonses for the three most serious violations.."
+      "Incorrect. The procedure limits issuance to three summonses and requires selecting the three most serious violations when more than three are evident.",
+      "Correct. When more than three violations are evident and the vehicle does not already display three summonses at that location, issue the three most serious violations.",
+      "Incorrect. The procedure does not authorize four separate summonses in this circumstance; it caps issuance at three and prioritizes seriousness.",
+      "Incorrect. The procedure directs selection of the three most serious violations, not the least serious one."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 209-07; effective revision checked."
@@ -15735,10 +15735,10 @@
     "correct": 2,
     "explanation": "PG 209-07 directs the member to detach and retain the pink copy and return it with the certification card.",
     "why": [
-      "Incorrect. Leave the pink copy on the windshield. is not the rule in PG 209-07; the procedure requires Detach and retain it; return it with the Certification of Parking Summonses Served card..",
-      "Incorrect. Give the pink copy to the vehicle owner. is not the rule in PG 209-07; the procedure requires Detach and retain it; return it with the Certification of Parking Summonses Served card..",
-      "Correct. PG 209-07 directs the member to detach and retain the pink copy and return it with the certification card.",
-      "Incorrect. Destroy the pink copy at the end of tour. is not the rule in PG 209-07; the procedure requires Detach and retain it; return it with the Certification of Parking Summonses Served card.."
+      "Incorrect. The pink copy is not left on the windshield; the member detaches and retains it.",
+      "Incorrect. The pink copy is not delivered to the vehicle owner; it is retained by the member for return with the certification card.",
+      "Correct. PG 209-07 directs the member to detach and retain the pink copy and return it with the Certification of Parking Summonses Served card.",
+      "Incorrect. The procedure requires the retained pink copy to be returned with the certification card, not destroyed at the end of tour."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 209-07; effective revision checked."
