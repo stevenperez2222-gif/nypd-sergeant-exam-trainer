@@ -3855,27 +3855,27 @@
   },
   {
     "id": "pgx042-2",
-    "source": "PG 210-08 · effective 12/19/22 · I.O.123 · step 5(c)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner placement",
-    "difficulty": "Medium",
-    "prompt": "The holding pen has space for four prisoners. Five prisoners are awaiting processing, and one may remain for several hours. What must you consider as desk officer?",
+    "source": "PG 210-08 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=30",
+    "topic": "Holding-pen capacity: prisoner count and expected detention time",
+    "difficulty": "Expert",
+    "prompt": "The command holding pen is designed for four prisoners. Four are already lodged, and a fifth arrives who is expected to remain for several hours. The desk officer proposes placing the fifth prisoner in the pen because the total number is only one above capacity and arresting officers remain nearby. What does PG 210-08 require?",
     "choices": [
-      "Allow overcrowding only during the first platoon.",
+      "Allow the additional prisoner if arresting officers remain nearby.",
+      "Use every available space regardless of expected detention time.",
       "Do not place more prisoners in the pen than can reasonably be accommodated, considering both capacity and expected detention time.",
-      "Use every available space regardless of the length of detention.",
-      "Place all five in the pen if the arresting officers remain nearby."
+      "Permit overcrowding only during the first platoon."
     ],
-    "correct": 1,
-    "explanation": "210-08, 5(c), addresses the holding-pen requirement tested here: “Do not place more prisoners in the pen than can reasonably be accommodated, considering both capacity and expected detention time.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
+    "correct": 2,
+    "explanation": "PG 210-08, step 5(c), prohibits placing more prisoners in a holding pen than can reasonably be accommodated. The amount of time a prisoner will be detained must be considered when determining reasonable accommodation. The presence of arresting officers does not create an exception to the capacity-and-duration assessment.",
     "why": [
-      "Incorrect. The restriction applies at all times.",
-      "Correct. PG 210-08 step 5(c) prohibits more prisoners than can reasonably be accommodated and requires consideration of detention duration.",
-      "Incorrect. The length of detention is part of the reasonable-accommodation assessment.",
-      "Incorrect. The presence of arresting officers does not authorize overcrowding."
+      "Incorrect. The presence of arresting officers does not change the reasonable-accommodation limit or substitute for adequate holding-pen capacity.",
+      "Incorrect. The expected length of detention is expressly part of the reasonable-accommodation assessment; available physical space alone is not decisive.",
+      "Correct. Step 5(c) requires consideration of both the number of prisoners the pen can reasonably accommodate and the expected detention time.",
+      "Incorrect. The restriction applies throughout the day and is not limited by platoon."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer holding-pen supervision scenario verified against current official NYPD PG 210-08."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 1, step 5(c)."
   },
   {
     "id": "pgx043-1",
@@ -4191,27 +4191,27 @@
   },
   {
     "id": "pgx049-2",
-    "source": "PG 210-08 · effective 12/19/22 · I.O.123 · step 5(d)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Attorney interview records",
-    "difficulty": "Medium",
-    "prompt": "Before a prisoner is placed in a command holding pen, what must the desk officer ensure?",
+    "source": "PG 210-08 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=30",
+    "topic": "Search before holding-pen placement and female-search assignment",
+    "difficulty": "Expert",
+    "prompt": "A female prisoner is brought to the command holding pen. The arresting officer says a field search was already completed and asks to place the prisoner in the pen without another search. What must the desk officer ensure?",
     "choices": [
-      "Only the prisoner’s pockets are checked by any available member.",
-      "The prisoner’s clothing and person are thoroughly searched; generally, a female prisoner is searched by a female police attendant or female uniformed member.",
+      "The prisoner's clothing and person are thoroughly searched before placement; generally, a female prisoner is searched by a female police attendant or female uniformed member.",
+      "Only the prisoner's pockets are checked by any available member.",
       "The search is deferred until the prisoner is transferred to court.",
       "The prisoner is searched only if the arresting officer requests it."
     ],
-    "correct": 1,
-    "explanation": "210-08, 5(d), addresses the holding-pen requirement tested here: “The prisoner’s clothing and person are thoroughly searched; generally, a female prisoner is searched by a female police attendant or female uniformed member.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
+    "correct": 0,
+    "explanation": "PG 210-08, step 5(d), requires a thorough search of the prisoner's clothing and person before the prisoner is placed in the holding pen. It further states that generally a female prisoner will only be searched by a female police attendant or female uniformed member, with reference to PG 208-05. The earlier field search does not waive the holding-pen placement requirement.",
     "why": [
-      "Incorrect. The search must be thorough and occurs before placement.",
-      "Correct. Step 5(d) requires a thorough search before placement and states that female prisoners will generally be searched by a female attendant or female uniformed member.",
-      "Incorrect. The search is required before the prisoner enters the holding pen.",
-      "Incorrect. The search is routine, not request-triggered."
+      "Correct. It includes the timing before placement, the thorough scope of the search, and the general female-search assignment rule.",
+      "Incorrect. A pocket check alone is not the required thorough search, and the procedure specifies the general assignment for searching a female prisoner.",
+      "Incorrect. The search must occur before holding-pen placement, not at court transfer.",
+      "Incorrect. The search is a required placement step and is not request-triggered."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer holding-pen supervision scenario verified against current official NYPD PG 210-08."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 1, step 5(d)."
   },
   {
     "id": "pgx050-1",
@@ -4287,27 +4287,27 @@
   },
   {
     "id": "pgx051-2",
-    "source": "PG 210-08 · effective 12/19/22 · I.O.123 · step 5(f)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner visits",
-    "difficulty": "Hard",
-    "prompt": "Before placing a prisoner in a holding pen, which items must be removed and stored where the prisoner cannot access them if they could be used for suicide or assault?",
+    "source": "PG 210-08 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=31",
+    "topic": "Removal and secure storage of potentially dangerous clothing items",
+    "difficulty": "Expert",
+    "prompt": "Before a prisoner is placed in a holding pen, the desk officer identifies a belt, necktie, shoelaces, drawstring, and overcoat. Which items must be removed and where must they be stored under PG 210-08?",
     "choices": [
       "Only belts and shoelaces, regardless of risk.",
       "Only property the prisoner voluntarily surrenders.",
-      "Belts, neckties, shoelaces, drawstrings, jackets, overcoats, and similar outer garments.",
-      "Only firearms and knives."
+      "Only firearms and knives, stored in the property locker.",
+      "Belts, neckties, shoelaces, drawstrings, jackets, overcoats, and similar outer garments that could be used for suicide or assault, stored where the prisoner cannot access them."
     ],
-    "correct": 2,
-    "explanation": "210-08, 5(f), addresses the holding-pen requirement tested here: “Belts, neckties, shoelaces, drawstrings, jackets, overcoats, and similar outer garments.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
+    "correct": 3,
+    "explanation": "PG 210-08, step 5(f), requires removal of belts, neckties, shoelaces, drawstrings, jackets, overcoats, and similar outer garments that could be used to attempt or commit suicide or assault another. These items must be stored temporarily where they will not be accessible to the prisoner. The rule is not limited to belts/shoelaces or weapons.",
     "why": [
-      "Incorrect. The list is broader and tied to the potential for misuse.",
-      "Incorrect. The desk officer must ensure removal when the items could be used for suicide or assault; it is not voluntary.",
-      "Correct. Step 5(f) lists these items and requires temporary storage where they are inaccessible to the prisoner.",
-      "Incorrect. The requirement includes additional items that may be used for suicide or assault."
+      "Incorrect. The list is broader and includes neckties, drawstrings, jackets, overcoats, and similar garments when they could be misused.",
+      "Incorrect. Removal is a safety requirement, not a voluntary surrender process.",
+      "Incorrect. The requirement includes clothing and similar outer garments, not only weapons.",
+      "Correct. It identifies the listed categories, the potential suicide/assault risk, and the requirement to store them out of the prisoner's reach."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer holding-pen supervision scenario verified against current official NYPD PG 210-08."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 2, step 5(f)."
   },
   {
     "id": "pgx052-1",
@@ -4431,27 +4431,27 @@
   },
   {
     "id": "pgx054-2",
-    "source": "PG 210-08 · effective 12/19/22 · I.O.123 · steps 5(g)–(h)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner rights",
-    "difficulty": "Easy",
-    "prompt": "Which prisoner separation requirements must you enforce in a command holding pen?",
+    "source": "PG 210-08 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=31",
+    "topic": "Holding-pen separation: gender, age, and juvenile-area requirements",
+    "difficulty": "Expert",
+    "prompt": "The command has two holding pens. One contains an adult male and an adult female. The other contains a juvenile and an adult prisoner. A member proposes keeping the groups together because both pens are supervised. Which direction is required under PG 210-08?",
     "choices": [
       "Separate only male and female prisoners; adults and juveniles may share a pen if supervised.",
-      "Never detain male and female prisoners together or adult and juvenile prisoners together; juveniles must be held in the designated juvenile area.",
+      "Never detain male and female prisoners together or adult and juvenile prisoners together; juveniles must be held in the command's designated juvenile area.",
       "Separate adults and juveniles only when an arresting officer requests it.",
       "Allow mixed-gender detention when the holding pen is not full."
     ],
     "correct": 1,
-    "explanation": "210-08, 5(g)–(h), addresses the holding-pen requirement tested here: “Never detain male and female prisoners together or adult and juvenile prisoners together; juveniles must be held in the designated juvenile area.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
+    "explanation": "PG 210-08, steps 5(g)-(h), prohibits detaining male and female prisoners together and prohibits detaining adult and juvenile prisoners together. Juveniles must be held in the command's designated juvenile area. Supervision or available space does not create an exception. The note also directs coordination with a neighboring command when juvenile prisoners need separation, unless they were 18 or older at the time of arrest.",
     "why": [
-      "Incorrect. The procedure separately prohibits adult/juvenile commingling.",
-      "Correct. Steps 5(g)–(h) prohibit male/female and adult/juvenile prisoners from being held in the same pen and require juveniles in the designated area.",
-      "Incorrect. The separation requirement is mandatory and not request-triggered.",
-      "Incorrect. Capacity does not create an exception to the separation rule."
+      "Incorrect. The procedure separately prohibits adult/juvenile commingling as well as male/female commingling.",
+      "Correct. It states both mandatory separation rules and the designated juvenile-area requirement.",
+      "Incorrect. The separation requirements are mandatory and are not triggered only by an arresting officer's request.",
+      "Incorrect. Available capacity does not override the separation requirements."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer holding-pen supervision scenario verified against current official NYPD PG 210-08."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 2, steps 5(g)-(h) and note."
   },
   {
     "id": "pgx055-1",
@@ -4479,27 +4479,27 @@
   },
   {
     "id": "pgx055-2",
-    "source": "PG 210-08 · effective 12/19/22 · I.O.123 · step 5(i)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner welfare",
-    "difficulty": "Hard",
-    "prompt": "A prisoner is placed alone in a holding cell because the prisoner threatened another prisoner and caused a disturbance. What must you ensure as desk officer?",
+    "source": "PG 210-08 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=31",
+    "topic": "Close monitoring of prisoner isolated in holding cell",
+    "difficulty": "Expert",
+    "prompt": "A prisoner is placed alone in a holding cell after threatening another prisoner and causing a disturbance. The desk officer assumes the prisoner can be left alone because no other detainees are present. What must be ensured?",
     "choices": [
-      "A member of the service continues to monitor the prisoner closely.",
       "The prisoner is returned to the common pen once the other prisoner leaves.",
       "The prisoner may be left alone because the cell is separate.",
+      "A member of the service continues to monitor the prisoner closely while isolated.",
       "The prisoner is checked only at the next 30-minute inspection."
     ],
-    "correct": 0,
-    "explanation": "210-08, 5(i), addresses the holding-pen requirement tested here: “A member of the service continues to monitor the prisoner closely.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
+    "correct": 2,
+    "explanation": "PG 210-08, step 5(i), requires a member of the service to continue closely monitoring a prisoner placed in a cell alone because the prisoner threatens or fights with another prisoner, causes disruption, or for any other reason. Isolation does not remove the monitoring duty or reduce it to the routine 30-minute check.",
     "why": [
-      "Correct. Step 5(i) requires close continued monitoring when a prisoner is isolated for threats, fighting, disruption, or any other reason.",
-      "Incorrect. The decision to separate does not automatically end when the other prisoner leaves; continued monitoring remains required while isolated.",
-      "Incorrect. Isolation does not eliminate the need for close monitoring.",
-      "Incorrect. The rule requires close continued monitoring, not merely relying on the routine interval."
+      "Incorrect. The decision to separate does not automatically end when the other prisoner leaves; the isolated prisoner still requires close monitoring.",
+      "Incorrect. A separate cell does not eliminate the need for close monitoring.",
+      "Correct. It states the continuing close-monitoring requirement for a prisoner isolated for safety or other reasons.",
+      "Incorrect. The procedure requires close continued monitoring, not merely relying on the routine inspection interval."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer holding-pen supervision scenario verified against current official NYPD PG 210-08."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 2, step 5(i)."
   },
   {
     "id": "pgx056-1",
@@ -4527,27 +4527,27 @@
   },
   {
     "id": "pgx056-2",
-    "source": "PG 210-08 · effective 12/19/22 · I.O.123 · step 5(j)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner welfare",
-    "difficulty": "Medium",
-    "prompt": "A prisoner requests menstrual hygiene products while in the holding pen. What must you direct as desk officer?",
+    "source": "PG 210-08 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=31",
+    "topic": "Menstrual hygiene products: escort and dual documentation",
+    "difficulty": "Expert",
+    "prompt": "A female prisoner in the holding pen requests menstrual hygiene products. The desk officer directs the police attendant to provide them but does not arrange an escort or documentation. What additional steps are required under PG 210-08?",
     "choices": [
+      "Assign a female uniformed member to escort the prisoner to the restroom, ensure the issuing member notes it on the Prisoner Holding Pen Roster, and make a Command Log margin entry next to the arrest entry.",
       "Deny the request until the prisoner is transferred to court.",
       "Have the prisoner retrieve the product without an escort and make no record.",
-      "Assign any available civilian employee and record it only in the Activity Log.",
-      "Assign a female uniformed member to escort the prisoner to the restroom, ensure the issuing member notes it on the Prisoner Holding Pen Roster, and make a Command Log margin entry next to the arrest entry."
+      "Assign any available civilian employee and record it only in the Activity Log."
     ],
-    "correct": 3,
-    "explanation": "210-08, 5(j), addresses the holding-pen requirement tested here: “Assign a female uniformed member to escort the prisoner to the restroom, ensure the issuing member notes it on the Prisoner Holding Pen Roster, and make a Command Log margin entry next to the arrest entry.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
+    "correct": 0,
+    "explanation": "PG 210-08, step 5(j)(1)-(3), requires issuance of menstrual hygiene products upon request, assignment of a female uniformed member to escort the prisoner to the restroom, a notation by the issuing member in the Remarks section of the Prisoner Holding Pen Roster, and a Command Log margin entry next to the arrest entry. Providing the product alone is incomplete.",
     "why": [
-      "Incorrect. Products must be issued upon request, not deferred until court.",
-      "Incorrect. The procedure requires an escort and documentation.",
-      "Incorrect. The procedure specifies a female uniformed member and two records.",
-      "Correct. Step 5(j)(1)–(3) specifies the female uniformed escort, roster notation, and Command Log margin entry."
+      "Correct. It includes the specified escort, roster notation, and Command Log documentation.",
+      "Incorrect. The procedure requires issuance upon request; it is not deferred until court transfer.",
+      "Incorrect. The procedure specifies an escort and two separate documentation entries.",
+      "Incorrect. The procedure specifies a female uniformed escort and requires both the roster notation and Command Log margin entry."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer holding-pen supervision scenario verified against current official NYPD PG 210-08."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 2, step 5(j)(1)-(3)."
   },
   {
     "id": "pgx057-1",
@@ -4575,27 +4575,27 @@
   },
   {
     "id": "pgx057-2",
-    "source": "PG 210-08 · effective 12/19/22 · I.O.123 · step 5(e) and Additional Data, Prisoner Conflicts",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
-    "difficulty": "Medium",
-    "prompt": "A prisoner is wearing a religious head covering when brought to the holding pen. What must the desk officer do?",
+    "source": "PG 210-08 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=31",
+    "topic": "Religious head covering during holding-pen placement",
+    "difficulty": "Expert",
+    "prompt": "A prisoner arrives at the command wearing a religious head covering. The desk officer proposes removing it automatically before placement in the holding pen. What does PG 210-08 direct?",
     "choices": [
       "Direct the attendant to remove the head covering in every case.",
-      "Refer the issue only to the operations coordinator.",
+      "Refer the issue only to the Operations Coordinator.",
       "Allow the prisoner to keep it without applying any Department procedure.",
-      "Comply with PG 208-83, “Arrests – Religious Head Covering Guidelines,” as necessary."
+      "Comply with PG 208-83, Arrests – Religious Head Covering Guidelines, as necessary."
     ],
     "correct": 3,
-    "explanation": "210-08, 5(e) and Additional Data, Prisoner Conflicts, addresses the holding-pen requirement tested here: “Comply with PG 208-83, “Arrests – Religious Head Covering Guidelines,” as necessary.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
+    "explanation": "PG 210-08, step 5(e), directs members to comply with PG 208-83, Arrests – Religious Head Covering Guidelines, as necessary, when a prisoner is wearing a religious head covering. The desk officer should apply the referenced procedure rather than imposing automatic removal or ignoring the issue.",
     "why": [
-      "Incorrect. The procedure does not authorize blanket removal; the referenced guideline controls.",
-      "Incorrect. The operations coordinator is not the specified procedure or decision authority.",
-      "Incorrect. The desk officer must apply the referenced Department procedure.",
-      "Correct. Step 5(e) directs compliance with PG 208-83 when a prisoner is wearing a religious head covering."
+      "Incorrect. The procedure does not authorize blanket removal; the referenced religious-head-covering guideline controls.",
+      "Incorrect. The Operations Coordinator is not the procedure or decision authority identified in step 5(e).",
+      "Incorrect. The desk officer must apply the referenced Department guideline as necessary.",
+      "Correct. Step 5(e) expressly directs compliance with PG 208-83 when a prisoner is wearing a religious head covering."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer holding-pen supervision scenario verified against current official NYPD PG 210-08."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 2, step 5(e)."
   },
   {
     "id": "pgx058-1",
@@ -4623,27 +4623,27 @@
   },
   {
     "id": "pgx058-2",
-    "source": "PG 210-08 · effective 12/19/22 · I.O.123 · step 5(e) and Additional Data, Prisoner Conflicts",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
-    "difficulty": "Hard",
-    "prompt": "Two prisoners must be separated because one threatened the other. What must be included in the “Detention Alert” section of each Prisoner Movement Slip?",
+    "source": "PG 210-08 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=31",
+    "topic": "Prisoner conflict: non-confidential Detention Alert details",
+    "difficulty": "Expert",
+    "prompt": "Two prisoners must be separated because one threatened the other. The arresting officer prepares the Prisoner Movement Slips but enters only the word 'SEPARATE' in the Detention Alert section. What additional information is required?",
     "choices": [
-      "Only the word “SEPARATE,” without identifying information.",
+      "Only the word 'SEPARATE,' without identifying information.",
+      "The other prisoner's name and arrest number, plus an indication of why separation is necessary.",
       "The full confidential investigative reason, even when disclosure would compromise the investigation.",
-      "Only the arresting officer’s name and telephone number in every case.",
-      "The other prisoner’s name and arrest number, plus an indication of why separation is necessary."
+      "Only the arresting officer's name and telephone number in every case."
     ],
-    "correct": 3,
-    "explanation": "210-08, 5(e) and Additional Data, Prisoner Conflicts, addresses the holding-pen requirement tested here: “The other prisoner’s name and arrest number, plus an indication of why separation is necessary.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
+    "correct": 1,
+    "explanation": "PG 210-08 Additional Data, Prisoner Conflicts, requires the Detention Alert section under 'Other (Explain)' to contain the other defendant's name and arrest number and an indication of why separation is necessary, such as a fight or threat. The rule differs when the reason is confidential or sensitive; in that case, investigator contact information is entered instead of the sensitive reason.",
     "why": [
-      "Incorrect. The required identifying details and reason are omitted.",
-      "Incorrect. Sensitive reasons should not be disclosed on the slip; use investigator contact details.",
-      "Incorrect. Investigator contact details are used for sensitive/confidential reasons instead of the actual reason.",
-      "Correct. Additional Data requires the other defendant’s name and arrest number and an indication of why separation is necessary."
+      "Incorrect. The required identifying information and reason are omitted.",
+      "Correct. It includes both the identifying details of the other prisoner and a non-confidential indication of the reason for separation.",
+      "Incorrect. A sensitive reason should not be disclosed on the slip; investigator contact information is used instead.",
+      "Incorrect. Investigator contact details are used for confidential/sensitive reasons, not as the universal entry for ordinary threats or fights."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer holding-pen supervision scenario verified against current official NYPD PG 210-08."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 2, Additional Data, Prisoner Conflicts."
   },
   {
     "id": "pgx059-1",
@@ -4671,27 +4671,27 @@
   },
   {
     "id": "pgx059-2",
-    "source": "PG 210-08 · effective 12/19/22 · I.O.123 · Additional Data, Prisoner Conflicts",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
-    "difficulty": "Hard",
-    "prompt": "Two prisoners must be separated for a confidential reason, such as one having testified against the other. What should be entered on the Detention Alert to protect the sensitive information?",
+    "source": "PG 210-08 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=31",
+    "topic": "Prisoner conflict: confidential separation reason and unreachable investigator",
+    "difficulty": "Expert",
+    "prompt": "Two prisoners must be separated because one testified against the other. The arresting officer believes the Detention Alert should state the full reason so detention personnel understand the risk. The assigned investigator may be unavailable. What should be entered and what happens if the investigator cannot be reached?",
     "choices": [
       "Record the full confidential reason on both slips so every member understands the basis.",
-      "Enter only the word “confidential” and permit the prisoners to share a holding pen.",
-      "Omit all Detention Alert information if the reason is sensitive.",
-      "Enter the assigned investigator’s name and telephone number so detention personnel can obtain further information, rather than recording the confidential reason; keep the prisoners separated if the investigator cannot be reached."
+      "Enter only the word 'confidential' and permit the prisoners to share a holding pen.",
+      "Enter the assigned investigator's name and telephone number instead of the confidential reason; keep the prisoners separated if the investigator cannot be reached.",
+      "Omit all Detention Alert information if the reason is sensitive."
     ],
-    "correct": 3,
-    "explanation": "210-08, the cited section, addresses the holding-pen requirement tested here: “Enter the assigned investigator’s name and telephone number so detention personnel can obtain further information, rather than recording the confidential reason; keep the prisoners separated if the investigator cannot be reached.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
+    "correct": 2,
+    "explanation": "PG 210-08 Additional Data, Prisoner Conflicts, directs members to enter the arresting officer's or assigned investigator's name and telephone number when separation is required for confidential or sensitive reasons, rather than entering the actual reason. If detention personnel cannot contact that person, the affected prisoners must continue to be kept separated.",
     "why": [
-      "Incorrect. Recording the sensitive reason could compromise confidentiality; investigator contact information is used instead.",
-      "Incorrect. The prisoners must remain separated, and the required contact information must be recorded.",
-      "Incorrect. The procedure requires a Detention Alert entry; sensitivity changes the information recorded, not whether an entry is made.",
-      "Correct. Additional Data directs members to enter the arresting officer/assigned investigator’s name and telephone number instead of the sensitive reason, and to maintain separation if they cannot be reached."
+      "Incorrect. Recording the confidential reason could compromise the sensitive information; investigator contact details are used instead.",
+      "Incorrect. The procedure does not permit the prisoners to share a holding pen; separation remains required.",
+      "Correct. It states the confidential-information safeguard and the continued-separation rule if the investigator cannot be reached.",
+      "Incorrect. The procedure requires a Detention Alert entry; sensitivity changes the information recorded, not whether an entry is made."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer confidentiality and prisoner-separation scenario verified against current official NYPD PG 210-08."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 2, Additional Data, Prisoner Conflicts."
   },
   {
     "id": "pgx060-1",
@@ -4791,27 +4791,27 @@
   },
   {
     "id": "pgx062-1",
-    "source": "PG 210-08 · effective 12/19/22 · I.O.123 · step 1",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
-    "difficulty": "Medium",
-    "prompt": "A prisoner is temporarily lodged in a command holding pen. What record must you, as desk officer, maintain?",
+    "source": "PG 210-08 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=30",
+    "topic": "Prisoner Holding Pen Roster: copies and 24-hour filing",
+    "difficulty": "Expert",
+    "prompt": "The desk officer maintains PD244-1410 at the desk but does not provide a copy to the detective squad office where appropriate and files completed forms only at the end of the week. What does PG 210-08 require?",
     "choices": [
-      "PRISONER ROSTER (PD244-145) only, filed at the end of each tour.",
-      "PRISONER HOLDING PEN ROSTER (PD244-1410), with a copy maintained at the desk and completed forms filed every 24 hours.",
-      "PRISONER TRANSPORT DISPATCH (PD171-132), filed weekly.",
-      "Command Log only, with no separate roster."
+      "Maintain a copy at the desk and detective squad office, as appropriate, and file completed forms at the end of every 24-hour period.",
+      "Maintain the roster only at the desk and file it weekly.",
+      "Maintain the Prisoner Roster PD244-145 instead and file it at the end of each tour.",
+      "Use the Command Log only; a separate holding-pen roster is unnecessary."
     ],
-    "correct": 1,
-    "explanation": "210-08, 1, addresses the holding-pen requirement tested here: “PRISONER HOLDING PEN ROSTER (PD244-1410), with a copy maintained at the desk and completed forms filed every 24 hours.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
+    "correct": 0,
+    "explanation": "PG 210-08, step 1(a)-(b), requires a copy of the Prisoner Holding Pen Roster at the desk and detective squad office, as appropriate, and filing of completed forms at the end of every 24-hour period. The procedure identifies PD244-1410, not the separate Prisoner Roster or Command Log alone.",
     "why": [
-      "Incorrect. The Prisoner Roster is a separate record and does not replace the holding-pen roster.",
-      "Correct. PG 210-08 step 1 requires PD244-1410, a copy at the desk, and filing completed forms at the end of each 24-hour period.",
-      "Incorrect. The Transport Dispatch is for transport, not the holding-pen custody record.",
-      "Incorrect. A Command Log entry does not replace the required PD244-1410."
+      "Correct. It includes both appropriate locations and the required 24-hour filing interval.",
+      "Incorrect. The detective squad office must also maintain a copy when appropriate, and the filing period is every 24 hours, not weekly.",
+      "Incorrect. PD244-145 is a different roster and does not replace the Prisoner Holding Pen Roster PD244-1410.",
+      "Incorrect. Step 1 expressly requires PD244-1410; the Command Log is not a substitute."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer holding-pen supervision scenario verified against current official NYPD PG 210-08."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 1, step 1(a)-(b)."
   },
   {
     "id": "pgx062-2",
@@ -4839,27 +4839,27 @@
   },
   {
     "id": "pgx063-1",
-    "source": "PG 210-08 · effective 12/19/22 · I.O.123 · step 2",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
-    "difficulty": "Medium",
-    "prompt": "What inspection frequency must the desk officer establish for prisoners in a command holding pen?",
+    "source": "PG 210-08 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=30",
+    "topic": "Holding-pen inspections: 30-minute checks, no unattended prisoners, and roster entries",
+    "difficulty": "Expert",
+    "prompt": "The desk officer designates a member to inspect prisoners every thirty minutes. The member performs the checks but does not record results or actions taken on PD244-1410. The desk officer also allows the member to leave prisoners unattended between checks. What must be corrected?",
     "choices": [
-      "A supervisor must inspect only at the start and end of the tour.",
+      "A member must inspect only every hour and may leave prisoners unattended between checks if the cellblock is locked.",
+      "A supervisor must inspect only at the start and end of the tour; no routine roster entries are required.",
       "An inspection is required only when a prisoner requests assistance.",
-      "A member must inspect every hour, and prisoners may be left unattended between checks.",
-      "A designated member must inspect and check each prisoner’s condition every thirty minutes; prisoners must not be left unattended."
+      "A designated member must inspect and check each prisoner's condition every thirty minutes, prisoners must not be left unattended, and the assigned member must enter inspection results and action taken on the roster."
     ],
     "correct": 3,
-    "explanation": "210-08, 2, addresses the holding-pen requirement tested here: “A designated member must inspect and check each prisoner’s condition every thirty minutes; prisoners must not be left unattended.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
+    "explanation": "PG 210-08, steps 2-3, requires a designated member to inspect and check prisoners' conditions every thirty minutes, prohibits leaving prisoners unattended, and requires the assigned member to enter inspection results and actions taken under the appropriate captions on the Prisoner Holding Pen Roster. The three duties are separate and cumulative.",
     "why": [
-      "Incorrect. The procedure requires regular 30-minute checks in addition to supervisory inspections.",
-      "Incorrect. Inspections are routine and not request-triggered.",
-      "Incorrect. The required interval is 30 minutes and prisoners cannot be left unattended.",
-      "Correct. Step 2 requires a designated member to check prisoners every 30 minutes and prohibits leaving them unattended."
+      "Incorrect. The interval is thirty minutes, and locking the cellblock does not authorize leaving prisoners unattended.",
+      "Incorrect. The procedure requires routine designated-member checks and entries in addition to periodic supervisory inspections.",
+      "Incorrect. Inspections are routine and not triggered only by a prisoner request.",
+      "Correct. It includes the 30-minute interval, the no-unattended-prisoner rule, and the required roster documentation."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer holding-pen supervision scenario verified against current official NYPD PG 210-08."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 1, steps 2-3."
   },
   {
     "id": "pgx063-2",
@@ -4887,27 +4887,27 @@
   },
   {
     "id": "pgx064-1",
-    "source": "PG 210-08 · effective 12/19/22 · I.O.123 · step 4",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
-    "difficulty": "Medium",
-    "prompt": "As the desk officer, you assign a supervisor to personally inspect prisoners in the holding pen. What must the supervisor record on PD244-1410?",
+    "source": "PG 210-08 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=30",
+    "topic": "Supervisor's periodic personal inspection and roster documentation",
+    "difficulty": "Expert",
+    "prompt": "A supervisor periodically inspects prisoners in the holding pen but records only the number of prisoners present. What additional information must the supervisor enter on PD244-1410 under PG 210-08?",
     "choices": [
-      "Only the supervisor’s name and the time of inspection.",
-      "Inspection results, the prisoner’s condition, and the prisoner’s position.",
+      "Only the supervisor's name and the time of inspection.",
+      "Inspection results, the prisoner's condition, and the prisoner's position.",
       "Only the number of prisoners in the pen.",
       "Only injuries or unusual behavior reported by the prisoner."
     ],
     "correct": 1,
-    "explanation": "210-08, 4, addresses the holding-pen requirement tested here: “Inspection results, the prisoner’s condition, and the prisoner’s position.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
+    "explanation": "PG 210-08, step 4(a)-(c), requires the supervisor to personally and periodically inspect prisoners lodged in holding pens and enter the results of inspection, condition of the prisoner (for example, sleeping or alert), and position of the prisoner (for example, sitting or lying down) under the appropriate captions on the Prisoner Holding Pen Roster.",
     "why": [
-      "Incorrect. The required entries include more than the supervisor’s identity and time.",
-      "Correct. Step 4 requires the supervisor to record results, prisoner condition, and position under the appropriate captions.",
+      "Incorrect. The procedure requires substantive observations, not only the supervisor's identity and time.",
+      "Correct. It includes all three categories required by step 4: results, condition, and position.",
       "Incorrect. A headcount alone does not satisfy the required inspection details.",
-      "Incorrect. The supervisor must record the condition and position even if no injury or unusual behavior is reported."
+      "Incorrect. The supervisor must record condition and position even when no injury or unusual behavior is reported."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer holding-pen supervision scenario verified against current official NYPD PG 210-08."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 1, step 4(a)-(c)."
   },
   {
     "id": "pgx064-2",
@@ -4935,27 +4935,27 @@
   },
   {
     "id": "pgx065-1",
-    "source": "PG 210-08 · effective 12/19/22 · I.O.123 · step 5(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
-    "difficulty": "Hard",
-    "prompt": "A prisoner has been in a command holding pen for three hours and circumstances require a longer detention. What must happen before the extension?",
+    "source": "PG 210-08 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=30",
+    "topic": "Holding-pen detention beyond usual three-hour period",
+    "difficulty": "Expert",
+    "prompt": "A prisoner has been held in a command holding pen for three hours, and circumstances require a longer detention. The desk officer is temporarily unavailable. What approval and documentation are required under PG 210-08?",
     "choices": [
       "The operations coordinator must approve all extensions, with no Command Log entry.",
       "The arresting officer may approve the extension without a log entry.",
-      "The prisoner may remain indefinitely if the holding pen is not full.",
-      "The desk officer must approve the extension and the reason must be documented in the Command Log."
+      "The desk officer must approve the extension and the reason must be documented in the Command Log.",
+      "The prisoner may remain indefinitely if the holding pen is not full."
     ],
-    "correct": 3,
-    "explanation": "210-08, 5(a), addresses the holding-pen requirement tested here: “The desk officer must approve the extension and the reason must be documented in the Command Log.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
+    "correct": 2,
+    "explanation": "PG 210-08, step 5(a), states that the usual maximum detention period in a holding pen is three hours. A longer period requires approval by the desk officer for a command holding pen (or detective squad supervisor for a detective squad holding pen; if that supervisor is unavailable, the command desk officer approves). The reason for any extension must be documented in the Command Log.",
     "why": [
-      "Incorrect. The desk officer is the approving authority for command holding pens; the reason must be logged.",
-      "Incorrect. The arresting officer is not the approving authority and documentation is required.",
-      "Incorrect. The procedure requires approval and documentation for extensions beyond the usual three hours.",
-      "Correct. Step 5(a) sets a usual maximum of three hours; a longer period requires desk-officer approval and a Command Log entry stating the reason."
+      "Incorrect. For a command holding pen, the desk officer is the approving authority; the Operations Coordinator is not substituted, and a Command Log entry is required.",
+      "Incorrect. The arresting officer is not the approving authority for an extension, and the reason must be documented.",
+      "Correct. It states the approval and documentation requirements for an extension of command holding-pen detention.",
+      "Incorrect. The procedure establishes a usual three-hour maximum and requires approval and a Command Log entry for an extension."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer holding-pen decision scenario verified against current official NYPD PG 210-08."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 1, step 5(a)."
   },
   {
     "id": "pgx065-2",
@@ -4983,27 +4983,27 @@
   },
   {
     "id": "pgx066-1",
-    "source": "PG 210-08 · effective 12/19/22 · I.O.123 · step 5(b)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
-    "difficulty": "Medium",
-    "prompt": "A prisoner appears intoxicated and emotionally disturbed when brought to a command holding pen. What must you do as desk officer?",
+    "source": "PG 210-08 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=30",
+    "topic": "Exclusion of ill, intoxicated, or emotionally disturbed prisoners from holding pens",
+    "difficulty": "Expert",
+    "prompt": "A prisoner appears intoxicated and emotionally disturbed when brought to the command. The desk officer proposes placing the prisoner in the holding pen for up to three hours with more frequent checks. What does PG 210-08 require?",
     "choices": [
+      "Do not detain the prisoner in the holding pen; comply with PG 210-04 when appropriate.",
       "Place the prisoner in the holding pen if no other prisoners are present.",
       "Place the prisoner in the holding pen for up to three hours with more frequent checks.",
-      "Allow the arresting officer to decide without supervisory review.",
-      "Do not detain the prisoner in the holding pen; comply with PG 210-04 when appropriate."
+      "Allow the arresting officer to decide without supervisory review."
     ],
-    "correct": 3,
-    "explanation": "210-08, 5(b), addresses the holding-pen requirement tested here: “Do not detain the prisoner in the holding pen; comply with PG 210-04 when appropriate.” The explanation must be read with the specific holding-pen condition in the question; do not substitute a separate prisoner-processing rule from PG 210-01.",
+    "correct": 0,
+    "explanation": "PG 210-08, step 5(b), prohibits detaining prisoners who appear ill, intoxicated, or emotionally disturbed in holding pens. If appropriate, PG 210-04, Prisoners Requiring Medical/Psychiatric Treatment, must be followed. Additional checks or an empty pen do not create an exception.",
     "why": [
+      "Correct. Step 5(b) prohibits holding these prisoners and cross-references PG 210-04 when appropriate.",
       "Incorrect. The prohibition applies regardless of whether other prisoners are present.",
-      "Incorrect. More frequent checks do not override the prohibition.",
-      "Incorrect. The procedure assigns the desk officer/supervisor a responsibility to ensure compliance.",
-      "Correct. Step 5(b) prohibits holding prisoners who appear ill, intoxicated, or emotionally disturbed in holding pens and refers to PG 210-04 when appropriate."
+      "Incorrect. More frequent checks do not override the prohibition on holding a prisoner who appears ill, intoxicated, or emotionally disturbed.",
+      "Incorrect. The procedure assigns the desk officer/supervisor responsibility to ensure compliance; it is not left solely to the arresting officer."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer holding-pen decision scenario verified against current official NYPD PG 210-08."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 1, step 5(b)."
   },
   {
     "id": "pgx066-2",
