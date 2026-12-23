@@ -17754,5 +17754,389 @@
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-05, effective 05/19/26, paragraphs 6, 8 and 10."
+  },
+  {
+    "id": "pg20206-s01",
+    "source": "PG 202-06, Administrative Quality of Life Officer · effective 05/05/26 · R.O. 33 · paras. 6-9",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Crash-report review and escalation",
+    "difficulty": "Hard",
+    "prompt": "An Administrative Quality of Life Officer reviews a Police Crash Report (MV-104P) and discovers missing information. The collision occurred on a limited-access highway and involved a vehicle crossing a median into opposing traffic. Which actions are required?",
+    "choices": [
+      "Review and analyze the report, bring deficiencies to the precinct training sergeant, duplicate and forward the report daily to the concerned Highway Unit, and fax a copy of the crossover report to Corporation Counsel and the Highway District.",
+      "Send the report only to the Highway Unit; the training sergeant is notified only for moving violations.",
+      "Forward the original report to Corporation Counsel and fax the duplicate only to the desk officer.",
+      "Correct. Paragraphs 6, 7 and 9 require report review, deficiency notification to the precinct training sergeant, daily forwarding for limited-access highway collisions, and faxing crossover reports to Corporation Counsel and the Highway District."
+    ],
+    "correct": 0,
+    "explanation": 0,
+    "why": [
+      0,
+      "Incorrect. This option omits or contradicts a specific requirement in the cited procedure.",
+      "Incorrect. This changes the assigned recipient, timing, or scope of the duty.",
+      "Incorrect. This adds an exception or approval route that the procedure does not provide."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-06, effective 05/05/26, paras. 6-9."
+  },
+  {
+    "id": "pg20206-s02",
+    "source": "PG 202-06, Administrative Quality of Life Officer · effective 05/05/26 · R.O. 33 · paras. 10-11",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Traffic intelligence referral",
+    "difficulty": "Hard",
+    "prompt": "A Traffic Intelligence Report contains information about a recurring dangerous intersection. The issue can be addressed at the precinct level. Which processing path is specified?",
+    "choices": [
+      "Analyze and process the Traffic Intelligence Report, then forward reports that can be addressed at the precinct level to the Patrol Borough Traffic Safety Coordinator.",
+      "Forward every report directly to the Department of Transportation without analysis.",
+      "Retain all reports at the precinct and refer only those involving a fatality to the Patrol Borough.",
+      "Correct. Paragraphs 10-11 require analysis and processing, and specify the Patrol Borough Traffic Safety Coordinator as the recipient for reports addressable at precinct level."
+    ],
+    "correct": 0,
+    "explanation": 0,
+    "why": [
+      0,
+      "Incorrect. This option omits or contradicts a specific requirement in the cited procedure.",
+      "Incorrect. This changes the assigned recipient, timing, or scope of the duty.",
+      "Incorrect. This adds an exception or approval route that the procedure does not provide."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-06, effective 05/05/26, paras. 10-11."
+  },
+  {
+    "id": "pg20206-s03",
+    "source": "PG 202-06, Administrative Quality of Life Officer · effective 05/05/26 · R.O. 33 · paras. 19-20",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Moving summons records and storage",
+    "difficulty": "Hard",
+    "prompt": "An Administrative Quality of Life Officer serves several moving summonses during a tour. Which sequence complies with PG 202-06?",
+    "choices": [
+      "Count, record by category and process relevant summonses; enter each Moving summons in the FORMS “B” Summons application using the “Paper” option daily, entering the serial number and required caption; securely store originals and copies at the command.",
+      "Enter only summonses returnable to OATH, using the electronic option, and give originals to the desk officer.",
+      "Wait until the end of the month, then enter the summonses by category without serial numbers.",
+      "Correct. Paragraphs 19-20 require category tracking and processing, daily FORMS entry using the Paper option with serial number and appropriate caption, and secure command storage."
+    ],
+    "correct": 0,
+    "explanation": 0,
+    "why": [
+      0,
+      "Incorrect. This option omits or contradicts a specific requirement in the cited procedure.",
+      "Incorrect. This changes the assigned recipient, timing, or scope of the duty.",
+      "Incorrect. This adds an exception or approval route that the procedure does not provide."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-06, effective 05/05/26, paras. 19-20."
+  },
+  {
+    "id": "pg20206-s04",
+    "source": "PG 202-06, Administrative Quality of Life Officer · effective 05/05/26 · R.O. 33 · para. 9 and definition note",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Crossover collision classification",
+    "difficulty": "Hard",
+    "prompt": "A vehicle strikes a guardrail median separating opposing traffic on a surface road, but does not cross fully into the opposing lane. Does the crossover-collision reporting requirement apply?",
+    "choices": [
+      "Yes. A crossover collision includes a vehicle striking or crossing over any type of median separating opposing traffic; the officer must fax a copy of the Police Crash Report to Corporation Counsel and the Highway District.",
+      "No. A crossover requires the vehicle to enter the opposing lane of travel.",
+      "No. The definition applies only to concrete jersey barriers on limited-access highways.",
+      "Correct. The PG definition includes striking or crossing over any type of median—such as a guardrail, divider or fence—on a surface road or limited-access highway."
+    ],
+    "correct": 0,
+    "explanation": 0,
+    "why": [
+      0,
+      "Incorrect. This option omits or contradicts a specific requirement in the cited procedure.",
+      "Incorrect. This changes the assigned recipient, timing, or scope of the duty.",
+      "Incorrect. This adds an exception or approval route that the procedure does not provide."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-06, effective 05/05/26, para. 9 and definition note."
+  },
+  {
+    "id": "pg20206-s05",
+    "source": "PG 202-06, Administrative Quality of Life Officer · effective 05/05/26 · R.O. 33 · para. 33(a)-(c)",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Summons duplication and TLC notice",
+    "difficulty": "Hard",
+    "prompt": "During daily summons review, the officer identifies a moving summons issued to a vehicle licensed by the NYC Taxi and Limousine Commission. What additional processing is required?",
+    "choices": [
+      "Reproduce two photocopies, place the next respective sequential number from the Report of Violation log at the top of each, forward one photocopy to TLC, and file the remaining photocopy in the rear of the log or command file.",
+      "Forward the original summons to TLC and retain both photocopies in the officer's personal file.",
+      "Make one photocopy and send it to the Patrol Borough Traffic Safety Coordinator.",
+      "Correct. Paragraph 33(a)-(c) requires identifying TLC-regulated vehicles, making two photocopies, assigning sequential Report of Violation log numbers, forwarding one to TLC, and filing the other."
+    ],
+    "correct": 0,
+    "explanation": 0,
+    "why": [
+      0,
+      "Incorrect. This option omits or contradicts a specific requirement in the cited procedure.",
+      "Incorrect. This changes the assigned recipient, timing, or scope of the duty.",
+      "Incorrect. This adds an exception or approval route that the procedure does not provide."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-06, effective 05/05/26, para. 33(a)-(c)."
+  },
+  {
+    "id": "pg20206-s06",
+    "source": "PG 202-06, Administrative Quality of Life Officer · effective 05/05/26 · R.O. 33 · Additional Data",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Administrative Quality of Life Officer assignment limits",
+    "difficulty": "Hard",
+    "prompt": "A precinct has a backlog of unrelated administrative work. The CO wants the Administrative Quality of Life Officer to fill a prisoner-transport assignment and attend a command detail during the officer's regularly scheduled tour. Which statement is correct?",
+    "choices": [
+      "The officer may not be used as backfill for unrelated command assignments without CO authorization, and may not be assigned to details during regularly scheduled tours without permission of the bureau chief concerned, Chief of Department or Police Commissioner.",
+      "The officer may be assigned to any command need by the desk officer because the position is administrative.",
+      "The officer may be assigned to details with permission from any supervisor, but may never be used for backfill.",
+      "Correct. The additional data limits unrelated duties, requires CO authorization for backfill, and requires permission from one of the specifically listed authorities for details during regularly scheduled tours."
+    ],
+    "correct": 0,
+    "explanation": 0,
+    "why": [
+      0,
+      "Incorrect. This option omits or contradicts a specific requirement in the cited procedure.",
+      "Incorrect. This changes the assigned recipient, timing, or scope of the duty.",
+      "Incorrect. This adds an exception or approval route that the procedure does not provide."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-06, effective 05/05/26, Additional Data."
+  },
+  {
+    "id": "pg20206-s07",
+    "source": "PG 202-06, Administrative Quality of Life Officer · effective 05/05/26 · R.O. 33 · paras. 18 and 30",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Construction permits and traffic plans",
+    "difficulty": "Medium",
+    "prompt": "An officer discovers a construction site operating with a permit issue and a traffic control device missing from a nearby intersection. Which responsibilities fall within the Administrative Quality of Life Officer's procedure?",
+    "choices": [
+      "Maintain copies of construction permits, visit construction sites and issue summonses for permit violations; prepare a Missing Traffic Control Device Report and forward it to the appropriate NYC DOT Borough Commissioner.",
+      "Refer both matters exclusively to the precinct detective squad because they involve potential violations.",
+      "Issue a summons for the missing traffic device and send the permit records to the radio dispatcher.",
+      "Correct. Paragraphs 18 and 30 address construction permit copies/site visits/summonses and the Missing Traffic Control Device Report to the appropriate DOT Borough Commissioner."
+    ],
+    "correct": 0,
+    "explanation": 0,
+    "why": [
+      0,
+      "Incorrect. This option omits or contradicts a specific requirement in the cited procedure.",
+      "Incorrect. This changes the assigned recipient, timing, or scope of the duty.",
+      "Incorrect. This adds an exception or approval route that the procedure does not provide."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-06, effective 05/05/26, paras. 18 and 30."
+  },
+  {
+    "id": "pg20206-s08",
+    "source": "PG 202-06, Administrative Quality of Life Officer · effective 05/05/26 · R.O. 33 · paras. 12-17",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Integrated traffic-safety program",
+    "difficulty": "Hard",
+    "prompt": "A Sergeant is reviewing the Administrative Quality of Life Officer's annual workload. The officer has identified collision-prone locations, but has not surveyed them, shared collision timing and contributing factors with enforcement units, or coordinated engineering recommendations with DOT. Which conclusion best follows PG 202-06?",
+    "choices": [
+      "The work is incomplete: the officer must identify and survey collision-prone locations, determine contributing factors, recommend engineering/enforcement/education strategies, provide relevant enforcement information to other units, and maintain DOT liaison on engineering recommendations.",
+      "The officer's only responsibility is to issue summonses at locations selected by the CO.",
+      "The officer must forward all collision data to the Highway Unit and has no responsibility for education or engineering recommendations.",
+      "Correct. Paragraphs 12-17 require the full collision-reduction process, including identification, surveys, contributing factors, recommendations, information-sharing with enforcement units and DOT liaison."
+    ],
+    "correct": 0,
+    "explanation": 0,
+    "why": [
+      0,
+      "Incorrect. This option omits or contradicts a specific requirement in the cited procedure.",
+      "Incorrect. This changes the assigned recipient, timing, or scope of the duty.",
+      "Incorrect. This adds an exception or approval route that the procedure does not provide."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-06, effective 05/05/26, paras. 12-17."
+  },
+  {
+    "id": "pg20208-s01",
+    "source": "PG 202-08, Youth Coordination Officer · effective 10/24/25 · R.O. 111 · paras. 1-4",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Youth coordination coverage and tour requirements",
+    "difficulty": "Hard",
+    "prompt": "A Youth Coordination Officer is assigned to a precinct and is preparing a weekly schedule. The officer proposes working only during the first and second platoons because most youth-related incidents are reported during school hours. Which statement is correct?",
+    "choices": [
+      "The officer must perform tours corresponding with youth-related crime and must perform a minimum of four hours during the third platoon.",
+      "The officer must work the entire third platoon every day.",
+      "The officer may omit third-platoon work if the CO approves the schedule.",
+      "Correct. Paragraphs 1-4 require reporting to the special operations lieutenant, uniformed patrol in youth-frequented areas, tours corresponding with youth-related crime, and a minimum of four hours during third platoon."
+    ],
+    "correct": 0,
+    "explanation": 0,
+    "why": [
+      0,
+      "Incorrect. This option omits or contradicts a specific requirement in the cited procedure.",
+      "Incorrect. This changes the assigned recipient, timing, or scope of the duty.",
+      "Incorrect. This adds an exception or approval route that the procedure does not provide."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-08, effective 10/24/25, paras. 1-4."
+  },
+  {
+    "id": "pg20208-s02",
+    "source": "PG 202-08, Youth Coordination Officer · effective 10/24/25 · R.O. 111 · paras. 8-9",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Youth crime follow-up and inter-unit coordination",
+    "difficulty": "Hard",
+    "prompt": "A Youth Coordination Officer learns that a youth residing in the assigned precinct is repeatedly involved in petty offenses and a pattern of multiple crimes. Which response is consistent with PG 202-08?",
+    "choices": [
+      "Follow up on all youth-committed crimes, petty and serious; confer regularly with the FIO, precinct detective squad, domestic violence investigators and crime analysis unit; review applicable arrest notifications and consider positive youth groups for petty offenders.",
+      "Follow up only on felony cases and refer petty offenses to the school safety officer.",
+      "Review arrest notifications only when the youth resides outside the assigned precinct.",
+      "Correct. Paragraphs 8-9 require follow-up on all crimes by youths, regular conferrals, review of arrest notifications for youths residing in the assigned precinct/PSA, and attempts to involve petty offenders in positive youth groups."
+    ],
+    "correct": 0,
+    "explanation": 0,
+    "why": [
+      0,
+      "Incorrect. This option omits or contradicts a specific requirement in the cited procedure.",
+      "Incorrect. This changes the assigned recipient, timing, or scope of the duty.",
+      "Incorrect. This adds an exception or approval route that the procedure does not provide."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-08, effective 10/24/25, paras. 8-9."
+  },
+  {
+    "id": "pg20208-s03",
+    "source": "PG 202-08, Youth Coordination Officer · effective 10/24/25 · R.O. 111 · para. 13(a)-(e)",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Home visit pre-coordination and radio signals",
+    "difficulty": "Hard",
+    "prompt": "Before visiting a youth at home, the Youth Coordination Officer confers with the precinct detective squad, domestic violence investigators and FIO. The visit is successful. Which notification sequence is required?",
+    "choices": [
+      "Activate the BWC during the visit, notify the radio dispatcher with 10-75Y before the visit, and notify with 10-75Y1 after a successful visit; document details in the digital Activity Log and ECMS as needed.",
+      "Use 10-75Y1 before the visit and 10-75Y after a successful visit.",
+      "Notify the desk officer with 10-75Y and enter the visit only in a paper memo.",
+      "Correct. Paragraph 13 requires the pre-visit 10-75Y signal, 10-75Y1 after a successful visit, BWC activation, and documentation in the Activity Log and ECMS as needed."
+    ],
+    "correct": 0,
+    "explanation": 0,
+    "why": [
+      0,
+      "Incorrect. This option omits or contradicts a specific requirement in the cited procedure.",
+      "Incorrect. This changes the assigned recipient, timing, or scope of the duty.",
+      "Incorrect. This adds an exception or approval route that the procedure does not provide."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-08, effective 10/24/25, para. 13(a)-(e)."
+  },
+  {
+    "id": "pg20208-s04",
+    "source": "PG 202-08, Youth Coordination Officer · effective 10/24/25 · R.O. 111 · para. 13(c)-(d)",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Unsuccessful home visit reporting",
+    "difficulty": "Hard",
+    "prompt": "A Youth Coordination Officer conducts a home visit after completing the required consultations. No one answers the door. What is the required post-visit radio signal?",
+    "choices": [
+      "Notify the radio dispatcher using 10-75Y2 after an unsuccessful home visit.",
+      "Use 10-75Y1 because the officer physically arrived at the residence.",
+      "Use 10-75Y again after the visit, regardless of outcome.",
+      "Correct. Paragraph 13(c)-(d) distinguishes 10-75Y1 for a successful visit from 10-75Y2 for an unsuccessful visit."
+    ],
+    "correct": 0,
+    "explanation": 0,
+    "why": [
+      0,
+      "Incorrect. This option omits or contradicts a specific requirement in the cited procedure.",
+      "Incorrect. This changes the assigned recipient, timing, or scope of the duty.",
+      "Incorrect. This adds an exception or approval route that the procedure does not provide."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-08, effective 10/24/25, para. 13(c)-(d)."
+  },
+  {
+    "id": "pg20208-s05",
+    "source": "PG 202-08, Youth Coordination Officer · effective 10/24/25 · R.O. 111 · para. 13 note",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Youth home visit and BWC privacy request",
+    "difficulty": "Hard",
+    "prompt": "During a youth home visit, a family member requests that the Youth Coordination Officer deactivate the Body-Worn Camera. Which statement best reflects the procedure?",
+    "choices": [
+      "The member has discretion to deactivate the BWC upon an involved party's request when safe and advisable after considering all circumstances, including privacy and confidentiality; recordings must be tagged accordingly.",
+      "The officer must deactivate immediately whenever any person requests it.",
+      "The officer may never deactivate during a youth home visit.",
+      "Correct. The note to paragraph 13 preserves member discretion based on safety, advisability and circumstances, and directs appropriate tagging of recordings."
+    ],
+    "correct": 0,
+    "explanation": 0,
+    "why": [
+      0,
+      "Incorrect. This option omits or contradicts a specific requirement in the cited procedure.",
+      "Incorrect. This changes the assigned recipient, timing, or scope of the duty.",
+      "Incorrect. This adds an exception or approval route that the procedure does not provide."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-08, effective 10/24/25, para. 13 note."
+  },
+  {
+    "id": "pg20208-s06",
+    "source": "PG 202-08, Youth Coordination Officer · effective 10/24/25 · R.O. 111 · para. 10",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Youth complaint report review",
+    "difficulty": "Medium",
+    "prompt": "A Youth Coordination Officer is assigned to a PSA and receives several Complaint Reports involving youth victims and perpetrators. What review and follow-up are required?",
+    "choices": [
+      "Review the Complaint Reports daily, maintain contact with crime victims and follow up as necessary.",
+      "Review only reports involving youth perpetrators and contact victims only when directed by the CO.",
+      "Review the reports weekly and forward all victim contact to the detective squad.",
+      "Correct. Paragraph 10 requires daily review of Complaint Reports involving youth victims and perpetrators, and maintaining contact with victims with follow-up as necessary."
+    ],
+    "correct": 0,
+    "explanation": 0,
+    "why": [
+      0,
+      "Incorrect. This option omits or contradicts a specific requirement in the cited procedure.",
+      "Incorrect. This changes the assigned recipient, timing, or scope of the duty.",
+      "Incorrect. This adds an exception or approval route that the procedure does not provide."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-08, effective 10/24/25, para. 10."
+  },
+  {
+    "id": "pg20208-s07",
+    "source": "PG 202-08, Youth Coordination Officer · effective 10/24/25 · R.O. 111 · para. 13",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Juvenile home visit investigative safeguards",
+    "difficulty": "Hard",
+    "prompt": "A Youth Coordination Officer plans to visit a youth's home to discuss a recent incident. An ongoing detective investigation may involve the same youth. Which step must occur before the visit?",
+    "choices": [
+      "Confer with the precinct detective squad, domestic violence investigators and field intelligence officers to ensure ongoing investigations will not be compromised.",
+      "Notify the parents first and consult investigators only if the youth is arrested.",
+      "Proceed with the visit and notify the detective squad afterward to avoid delay.",
+      "Correct. Paragraph 13 requires the specified consultations before visiting youth at home for any purpose to protect ongoing investigations."
+    ],
+    "correct": 0,
+    "explanation": 0,
+    "why": [
+      0,
+      "Incorrect. This option omits or contradicts a specific requirement in the cited procedure.",
+      "Incorrect. This changes the assigned recipient, timing, or scope of the duty.",
+      "Incorrect. This adds an exception or approval route that the procedure does not provide."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-08, effective 10/24/25, para. 13."
+  },
+  {
+    "id": "pg20208-s08",
+    "source": "PG 202-08, Youth Coordination Officer · effective 10/24/25 · R.O. 111 · Additional Data",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Youth officer backfill and juvenile arrest assignment",
+    "difficulty": "Hard",
+    "prompt": "A precinct is short-staffed and asks its Youth Coordination Officer to fill a hospital post and process a juvenile arrest during the officer's regularly scheduled tour. Which statement is most accurate?",
+    "choices": [
+      "The officer is not to be used as backfill for other precinct assignments or assigned to details during regular tours without permission of the Police Commissioner, Chief of Department or bureau chief concerned; the officer will not ordinarily be assigned juvenile arrests.",
+      "The officer may be assigned either duty by the desk officer because both are police functions.",
+      "The officer may be used for backfill with permission of the precinct CO, and is ordinarily assigned juvenile arrests.",
+      "Correct. The additional data restricts backfill and details absent permission from the listed senior authorities, and states that Youth Coordination Officers will not ordinarily be assigned juvenile arrests."
+    ],
+    "correct": 0,
+    "explanation": 0,
+    "why": [
+      0,
+      "Incorrect. This option omits or contradicts a specific requirement in the cited procedure.",
+      "Incorrect. This changes the assigned recipient, timing, or scope of the duty.",
+      "Incorrect. This adds an exception or approval route that the procedure does not provide."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-08, effective 10/24/25, Additional Data."
   }
 ]
