@@ -16602,5 +16602,197 @@
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 218-01; effective revision checked."
+  },
+  {
+    "id": "pg207-01-053",
+    "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · scope, where recorded (missing persons)",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Complaint jurisdiction and exceptions",
+    "difficulty": "Hard",
+    "prompt": "Officer Chen responds in Precinct 74 to a family reporting that their adult son, a New York City resident, has been missing for two days. The family last saw him in Precinct 74, but his legal residence is in Precinct 83. No evidence presently indicates a crime. Under the complaint-location rule, where is the missing-person complaint recorded?",
+    "choices": [
+      "Precinct 74, because that is where the family reported the disappearance and last saw him.",
+      "Precinct 83, because complaints of missing New York City residents are recorded at the missing person's resident precinct.",
+      "The precinct where the Missing Persons Squad is headquartered, because that unit assumes jurisdiction over all missing-person complaints.",
+      "Either precinct may retain the complaint, provided the Missing Persons Squad is notified before finalization."
+    ],
+    "correct": 1,
+    "explanation": "PG 207-01 creates a specific location exception for missing New York City residents: the complaint is recorded at the missing person's resident precinct. The place where the report is made or the last sighting occurred does not replace that rule.",
+    "why": [
+      "Incorrect. The reporting location and last-seen location do not override the resident-precinct exception.",
+      "Correct. The procedure expressly assigns missing NYC resident complaints to the missing person's resident precinct.",
+      "Incorrect. The Missing Persons Squad's investigative role does not make its headquarters the complaint-recording location.",
+      "Incorrect. The rule is not an either-command election; the resident precinct is specified."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Built from current PG 207-01 'Where Recorded' exception for missing NYC residents; scenario distinguishes reporting/last-seen location from residence."
+  },
+  {
+    "id": "pg207-01-054",
+    "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · scope, where recorded (lost property)",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Complaint jurisdiction and exceptions",
+    "difficulty": "Hard",
+    "prompt": "A complainant reports a wallet missing. He cannot identify where it was lost. He first realized it was missing while inside a store in Precinct 105, after traveling through several other precincts. Which command is the proper recording location under PG 207-01?",
+    "choices": [
+      "The precinct containing the store, because the actual place of occurrence is unknown and that is where the complainant first discovered the loss.",
+      "The precinct where the complainant began the trip, because that is the earliest possible point at which the wallet could have been lost.",
+      "The precinct where the complainant resides, because lost property is recorded by the owner's address when the occurrence location is unknown.",
+      "The precinct where the complainant last remembers physically handling the wallet, even if that location cannot be established."
+    ],
+    "correct": 0,
+    "explanation": "When the actual place of occurrence of a lost-property complaint is unknown, PG 207-01 directs that it be recorded in the precinct where the complainant first discovered the loss. This is a specific exception to the general precinct-of-occurrence rule.",
+    "why": [
+      "Correct. Precinct 105 is where the complainant first discovered the loss, and the actual occurrence location is unknown.",
+      "Incorrect. The beginning of the trip is speculative and is not the rule stated for unknown occurrence locations.",
+      "Incorrect. The complainant's residence is not the specified lost-property exception.",
+      "Incorrect. A remembered handling location is not necessarily the place of loss and does not replace the first-discovery rule when the actual occurrence is unknown."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Tests the lost-property location exception, not merely the general precinct-of-occurrence rule."
+  },
+  {
+    "id": "pg207-01-055",
+    "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · scope, continuous events (homicide exception)",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Continuous-event jurisdiction",
+    "difficulty": "Expert",
+    "prompt": "An uninterrupted abduction begins in Precinct 43, continues through Precinct 44, and ends in Precinct 45. The victim is found deceased in Precinct 45. Investigators establish that the homicide occurred in Precinct 44. No other special jurisdictional rule applies. Where is the complaint recorded?",
+    "choices": [
+      "Precinct 43, because the initial offense in a continuous event ordinarily controls.",
+      "Precinct 45, because the victim was discovered there, regardless of whether the homicide location is known.",
+      "Precinct 44, because when a continuous event includes a homicide, the complaint is recorded where the homicide occurred if that location is known.",
+      "Precinct 45, because the final location of a continuous event always controls when a death is involved."
+    ],
+    "correct": 2,
+    "explanation": "The ordinary continuous-event rule points to the precinct where the initial offense occurred. PG 207-01 makes a specific homicide exception: record the complaint in the precinct where the homicide occurred if known; only when the homicide location is unknown is the victim-discovery location used.",
+    "why": [
+      "Incorrect. This is the ordinary rule, but it yields to the homicide exception.",
+      "Incorrect. The discovery location controls only when the homicide's location of occurrence is unknown.",
+      "Correct. Precinct 44 is the known location of the homicide, so the homicide exception controls.",
+      "Incorrect. The last location of the continuous event is not the governing rule; the known homicide location controls."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Integrates ordinary continuous-event jurisdiction with the homicide exception and the fallback discovery-location rule."
+  },
+  {
+    "id": "pg207-01-056",
+    "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · scope, continuous events (Rape 1st Degree exception)",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Continuous-event jurisdiction",
+    "difficulty": "Expert",
+    "prompt": "A victim is abducted in Precinct 62 and transported through Precinct 63. The victim reports a continuous event involving Rape 1st Degree, but cannot identify where the rape occurred. The location of the initial abduction is established as Precinct 62. Which precinct records the complaint?",
+    "choices": [
+      "Precinct 63, because it is the last precinct through which the victim was transported.",
+      "Precinct 62, because when the location of the Rape 1st Degree is unknown but the initial offense location is known, the initial-offense precinct controls.",
+      "The precinct where the victim reports the incident, because the location of the rape is unknown.",
+      "The precinct where the victim is located when the complaint is taken, unless a homicide is also involved."
+    ],
+    "correct": 1,
+    "explanation": "For a continuous event involving Rape 1st Degree, PG 207-01 has a special rule. If the rape location is unknown but the location of the initial offense is known, the complaint is recorded in the precinct where that initial offense occurred. If the rape and all other associated offense locations are unknown, the reporting precinct is used.",
+    "why": [
+      "Incorrect. The last precinct traversed does not control under this Rape 1st Degree exception.",
+      "Correct. The known initial abduction location in Precinct 62 controls when the rape location is unknown.",
+      "Incorrect. The reporting location is the fallback only when the rape location and all other associated offense locations are unknown.",
+      "Incorrect. The rule is not limited to cases that also involve homicide; Rape 1st Degree has its own location hierarchy."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Tests the layered Rape 1st Degree continuous-event exception, including the reporting-location fallback distinction."
+  },
+  {
+    "id": "pg207-01-057",
+    "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · Housing Bureau incidents",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Precinct, Transit and PSA jurisdiction",
+    "difficulty": "Hard",
+    "prompt": "A continuous assault begins inside a NYCHA development under PSA jurisdiction. The victim and offender then leave the development, and the incident concludes on a public street patrolled by a precinct. No homicide or Rape 1st Degree is involved. Which jurisdiction code applies to the complaint?",
+    "choices": [
+      "NYPD precinct jurisdiction (00), because the incident ended on a public street.",
+      "Housing Bureau jurisdiction (02), because for a continuous event that begins on-development and ends off-development, the original starting location controls.",
+      "The jurisdiction code of whichever command first takes the report, because the event crossed command boundaries.",
+      "Transit Bureau jurisdiction (01), because the incident crossed a boundary between specialized and patrol commands."
+    ],
+    "correct": 1,
+    "explanation": "PG 207-01 states that for a continuous event beginning on a housing development and ending off-development, or vice versa, the jurisdictional determinant is where the incident originally started. Because this event began on the development, Housing Bureau jurisdiction applies.",
+    "why": [
+      "Incorrect. The ending location does not displace the origin rule for a continuous event involving a housing development.",
+      "Correct. The event began on-development, so the Housing Bureau jurisdiction code (02) applies despite ending off-development.",
+      "Incorrect. The command that receives the report does not determine the jurisdiction code; the location rules do.",
+      "Incorrect. Transit jurisdiction is unrelated to this housing-development incident."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Tests Housing/PSA jurisdiction code and the origin-location rule for cross-boundary continuous events."
+  },
+  {
+    "id": "pg207-01-058",
+    "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · Transit Bureau incidents",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Precinct, Transit and PSA jurisdiction",
+    "difficulty": "Hard",
+    "prompt": "During an uninterrupted robbery, the victim is first threatened aboard a moving subway train. The train crosses borough and precinct boundaries before stopping at its first station. The victim and offender then continue the same uninterrupted event onto the street outside that station. Which jurisdictional rule governs the complaint?",
+    "choices": [
+      "Record it in the precinct where the train finally stopped because the first-stop rule applies only to the location, not Transit jurisdiction.",
+      "Record it under Transit Bureau jurisdiction (01), using the first station where the moving train stops as the location of occurrence; the continuous event began on the Transit system.",
+      "Record it under the precinct jurisdiction (00) because the final portion of the event occurred on a public street.",
+      "Record it in the precinct where the victim first called 911, because the train crossed multiple borough boundaries."
+    ],
+    "correct": 1,
+    "explanation": "PG 207-01 directs that a complaint occurring on a moving train be recorded at the next (very first) station where the train stops, regardless of precinct or borough boundaries. For a continuous event beginning on the Transit system and ending off it, the jurisdictional determinant is where the incident originally started, so Transit jurisdiction applies.",
+    "why": [
+      "Incorrect. The first station where the train stops controls, not a later or final station.",
+      "Correct. Both the moving-train first-stop rule and the origin rule for a continuous event point to Transit jurisdiction.",
+      "Incorrect. The event's street ending does not override its Transit-system origin.",
+      "Incorrect. The reporting/call location does not displace the specified moving-train and continuous-event rules."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Combines the moving-train first-stop rule with the continuous-event rule for an incident that crosses from Transit property to street."
+  },
+  {
+    "id": "pg207-01-059",
+    "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · additional data, offense hierarchy",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Complaint classification and offense hierarchy",
+    "difficulty": "Expert",
+    "prompt": "A single incident produces 12 reportable offenses. The facts include a robbery, a burglary, two grand larcenies, several lower-level felonies, and misdemeanors. The officer proposes listing the first ten offenses in the order they were reported by witnesses. What is the correct approach under PG 207-01?",
+    "choices": [
+      "List the first ten chronologically; the desk officer may reorder them only if a detective requests it.",
+      "List all 12 offenses because the ten-offense limit applies only when the incident has more than ten victims.",
+      "Record only the ten most serious offenses, applying the Seven Major Felony Rule hierarchy where applicable and the prescribed category/classification/degree/article ordering for offenses outside that hierarchy.",
+      "Record the ten offenses with the highest estimated monetary loss, regardless of offense category."
+    ],
+    "correct": 2,
+    "explanation": "PG 207-01 permits up to ten offenses within one incident. If more than ten occurred, only the ten most serious are recorded. The Seven Major Felony Rule governs the ordering of those major felonies; where none of the offenses is a seven major felony, the procedure provides a separate ordering sequence by category, classification, degree, and Penal Law article/section.",
+    "why": [
+      "Incorrect. Chronology is not the seriousness hierarchy and the desk officer is not limited to reordering only on detective request.",
+      "Incorrect. The ten-offense cap is based on the number of offenses in one incident, not the number of victims.",
+      "Correct. The ten most serious offenses are selected and ordered under the applicable hierarchy and fallback sorting rules.",
+      "Incorrect. Monetary value is not the stated method for selecting and ordering the ten offenses."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Integrates the ten-offense cap, major-felony hierarchy, and fallback offense sorting sequence."
+  },
+  {
+    "id": "pg207-01-060",
+    "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · additional data, separate complaint reports",
+    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
+    "topic": "Complaint classification and report structure",
+    "difficulty": "Expert",
+    "prompt": "A single incident involves a robbery and a sex offense against two separate victims. During the investigation, the officer also identifies an additional assault victim whose assault was incidental to the robbery. Which reporting approach is required by PG 207-01?",
+    "choices": [
+      "Prepare one Complaint Report for the entire incident because all offenses arose from one event.",
+      "Prepare a separate Complaint Report for each sex-offense victim; the incidental assault victim does not independently trigger a separate report under the listed assault exception.",
+      "Prepare separate Complaint Reports for every victim, including the assault victim, because any assault requires a separate report.",
+      "Prepare one Complaint Report for the robbery and a second report covering all sex offenses collectively, regardless of the number of sex-offense victims."
+    ],
+    "correct": 1,
+    "explanation": "PG 207-01 requires a separate Complaint Report for each victim of a sex offense. It also requires a separate report for each victim of an assault except when the assault is incidental to a sex offense or robbery. Here, the two sex-offense victims each require separate reports, while the assault incidental to the robbery does not independently trigger that separate-report rule.",
+    "why": [
+      "Incorrect. The single-incident principle does not override the explicit separate-report requirements for each sex-offense victim.",
+      "Correct. Each sex-offense victim receives a separate report; the assault exception applies because that assault was incidental to a robbery.",
+      "Incorrect. The procedure expressly excludes assaults incidental to a sex offense or robbery from the separate-assault-victim rule.",
+      "Incorrect. The rule is one report per sex-offense victim, not one collective report for all sex-offense victims."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Tests the separate-report rules and the exception for assaults incidental to robbery or sex offense."
   }
 ]
