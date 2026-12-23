@@ -15159,10 +15159,10 @@
     "correct": 2,
     "explanation": "AG 331-05 states interim evaluations are to be submitted when necessary, including when the ratee's performance changes.",
     "why": [
-      "Incorrect. An evaluation only at the fourth and tenth months, with no interim option. is not the rule in AG 331-05; the procedure requires An interim evaluation when necessary, including when the ratee's performance changes..",
-      "Incorrect. A command-discipline report instead of an evaluation. is not the rule in AG 331-05; the procedure requires An interim evaluation when necessary, including when the ratee's performance changes..",
-      "Correct. AG 331-05 states interim evaluations are to be submitted when necessary, including when the ratee's performance changes.",
-      "Incorrect. An interim evaluation only after probation ends. is not the rule in AG 331-05; the procedure requires An interim evaluation when necessary, including when the ratee's performance changes.."
+      "Incorrect. The regular fourth- and tenth-month schedule does not eliminate the option/requirement for an interim evaluation when necessary, including when performance changes.",
+      "Incorrect. A command-discipline report addresses misconduct; it does not replace an interim performance evaluation when the ratee's performance changes.",
+      "Correct. AG 331-05 allows interim evaluations when necessary, specifically including when the ratee's performance changes.",
+      "Incorrect. The procedure permits interim evaluations during the evaluation period; it does not limit them to after probation ends."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 331-05; effective revision checked."
@@ -15183,10 +15183,10 @@
     "correct": 3,
     "explanation": "AG 331-05 requires fourth- and tenth-month evaluations and a sixteenth-month evaluation only if probation is extended.",
     "why": [
-      "Incorrect. A second-month evaluation. is not the rule in AG 331-05; the procedure requires A sixteenth-month evaluation..",
-      "Incorrect. A twelfth-month evaluation only. is not the rule in AG 331-05; the procedure requires A sixteenth-month evaluation..",
-      "Incorrect. No additional evaluation; only fourth and tenth months ever apply. is not the rule in AG 331-05; the procedure requires A sixteenth-month evaluation..",
-      "Correct. AG 331-05 requires fourth- and tenth-month evaluations and a sixteenth-month evaluation only if probation is extended."
+      "Incorrect. A second-month evaluation is not the additional evaluation specified for an extended probationary period.",
+      "Incorrect. A twelfth-month evaluation is not the additional checkpoint identified by the procedure.",
+      "Incorrect. The procedure expressly adds a sixteenth-month evaluation when probation is extended; the fourth- and tenth-month evaluations remain part of the schedule.",
+      "Correct. AG 331-05 requires a sixteenth-month evaluation when the probationary period is extended, in addition to the regular fourth- and tenth-month evaluations."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 331-05; effective revision checked."
@@ -15207,10 +15207,10 @@
     "correct": 0,
     "explanation": "AG 331-05 requires annual evaluations of sergeants and lieutenants after probation.",
     "why": [
-      "Correct. AG 331-05 requires annual evaluations of sergeants and lieutenants after probation.",
-      "Incorrect. One evaluation every five years. is not the rule in AG 331-05; the procedure requires Annual evaluations on the appropriate Performance Evaluation Report..",
-      "Incorrect. Only when the commanding officer requests one. is not the rule in AG 331-05; the procedure requires Annual evaluations on the appropriate Performance Evaluation Report..",
-      "Incorrect. No further evaluation after probation. is not the rule in AG 331-05; the procedure requires Annual evaluations on the appropriate Performance Evaluation Report.."
+      "Correct. After probation, sergeants and lieutenants receive annual evaluations on the appropriate Performance Evaluation Report.",
+      "Incorrect. A five-year interval is not the schedule; the procedure requires annual evaluations after probation.",
+      "Incorrect. Annual evaluation is a continuing requirement and is not dependent solely on a specific CO request.",
+      "Incorrect. Completion of probation does not end performance evaluations; the procedure requires annual evaluations."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 331-05; effective revision checked."
@@ -15231,10 +15231,10 @@
     "correct": 1,
     "explanation": "AG 331-05 requires a signed printed copy for probationary sergeants and lieutenants to be forwarded to the Probationary Monitoring Unit.",
     "why": [
-      "Incorrect. Send the only copy to the Command Discipline Review Panel. is not the rule in AG 331-05; the procedure requires Print a signed copy and forward it to the Probationary Monitoring Unit, One Police Plaza, Room 1000..",
-      "Correct. AG 331-05 requires a signed printed copy for probationary sergeants and lieutenants to be forwarded to the Probationary Monitoring Unit.",
-      "Incorrect. Forward it to the Property Clerk with the member's equipment. is not the rule in AG 331-05; the procedure requires Print a signed copy and forward it to the Probationary Monitoring Unit, One Police Plaza, Room 1000..",
-      "Incorrect. Retain it only in the rater's personal files. is not the rule in AG 331-05; the procedure requires Print a signed copy and forward it to the Probationary Monitoring Unit, One Police Plaza, Room 1000.."
+      "Incorrect. The Command Discipline Review Panel is not the recipient of probationary performance evaluations.",
+      "Correct. The rater must print a signed copy and forward it to the Probationary Monitoring Unit at One Police Plaza, Room 1000.",
+      "Incorrect. The Property Clerk handles property, not probationary performance evaluations.",
+      "Incorrect. Retaining the evaluation privately omits the required signed hard-copy submission to the Probationary Monitoring Unit."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 331-05; effective revision checked."
@@ -15255,10 +15255,10 @@
     "correct": 2,
     "explanation": "AG 331-05 requires this conferral and its documentation in Overall Rater's Comments.",
     "why": [
-      "Incorrect. The reviewer replaces the rater's comments with arrest statistics. is not the rule in AG 331-05; the procedure requires The rater must confer with the commanding officer and record the conferral in Overall Rater's Comments, including the precinct commander's overall evaluation..",
-      "Incorrect. The sergeant personally approves the evaluation before submission. is not the rule in AG 331-05; the procedure requires The rater must confer with the commanding officer and record the conferral in Overall Rater's Comments, including the precinct commander's overall evaluation..",
-      "Correct. AG 331-05 requires this conferral and its documentation in Overall Rater's Comments.",
-      "Incorrect. No additional action is required. is not the rule in AG 331-05; the procedure requires The rater must confer with the commanding officer and record the conferral in Overall Rater's Comments, including the precinct commander's overall evaluation.."
+      "Incorrect. Arrest statistics do not replace the required consultation and written documentation of the precinct commander's overall evaluation.",
+      "Incorrect. The procedure does not assign personal approval of the evaluation to the rated sergeant; it requires the rater to confer with the commanding officer.",
+      "Correct. The rater must confer with the commanding officer and document the conferral in Overall Rater's Comments, including the precinct commander's overall evaluation.",
+      "Incorrect. The specified detective squad supervisory assignment triggers an additional conferral and documentation requirement."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 331-05; effective revision checked."
