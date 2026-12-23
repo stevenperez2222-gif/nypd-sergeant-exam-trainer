@@ -1793,7 +1793,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Uniform and assignment authority",
     "difficulty": "Hard",
-    "prompt": "At roll call, Officer Maya Chen is assigned to perform duty in uniform. Later, a competent authority directs her to perform a specific duty in a different attire. A second officer argues that the roll-call direction cannot be changed during the tour. Which statement correctly applies PG 202-01?",
+    "prompt": "At roll call, Officer Maya Chen is assigned to perform duty in uniform. Later, a competent authority directs her to perform a specific assignment requiring a different uniform configuration. A second officer argues that the roll-call direction cannot be changed during the tour. Which statement correctly applies PG 202-01?",
     "choices": [
       "The roll-call instruction controls for the entire tour unless the commanding officer personally changes it.",
       "The officer must follow the uniform indicated on roll call or as directed by competent authority; the procedure does not make the roll-call instruction immutable.",
@@ -1818,7 +1818,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Uniform and assignment authority",
     "difficulty": "Hard",
-    "prompt": "Officer Daniel Brooks receives one uniform direction during roll call and a later, different uniform direction from a competent authority. He follows the later direction. Which conclusion is most accurate under PG 202-01?",
+    "prompt": "Officer Daniel Brooks receives one uniform direction during roll call and a later direction specifying a different uniform configuration from a competent authority. He follows the later direction. Which conclusion is most accurate under PG 202-01?",
     "choices": [
       "He violated the procedure because only the original roll-call uniform direction is binding.",
       "He complied only if the later direction came from the commanding officer.",
@@ -1918,7 +1918,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Post assignment and conduct",
     "difficulty": "Hard",
-    "prompt": "A supervisor directs Officer Nia Patel to a specific sector. While en route, she encounters another officer and begins an extended conversation that is not related to police work. Which fact would make the otherwise prohibited conversation permissible under PG 202-01?",
+    "prompt": "A supervisor directs Officer Nia Patel to a specific sector. After reaching her post, she encounters another officer and begins an extended conversation that is not related to police work. Which fact would make the otherwise prohibited conversation permissible under PG 202-01?",
     "choices": [
       "The officers are assigned to the same sector.",
       "Police necessity exists.",
@@ -1943,7 +1943,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Meal and post relief directions",
     "difficulty": "Hard",
-    "prompt": "Officer Sofia Martinez is assigned a meal location and post-relieving point that differ from her preferred locations. A patrol supervisor informally tells her to use the preferred location instead. Which authority does PG 202-01 identify as directing meal and post relieving points?",
+    "prompt": "Officer Sofia Martinez is assigned a meal location and post-relieving point that differ from her preferred locations. She asks which command authority establishes those points under PG 202-01. Which answer is correct?",
     "choices": [
       "The individual officer, based on convenience and sector coverage.",
       "The telephone switchboard operator, based on dispatch volume.",
