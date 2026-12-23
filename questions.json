@@ -13369,75 +13369,75 @@
   },
   {
     "id": "pg207-10-049",
-    "source": "PG 207-10 · effective 08/14/26 · R.O. 71 · steps 1-8",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Bias motivated incidents",
-    "difficulty": "Hard",
-    "prompt": "Officer O'Neill responds to a vandalism complaint at a community center. The complainant reports that the offender made statements targeting the center's religious identity. The area is stable, but the facts suggest a possible bias motivation. What is the proper sequence?",
+    "source": "PG 207-10 · effective 08/14/26 · R.O. 71",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=100",
+    "topic": "Possible bias incident response and referral sequence",
+    "difficulty": "Expert",
+    "prompt": "Officer Renee Carter responds to an assault with statements suggesting a possible bias motivation. The patrol supervisor responds, determines that the scene is stable without additional personnel, notifies the desk officer, and requests the commanding officer/duty captain. The commanding officer/duty captain determines that the occurrence should be referred to the Hate Crimes Task Force as a possible bias incident. Which subsequent command-level sequence is consistent with PG 207-10?",
     "choices": [
-      "The officer should determine that a confirmed bias incident occurred, notify the Hate Crimes Task Force directly, and then advise the patrol supervisor.",
-      "The officer should request a patrol supervisor; the supervisor assesses stabilization needs, requests the commanding officer/duty captain if the occurrence is a possible bias incident, and notifies the desk officer.",
-      "The officer should notify the desk officer, who makes the bias determination and decides whether a patrol supervisor is needed.",
-      "The officer should wait for the detective squad to classify the incident before requesting a patrol supervisor."
+      "Request detective squad personnel and ECT; notify the Operations Unit and obtain a possible bias incident log number; prepare the Unusual Occurrence Report after conferring with the precinct detective commander; forward it directly to the Chief of Detectives and Commanding Officer, Hate Crimes Task Force, with additional copies through channels.",
+      "Prepare the Unusual Occurrence Report before contacting the precinct detective commander; forward it to the Operations Unit for approval; then request ECT and detective squad personnel if the Operations Unit assigns them.",
+      "Notify the Hate Crimes Task Force and allow it to obtain the log number; the commanding officer/duty captain need only direct the detective squad to investigate and complete the Complaint Report.",
+      "Request ECT and detective squad personnel, but defer Operations Unit notification and the Unusual Occurrence Report until the Hate Crimes Task Force makes a final determination that the incident was biased."
     ],
-    "correct": 1,
-    "explanation": "PG 207-10 requires the responding member to assess the possibility of bias and request a patrol supervisor if suspected. The patrol supervisor assesses additional resources, requests the CO/duty captain for a possible bias incident, and notifies the desk officer. The CO/duty captain decides whether it should be referred to the Hate Crimes Task Force.",
+    "correct": 0,
+    "explanation": "Once the occurrence is referred to the Hate Crimes Task Force as a possible bias incident, PG 207-10 assigns the commanding officer/duty captain a series of actions: request detective squad personnel and ECT, notify the Operations Unit and obtain a possible bias incident log number, then prepare the Unusual Occurrence Report after conferring with the precinct detective commander. The report is forwarded directly to the Chief of Detectives and Commanding Officer, Hate Crimes Task Force, with additional copies through channels. The report subject must identify it as a possible bias incident and include the log number.",
     "why": [
-      "Incorrect. The responding officer does not make the final bias determination or bypass the required supervisory sequence.",
-      "Correct. This follows the prescribed member, patrol supervisor, and CO/duty captain sequence.",
-      "Incorrect. The desk officer is notified by the patrol supervisor; the desk officer is not assigned the initial determination.",
-      "Incorrect. The patrol supervisor response is required when bias is suspected; it is not deferred until detective review."
+      "Correct. This sequence preserves the assigned command responsibilities, the Operations Unit log-number step, the required conferral before preparing the report, and the specified direct recipients.",
+      "Incorrect. The procedure requires conferral with the precinct detective commander before preparing the Unusual Occurrence Report; the Operations Unit is notified for the log number, not report approval.",
+      "Incorrect. The commanding officer/duty captain must notify the Operations Unit and obtain the possible bias incident log number, and must prepare and distribute the Unusual Occurrence Report.",
+      "Incorrect. The procedure requires these actions upon referral as a possible bias incident; it does not wait for the Hate Crimes Task Force's final bias determination."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-10 steps 1-8."
+    "reviewNote": "Rewritten against current published PG 207-10, effective 08/14/26, R.O. 71. Verified steps 12-18 and associated Operations Unit notification note."
   },
   {
     "id": "pg207-10-050",
-    "source": "PG 207-10 · effective 08/14/26 · R.O. 71 · note, steps 7-9",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Bias motivated incidents",
-    "difficulty": "Hard",
-    "prompt": "Officer Kim responds to an assault in which the victim alleges that a city council member was targeted because of the victim's disability. The patrol supervisor has responded and the occurrence may be bias-related. Before the commanding officer/duty captain classifies the occurrence as a possible bias incident, what additional consultation is required by PG 207-10?",
+    "source": "PG 207-10 · effective 08/14/26 · R.O. 71",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=100",
+    "topic": "Public-official incidents and Intelligence Division consultation",
+    "difficulty": "Expert",
+    "prompt": "A patrol supervisor responds to an incident in which a public official was allegedly assaulted because of the official's perceived religion. The commanding officer/duty captain is considering whether to classify the occurrence as a possible bias incident and refer it to the Hate Crimes Task Force. The detective squad has already expressed the view that the incident appears bias-related. What must occur before the commanding officer/duty captain makes that classification?",
     "choices": [
-      "Consult the local precinct detective squad and obtain its written approval.",
-      "Consult the Civilian Complaint Review Board because a public official is involved.",
-      "Confer with the Intelligence Division.",
-      "Refer the matter directly to the District Attorney's Office for a bias determination."
+      "Obtain written concurrence from the precinct detective commander; the Intelligence Division is notified only after the Hate Crimes Task Force accepts the case.",
+      "Ask the patrol supervisor to make the initial bias determination and forward the supervisor's conclusion to the Operations Unit.",
+      "Confer with the Intelligence Division before classifying the occurrence as a possible bias incident; the detective squad's view does not replace this specific consultation.",
+      "Refer the matter directly to the Hate Crimes Task Force without classification, because the involvement of a public official removes the commanding officer/duty captain's role."
     ],
     "correct": 2,
-    "explanation": "PG 207-10 specifically states that when considering incidents involving public officials, the commanding officer/duty captain must confer with the Intelligence Division prior to classifying the occurrence as a possible bias incident.",
+    "explanation": "PG 207-10's note expressly requires the commanding officer/duty captain to confer with the Intelligence Division prior to classifying an incident involving a public official as a possible bias incident. The procedure separately assigns the commanding officer/duty captain the step 7 determination whether the occurrence is a possible bias incident that should be referred. A detective squad opinion does not displace the specified consultation.",
     "why": [
-      "Incorrect. Detective squad involvement does not replace the specifically required consultation.",
-      "Incorrect. The procedure identifies the Intelligence Division, not CCRB, for this consultation.",
-      "Correct. The Intelligence Division consultation must occur before the classification decision involving a public official.",
-      "Incorrect. The District Attorney's Office is not assigned this preliminary classification consultation."
+      "Incorrect. The procedure does not identify written concurrence from the precinct detective commander as a substitute for the Intelligence Division consultation.",
+      "Incorrect. The patrol supervisor has responsibilities to assess stabilization needs, request the commanding officer/duty captain when appropriate, and notify the desk officer; the classification decision is assigned to the commanding officer/duty captain.",
+      "Correct. The required consultation must precede classification, even if another unit has already offered an opinion.",
+      "Incorrect. Public-official involvement triggers consultation with the Intelligence Division; it does not eliminate the commanding officer/duty captain's classification responsibility."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-10 page 2 note."
+    "reviewNote": "Rewritten against current published PG 207-10, effective 08/14/26, R.O. 71. Verified step 7 and the public-official note."
   },
   {
     "id": "pg207-10-051",
-    "source": "PG 207-10 · effective 08/14/26 · R.O. 71 · steps 8-11",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Bias motivated incidents",
-    "difficulty": "Hard",
-    "prompt": "After a possible bias incident is identified, the patrol supervisor directs that the Complaint Report Worksheet be prepared. The offense includes Criminal Mischief 4th Degree and the commanding officer/duty captain has determined it is a possible bias incident. Which additional action is specifically required of the uniformed member?",
+    "source": "PG 207-10 · effective 08/14/26 · R.O. 71",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=100",
+    "topic": "Bias-incident photographs, OMNIFORM attachment and desk-officer sign-off",
+    "difficulty": "Expert",
+    "prompt": "A commanding officer/duty captain determines that a Criminal Mischief 4th Degree occurrence is a possible bias incident. The patrol supervisor directs preparation of the Complaint Report Worksheet. Officer Javier Morales takes the required digital photographs on a Department-issued smartphone and enters the worksheet into OMNIFORM, but the photographs have not yet been attached. The officer tells the desk officer that the images are saved on the phone and asks for sign-off. What is the proper handling?",
     "choices": [
-      "Take digital photographs using a Department-issued smartphone, upload them through the OMNIFORM Complaints menu, and electronically attach them to the Complaint Report.",
-      "Wait for Evidence Collection Team personnel to take all photographs; the responding member must not photograph the scene.",
-      "Forward photographs directly to the Hate Crimes Task Force and omit them from OMNIFORM until the investigation is completed.",
-      "Prepare an Unusual Occurrence Report instead of the Complaint Report Worksheet."
+      "The desk officer may sign off because the photographs were taken on a Department-issued smartphone; attachment can be completed by the detective squad later.",
+      "The officer must upload the photographs through the OMNIFORM Complaints menu and electronically attach them to the Complaint Report; the desk officer must ensure the photographs are uploaded into OMNIFORM before signing off the Complaint Report.",
+      "The officer should email the photographs directly to the Hate Crimes Task Force and omit them from OMNIFORM to preserve the original image files.",
+      "The patrol supervisor must upload the photographs and sign off the Complaint Report because the supervisor directed preparation of the worksheet."
     ],
-    "correct": 0,
-    "explanation": "PG 207-10 requires the uniformed member to take digital photographs on a Department-issued smartphone for specified offenses, including Criminal Mischief 3rd or 4th Degree, when determined to be a possible bias incident, and upload them via the OMNIFORM Complaints menu.",
+    "correct": 1,
+    "explanation": "PG 207-10 assigns separate responsibilities. The uniformed member takes digital photographs on a Department-issued smartphone for specified offenses, including Criminal Mischief 4th Degree, when determined to be a possible bias incident, and uploads them through the OMNIFORM Complaints menu for electronic attachment to the Complaint Report. The desk officer must ensure the photographs are uploaded into OMNIFORM and sign off the Complaint Report. Saving the images on the phone alone does not satisfy the upload requirement.",
     "why": [
-      "Correct. Criminal Mischief 4th Degree is listed, and the procedure specifies Department-issued smartphone photographs attached through OMNIFORM.",
-      "Incorrect. ECT processing does not eliminate the member's separate photography requirement.",
-      "Incorrect. The procedure directs uploading and attaching the photographs to the Complaint Report.",
-      "Incorrect. The Complaint Report Worksheet is still prepared; an Unusual Occurrence Report is an additional later command responsibility."
+      "Incorrect. Taking the photographs is not enough; the procedure requires upload through OMNIFORM and electronic attachment before desk-officer sign-off.",
+      "Correct. This identifies both the member's upload/attachment duty and the desk officer's verification duty.",
+      "Incorrect. Direct email to the Hate Crimes Task Force does not replace the required OMNIFORM upload and attachment.",
+      "Incorrect. The patrol supervisor directs preparation of the worksheet, but the procedure assigns photograph capture and upload to the uniformed member and verification/sign-off to the desk officer."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-10 steps 8-11."
+    "reviewNote": "Rewritten against current published PG 207-10, effective 08/14/26, R.O. 71. Verified steps 8-11 and specified offense list in step 9."
   },
   {
     "id": "pg207-23-052",
