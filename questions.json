@@ -11759,27 +11759,27 @@
   },
   {
     "id": "pg20227-11",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 26",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=46",
-    "topic": "Special operations lieutenant",
-    "difficulty": "Medium",
-    "prompt": "What record must the desk officer maintain for telephone communications to and from the command?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "topic": "Telephone Record maintenance",
+    "difficulty": "Hard",
+    "prompt": "During the tour, the desk officer receives telephone communications to and from the command. A member suggests that the Telephone Dispatch Log is the only record that needs to be maintained. Which record does PG 202-18 separately require the desk officer to maintain?",
     "choices": [
-      "The Interrupted Patrol Log.",
+      "The Interrupted Patrol Log only.",
       "The Telephone Dispatch Log only.",
-      "The Command Log only.",
-      "The Telephone Record."
+      "The Telephone Record.",
+      "The Command Log only."
     ],
-    "correct": 3,
-    "explanation": "202-18, 26, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “The Telephone Record.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 2,
+    "explanation": "PG 202-18, step 26, separately requires the desk officer to maintain the Telephone Record. This is distinct from the Telephone Dispatch Log, which has its own certification requirement under step 25, and the Interrupted Patrol Log, which records members entering the command under step 24.",
     "why": [
-      "Incorrect. The Interrupted Patrol Log records members entering the command, not telephone communications.",
-      "Incorrect. The Telephone Dispatch Log is a separate log with its own certification times.",
-      "Incorrect. The Command Log does not replace the Telephone Record.",
-      "Correct. PG 202-18 step 26 requires the desk officer to maintain the Telephone Record."
+      "Incorrect. The Interrupted Patrol Log has a different purpose and does not replace the Telephone Record.",
+      "Incorrect. The Telephone Dispatch Log is separately certified under step 25; it does not replace the Telephone Record.",
+      "Correct. Step 26 expressly requires maintenance of the Telephone Record, separate from the other logs.",
+      "Incorrect. The Command Log is a separate record and does not replace the Telephone Record."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official NYPD PG 202-18; replaces Special Operations Lieutenant duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, steps 24-26."
   },
   {
     "id": "pg20227-12",
@@ -11807,27 +11807,27 @@
   },
   {
     "id": "pg20227-13",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 29",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=46",
-    "topic": "Special operations lieutenant",
-    "difficulty": "Medium",
-    "prompt": "During the tour, you discover that field equipment is unavailable and emergency equipment requires repair. What must you do as desk officer?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "topic": "Field and emergency equipment availability and repair tracking",
+    "difficulty": "Expert",
+    "prompt": "The desk officer learns that several pieces of field equipment are unavailable and one item of emergency equipment requires repair. The desk officer records the issue in a personal Activity Log but does not check repair status or distribution. What must the desk officer do under PG 202-18?",
     "choices": [
-      "Remove all affected equipment from service without checking availability or documenting it.",
-      "Notify the operations coordinator only and wait until the next tour.",
-      "Record the problem only in your Activity Log.",
-      "Check repair, availability, and distribution of field/emergency equipment and make entries in pertinent records."
+      "Check the repair, availability, and distribution of field and emergency equipment and make entries in the pertinent records.",
+      "Notify the Operations Coordinator only and defer all checks to the next tour.",
+      "Remove all related equipment from service without checking whether replacements are available.",
+      "Record the issue only in the Activity Log; no pertinent command records are required."
     ],
-    "correct": 3,
-    "explanation": "202-18, 29, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Check repair, availability, and distribution of field/emergency equipment and make entries in pertinent records.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 0,
+    "explanation": "PG 202-18, step 29, requires the desk officer to check the repair, availability, and distribution of field and emergency equipment and make entries in pertinent records. A personal Activity Log entry alone does not satisfy the broader equipment-status and recordkeeping responsibilities.",
     "why": [
-      "Incorrect. The desk officer must check availability and document the issue; blanket removal is not the stated step.",
-      "Incorrect. The procedure requires action and records, not deferral to the next tour.",
-      "Incorrect. The Activity Log alone does not satisfy the pertinent-record requirement.",
-      "Correct. Step 29 requires checking repair, availability, and distribution and making pertinent record entries."
+      "Correct. It includes the three required equipment checks and the related entries in pertinent records.",
+      "Incorrect. The procedure requires the desk officer to check and document the issue during the tour; it is not deferred to the next tour.",
+      "Incorrect. The procedure does not direct blanket removal without assessing repair, availability, and distribution.",
+      "Incorrect. The step requires entries in pertinent records; a personal Activity Log alone is not identified as sufficient."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official NYPD PG 202-18; replaces Special Operations Lieutenant duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 29."
   },
   {
     "id": "pg20227-14",
@@ -11879,51 +11879,51 @@
   },
   {
     "id": "pg20227-16",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 33",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "Special operations lieutenant",
-    "difficulty": "Medium",
-    "prompt": "A notice requires notification to a member assigned to or residing within your command. What does PG 202-18 require?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "topic": "Required notifications to members assigned to or residing within command",
+    "difficulty": "Hard",
+    "prompt": "The desk officer receives a Department notification that must be communicated to a member assigned to or residing within the command. The desk officer records the notice in the Command Log but does not contact the member. What does PG 202-18 require?",
     "choices": [
-      "Notify only the operations coordinator.",
-      "Make the required notification to the member.",
-      "Wait until the member reports for the next tour.",
-      "Record the notice but do not contact the member."
+      "Notify only the Operations Coordinator, who is responsible for contacting all members.",
+      "Wait until the member reports for the next tour before communicating the notice.",
+      "Record the notice in the Command Log and take no further action unless the member asks.",
+      "Make the required notification to the member; a record of receiving the notice does not replace notifying the member concerned."
     ],
-    "correct": 1,
-    "explanation": "202-18, 33, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Make the required notification to the member.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 3,
+    "explanation": "PG 202-18, step 33, requires the desk officer to make required notifications to members of the service assigned to or residing within the command. Recording receipt of the notice is not the same as delivering the required notification to the member.",
     "why": [
-      "Incorrect. The desk officer is responsible for making the notification.",
-      "Correct. Step 33 assigns these notifications to the desk officer.",
-      "Incorrect. The notification is not deferred until the next tour.",
-      "Incorrect. A log entry does not replace member notification."
+      "Incorrect. The step assigns the required notification to the desk officer; it does not transfer the task exclusively to the Operations Coordinator.",
+      "Incorrect. The procedure does not defer required notifications until the member's next tour.",
+      "Incorrect. The required notification is proactive and is not conditioned on a member request.",
+      "Correct. It states the direct notification responsibility and distinguishes it from merely recording receipt."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official NYPD PG 202-18."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 33."
   },
   {
     "id": "pg20227-17",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 34",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "Special operations lieutenant",
-    "difficulty": "Medium",
-    "prompt": "A School Safety Agent is processing an arrest in a Department facility and needs assistance. What must the desk officer do?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "topic": "Assistance to School Safety Agent processing an arrest",
+    "difficulty": "Expert",
+    "prompt": "A School Safety Agent is processing an arrest in a Department facility and requests assistance. The desk officer is occupied with another administrative task and considers telling the agent to continue alone until the desk officer is available. What does PG 202-18 require?",
     "choices": [
-      "Assign and direct a uniformed member to assist the School Safety Agent.",
-      "Direct the agent to complete processing without assistance.",
-      "Wait until the patrol supervisor returns from the field.",
-      "Assign the operations coordinator to process the arrest."
+      "Assign a civilian receptionist to assist with the arrest processing.",
+      "Assign and direct a uniformed member of the service to provide assistance to the School Safety Agent processing the arrest.",
+      "Wait until the patrol supervisor returns from the field before arranging assistance.",
+      "Have the Operations Coordinator take over the arrest processing."
     ],
-    "correct": 0,
-    "explanation": "Step 34 requires the desk officer to assign and direct a uniformed member to assist the School Safety Agent.",
+    "correct": 1,
+    "explanation": "PG 202-18, step 34, requires the desk officer to assign and direct a uniformed member of the service to provide assistance to any School Safety Agent processing an arrest in a Department facility. The procedure specifies the type of assisting member and does not make the assignment contingent on the desk officer becoming free or the patrol supervisor returning.",
     "why": [
-      "Correct. Step 34 requires the desk officer to assign and direct a uniformed member to assist the School Safety Agent.",
-      "Incorrect. The procedure specifically requires assistance from a uniformed member.",
-      "Incorrect. The desk officer must arrange assistance without waiting for the patrol supervisor.",
-      "Incorrect. The assigned assistance must be a uniformed member of the service."
+      "Incorrect. The step specifically requires a uniformed member of the service, not a civilian receptionist.",
+      "Correct. It identifies the responsible desk officer, the required assisting member, and the circumstance triggering the assignment.",
+      "Incorrect. The desk officer must arrange assistance; the procedure does not require waiting for the patrol supervisor.",
+      "Incorrect. The specified assistance is provided by an assigned uniformed member, not by transferring arrest processing to the Operations Coordinator."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official NYPD PG 202-18."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 34."
   },
   {
     "id": "pg20227-18",
@@ -11975,27 +11975,27 @@
   },
   {
     "id": "pg20227-20",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 40",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=46",
-    "topic": "Special operations lieutenant",
-    "difficulty": "Medium",
-    "prompt": "A desk officer discovers that command gas-pumping equipment is defective. To whom must the defect be reported?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=33",
+    "topic": "Defective gas-pumping equipment notification",
+    "difficulty": "Hard",
+    "prompt": "During a tour, the desk officer discovers that command gas-pumping equipment is defective. The desk officer notifies the Operations Coordinator and records the defect, but does not contact the designated maintenance unit. To whom does PG 202-18 direct the report?",
     "choices": [
-      "The operations coordinator only.",
       "The borough court section supervisor.",
       "The patrol borough traffic safety coordinator.",
-      "Fleet Services Division, Fuel Control."
+      "Fleet Services Division, Fuel Control.",
+      "The Operations Coordinator only."
     ],
-    "correct": 3,
-    "explanation": "Step 40 specifically directs defective gas-pumping equipment reports to Fleet Services Division, Fuel Control.",
+    "correct": 2,
+    "explanation": "PG 202-18, step 40, directs the desk officer to report defective gas-pumping equipment to Fleet Services Division, Fuel Control. A Command Log entry or notification to the Operations Coordinator does not replace the specified report recipient.",
     "why": [
-      "Incorrect. The operations coordinator is not the designated recipient.",
-      "Incorrect. The borough court section supervisor is not the designated recipient.",
-      "Incorrect. The traffic safety coordinator has no role in this equipment report.",
-      "Correct. Step 40 specifically directs defective gas-pumping equipment reports to Fleet Services Division, Fuel Control."
+      "Incorrect. The borough court section supervisor is not the recipient named in the procedure.",
+      "Incorrect. The procedure specifically names Fleet Services Division, Fuel Control.",
+      "Correct. It identifies the exact unit and section designated by step 40.",
+      "Incorrect. The Operations Coordinator is not the designated recipient for this equipment defect report."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official NYPD PG 202-18; replaces Special Operations Lieutenant duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 5, step 40."
   },
   {
     "id": "pg20227-21",
@@ -12023,51 +12023,51 @@
   },
   {
     "id": "pg20227-22",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 41",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer — CPR System Roll Call",
-    "difficulty": "Medium",
-    "prompt": "Before the incoming platoon begins duty, what must the desk officer do regarding CPR System Roll Call?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=33",
+    "topic": "CPR System Roll Call updates before incoming platoon",
+    "difficulty": "Expert",
+    "prompt": "The desk officer has received several post and personnel changes during the tour. The incoming platoon is scheduled to begin shortly. The desk officer plans to update CPR System Roll Call after the incoming platoon completes roll call. What does PG 202-18 require?",
     "choices": [
-      "Make all required entries and corresponding changes before the incoming platoon starts.",
-      "Have the operations coordinator make changes after the tour.",
-      "Update only changes involving RMPs.",
-      "Wait until the incoming platoon completes roll call."
+      "Make all required entries and corresponding changes on CPR System Roll Call before the incoming platoon starts.",
+      "Have the Operations Coordinator make the changes after the tour.",
+      "Update only changes involving RMPs; other changes may be entered later.",
+      "Wait until the incoming platoon completes roll call and then reconcile the changes."
     ],
     "correct": 0,
-    "explanation": "202-18, 41, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Make all required entries and corresponding changes before the incoming platoon starts.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "explanation": "PG 202-18, step 41, requires the desk officer to make required entries and corresponding changes on CPR System Roll Call prior to the start of the incoming platoon. The timing is before the incoming platoon begins, not after its roll call or at the end of the tour.",
     "why": [
-      "Correct. Step 41 requires required entries and corresponding changes on CPR System Roll Call before the incoming platoon begins.",
-      "Incorrect. The desk officer is responsible for the updates.",
-      "Incorrect. The requirement is not limited to RMP changes.",
-      "Incorrect. The updates must be completed before the incoming platoon starts."
+      "Correct. It states the responsible member, the required updates, and the deadline before the incoming platoon starts.",
+      "Incorrect. The procedure assigns the update duty to the desk officer and does not defer it to the Operations Coordinator.",
+      "Incorrect. The step covers all required entries and corresponding changes, not only RMP-related changes.",
+      "Incorrect. The required timing is prior to the incoming platoon's start, not after roll call."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Legacy ID retained to preserve user progress; topic corrected. Checked against current PG 202-18, effective 06/02/26, R.O.48, step 41."
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 5, step 41."
   },
   {
     "id": "pg20227-23",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 36",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Special operations lieutenant",
-    "difficulty": "Medium",
-    "prompt": "How must the desk officer verify the command receptionist’s arrival and departure?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "topic": "Command receptionist arrival and departure verification",
+    "difficulty": "Hard",
+    "prompt": "The command receptionist arrives and departs during the desk officer's tour. The desk officer confirms both times verbally with the Operations Coordinator but makes no signature on the timekeeping document. What does PG 202-18 require?",
     "choices": [
-      "Have the receptionist sign the Telephone Dispatch Log.",
-      "Confirm the times verbally with the operations coordinator.",
-      "Sign the Personnel Schedule and Time Sheet.",
-      "Make a Command Log entry only."
+      "Record the times only in the Telephone Dispatch Log.",
+      "Make a Command Log entry; the Personnel Schedule and Time Sheet need not be signed.",
+      "Have the receptionist sign the Interrupted Patrol Log instead.",
+      "Verify the receptionist's arrival and departure by signing the Personnel Schedule and Time Sheet."
     ],
-    "correct": 2,
-    "explanation": "202-18, 36, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Sign the Personnel Schedule and Time Sheet.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 3,
+    "explanation": "PG 202-18, step 36, requires the desk officer to verify the command receptionist's arrival and departure by signing the Personnel Schedule and Time Sheet. Verbal confirmation or an entry in another log does not replace the specified signature.",
     "why": [
-      "Incorrect. The Telephone Dispatch Log is unrelated to receptionist timekeeping.",
-      "Incorrect. Verbal confirmation does not replace the required signature.",
-      "Correct. Step 36 requires the desk officer to verify arrival and departure by signing the Personnel Schedule and Time Sheet.",
-      "Incorrect. The Command Log is not the specified verification record."
+      "Incorrect. The Telephone Dispatch Log serves a separate purpose and is not the specified timekeeping record.",
+      "Incorrect. A Command Log entry does not replace the signature required on the Personnel Schedule and Time Sheet.",
+      "Incorrect. The Interrupted Patrol Log records members entering the command and is not the receptionist timekeeping record.",
+      "Correct. It identifies the required verification record and the desk officer's signature responsibility."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official NYPD PG 202-18; replaces Special Operations Lieutenant duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 36."
   },
   {
     "id": "pg20227-24",
