@@ -3264,28 +3264,28 @@
   },
   {
     "id": "pgx030-2",
-    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, para. 6",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Emergency response",
-    "difficulty": "Hard",
-    "prompt": "An RMP hears a serious police emergency five blocks away that was directed to another unit across a borough line. What does PG 202-02 require?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
+    "topic": "Five-block serious-emergency response across command boundaries",
+    "difficulty": "Expert",
+    "prompt": "An RMP is operating near a precinct and borough boundary when Communications broadcasts a serious police emergency five blocks away. The message is directed to a different RMP in another borough. The assigned operator believes the unit must remain in its sector because another car was designated. What does PG 202-02 require?",
     "choices": [
-      "Only if the responding RMP is the closest car in its precinct.",
-      "Regardless of sector, precinct, and borough boundaries.",
-      "Only if the dispatcher specifically redirects the RMP.",
-      "Only if the emergency is in the assigned sector."
+      "Remain in the assigned sector unless Communications specifically redirects the RMP.",
+      "Respond only if the other RMP acknowledges that it cannot handle the assignment.",
+      "Respond to the serious police emergency within five blocks even though the message is directed to another car and the location is across sector, precinct, and borough boundaries.",
+      "Notify the desk officer and wait for a supervisor's permission because the emergency is outside the assigned precinct."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 6: “Respond to messages of serious police emergency within five blocks of location even if messages are directed to another car, regardless of sector, precinct and borough boundaries.” The correct choice reflects this requirement.",
+    "correct": 2,
+    "explanation": "PG 202-02, paragraph 6, requires an RMP to respond to messages of serious police emergency within five blocks of the location even when the message is directed to another car. The obligation applies regardless of sector, precinct, and borough boundaries. It is not conditioned on a separate redirection or the other car's inability to respond.",
     "why": [
-      "Incorrect. PG 202-02, paragraph 6: “Respond to messages of serious police emergency within five blocks of location even if messages are directed to another car, regardless of sector, precinct and borough boundaries.” This choice does not match the quoted PG requirement: “Only if the responding RMP is the closest car in its precinct.”.",
-      "Correct. PG 202-02, paragraph 6: “Respond to messages of serious police emergency within five blocks of location even if messages are directed to another car, regardless of sector, precinct and borough boundaries.”",
-      "Incorrect. PG 202-02, paragraph 6: “Respond to messages of serious police emergency within five blocks of location even if messages are directed to another car, regardless of sector, precinct and borough boundaries.” This choice does not match the quoted PG requirement: “Only if the dispatcher specifically redirects the RMP.”.",
-      "Incorrect. PG 202-02, paragraph 6: “Respond to messages of serious police emergency within five blocks of location even if messages are directed to another car, regardless of sector, precinct and borough boundaries.” This choice does not match the quoted PG requirement: “Only if the emergency is in the assigned sector.”."
+      "Incorrect. The procedure expressly requires response despite the message being directed to another car and regardless of boundaries.",
+      "Incorrect. The procedure does not make response dependent on the designated car's acknowledgment or inability to respond.",
+      "Correct. It applies the five-block trigger and each expressly stated assignment/boundary override.",
+      "Incorrect. The cross-boundary response is expressly required; paragraph 6 does not impose the stated prior-permission condition."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 6."
   },
   {
     "id": "pgx031-1",
@@ -3314,28 +3314,28 @@
   },
   {
     "id": "pgx031-2",
-    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, para. 7",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Radio safety",
-    "difficulty": "Hard",
-    "prompt": "An RMP approaches an electric blasting operation. Which restriction applies to the operator?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
+    "topic": "Electric blasting caps and radio-transmission exclusion zone",
+    "difficulty": "Expert",
+    "prompt": "An RMP is approaching a location where an electric blasting operation is underway. A member proposes transmitting by radio while parked 100 feet away and says the restriction applies only to carrying blasting caps inside the vehicle. Which statement is correct under PG 202-02?",
     "choices": [
-      "Carry caps only in the trunk and transmit within 50 feet.",
-      "Do not carry electric blasting caps in vehicles or transmit within 150 feet of an electric blasting operation.",
+      "Do not carry electric blasting caps in vehicles and do not transmit within 150 feet of any electric blasting operation.",
+      "Carry caps only in the trunk and avoid transmitting within 50 feet.",
       "Carry caps if the radio is turned off and transmit at 100 feet.",
-      "There is no restriction if the RMP is marked."
+      "There is no restriction if the RMP is marked and parked."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 7: “Do not carry electric blasting caps in vehicles or transmit within 150 feet of any electric blasting operation.” The correct choice reflects this requirement.",
+    "correct": 0,
+    "explanation": "PG 202-02, paragraph 7, contains two separate prohibitions: do not carry electric blasting caps in vehicles, and do not transmit within 150 feet of any electric blasting operation. The transmission restriction is not limited to moving vehicles or unmarked cars.",
     "why": [
-      "Incorrect. PG 202-02, paragraph 7: “Do not carry electric blasting caps in vehicles or transmit within 150 feet of any electric blasting operation.” This choice does not match the quoted PG requirement: “Carry caps only in the trunk and transmit within 50 feet.”.",
-      "Correct. PG 202-02, paragraph 7: “Do not carry electric blasting caps in vehicles or transmit within 150 feet of any electric blasting operation.”",
-      "Incorrect. PG 202-02, paragraph 7: “Do not carry electric blasting caps in vehicles or transmit within 150 feet of any electric blasting operation.” This choice does not match the quoted PG requirement: “Carry caps if the radio is turned off and transmit at 100 feet.”.",
-      "Incorrect. PG 202-02, paragraph 7: “Do not carry electric blasting caps in vehicles or transmit within 150 feet of any electric blasting operation.” This choice does not match the quoted PG requirement: “There is no restriction if the RMP is marked.”."
+      "Correct. It states both independent prohibitions and the exact 150-foot transmission distance.",
+      "Incorrect. The procedure prohibits carrying caps in vehicles at all; the 50-foot distance is not the stated transmission limit.",
+      "Incorrect. Turning off the radio does not authorize carrying electric blasting caps in the vehicle, and 100 feet remains within the 150-foot transmission exclusion zone.",
+      "Incorrect. Marked status and being parked do not create exceptions to paragraph 7."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 7."
   },
   {
     "id": "pgx032-1",
@@ -3364,78 +3364,78 @@
   },
   {
     "id": "pgx032-2",
-    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, para. 8",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Vehicle readiness",
-    "difficulty": "Medium",
-    "prompt": "The RMP is being refueled during the tour. What readiness requirement applies?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
+    "topic": "Fueling and cleaning: radio-on and ready-for-use requirements",
+    "difficulty": "Expert",
+    "prompt": "An RMP stops at a fuel location within the assigned command. The operator proposes placing the car out of service and turning off the radio until fueling is complete. What does PG 202-02 require?",
     "choices": [
-      "Place the car out of service for every refueling.",
-      "Turn off the radio and remove the keys.",
-      "Leave the radio on and have the car ready for instant use.",
-      "Leave the vehicle unattended with the engine running."
+      "Turn the radio off and place the car out of service for every fueling stop, regardless of location.",
+      "Leave the radio on only when cleaning the car; fueling requires the RMP to be placed out of service.",
+      "The operator may decide whether the car remains available, but must notify Fleet Services after fueling.",
+      "Leave the radio on and keep the car ready for instant use while it is being cleaned or supplied with fuel; do not put the car out of service when fuel is obtained in the assigned command."
     ],
-    "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 8: “Leave radio on and have the car ready for instant use when car is being cleaned or supplied with fuel. Do not put car out of service if fuel is to be obtained in assigned command.” The correct choice reflects this requirement.",
+    "correct": 3,
+    "explanation": "PG 202-02, paragraph 8 and 8(a), requires the radio to remain on and the car to be ready for instant use when being cleaned or supplied with fuel. It specifically directs that the car not be placed out of service when fuel is obtained in the assigned command. Both requirements apply in this scenario.",
     "why": [
-      "Incorrect. PG 202-02, paragraph 8: “Leave radio on and have the car ready for instant use when car is being cleaned or supplied with fuel. Do not put car out of service if fuel is to be obtained in assigned command.” This choice does not match the quoted PG requirement: “Place the car out of service for every refueling.”.",
-      "Incorrect. PG 202-02, paragraph 8: “Leave radio on and have the car ready for instant use when car is being cleaned or supplied with fuel. Do not put car out of service if fuel is to be obtained in assigned command.” This choice does not match the quoted PG requirement: “Turn off the radio and remove the keys.”.",
-      "Correct. PG 202-02, paragraph 8: “Leave radio on and have the car ready for instant use when car is being cleaned or supplied with fuel. Do not put car out of service if fuel is to be obtained in assigned command.”",
-      "Incorrect. PG 202-02, paragraph 8: “Leave radio on and have the car ready for instant use when car is being cleaned or supplied with fuel. Do not put car out of service if fuel is to be obtained in assigned command.” This choice does not match the quoted PG requirement: “Leave the vehicle unattended with the engine running.”."
+      "Incorrect. This reverses the express direction in paragraph 8(a) and turns off the radio contrary to paragraph 8.",
+      "Incorrect. Paragraph 8 applies to both cleaning and fueling, not cleaning alone.",
+      "Incorrect. The procedure does not leave the decision to operator discretion or assign the notification to Fleet Services.",
+      "Correct. It states the ready-for-use requirement and the specific in-command fueling restriction."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraphs 8 and 8(a)."
   },
   {
     "id": "pgx033-1",
-    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 2, para. 9–10",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Patrol operations",
-    "difficulty": "Medium",
-    "prompt": "How should an operator approach an emergency scene?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
+    "topic": "Emergency response: due caution, siren use, and quiet approach",
+    "difficulty": "Expert",
+    "prompt": "An RMP is dispatched to a reported crime. The operator proposes using the siren continuously and approaching at maximum speed to alert everyone at the scene. Which approach does PG 202-02 direct?",
     "choices": [
-      "Approach loudly to alert all persons in the area.",
       "Use the siren continuously and approach every scene at maximum speed.",
+      "Proceed with due caution, avoid unnecessary siren use, and approach a reported crime scene quietly.",
       "Turn off all radio equipment and stop several blocks away.",
-      "With due caution; avoid unnecessary siren use and approach a reported crime scene quietly."
+      "Approach loudly to alert all persons in the area, regardless of the reported crime."
     ],
-    "correct": 3,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 9: “Avoid remaining in areas where radio reception is poor.” The correct choice reflects this requirement.",
+    "correct": 1,
+    "explanation": "PG 202-02, paragraph 10, directs the operator to proceed to an emergency with due caution, not use the siren unnecessarily, and approach a reported crime scene quietly. The rule balances safe response with avoiding unnecessary warning to persons at a reported crime scene.",
     "why": [
-      "Incorrect. PG 202-02, paragraph 9: “Avoid remaining in areas where radio reception is poor.” This choice does not match the quoted PG requirement: “Approach loudly to alert all persons in the area.”.",
-      "Incorrect. PG 202-02, paragraph 9: “Avoid remaining in areas where radio reception is poor.” This choice does not match the quoted PG requirement: “Use the siren continuously and approach every scene at maximum speed.”.",
-      "Incorrect. PG 202-02, paragraph 9: “Avoid remaining in areas where radio reception is poor.” This choice does not match the quoted PG requirement: “Turn off all radio equipment and stop several blocks away.”.",
-      "Correct. PG 202-02, paragraph 9: “Avoid remaining in areas where radio reception is poor.”"
+      "Incorrect. The procedure does not direct continuous siren use or maximum-speed driving; it requires due caution and restraint in siren use.",
+      "Correct. It includes all three elements of paragraph 10: due caution, no unnecessary siren, and quiet approach to a reported crime scene.",
+      "Incorrect. Paragraph 10 does not direct turning off radio equipment or stopping several blocks away.",
+      "Incorrect. A quiet approach is specifically directed for a reported crime scene; alerting all persons is contrary to that instruction."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 10."
   },
   {
     "id": "pgx033-2",
-    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 2, para. 9–10",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Patrol operations",
-    "difficulty": "Medium",
-    "prompt": "An RMP is responding to a reported crime. What approach is directed by the PG?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
+    "topic": "Reported crime approach versus general emergency response",
+    "difficulty": "Expert",
+    "prompt": "An RMP responds to a serious police emergency. The operator uses due caution but activates the siren continuously even after the immediate emergency phase has passed and the unit approaches a reported crime scene. What does PG 202-02 require?",
     "choices": [
+      "Keep the siren on continuously until the unit reaches the scene, regardless of circumstances.",
       "Turn off all radio equipment and stop several blocks away.",
-      "Approach loudly to alert all persons in the area.",
-      "With due caution; avoid unnecessary siren use and approach a reported crime scene quietly.",
-      "Use the siren continuously and approach every scene at maximum speed."
+      "Use the siren only when necessary and approach the reported crime scene quietly, while continuing to proceed with due caution.",
+      "Approach loudly to alert all persons in the area, regardless of the reported crime."
     ],
     "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 9: “Avoid remaining in areas where radio reception is poor.” The correct choice reflects this requirement.",
+    "explanation": "PG 202-02, paragraph 10, requires due caution in responding to an emergency, prohibits unnecessary siren use, and directs a quiet approach to a reported crime scene. The fact that the original call was a serious emergency does not authorize unnecessary siren use throughout the entire approach.",
     "why": [
-      "Incorrect. PG 202-02, paragraph 9: “Avoid remaining in areas where radio reception is poor.” This choice does not match the quoted PG requirement: “Turn off all radio equipment and stop several blocks away.”.",
-      "Incorrect. PG 202-02, paragraph 9: “Avoid remaining in areas where radio reception is poor.” This choice does not match the quoted PG requirement: “Approach loudly to alert all persons in the area.”.",
-      "Correct. PG 202-02, paragraph 9: “Avoid remaining in areas where radio reception is poor.”",
-      "Incorrect. PG 202-02, paragraph 9: “Avoid remaining in areas where radio reception is poor.” This choice does not match the quoted PG requirement: “Use the siren continuously and approach every scene at maximum speed.”."
+      "Incorrect. The procedure says not to use the siren unnecessarily; continuous use regardless of circumstances is inconsistent with that direction.",
+      "Incorrect. The procedure does not direct turning off the radio or stopping several blocks away.",
+      "Correct. It distinguishes emergency response from the later approach to a reported crime scene and preserves the three paragraph 10 requirements.",
+      "Incorrect. The paragraph directs a quiet approach to a reported crime scene, not an unnecessarily loud arrival."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 10."
   },
   {
     "id": "pgx034-1",
@@ -3464,28 +3464,28 @@
   },
   {
     "id": "pgx034-2",
-    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 2, para. 11",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Sector control",
-    "difficulty": "Medium",
-    "prompt": "An operator wants to take the RMP out of sector for a non-emergency repair. What approval is required?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
+    "topic": "Authorized removal of RMP from assigned sector",
+    "difficulty": "Expert",
+    "prompt": "A patrol supervisor directs an RMP to leave its assigned sector for a non-emergency task. Later, the operator is asked to take the vehicle to a repair facility without first obtaining desk-officer permission. Which statement correctly distinguishes the authorized grounds for leaving the sector?",
     "choices": [
-      "When directed by competent authority, answering an emergency call, or for servicing/repair/cleaning with desk officer permission.",
-      "Whenever the operator wishes to refuel outside the command.",
-      "Only after the end of the tour.",
-      "Whenever a neighboring sector requests informal assistance."
+      "An RMP may leave when directed by competent authority, answering an emergency call, or for required servicing, repairs, or cleaning with permission of the desk officer.",
+      "An RMP may leave only for an emergency call; servicing and repairs are never permitted outside the sector.",
+      "Any officer assigned to the RMP may leave the sector for any police purpose without direction or permission.",
+      "A vehicle may leave for servicing only with Fleet Services permission; direction by competent authority is not a separate basis."
     ],
     "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 11: “Take RMP car out of assigned sector when directed by competent authority, answering an emergency call, or servicing, repairing or cleaning required, with permission of desk officer.” The correct choice reflects this requirement.",
+    "explanation": "PG 202-02, paragraph 11, lists three bases for taking an RMP outside its assigned sector: direction by competent authority, answering an emergency call, and required servicing, repairing, or cleaning with permission of the desk officer. The permission condition is specifically attached to the servicing/repair/cleaning basis.",
     "why": [
-      "Correct. PG 202-02, paragraph 11: “Take RMP car out of assigned sector when directed by competent authority, answering an emergency call, or servicing, repairing or cleaning required, with permission of desk officer.”",
-      "Incorrect. PG 202-02, paragraph 11: “Take RMP car out of assigned sector when directed by competent authority, answering an emergency call, or servicing, repairing or cleaning required, with permission of desk officer.” This choice does not match the quoted PG requirement: “Whenever the operator wishes to refuel outside the command.”.",
-      "Incorrect. PG 202-02, paragraph 11: “Take RMP car out of assigned sector when directed by competent authority, answering an emergency call, or servicing, repairing or cleaning required, with permission of desk officer.” This choice does not match the quoted PG requirement: “Only after the end of the tour.”.",
-      "Incorrect. PG 202-02, paragraph 11: “Take RMP car out of assigned sector when directed by competent authority, answering an emergency call, or servicing, repairing or cleaning required, with permission of desk officer.” This choice does not match the quoted PG requirement: “Whenever a neighboring sector requests informal assistance.”."
+      "Correct. It lists all three grounds and preserves the desk-officer permission condition for servicing, repairs, or cleaning.",
+      "Incorrect. It omits the separate competent-authority direction and servicing/repair/cleaning bases.",
+      "Incorrect. The procedure does not authorize unrestricted departures by any assigned officer.",
+      "Incorrect. The procedure specifically identifies desk-officer permission for the servicing/repair/cleaning basis."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 11."
   },
   {
     "id": "pgx035-1",
@@ -3514,28 +3514,28 @@
   },
   {
     "id": "pgx035-2",
-    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 2, para. 12–13",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Patrol operations",
-    "difficulty": "Easy",
-    "prompt": "A sergeant asks how the operator should use the RMP during routine patrol. Which answer is correct?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
+    "topic": "Constant patrol of assigned sector",
+    "difficulty": "Expert",
+    "prompt": "An RMP operator remains stationary for most of the tour unless Communications transmits a specific assignment. The operator argues that patrol is unnecessary when the sector has had no recent radio runs. What does PG 202-02 require?",
     "choices": [
-      "Remain stationary unless assigned a radio run.",
-      "Constantly patrol it and avoid unnecessarily leaving the car unattended.",
-      "Patrol only the perimeter streets.",
-      "Leave the car unattended whenever conducting a brief interview."
+      "Remain stationary unless a radio assignment is transmitted.",
+      "Patrol only the perimeter streets and avoid the interior of the sector.",
+      "Leave the car unattended whenever conducting a brief interview.",
+      "Constantly patrol the assigned sector; the duty is not limited to responding to dispatched radio runs."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 12: “Constantly patrol assigned sector.” The correct choice reflects this requirement.",
+    "correct": 3,
+    "explanation": "PG 202-02, paragraph 12, directs the operator to constantly patrol the assigned sector. This is an ongoing patrol responsibility and is not limited to responding to dispatched assignments or perimeter streets.",
     "why": [
-      "Incorrect. PG 202-02, paragraph 12: “Constantly patrol assigned sector.” This choice does not match the quoted PG requirement: “Remain stationary unless assigned a radio run.”.",
-      "Correct. PG 202-02, paragraph 12: “Constantly patrol assigned sector.”",
-      "Incorrect. PG 202-02, paragraph 12: “Constantly patrol assigned sector.” This choice does not match the quoted PG requirement: “Patrol only the perimeter streets.”.",
-      "Incorrect. PG 202-02, paragraph 12: “Constantly patrol assigned sector.” This choice does not match the quoted PG requirement: “Leave the car unattended whenever conducting a brief interview.”."
+      "Incorrect. The procedure requires constant patrol, not merely stationary availability for dispatched calls.",
+      "Incorrect. The procedure does not restrict patrol to perimeter streets.",
+      "Incorrect. Vehicle security is separately addressed in paragraph 13; leaving the car unattended unnecessarily is not a substitute for constant patrol.",
+      "Correct. It states the ongoing patrol duty and rejects a radio-run prerequisite."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 12."
   },
   {
     "id": "pgx036-1",
@@ -3564,28 +3564,28 @@
   },
   {
     "id": "pgx036-2",
-    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 2, para. 13(a)–(b)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Vehicle security",
-    "difficulty": "Medium",
-    "prompt": "The operator exits the RMP to answer a call. What security steps are required?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
+    "topic": "RMP security when operator leaves vehicle to answer call",
+    "difficulty": "Expert",
+    "prompt": "The operator exits an RMP to answer a call. The operator plans to leave the keys in the ignition, lock the doors, and leave the portable radio inside because the vehicle is only unattended briefly. What does PG 202-02 require?",
     "choices": [
-      "Leave the keys in the ignition and secure only the radio.",
+      "Leave the keys in the ignition if the doors are locked and take the portable radio only when the call is outside the sector.",
+      "Do not unnecessarily leave the car unattended; when answering a call, remove the keys and lock the car, and do not leave the portable radio in the vehicle.",
       "Leave the car unlocked but take the portable radio.",
-      "Leave both keys and portable radio in the vehicle.",
-      "Remove the keys and lock the car; do not leave the portable radio in the car."
+      "Leave both keys and portable radio in the vehicle if the operator will return within five minutes."
     ],
-    "correct": 3,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 13: “Do not unnecessarily leave the car unattended. Remove keys and lock car when answering call. Do not leave portable radio in car.” The correct choice reflects this requirement.",
+    "correct": 1,
+    "explanation": "PG 202-02, paragraph 13(a)-(b), directs members not to unnecessarily leave the car unattended; when answering a call, remove the keys and lock the car, and do not leave the portable radio in the vehicle. The brief duration of the absence does not create an exception.",
     "why": [
-      "Incorrect. PG 202-02, paragraph 13: “Do not unnecessarily leave the car unattended. Remove keys and lock car when answering call. Do not leave portable radio in car.” This choice does not match the quoted PG requirement: “Leave the keys in the ignition and secure only the radio.”.",
-      "Incorrect. PG 202-02, paragraph 13: “Do not unnecessarily leave the car unattended. Remove keys and lock car when answering call. Do not leave portable radio in car.” This choice does not match the quoted PG requirement: “Leave the car unlocked but take the portable radio.”.",
-      "Incorrect. PG 202-02, paragraph 13: “Do not unnecessarily leave the car unattended. Remove keys and lock car when answering call. Do not leave portable radio in car.” This choice does not match the quoted PG requirement: “Leave both keys and portable radio in the vehicle.”.",
-      "Correct. PG 202-02, paragraph 13: “Do not unnecessarily leave the car unattended. Remove keys and lock car when answering call. Do not leave portable radio in car.”"
+      "Incorrect. The procedure requires removal of the keys and does not condition taking the portable radio on whether the call is outside the sector.",
+      "Correct. It includes all three security directions and applies them to leaving the RMP to answer a call.",
+      "Incorrect. The car must be locked and the keys removed; taking the radio alone is incomplete.",
+      "Incorrect. The procedure does not provide a five-minute exception for leaving keys or the portable radio in the vehicle."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 13(a)-(b)."
   },
   {
     "id": "pgx037-1",
@@ -3614,28 +3614,28 @@
   },
   {
     "id": "pgx037-2",
-    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 2, para. 14",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Emergency scene",
-    "difficulty": "Medium",
-    "prompt": "An operator arrives at a scene where emergency apparatus must enter. What positioning principle applies?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
+    "topic": "Emergency scene RMP positioning and apparatus access",
+    "difficulty": "Expert",
+    "prompt": "An RMP arrives at an emergency scene where fire and EMS apparatus must enter and maneuver. The operator parks in the only available apparatus access lane because it is closest to the incident. Which positioning rule applies under PG 202-02?",
     "choices": [
-      "At the closest curb regardless of access.",
-      "Across the only available emergency access lane.",
-      "So it does not obstruct, or become blocked by, emergency apparatus.",
-      "Directly in front of the fire apparatus."
+      "Park at the closest curb regardless of apparatus access.",
+      "Park across the only available emergency access lane to preserve a view of the scene.",
+      "Position the RMP to avoid obstructing emergency apparatus or being blocked by it.",
+      "Position directly in front of the fire apparatus so the RMP remains visible."
     ],
     "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 14: “Position car at scene of an emergency to avoid obstructing, or being blocked by, emergency apparatus.” The correct choice reflects this requirement.",
+    "explanation": "PG 202-02, paragraph 14, directs the operator to position the RMP at an emergency scene so it does not obstruct or become blocked by emergency apparatus. The nearest position is not appropriate if it interferes with access or maneuvering.",
     "why": [
-      "Incorrect. PG 202-02, paragraph 14: “Position car at scene of an emergency to avoid obstructing, or being blocked by, emergency apparatus.” This choice does not match the quoted PG requirement: “At the closest curb regardless of access.”.",
-      "Incorrect. PG 202-02, paragraph 14: “Position car at scene of an emergency to avoid obstructing, or being blocked by, emergency apparatus.” This choice does not match the quoted PG requirement: “Across the only available emergency access lane.”.",
-      "Correct. PG 202-02, paragraph 14: “Position car at scene of an emergency to avoid obstructing, or being blocked by, emergency apparatus.”",
-      "Incorrect. PG 202-02, paragraph 14: “Position car at scene of an emergency to avoid obstructing, or being blocked by, emergency apparatus.” This choice does not match the quoted PG requirement: “Directly in front of the fire apparatus.”."
+      "Incorrect. Proximity does not override the requirement to preserve emergency apparatus access.",
+      "Incorrect. Blocking the only apparatus access lane directly conflicts with paragraph 14.",
+      "Correct. It states both sides of the positioning requirement: do not obstruct apparatus and do not become blocked by it.",
+      "Incorrect. Parking in front of fire apparatus may obstruct its movement and is contrary to the procedure."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 14."
   },
   {
     "id": "pgx038-1",
