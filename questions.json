@@ -15999,10 +15999,10 @@
     "correct": 1,
     "explanation": "PG 214-06 directs use of 10-97S when transporting a homeless individual to a shelter for any reason.",
     "why": [
-      "Incorrect. 10-99T3. is not the rule in PG 214-06; the procedure requires 10-97S..",
-      "Correct. PG 214-06 directs use of 10-97S when transporting a homeless individual to a shelter for any reason.",
-      "Incorrect. 10-13. is not the rule in PG 214-06; the procedure requires 10-97S..",
-      "Incorrect. 10-85. is not the rule in PG 214-06; the procedure requires 10-97S.."
+      "Incorrect. 10-99T3 is a different radio code and does not identify the shelter-transport activity described in PG 214-06.",
+      "Correct. PG 214-06 directs use of 10-97S when transporting a homeless individual to a shelter, regardless of the reason for the transport.",
+      "Incorrect. 10-13 is an emergency-assistance code, not the shelter-transport code specified by PG 214-06.",
+      "Incorrect. 10-85 is not the code assigned by PG 214-06 for transporting a homeless individual to a shelter."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 214-06; effective revision checked."
@@ -16023,10 +16023,10 @@
     "correct": 2,
     "explanation": "PG 214-06 specifically directs that homeless male individuals in Queens be transported to the 30th Street Men's Shelter.",
     "why": [
-      "Incorrect. The nearest shelter in any borough, without exception. is not the rule in PG 214-06; the procedure requires The 30th Street Men's Shelter..",
-      "Incorrect. The nearest hospital emergency department. is not the rule in PG 214-06; the procedure requires The 30th Street Men's Shelter..",
+      "Incorrect. The procedure identifies a specific destination for homeless male individuals in Queens rather than an unrestricted nearest-shelter rule.",
+      "Incorrect. The scenario concerns an individual accepting shelter, not a person requiring hospital emergency care.",
       "Correct. PG 214-06 specifically directs that homeless male individuals in Queens be transported to the 30th Street Men's Shelter.",
-      "Incorrect. The precinct station house until the next tour. is not the rule in PG 214-06; the procedure requires The 30th Street Men's Shelter.."
+      "Incorrect. The procedure identifies a shelter destination; it does not direct temporary detention at the precinct until the next tour."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 214-06; effective revision checked."
@@ -16047,10 +16047,10 @@
     "correct": 3,
     "explanation": "PG 214-06 directs members to state in Details that the individual is not sick or injured, but is homeless.",
     "why": [
-      "Incorrect. That the individual refused all services, regardless of what occurred. is not the rule in PG 214-06; the procedure requires That the individual is not sick or injured, but is homeless..",
-      "Incorrect. Only the member's radio call sign. is not the rule in PG 214-06; the procedure requires That the individual is not sick or injured, but is homeless..",
-      "Incorrect. That the individual was arrested, even if no arrest occurred. is not the rule in PG 214-06; the procedure requires That the individual is not sick or injured, but is homeless..",
-      "Correct. PG 214-06 directs members to state in Details that the individual is not sick or injured, but is homeless."
+      "Incorrect. The Details section must accurately state the individual's status; it does not presume a refusal of services.",
+      "Incorrect. A radio call sign does not document the required reason and nature of the contact.",
+      "Incorrect. The entry must not state that an arrest occurred when no arrest was made; the specified description is that the person is not sick or injured but is homeless.",
+      "Correct. PG 214-06 directs the member to state in the Details section that the individual is not sick or injured, but is homeless."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 214-06; effective revision checked."
@@ -16071,10 +16071,10 @@
     "correct": 0,
     "explanation": "PG 214-06 requires documentation of shelter-transport requests and whether offered services were accepted or refused.",
     "why": [
-      "Correct. PG 214-06 requires documentation of shelter-transport requests and whether offered services were accepted or refused.",
-      "Incorrect. Only estimated age and clothing. is not the rule in PG 214-06; the procedure requires Whether shelter transportation was requested and whether services were offered and accepted or refused..",
-      "Incorrect. Only whether a supervisor was contacted. is not the rule in PG 214-06; the procedure requires Whether shelter transportation was requested and whether services were offered and accepted or refused..",
-      "Incorrect. Only the number of prior arrests. is not the rule in PG 214-06; the procedure requires Whether shelter transportation was requested and whether services were offered and accepted or refused.."
+      "Correct. The Details section must reflect whether shelter transportation was requested and whether offered services were accepted or refused; this documents the actual service decision.",
+      "Incorrect. Age and clothing may help identify a person but do not replace the required information about shelter transport and services offered/accepted/refused.",
+      "Incorrect. A supervisor-contact notation does not document the service request and the individual's response required by the procedure.",
+      "Incorrect. Prior arrests are not the service-related details specified for this AIDED REPORT entry."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 214-06; effective revision checked."
@@ -16095,10 +16095,10 @@
     "correct": 1,
     "explanation": "PG 214-06 requires an AIDED REPORT unless an arrest is effected or a summons is issued; then the appropriate arrest or summons paperwork is prepared.",
     "why": [
-      "Incorrect. Prepare both an AIDED REPORT and arrest worksheet in every case. is not the rule in PG 214-06; the procedure requires Prepare the appropriate summons paperwork rather than an AIDED REPORT for that contact..",
-      "Correct. PG 214-06 requires an AIDED REPORT unless an arrest is effected or a summons is issued; then the appropriate arrest or summons paperwork is prepared.",
-      "Incorrect. Do not document the contact because a summons was issued. is not the rule in PG 214-06; the procedure requires Prepare the appropriate summons paperwork rather than an AIDED REPORT for that contact..",
-      "Incorrect. Prepare only a digital Activity Log entry. is not the rule in PG 214-06; the procedure requires Prepare the appropriate summons paperwork rather than an AIDED REPORT for that contact.."
+      "Incorrect. When a summons is issued, the appropriate summons paperwork is prepared; the procedure does not require an AIDED REPORT and arrest worksheet in every case.",
+      "Correct. PG 214-06 requires an AIDED REPORT unless an arrest is effected or a summons is issued; in those cases the appropriate arrest or summons paperwork is prepared.",
+      "Incorrect. Issuing a summons does not eliminate documentation; it changes which paperwork is prepared.",
+      "Incorrect. A digital Activity Log entry alone does not replace the appropriate summons paperwork."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 214-06; effective revision checked."
