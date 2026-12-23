@@ -709,195 +709,195 @@
   },
   {
     "id": "pg212129-03",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 9, desk officer steps 29(a)–(b)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer arrest documentation oversight",
-    "difficulty": "Hard",
-    "prompt": "A prisoner is charged with criminal possession of a controlled substance with intent to sell. What must the desk officer ascertain is documented in the ON-LINE BOOKING SYSTEM ARREST WORKSHEET?",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
+    "topic": "Desk officer review: seller determination in arrest worksheet",
+    "difficulty": "Expert",
+    "prompt": "A prisoner is charged with criminal possession of a controlled substance with intent to sell. The arresting officer's worksheet lists the charge but does not state whether the prisoner is a seller or explain the basis for that conclusion. What must the desk officer ensure before approving the arrest packet?",
     "choices": [
-      "A statement that the prisoner is a seller and the reasons for that conclusion in the narrative block.",
-      "Only the quantity of controlled substance recovered.",
-      "A seller designation in the Command Log only.",
-      "A seller statement only if the prisoner admits selling."
+      "The Command Log contains only the prisoner's name and charge.",
+      "The Complaint Report lists the quantity recovered, which replaces any seller determination in the worksheet.",
+      "The ON-LINE BOOKING SYSTEM ARREST WORKSHEET narrative states that the prisoner is a seller and includes the reasons for that conclusion.",
+      "The arresting officer obtains a written admission from the prisoner before the worksheet may be completed."
     ],
-    "correct": 0,
-    "explanation": "PG 208-03, step 29(a), requires the worksheet narrative to state that the prisoner is a seller and include the reasons for that conclusion when charged with the specified intent-to-sell or unlawful-sale offenses.",
+    "correct": 2,
+    "explanation": "PG 208-03, step 29(a), requires a statement in the narrative block of the ON-LINE BOOKING SYSTEM ARREST WORKSHEET that a prisoner charged with criminal possession of a controlled substance with intent to sell or unlawful sale is a seller, together with the reasons for that conclusion. Listing the charge or quantity alone does not satisfy this documentation requirement.",
     "why": [
-      "Correct. The procedure requires both the seller statement and reasons in the worksheet narrative.",
-      "Incorrect. Quantity alone does not satisfy the seller determination and reasons requirement.",
-      "Incorrect. The required location is the worksheet narrative block, not only the Command Log.",
-      "Incorrect. The requirement is tied to the charge and facts, not solely to an admission."
+      "Incorrect. The required entry is in the worksheet narrative, not merely a Command Log entry.",
+      "Incorrect. The procedure requires the seller determination and reasons in the worksheet narrative; quantity alone does not replace it.",
+      "Correct. It identifies the required seller statement, the narrative location, and the need to include reasons for the conclusion.",
+      "Incorrect. The procedure does not require a written admission; the narrative must state the conclusion and reasons supporting it."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced facial-recognition material held for routing reconciliation with current Sergeant/Desk Officer arrest-documentation duties; verified against PG 208-03."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 9, desk officer step 29(a)."
   },
   {
     "id": "pg212129-04",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 9, desk officer steps 29(a)–(b)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer arrest documentation oversight",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
+    "topic": "Desk officer review: complete arrestee contact information",
     "difficulty": "Hard",
-    "prompt": "During arrest processing, which contact information must the desk officer ensure is entered on all appropriate forms?",
+    "prompt": "During arrest processing, the desk officer sees that the arrest worksheet contains the arrestee's residence address but no preferred mailing address, telephone numbers, or email address. The desk officer considers the entry complete because the arrestee provided a residence address. What must be ensured under PG 208-03?",
     "choices": [
-      "Only the arresting officer’s telephone number.",
-      "Contact information only when the arrestee receives a Desk Appearance Ticket.",
-      "Only the address on the arrestee’s driver license.",
-      "The arrestee’s residence/preferred mailing address and available telephone numbers or email."
+      "Contact information, including residence address, preferred mailing address, available cell/home/work numbers, and email address, is entered on all appropriate forms.",
+      "Only the address appearing on the arrestee's government identification is required.",
+      "Telephone numbers and email are entered only when a Desk Appearance Ticket is issued.",
+      "The arrestee's contact details are entered only on the Complaint Report, not on other appropriate forms."
     ],
-    "correct": 3,
-    "explanation": "PG 208-03, step 29(b), requires the desk officer to ascertain that arrestee contact information is entered on all appropriate forms, including residence address, preferred mailing address, phone numbers, and email.",
+    "correct": 0,
+    "explanation": "PG 208-03, step 29(b), requires the desk officer to ascertain that arrestee contact information is entered on all appropriate forms. The listed examples include residence address, preferred mailing address, cell/home/work telephone numbers, and email address. A residence address alone does not establish that all available contact information has been captured.",
     "why": [
-      "Incorrect. The required information concerns the arrestee, not the arresting officer.",
-      "Incorrect. The requirement applies to arrest processing generally, not only DAT cases.",
-      "Incorrect. The procedure is not limited to the address on a driver license.",
-      "Correct. It includes the arrestee contact details identified in step 29(b)."
+      "Correct. It includes the full range of contact details identified in step 29(b) and the requirement that they appear on all appropriate forms.",
+      "Incorrect. The procedure is not limited to the address on identification; it includes preferred mailing and available contact methods.",
+      "Incorrect. The step applies to arrest processing generally and is not limited to DAT cases.",
+      "Incorrect. The procedure says all appropriate forms, not only the Complaint Report."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced facial-recognition material held for routing reconciliation with current Sergeant/Desk Officer arrest-documentation duties; verified against PG 208-03."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 9, desk officer step 29(b)."
   },
   {
     "id": "pg212129-05",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 9, desk officer steps 29(c)–(d)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer arrest documentation oversight",
-    "difficulty": "Hard",
-    "prompt": "An arrest investigation identifies two civilian witnesses. What must the desk officer ascertain is recorded, and where?",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
+    "topic": "Desk officer review: witness contact information and report location",
+    "difficulty": "Expert",
+    "prompt": "An arrest investigation identifies two civilian witnesses. Their names and telephone numbers appear in the arresting officer's Activity Log, but their addresses are missing from the complaint paperwork. Which correction must the desk officer ensure under PG 208-03?",
     "choices": [
-      "Witnesses’ telephone numbers only on the arrest worksheet.",
-      "Witnesses’ names, addresses, and telephone numbers on the COMPLAINT REPORT or Omniform Complaint Revision, if prepared.",
-      "Witnesses’ names only in the Command Log.",
-      "Witness information only on a Property Clerk Invoice."
+      "Enter only the witnesses' names in the Command Log because the Activity Log already contains their telephone numbers.",
+      "Enter witness addresses only on the Property Clerk Invoice.",
+      "No additional entry is required if the witnesses have already been interviewed.",
+      "Enter each witness's name, address, and telephone number on the COMPLAINT REPORT or the OMNIFORM COMPLAINT REVISION, if one is prepared."
     ],
-    "correct": 1,
-    "explanation": "PG 208-03, step 29(c), requires witness names, addresses, and telephone numbers to be entered on the COMPLAINT REPORT or Omniform Complaint Revision, if prepared.",
+    "correct": 3,
+    "explanation": "PG 208-03, step 29(c), requires witness names, addresses, and telephone numbers to be entered on the COMPLAINT REPORT or the OMNIFORM COMPLAINT REVISION, if prepared. An Activity Log entry or the fact that a witness was interviewed does not replace the specified complaint-document entry.",
     "why": [
-      "Incorrect. The required location is the Complaint Report or Omniform Complaint Revision, not only the arrest worksheet.",
-      "Correct. It identifies all three witness details and the specified report locations.",
-      "Incorrect. A Command Log entry alone does not satisfy the required Complaint Report/Omniform entry.",
-      "Incorrect. A Property Clerk Invoice is not the designated record for witness contact information."
+      "Incorrect. A Command Log entry does not replace the required witness details on the Complaint Report or Omniform Complaint Revision.",
+      "Incorrect. A Property Clerk Invoice is not the designated location for witness contact information.",
+      "Incorrect. The requirement concerns documenting witness contact details, not whether an interview has already occurred.",
+      "Correct. It includes all three witness details and identifies the permitted complaint-document locations."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced facial-recognition material held for routing reconciliation with current Sergeant/Desk Officer arrest-documentation duties; verified against PG 208-03."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 9, desk officer step 29(c)."
   },
   {
     "id": "pg212129-06",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 9, desk officer steps 29(c)–(d)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer arrest documentation oversight",
-    "difficulty": "Hard",
-    "prompt": "A property invoice is prepared for valuable property other than a vehicle, and the property bears identifying marks. What must the desk officer ascertain is stated on the invoice?",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
+    "topic": "Desk officer review: valuable marked property and SPIU notification",
+    "difficulty": "Expert",
+    "prompt": "A property invoice is prepared for a valuable watch recovered during an arrest. The watch bears identifying marks, and the desk officer confirms that SPIU was contacted. The invoice says only 'SPIU notified' but omits who was contacted. What must be added?",
     "choices": [
-      "That the property was photographed and that the arresting officer approved the invoice.",
-      "Only the SPIU telephone number, without identifying the person notified.",
-      "That the property is valuable, contains identifying marks, and that SPIU was notified, including the name and rank/title of the person notified.",
-      "Only that the property was recovered and placed in the property locker."
+      "Only the serial number of the watch; the identity of the SPIU contact is not recorded.",
+      "A statement that the property is valuable, contains identifying marks, and that SPIU was notified, including the name and rank/title of the person at SPIU who was notified.",
+      "A statement that the property was photographed and that the arresting officer approved the invoice.",
+      "The SPIU telephone number only, without identifying the person contacted or describing the property."
     ],
-    "correct": 2,
-    "explanation": "PG 208-03, step 29(d), requires the Property Clerk Invoice to state that non-vehicle property is valuable, contains identifying marks, and that SPIU was notified, including the name and rank/title of the person notified.",
+    "correct": 1,
+    "explanation": "PG 208-03, step 29(d), requires the PROPERTY CLERK INVOICE to state that non-vehicle property is valuable, contains identifying marks, and that SPIU was notified. The entry must also include the name and rank/title of the person at SPIU who was notified. A generic 'SPIU notified' notation is incomplete.",
     "why": [
-      "Incorrect. The required statement concerns SPIU notification and property characteristics, not merely photographs or officer approval.",
-      "Incorrect. The invoice must identify the person at SPIU who was notified, including name and rank/title.",
-      "Correct. It contains all elements required by step 29(d).",
-      "Incorrect. Recovery and storage alone do not satisfy the required value, identifying-mark, and SPIU-notification details."
+      "Incorrect. A serial number does not replace the express invoice statements or identify the SPIU member notified.",
+      "Correct. It includes all three required property/notification details and the identity and rank/title of the SPIU contact.",
+      "Incorrect. Photography and officer approval are not the specified step 29(d) requirements.",
+      "Incorrect. The invoice must identify the person at SPIU notified, including name and rank/title, and describe the property's value and identifying marks."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced facial-recognition material held for routing reconciliation with current Sergeant/Desk Officer arrest-documentation duties; verified against PG 208-03."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 9, desk officer step 29(d)."
   },
   {
     "id": "pg212129-07",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 9, desk officer step 29(e)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer arrest documentation oversight",
-    "difficulty": "Hard",
-    "prompt": "An alarm was transmitted during an incident associated with an arrest. What must the desk officer ascertain is recorded on the COMPLAINT REPORT and PROPERTY CLERK INVOICE?",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
+    "topic": "Desk officer review: alarm information and outside-agency identification",
+    "difficulty": "Expert",
+    "prompt": "An alarm was transmitted and later cancelled during an incident associated with an arrest. The alarm originated from a police agency outside New York State. Which documentation must the desk officer ensure under PG 208-03?",
     "choices": [
-      "Only the time the alarm was cancelled on the arrest worksheet.",
-      "Only the alarm company’s telephone number in the Command Log.",
-      "No alarm information if the arresting officer did not personally hear the alarm.",
-      "Information concerning the alarm and the operator’s name; if transmitted by an agency other than New York State, include the state and police agency."
+      "Enter only the cancellation time in the Command Log; the operator's name is unnecessary.",
+      "Record the alarm only if the arresting officer personally heard it.",
+      "Enter alarm information, including the operator's name, on the COMPLAINT REPORT and PROPERTY CLERK INVOICE as required, and identify the state and police agency that transmitted the alarm.",
+      "Enter the alarm company's address on the Prisoner Roster and omit the transmitting agency."
     ],
-    "correct": 3,
-    "explanation": "PG 208-03, step 29(e), requires alarm information and the operator’s name on the Complaint Report and Property Clerk Invoice; if another state or police agency transmitted it, identify that state and agency.",
+    "correct": 2,
+    "explanation": "PG 208-03, step 29(e), requires information concerning alarms transmitted or cancelled, with the operator's name, on the COMPLAINT REPORT and PROPERTY CLERK INVOICE as required. If the alarm was transmitted by an agency other than a New York State agency, the state and police agency must also be included. The rule covers the alarm event, not only what the arresting officer personally heard.",
     "why": [
-      "Incorrect. The requirement includes alarm transmissions or cancellations and identifies the correct documents.",
-      "Incorrect. A Command Log telephone entry does not replace the specified report/invoice entries.",
-      "Incorrect. The entry is required based on the alarm event, not the arresting officer’s personal awareness.",
-      "Correct. It includes the required alarm details and additional identifying information for non-New York State agency transmissions."
+      "Incorrect. The procedure requires more than a cancellation time and expressly includes the operator's name on the specified documents.",
+      "Incorrect. The documentation requirement is not conditioned on the arresting officer personally hearing the alarm.",
+      "Correct. It includes alarm transmission/cancellation information, operator identity, both specified documents, and the additional state/agency identification for an out-of-state transmitter.",
+      "Incorrect. The Prisoner Roster is not the specified record, and the transmitting state and police agency must be identified when applicable."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced facial-recognition routing material with current Sergeant/Desk Officer arrest documentation duties; verified against PG 208-03."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 9, desk officer step 29(e)."
   },
   {
     "id": "pg212129-08",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 9, desk officer step 29(e)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer arrest documentation oversight",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
+    "topic": "Desk officer review: documenting absence of an alarm",
     "difficulty": "Hard",
-    "prompt": "The desk officer determines that no alarm was transmitted in connection with the incident. What must be documented under PG 208-03?",
+    "prompt": "The desk officer confirms that no alarm was transmitted in connection with the incident. The arresting officer leaves the alarm section blank, reasoning that there is nothing to report. What must the desk officer ensure?",
     "choices": [
-      "A statement that the alarm was cancelled by the arresting officer.",
-      "A statement that no alarm was transmitted.",
-      "Nothing; alarm fields are left blank.",
-      "A notation that the alarm information will be obtained by the District Attorney."
+      "A statement that no alarm was transmitted is entered, rather than leaving the alarm information undocumented.",
+      "Leave the fields blank because step 29(e) applies only when an alarm was transmitted.",
+      "Enter a statement that the alarm was cancelled by the arresting officer.",
+      "Have the District Attorney obtain the alarm information after the arrest packet is forwarded."
     ],
-    "correct": 1,
-    "explanation": "PG 208-03, step 29(e), requires the report/invoice to state if no alarm was transmitted.",
+    "correct": 0,
+    "explanation": "PG 208-03, step 29(e), specifically requires a statement if no alarm was transmitted. Leaving the fields blank does not document that the absence of an alarm was confirmed, and the procedure does not authorize substituting a cancellation statement or deferring the entry to the prosecutor.",
     "why": [
-      "Incorrect. The entry must accurately state that no alarm was transmitted, not falsely indicate cancellation.",
-      "Correct. The procedure expressly requires a statement when no alarm was transmitted.",
-      "Incorrect. Leaving the fields blank does not document the absence of an alarm.",
-      "Incorrect. The desk officer must ensure the required entry is made during arrest processing."
+      "Correct. It accurately records the absence of an alarm as required by step 29(e).",
+      "Incorrect. The procedure expressly addresses the situation in which no alarm was transmitted and requires it to be stated.",
+      "Incorrect. No alarm was transmitted, so a cancellation entry would be inaccurate.",
+      "Incorrect. The desk officer must ensure the entry during arrest processing; it is not deferred to the District Attorney."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced facial-recognition routing material with current Sergeant/Desk Officer arrest documentation duties; verified against PG 208-03."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 9, desk officer step 29(e)."
   },
   {
     "id": "pg212129-09",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 9, desk officer steps 29(f), 29(h)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer arrest documentation oversight",
-    "difficulty": "Hard",
-    "prompt": "A stolen vehicle is recovered and the FINEST screen shows notification to the Stolen Property Inquiry Unit (SPIU). Where must a hard copy of that screen be attached?",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
+    "topic": "Desk officer review: FINEST SPIU screen attachment based on current status",
+    "difficulty": "Expert",
+    "prompt": "A stolen vehicle is recovered, and the FINEST screen reflects notification to SPIU. The desk officer is deciding whether to attach the screen to the Complaint Report, an Omniform Complaint Revision, or the Property Clerk Invoice. What selection rule does PG 208-03 require?",
     "choices": [
-      "Only to the Command Log, regardless of which document reflects the vehicle’s status.",
-      "To the prisoner’s property envelope.",
-      "To the Complaint Report, Omniform Complaint Revision, or Property Clerk Invoice that most accurately reflects the vehicle’s current status.",
-      "Only to the arresting officer’s digital Activity Log."
+      "Attach the screen to all three documents in every case, regardless of which document reflects the current status.",
+      "Attach the screen only to the Property Clerk Invoice because the item is a vehicle.",
+      "Attach the screen only to the Command Log; no report or invoice attachment is required.",
+      "Attach a hard copy of the FINEST screen to whichever of those documents most accurately reflects the vehicle's, boat's, or plate's current status."
     ],
-    "correct": 2,
-    "explanation": "PG 208-03, step 29(f), requires a hard copy of the FINEST screen containing the SPIU notification to be attached to the Complaint Report, Omniform Complaint Revision, or Property Clerk Invoice, whichever most accurately reflects the vehicle/boat/plate status.",
+    "correct": 3,
+    "explanation": "PG 208-03, step 29(f), requires a hard copy of the FINEST screen containing the SPIU notification to be attached to the COMPLAINT REPORT, OMNIFORM COMPLAINT REVISION, or PROPERTY CLERK INVOICE, whichever most accurately reflects the current status of the motor vehicle, boat, or plate being reported stolen, recovered, etc. The procedure uses a status-based selection rule, not an automatic requirement to attach it to every listed document.",
     "why": [
-      "Incorrect. The correct document depends on which report/invoice best reflects current status.",
-      "Incorrect. The prisoner’s property envelope is not an authorized attachment location.",
-      "Correct. It states all permitted attachment locations and the selection criterion.",
-      "Incorrect. A digital Activity Log entry is not the required attachment location."
+      "Incorrect. The procedure directs attachment to the document that most accurately reflects current status, not automatically to all three.",
+      "Incorrect. The Property Clerk Invoice is one permitted location, but it is not automatically the correct one in every case.",
+      "Incorrect. The procedure identifies the Complaint Report, Omniform Complaint Revision, or Property Clerk Invoice, not only the Command Log.",
+      "Correct. It identifies the hard-copy requirement, the permitted attachment locations, and the criterion for choosing among them."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced facial-recognition routing material with current Sergeant/Desk Officer arrest documentation duties; verified against PG 208-03."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 9, desk officer step 29(f)."
   },
   {
     "id": "pg212129-10",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 9, desk officer steps 29(f), 29(h)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer arrest documentation oversight",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
+    "topic": "Desk officer review: Highway District prisoner release log",
     "difficulty": "Hard",
-    "prompt": "A prisoner is released to a member of the Highway District to conduct required tests. What must the desk officer ensure is entered in the Command Log?",
+    "prompt": "A prisoner is released to a member of the Highway District so that required tests can be conducted. The desk officer records the Highway District member's name in the transport dispatch but makes no Command Log entry. What must be corrected?",
     "choices": [
-      "No entry if the Highway District member signs the arrest worksheet.",
-      "The prisoner’s next court date, without recording the release.",
-      "Information concerning the release of the prisoner to the Highway District member for the required tests.",
-      "Only the Highway District member’s vehicle number in the Prisoner Roster."
+      "No further entry is required if the Highway District member signs the dispatch.",
+      "Enter information concerning the prisoner's release to the Highway District member for the required tests in the Command Log.",
+      "Enter only the Highway District vehicle number on the Prisoner Roster.",
+      "Record the release in the arresting officer's Activity Log only."
     ],
-    "correct": 2,
-    "explanation": "PG 208-03, step 29(h), requires the desk officer to ascertain that information concerning release of the prisoner to a member of the Highway District to conduct required tests is entered in the Command Log.",
+    "correct": 1,
+    "explanation": "PG 208-03, step 29(h), requires the desk officer to ascertain that information concerning the release of the prisoner to a member of the Highway District to conduct required tests is entered in the Command Log. A notation in the transport dispatch does not replace this specific command-level entry.",
     "why": [
-      "Incorrect. A signature on another form does not eliminate the Command Log requirement.",
-      "Incorrect. A court date does not document the required release to the Highway District.",
-      "Correct. This is the specific Command Log entry required by step 29(h).",
-      "Incorrect. The required record concerns the prisoner’s release, not only a vehicle number in the Prisoner Roster."
+      "Incorrect. The dispatch signature does not replace the Command Log entry required by step 29(h).",
+      "Correct. It identifies the required event and the designated record.",
+      "Incorrect. The Prisoner Roster is not the designated record for this release information.",
+      "Incorrect. The procedure specifically requires the information to be entered in the Command Log."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced facial-recognition routing material with current Sergeant/Desk Officer arrest documentation duties; verified against PG 208-03."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 9, desk officer step 29(h)."
   },
   {
     "id": "pg212129-11",
@@ -1045,99 +1045,99 @@
   },
   {
     "id": "pg21320-05",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 9, desk officer steps 27–28",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer arrest documentation review",
-    "difficulty": "Hard",
-    "prompt": "An arrest packet is submitted to the desk officer. What must the Sergeant do before the documents are forwarded?",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
+    "topic": "Desk officer review: completeness and accuracy of arrest packet",
+    "difficulty": "Expert",
+    "prompt": "The arresting officer submits the arrest packet with all forms signed. The desk officer plans to forward it without reviewing the forms because the arresting officer has certified the packet. What does PG 208-03 require the desk officer to do?",
     "choices": [
-      "Have the prisoner certify the accuracy of all arrest paperwork instead of reviewing it.",
-      "Forward the packet immediately without review if the arresting officer has signed it.",
-      "Review only the arrest worksheet and leave all other forms unchecked.",
-      "Examine all documents/forms for completeness and accuracy and sign them as required."
+      "Review only the Arrest Checklist and assume the remaining documents are accurate.",
+      "Forward the packet if the arresting officer signed every form; desk-officer review is optional.",
+      "Examine all documents and forms for completeness and accuracy and sign all documents/forms as required; the arresting officer's signatures do not replace this review.",
+      "Have the prisoner certify the accuracy of the arrest paperwork instead of conducting a desk-officer review."
     ],
-    "correct": 3,
-    "explanation": "PG 208-03, desk officer step 27, requires examination of all documents/forms for completeness and accuracy and signature of all documents/forms as required.",
+    "correct": 2,
+    "explanation": "PG 208-03, step 27, requires the desk officer to examine all documents/forms to ensure completeness and accuracy and sign all documents/forms as required. The step is an independent desk-officer responsibility; signatures by the arresting officer do not make the review optional.",
     "why": [
-      "Incorrect. The desk officer’s review duty cannot be delegated to the prisoner.",
-      "Incorrect. The desk officer must conduct the review; the arresting officer’s signature does not replace it.",
-      "Incorrect. The procedure applies to all documents/forms, not only the arrest worksheet.",
-      "Correct. Step 27 requires a complete review of all documents/forms and signatures as required."
+      "Incorrect. Step 27 applies to all documents/forms, not only the Arrest Checklist.",
+      "Incorrect. The desk officer's review is mandatory under step 27 and is not waived by the arresting officer's signatures.",
+      "Correct. It states the full review duty and required signatures, without treating the arresting officer's certification as a substitute.",
+      "Incorrect. The procedure assigns the review to the desk officer, not to the prisoner."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced outdated First Amendment liaison content with current Sergeant/Desk Officer arrest oversight duties; verified against current PG 208-03, effective 06/17/26, R.O.58."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 9, desk officer step 27."
   },
   {
     "id": "pg21320-06",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 9, desk officer steps 27–28",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer arrest documentation review",
-    "difficulty": "Hard",
-    "prompt": "After reviewing the arrest documents, the desk officer finds the ARREST CHECKLIST complete. What must the Sergeant do next under PG 208-03?",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
+    "topic": "Desk officer review: Arrest Checklist routing",
+    "difficulty": "Expert",
+    "prompt": "The desk officer reviews the ARREST CHECKLIST and confirms that all documents and forms prepared in connection with the arrest are listed and available. What must happen to the checklist next?",
     "choices": [
-      "Return the ARREST CHECKLIST to the arresting officer for delivery to the District Attorney or Corporation Counsel in the Complaint Room, or deliver it in accordance with borough guidelines.",
-      "Retain the checklist at the desk until the next tour.",
-      "Discard the checklist after confirming the arrest number.",
-      "Forward the checklist only to the Operations Coordinator."
+      "Return it to the arresting officer for delivery to the District Attorney or Corporation Counsel in the Complaint Room, or deliver it in accordance with borough guidelines.",
+      "Retain it at the desk until the next tour so the incoming desk officer can forward it.",
+      "Send it only to the Operations Coordinator for approval.",
+      "Discard it after the arrest number is confirmed."
     ],
     "correct": 0,
-    "explanation": "PG 208-03, step 27(a)–(b), requires the desk officer to review the checklist for all required documents and return it to the arresting officer for delivery to the DA/Corporation Counsel in the Complaint Room or deliver it under borough guidelines.",
+    "explanation": "PG 208-03, step 27(a)-(b), requires the desk officer to review the Arrest Checklist to ensure all arrest-related documents and forms are listed and available, then return the checklist to the arresting officer for delivery to the District Attorney or Corporation Counsel in the Complaint Room, or deliver it in accordance with borough guidelines. The checklist is not retained, discarded, or routed solely to the Operations Coordinator.",
     "why": [
-      "Correct. It states the review and proper return/delivery route in steps 27(a)–(b).",
-      "Incorrect. The checklist must be returned or delivered as directed, not held until the next tour.",
-      "Incorrect. The checklist is a required processing document and must be delivered, not discarded.",
-      "Incorrect. The Operations Coordinator is not the destination specified for the checklist."
+      "Correct. It states both the review purpose and the authorized return/delivery route.",
+      "Incorrect. The procedure directs return or delivery as specified, not retention for the next tour.",
+      "Incorrect. The Operations Coordinator is not the recipient specified by step 27(b).",
+      "Incorrect. The checklist is a required processing document and must be delivered as directed."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced outdated First Amendment liaison content with current Sergeant/Desk Officer arrest oversight duties; verified against current PG 208-03, effective 06/17/26, R.O.58."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 9, desk officer steps 27(a)-(b)."
   },
   {
     "id": "pg21320-07",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 9, desk officer steps 28–29(g)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer arrest compliance and Command Log",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
+    "topic": "Desk officer verification of related procedure compliance",
     "difficulty": "Hard",
-    "prompt": "An arrest is processed at the stationhouse and PG 214-07, Cases for Legal Action Program, may apply. What must the desk officer ensure?",
+    "prompt": "An arrest packet is being finalized, and the circumstances indicate that PG 214-07, Cases for Legal Action Program, may apply. The desk officer says that checking the related procedure is the arresting officer's responsibility alone. What does PG 208-03 assign to the desk officer?",
     "choices": [
-      "The arresting officer may omit the procedure if the prisoner has already been arraigned.",
-      "The arresting officer has complied with PG 214-07, if applicable.",
-      "The desk officer forwards the case directly to the Housing Bureau without checking compliance.",
-      "The arresting officer automatically completes PG 214-07 in every arrest, regardless of applicability."
+      "Automatically forward every arrest to the Housing Bureau, regardless of whether PG 214-07 applies.",
+      "Require PG 214-07 compliance in every arrest, even when the procedure is not applicable.",
+      "Defer the compliance check until the District Attorney requests the case file.",
+      "Ensure that the arresting officer has complied with PG 214-07, if applicable."
     ],
-    "correct": 1,
-    "explanation": "PG 208-03, desk officer step 28, requires the desk officer to ensure the arresting officer has complied with PG 214-07, if applicable.",
+    "correct": 3,
+    "explanation": "PG 208-03, step 28, requires the desk officer to ensure the arresting officer has complied with PG 214-07, if applicable. The desk officer has an express verification duty, but the requirement remains conditional on PG 214-07 applying to the arrest.",
     "why": [
-      "Incorrect. Arraignment does not create an exception to an applicable PG 214-07 requirement.",
-      "Correct. Step 28 places this conditional compliance check on the desk officer.",
-      "Incorrect. The desk officer must ensure compliance with PG 214-07, not automatically forward every case to Housing Bureau.",
-      "Incorrect. The procedure applies only if applicable; it is not required in every arrest."
+      "Incorrect. The step does not direct automatic referral of every arrest to the Housing Bureau.",
+      "Incorrect. The procedure expressly says 'if applicable'; it is not imposed on every arrest.",
+      "Incorrect. The desk officer's verification occurs during arrest processing and is not deferred until a prosecutor requests the file.",
+      "Correct. It identifies the desk officer's verification responsibility and preserves the 'if applicable' condition."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced outdated First Amendment liaison content with current Sergeant/Desk Officer arrest oversight duties; verified against current PG 208-03, effective 06/17/26, R.O.58."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 9, desk officer step 28."
   },
   {
     "id": "pg21320-08",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 9, desk officer steps 28–29(g)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer arrest compliance and Command Log",
-    "difficulty": "Hard",
-    "prompt": "A prisoner is under nineteen years of age and is admitted to a hospital. Which information must the desk officer ensure is entered in the Command Log regarding notification?",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
+    "topic": "Desk officer Command Log: notification details for specified prisoners",
+    "difficulty": "Expert",
+    "prompt": "A prisoner is under nineteen years of age and is admitted to a hospital. The desk officer makes a Command Log entry stating only that a family member was notified. What additional details does PG 208-03 require?",
     "choices": [
-      "The name, address, and relationship of the person notified.",
-      "Only the hospital room number and time of admission.",
-      "Only the name and tax number of the arresting officer.",
-      "The name of the desk officer and the prisoner’s arrest number only."
+      "Enter only the notified person's telephone number and the hospital room number.",
+      "Enter the notified person's name, address, and relationship in the Command Log.",
+      "Enter the name of the arresting officer and the prisoner's arrest number only.",
+      "No additional information is required once the fact of notification is recorded."
     ],
-    "correct": 0,
-    "explanation": "PG 208-03, step 29(g), requires Command Log details of notification—including name, address, and relationship—when a prisoner is of unsound mind, under nineteen, or admitted to a hospital.",
+    "correct": 1,
+    "explanation": "PG 208-03, step 29(g), requires the desk officer to enter details of notification in the Command Log, including the name, address, and relationship of the person notified, when the prisoner is of unsound mind, under nineteen years of age, or admitted to a hospital. The scenario meets two of those triggers, and a generic statement that someone was notified is incomplete.",
     "why": [
-      "Correct. Step 29(g) specifies the notified person’s name, address, and relationship.",
-      "Incorrect. Hospital location and admission time do not replace the required notification details.",
-      "Incorrect. The entry concerns the person notified, not only the arresting officer.",
-      "Incorrect. The required entry must identify the person notified and their relationship to the prisoner."
+      "Incorrect. The procedure specifies name, address, and relationship; telephone and room details do not replace them.",
+      "Correct. It includes the three required details and applies the step to the under-19 and hospital-admission triggers.",
+      "Incorrect. The required entry concerns the person notified, not only the arresting officer and arrest number.",
+      "Incorrect. Step 29(g) requires the specific notification details, not merely a statement that notification occurred."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced outdated First Amendment liaison content with current Sergeant/Desk Officer arrest oversight duties; verified against current PG 208-03, effective 06/17/26, R.O.58."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 9, desk officer step 29(g)."
   },
   {
     "id": "pg21320-09",
