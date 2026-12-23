@@ -13251,73 +13251,73 @@
     "id": "pg207-07-044",
     "source": "PG 207-07 · effective 08/14/26 · R.O. 72 · steps 7-8",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Preliminary complaint investigation",
-    "difficulty": "Hard",
-    "prompt": "Officer Lewis investigates a burglary. The victim identifies a possible perpetrator, and officers learn that several similar burglaries occurred nearby during the previous month. The field investigation is otherwise complete. Which action best follows PG 207-07?",
+    "topic": "Complaint referral thresholds",
+    "difficulty": "Expert",
+    "prompt": "Officer Danielle Price investigates a series of residential burglaries. The complainant was the victim of a similar crime four months earlier; the current burglary involved a distinctive method of entry also reported nearby; and a neighbor provides information that may identify the perpetrator. The officer has completed the initial field investigation but has not exhausted all investigative leads. Which action is most consistent with PG 207-07?",
     "choices": [
-      "Close the complaint because the responding officer completed the field investigation; forward it only if an arrest is later made.",
-      "Refer the complaint to the detective squad because the perpetrator may be identified and similar crimes have occurred in the vicinity.",
-      "Keep the complaint active until the victim independently provides the suspect's full legal name.",
-      "Ask the desk officer to decide whether the case qualifies for referral, because an officer cannot refer a complaint after field investigation."
+      "Close the complaint because the initial field investigation is complete; the detective squad becomes involved only after a suspect is positively identified.",
+      "Keep the complaint at patrol level until the six-month period has elapsed, because a prior similar crime is not a referral factor while the current case remains active.",
+      "Notify and refer the complaint to the detective squad because the prior similar crime within six months, unusual modus operandi, possible perpetrator identification, and similar nearby crimes are listed referral grounds.",
+      "Refer the complaint only if the patrol supervisor independently determines that the case is a major felony; the assigned officer cannot refer based on investigative indicators."
     ],
-    "correct": 1,
-    "explanation": "PG 207-07 directs referral to the detective squad when further investigation is required, including when a perpetrator may be identified or similar crimes have been committed in the vicinity.",
+    "correct": 2,
+    "explanation": "PG 207-07, step 7, requires the assigned member to determine whether the complaint should be closed or referred for further investigation. Step 8 lists multiple referral grounds, including a complainant victimized by the same or similar crime within the last six months, a unique or unusual modus operandi, a perpetrator who may be identified or is known, and similar crimes in the vicinity. The facts meet several independent grounds; the case should not be closed merely because the initial field work is complete.",
     "why": [
-      "Incorrect. Completion of the initial field work does not eliminate the listed referral grounds.",
-      "Correct. Both the possible identification of the perpetrator and similar nearby crimes are express referral considerations.",
-      "Incorrect. A full legal name is not required where the perpetrator may be identified.",
-      "Incorrect. The assigned member determines whether further investigation is needed and consults a supervisor or desk officer if in doubt."
+      "Incorrect. Completion of initial field work does not itself make a complaint eligible for closure. The remaining investigative leads and listed referral grounds require further investigation.",
+      "Incorrect. The six-month period is a referral trigger, not a waiting period. Four months falls within the stated period.",
+      "Correct. Each of the listed facts independently supports referral under step 8, and the officer must assess whether further investigation is needed under step 7.",
+      "Incorrect. The procedure identifies specific referral grounds and does not limit referral to cases independently classified as major felonies or reserve the decision exclusively to the patrol supervisor."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-07 step 8; emphasizes officer referral judgment."
+    "reviewNote": "Rewritten against current published PG 207-07, effective 08/14/26, R.O. 72. Verified step 7(a)-(b) and step 8(g)-(j) referral grounds."
   },
   {
     "id": "pg207-07-045",
-    "source": "PG 207-07 · effective 08/14/26 · R.O. 72 · steps 7, 11-13",
+    "source": "PG 207-07 · effective 08/14/26 · R.O. 72 · steps 11-18",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Preliminary complaint investigation",
-    "difficulty": "Hard",
-    "prompt": "Officer Ahmed completes a field investigation and is uncertain whether the complaint should be closed or referred. The desk officer reviews the worksheet and notices that the jurisdiction code may be incorrect and that a required referral has not been made. Which statement most accurately describes the required responsibilities?",
+    "topic": "Complaint worksheet review and OMNIFORM sequence",
+    "difficulty": "Expert",
+    "prompt": "Officer Marcus Bell completes a preliminary investigation and delivers the Complaint Report Worksheet to the desk officer. The desk officer verifies the jurisdiction code, classification, required referrals, and the most serious offenses (up to ten), then signs the worksheet and has the command clerk enter the complaint into OMNIFORM. A member enters the worksheet information but forgets to attach the scanned worksheet and an associated Department form. Before the complaint is finalized, what must occur?",
     "choices": [
-      "The officer must make the final decision without consultation, and the desk officer may not return the worksheet for correction.",
-      "The officer should consult the patrol supervisor or desk officer when in doubt; the desk officer must scrutinize the worksheet, including referrals and jurisdiction code.",
-      "The desk officer should finalize the report first and ask the assigned officer to correct it only if Data Integrity later identifies an error.",
-      "The officer should refer every complaint to detectives whenever there is any uncertainty, without consulting a supervisor."
+      "The desk officer must finalize the complaint because signing the worksheet already certifies that all supporting documents were attached.",
+      "The member entering the OMNIFORM information must attach the scanned worksheet and associated Department form to the corresponding Complaint Report; the desk officer must then examine the Complaint Report, ensure the required captions and attachments are complete and accurate, take corrective action if necessary, and finalize only when accurate and complete.",
+      "The command clerk must attach the missing documents and finalize the complaint without further desk-officer review because the worksheet was previously examined.",
+      "The assigned officer must prepare a second Complaint Report number for the missing documents, after which the desk officer may finalize both reports."
     ],
     "correct": 1,
-    "explanation": "PG 207-07 directs the assigned member to consult the patrol supervisor or desk officer when in doubt about closing or referring. The desk officer must carefully examine the worksheet and verify required notifications/referrals and proper jurisdiction code.",
+    "explanation": "PG 207-07 separates worksheet review, OMNIFORM entry, attachment of supporting documents, and final review. Under steps 12-15, the desk officer examines the worksheet, verifies referrals, jurisdiction and classification, and signs it for entry. Under step 16, the member entering OMNIFORM data attaches a digital scanned copy of the worksheet and corresponding Department forms. Under steps 17-18, the desk officer examines the generated Complaint Report, ensures captions and attachments are complete and accurate, takes corrective action as needed, and signs off only if the report is accurate and complete.",
     "why": [
-      "Incorrect. Consultation is expressly required when doubt exists, and the desk officer has a review role.",
-      "Correct. This answer accurately distinguishes the officer's consultation responsibility from the desk officer's worksheet review duties.",
-      "Incorrect. The desk officer reviews accuracy and completeness before entry/finalization, not after routine finalization.",
-      "Incorrect. The procedure calls for consultation when in doubt, not automatic referral of every uncertain complaint."
+      "Incorrect. Signing the worksheet is an earlier checkpoint; it does not eliminate the separate attachment and final-review requirements for the generated Complaint Report.",
+      "Correct. This answer preserves the required order and distinguishes the member's attachment duty from the desk officer's final examination and sign-off responsibility.",
+      "Incorrect. The procedure requires the member entering OMNIFORM data to attach the documents and requires the desk officer to examine the generated report before finalization.",
+      "Incorrect. Missing attachments are corrected within the corresponding Complaint Report; PG 207-07 does not direct creation of a second complaint number for this omission."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-07 steps 7 and 12-17."
+    "reviewNote": "Rewritten against current published PG 207-07, effective 08/14/26, R.O. 72. Verified steps 11-18, including worksheet review, OMNIFORM entry, required digital attachments, final review, corrective action and sign-off."
   },
   {
     "id": "pg207-06-046",
-    "source": "PG 207-06 · effective 09/28/26 · R.O. 92 · step 1",
+    "source": "PG 207-06 · effective 09/28/26 · R.O. 92 · steps 1-2",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Special complaint notifications",
-    "difficulty": "Hard",
-    "prompt": "A desk officer is reviewing a complaint involving suspected tampering with packaged consumer products. The responding officer has already notified the precinct detective squad and asks whether that satisfies the special notification requirement. What should the desk officer do?",
+    "topic": "Special complaint notifications and routing",
+    "difficulty": "Expert",
+    "prompt": "A desk officer receives two unrelated complaints during the same tour. In the first, a store reports suspected tampering with packaged consumer products. In the second, a victim reports that a device attached to an ATM captured the victim’s financial information. Which notification plan correctly applies PG 207-06?",
     "choices": [
-      "Notify the Operations Unit directly; the Operations Unit is responsible for notifying New York State Police.",
-      "Notify the New York State Police directly and omit the Operations Unit because the complaint is already entered.",
-      "Forward the complaint to the Detective Bureau Operations Desk, which will notify the Department of Consumer and Worker Protection.",
-      "Notify the patrol borough command and allow it to determine whether an outside agency should be contacted."
+      "Notify New York State Police directly for the consumer-product complaint and send the ATM complaint to the Detective Bureau Operations Desk for routing.",
+      "Notify the Operations Unit directly for both complaints; it is responsible for contacting every outside agency listed in PG 207-06.",
+      "Notify the Detective Bureau Operations Desk for the consumer-product complaint and the Operations Unit for the ATM complaint.",
+      "Notify the Operations Unit directly for the consumer-product complaint; for the ATM skimmer/financial-information complaint, notify the Financial Crimes Task Force by phone and email."
     ],
-    "correct": 0,
-    "explanation": "PG 207-06, step 1, directs the desk officer to notify the Operations Unit directly for actual or suspected tampering with consumer products. The Operations Unit is listed to notify New York State Police.",
+    "correct": 3,
+    "explanation": "PG 207-06 distinguishes complaints routed through the Operations Unit from complaints requiring direct notification to a designated unit or agency. For actual or suspected consumer-product tampering, the desk officer notifies the Operations Unit directly; the Operations Unit entry lists New York State Police. For a skimmer device or recording of personal financial information, the desk officer notifies the Financial Crimes Task Force by phone and email.",
     "why": [
-      "Correct. The desk officer's required route is direct notification to the Operations Unit; the Operations Unit makes the listed outside-agency notification.",
-      "Incorrect. The procedure does not direct the desk officer to bypass the Operations Unit for this complaint.",
-      "Incorrect. The Detective Bureau Operations Desk is not the listed notification route for consumer-product tampering.",
-      "Incorrect. Patrol borough command is not the designated notification channel in this entry."
+      "Incorrect. The consumer-product entry directs the desk officer to notify the Operations Unit directly; it does not direct the desk officer to bypass that route and call New York State Police.",
+      "Incorrect. Step 2 separately identifies complaints for which the desk officer must notify a designated unit or agency directly. The Financial Crimes Task Force notification is not routed through the Operations Unit.",
+      "Incorrect. The listed routes are reversed. Consumer-product tampering is an Operations Unit notification; ATM skimmer/financial-information complaints go to the Financial Crimes Task Force.",
+      "Correct. This preserves the distinction between the Operations Unit route in step 1 and the direct Financial Crimes Task Force notification in step 2(e)."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-06 step 1; effective 09/28/26, R.O. 92."
+    "reviewNote": "Rewritten against current published PG 207-06, effective 09/28/26, R.O. 92. Verified step 1 consumer-product tampering and step 2(e) skimmer/recording of personal financial information."
   },
   {
     "id": "pg207-09-047",
