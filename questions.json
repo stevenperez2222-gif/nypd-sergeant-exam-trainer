@@ -13319,25 +13319,25 @@
     "id": "pg207-06-046",
     "source": "PG 207-06 · effective 09/28/26 · R.O. 92 · step 1",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Complaints",
+    "topic": "Special complaint notifications",
     "difficulty": "Hard",
-    "prompt": "A desk officer receives a complaint involving suspected tampering with consumer products. What notification channel does PG 207-06 direct?",
+    "prompt": "A desk officer is reviewing a complaint involving suspected tampering with packaged consumer products. The responding officer has already notified the precinct detective squad and asks whether that satisfies the special notification requirement. What should the desk officer do?",
     "choices": [
-      "Notify the Operations Unit directly for the Operations Unit to notify the New York State Police.",
-      "Notify only the precinct detective squad.",
-      "Notify the local community affairs officer and close the complaint.",
-      "Forward the complaint to the Department of Consumer and Worker Protection without Operations Unit involvement."
+      "Notify the Operations Unit directly; the Operations Unit is responsible for notifying New York State Police.",
+      "Notify the New York State Police directly and omit the Operations Unit because the complaint is already entered.",
+      "Forward the complaint to the Detective Bureau Operations Desk, which will notify the Department of Consumer and Worker Protection.",
+      "Notify the patrol borough command and allow it to determine whether an outside agency should be contacted."
     ],
     "correct": 0,
-    "explanation": "PG 207-06 lists actual or suspected tampering with consumer products among complaints for which the desk officer notifies the Operations Unit directly; the listed agency notification is to New York State Police.",
+    "explanation": "PG 207-06, step 1, directs the desk officer to notify the Operations Unit directly for actual or suspected tampering with consumer products. The Operations Unit is listed to notify New York State Police.",
     "why": [
-      "Correct. PG 207-06 lists actual or suspected tampering with consumer products among complaints for which the desk officer notifies the Operations Unit directly; the listed agency notification is to New York State Police.",
-      "Incorrect. The procedure specifies the Operations Unit direct-notification route.",
-      "Incorrect. The detective squad alone is not the specified route.",
-      "Incorrect. The procedure does not authorize closing the complaint on that basis."
+      "Correct. The desk officer's required route is direct notification to the Operations Unit; the Operations Unit makes the listed outside-agency notification.",
+      "Incorrect. The procedure does not direct the desk officer to bypass the Operations Unit for this complaint.",
+      "Incorrect. The Detective Bureau Operations Desk is not the listed notification route for consumer-product tampering.",
+      "Incorrect. Patrol borough command is not the designated notification channel in this entry."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 207-06; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario drafted from current published PG 207-06 step 1; effective 09/28/26, R.O. 92."
   },
   {
     "id": "pg207-09-047",
@@ -15479,49 +15479,49 @@
     "id": "extra-pg-207-01-044",
     "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · additional data",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Complaint review and transmission",
+    "topic": "Complaint review and finalization",
     "difficulty": "Hard",
-    "prompt": "A complaint report is taken. What time limit applies to review and finalization?",
+    "prompt": "A desk officer has reviewed a Complaint Report Worksheet and returned it for a correction. After the corrected report is entered into OMNIFORM, the desk officer proposes to leave it pending until the end of the next tour because the original report was taken less than 24 hours ago. Which statement is correct?",
     "choices": [
-      "They may remain unreviewed until the end of the month.",
-      "They must be finalized within 72 hours only if an arrest occurs.",
-      "There is no time limit if the desk officer signed the report.",
-      "Complaint Reports must be reviewed and finalized within 24 hours of taking the report."
+      "The 24-hour period begins only after the desk officer first reviews the worksheet.",
+      "The report must be reviewed and finalized within 24 hours of taking the report; desk officers must also transmit complaints by the conclusion of each tour.",
+      "The report may remain pending for 48 hours if a correction was required before finalization.",
+      "The 24-hour requirement applies only to complaints involving an arrest; all other reports may be finalized at the CO's discretion."
     ],
-    "correct": 3,
-    "explanation": "PG 207-01 states Complaint Reports must be reviewed and finalized within 24 hours.",
+    "correct": 1,
+    "explanation": "PG 207-01 states that Complaint Reports must be reviewed and finalized within 24 hours of taking the report. It separately requires desk officers to transmit complaints by the conclusion of each tour.",
     "why": [
-      "Incorrect. They may remain unreviewed until the end of the month. is not the rule in PG 207-01; the procedure requires Complaint Reports must be reviewed and finalized within 24 hours of taking the report..",
-      "Incorrect. They must be finalized within 72 hours only if an arrest occurs. is not the rule in PG 207-01; the procedure requires Complaint Reports must be reviewed and finalized within 24 hours of taking the report..",
-      "Incorrect. There is no time limit if the desk officer signed the report. is not the rule in PG 207-01; the procedure requires Complaint Reports must be reviewed and finalized within 24 hours of taking the report..",
-      "Correct. PG 207-01 states Complaint Reports must be reviewed and finalized within 24 hours."
+      "Incorrect. The 24-hour period runs from when the report is taken, not from the first desk-officer review.",
+      "Correct. Both the 24-hour finalization deadline and end-of-tour transmission requirement apply.",
+      "Incorrect. The procedure does not create a 48-hour extension for corrections.",
+      "Incorrect. The deadline is not limited to arrest complaints."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 207-01; effective revision checked."
+    "reviewNote": "Scenario drafted from current published PG 207-01 page 6 additional-data provision."
   },
   {
     "id": "extra-pg-207-01-045",
     "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · additional data",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Complaint transmission",
-    "difficulty": "Medium",
-    "prompt": "At the end of a tour, the desk officer has complaints entered into Omniform that have not been transmitted. What is required?",
+    "difficulty": "Hard",
+    "prompt": "Near the end of a tour, a desk officer sees several complaints entered into OMNIFORM. Some were taken early in the tour and others only recently; none have yet been transmitted. The desk officer believes transmission can wait until the next tour as long as each report is finalized within 24 hours. Which action is required?",
     "choices": [
-      "The desk officer must transmit complaints by the conclusion of each tour.",
-      "Hold all complaints until the next roll call.",
-      "Transmit only felony complaints.",
-      "Wait for the investigating officer to return from court."
+      "Transmit all complaints by the conclusion of the current tour; the 24-hour finalization requirement is a separate requirement.",
+      "Transmit only complaints that have already been finalized for 24 hours.",
+      "Hold the complaints until the next tour so the incoming desk officer can verify them.",
+      "Transmit only complaints involving felony offenses; misdemeanor and violation complaints may be held."
     ],
     "correct": 0,
-    "explanation": "PG 207-01 requires desk officers to transmit complaints by the conclusion of each tour.",
+    "explanation": "PG 207-01 establishes two distinct requirements: Complaint Reports must be reviewed and finalized within 24 hours of taking the report, and desk officers must transmit complaints by the conclusion of each tour.",
     "why": [
-      "Correct. PG 207-01 requires desk officers to transmit complaints by the conclusion of each tour.",
-      "Incorrect. Hold all complaints until the next roll call. is not the rule in PG 207-01; the procedure requires The desk officer must transmit complaints by the conclusion of each tour..",
-      "Incorrect. Transmit only felony complaints. is not the rule in PG 207-01; the procedure requires The desk officer must transmit complaints by the conclusion of each tour..",
-      "Incorrect. Wait for the investigating officer to return from court. is not the rule in PG 207-01; the procedure requires The desk officer must transmit complaints by the conclusion of each tour.."
+      "Correct. End-of-tour transmission is a separate deadline and is not postponed by the 24-hour finalization window.",
+      "Incorrect. The procedure does not require a complaint to remain finalized for 24 hours before transmission.",
+      "Incorrect. The outgoing desk officer has the end-of-tour transmission responsibility.",
+      "Incorrect. The transmission requirement is not limited to felony complaints."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 207-01; effective revision checked."
+    "reviewNote": "Scenario drafted from current published PG 207-01 page 6 additional-data provision."
   },
   {
     "id": "extra-pg-207-09-046",
@@ -15573,27 +15573,27 @@
   },
   {
     "id": "extra-pg-207-09-048",
-    "source": "PG 207-09 · effective 11/29/23 · R.O. 54 · steps 1(g)-(i)",
+    "source": "PG 207-09 · effective 11/29/23 · R.O. 54 · step 1(h)-(i)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Property revisions",
+    "topic": "Complaint revisions",
     "difficulty": "Hard",
-    "prompt": "A complainant later provides a serial number for property already listed on a finalized complaint. What action is authorized?",
+    "prompt": "A finalized complaint lists two stolen watches. During a follow-up, the complainant provides information that a third watch was also stolen in the same incident, but it had not been reported initially. The complainant also provides a serial number for one of the watches already listed. How should the new information be handled?",
     "choices": [
-      "Prepare a second original complaint for the same event.",
-      "Delete the original property entry and close the complaint.",
-      "Record the serial number only in the Activity Log.",
-      "Prepare an Omniform Complaint Revision to add the newly obtained serial number."
+      "Prepare a single Omniform Complaint Revision to add the previously unreported stolen property and the newly obtained serial number.",
+      "Prepare a separate original Complaint Report for the third watch, but record the serial number only in the Activity Log.",
+      "Void the original complaint and prepare a replacement report listing all three watches.",
+      "Make no revision because property information can be amended only after an item is recovered."
     ],
-    "correct": 3,
-    "explanation": "PG 207-09 includes newly obtained serial numbers for previously reported property among information that may be added by revision.",
+    "correct": 0,
+    "explanation": "PG 207-09 lists additional stolen property not previously reported and serial numbers obtained for property previously reported as grounds for an Omniform Complaint Revision after finalization.",
     "why": [
-      "Incorrect. Prepare a second original complaint for the same event. is not the rule in PG 207-09; the procedure requires Prepare an Omniform Complaint Revision to add the newly obtained serial number..",
-      "Incorrect. Delete the original property entry and close the complaint. is not the rule in PG 207-09; the procedure requires Prepare an Omniform Complaint Revision to add the newly obtained serial number..",
-      "Incorrect. Record the serial number only in the Activity Log. is not the rule in PG 207-09; the procedure requires Prepare an Omniform Complaint Revision to add the newly obtained serial number..",
-      "Correct. PG 207-09 includes newly obtained serial numbers for previously reported property among information that may be added by revision."
+      "Correct. Both categories of new property information are specifically listed for a Complaint Revision.",
+      "Incorrect. The new property is additional information concerning the finalized complaint; the serial number is also revision material.",
+      "Incorrect. The new information does not make the original report improper or require voiding it.",
+      "Incorrect. The procedure does not require recovery before adding a serial number or additional stolen property."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 207-09; effective revision checked."
+    "reviewNote": "Scenario drafted from current published PG 207-09 step 1(h)-(i)."
   },
   {
     "id": "extra-pg-207-09-049",
