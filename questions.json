@@ -8479,7 +8479,7 @@
   },
   {
     "id": "pg20208-02",
-    "source": "PG 202-08 · effective 10/24/25 · R.O. 111 · steps 7–12",
+    "source": "PG 202-08 · effective 10/24/25 · R.O. 111 · steps 8–13",
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Youth follow-up and home-visit preparation",
     "difficulty": "Expert",
@@ -8499,11 +8499,11 @@
       "Incorrect. The procedure does not limit pre-visit consultation to serious felonies, and parent/guardian contact does not replace consultation with investigative units."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as a multi-stage youth case-management scenario; verified against current PG 202-08 steps 7–12."
+    "reviewNote": "Rewritten as a multi-stage youth case-management scenario; verified against current PG 202-08 steps 8–13, including mandatory pre-home-visit consultation."
   },
   {
     "id": "pg20208-03",
-    "source": "PG 202-08 · effective 10/24/25 · R.O. 111 · home-visit steps",
+    "source": "PG 202-08 · effective 10/24/25 · R.O. 111 · step 13(a)–(e)",
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Home-visit notification and BWC",
     "difficulty": "Expert",
@@ -8523,7 +8523,7 @@
       "Incorrect. The procedure requires dispatcher notifications and documentation in the digital Activity Log and ECMS as needed."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten to test notification sequence, unsuccessful outcome and limited BWC discretion; verified against current PG 202-08 home-visit provisions."
+    "reviewNote": "Rewritten to test notification sequence, unsuccessful outcome and limited BWC discretion; verified against current PG 202-08 step 13(a)–(e)."
   },
   {
     "id": "pg20208-04",
@@ -11503,12 +11503,12 @@
       "Yes, if the desk officer personally approves the deployment."
     ],
     "correct": 2,
-    "explanation": "This is a categorical supervision condition.",
+    "explanation": "A specialized unit cannot be deployed unless a specialized unit supervisor is assigned directly and totally to supervise its personnel. Neither a short deployment nor the seniority of the members replaces this required supervision.",
     "why": [
-      "Incorrect. No short-duration exception is provided.",
-      "Incorrect. Seniority does not create an exception.",
-      "Correct. This is a categorical supervision condition.",
-      "Incorrect. Desk officer approval does not replace the required specialized supervisor."
+      "Incorrect. PG 202-18 step 38 does not provide a short-duration exception to the direct-and-total-supervision requirement.",
+      "Incorrect. Member seniority does not replace assignment of a specialized unit supervisor.",
+      "Correct. Step 38 expressly prohibits deployment unless a specialized unit supervisor is assigned directly and totally to supervise the personnel.",
+      "Incorrect. Desk officer approval does not substitute for the specifically required specialized unit supervisor."
     ],
     "reviewStatus": "wording-reviewed",
     "reviewNote": "Verified and updated against official NYPD PG 202-18, effective 06/02/26, R.O.48. Desk officer is a uniformed Sergeant or above; includes direct CO notification under step 20 and Operations Coordinator notification under step 6(d)."
@@ -11527,12 +11527,12 @@
       "Only during the first hour of each tour."
     ],
     "correct": 0,
-    "explanation": "Continuous supervisory patrol coverage is required.",
+    "explanation": "Meals for supervising officers must be scheduled so that a supervisor remains on patrol at all times. Simultaneous meals would defeat that coverage requirement.",
     "why": [
-      "Correct. Continuous supervisory patrol coverage is required.",
-      "Incorrect. The procedure does not require waiting until a supervisor leaves.",
-      "Incorrect. Simultaneous meals could leave no supervisor on patrol.",
-      "Incorrect. The procedure does not specify the first hour."
+      "Correct. PG 202-18 step 39 requires scheduling meals so that a supervisor is on patrol at all times.",
+      "Incorrect. The procedure does not require waiting until the patrol supervisor leaves the command.",
+      "Incorrect. Simultaneous meals could leave no supervisor on patrol, contrary to the stated requirement.",
+      "Incorrect. The procedure sets a coverage objective, not a fixed first-hour meal window."
     ],
     "reviewStatus": "wording-reviewed",
     "reviewNote": "Verified and updated against official NYPD PG 202-18, effective 06/02/26, R.O.48. Desk officer is a uniformed Sergeant or above; includes direct CO notification under step 20 and Operations Coordinator notification under step 6(d)."
