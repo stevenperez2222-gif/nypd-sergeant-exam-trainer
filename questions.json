@@ -2714,53 +2714,53 @@
   },
   {
     "id": "pgx019-2",
-    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, para. 1",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Vehicle inspections",
-    "difficulty": "Easy",
-    "prompt": "Before beginning a tour, the RMP operator finds a defective seatbelt. What is required?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
+    "topic": "Vehicle safety inspection and tactical exception",
+    "difficulty": "Expert",
+    "prompt": "Officer Naomi Price begins a tour in an RMP and finds that a seatbelt is defective. Later, during a separate encounter, she is involved in what appears to be a dangerous tactical situation in which wearing the belt may impair her ability to take police action. Which statement correctly applies PG 202-02?",
     "choices": [
-      "Inspect them only after a collision.",
-      "Inspect only the driver’s belt, not passenger belts.",
-      "Inspect their serviceability and notify the patrol supervisor of deficiencies.",
-      "Report defects directly to Fleet Services and not the supervisor."
+      "She reports the defect to Fleet Services only, and may remove the belt whenever responding to a radio run.",
+      "She may continue using the defective belt until the next vehicle inspection; the tactical exception applies whenever she is in a high-crime area.",
+      "She must notify the patrol supervisor of the seatbelt deficiency under PG 219-01; the limited exception permits belt removal only during the described dangerous tactical situation when the belt may impair police action.",
+      "She must remove the belt whenever a supervisor exits the RMP, but may report the defect at the end of tour."
     ],
     "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 1: “Inspect the serviceability of seatbelts in the radio motor patrol car. Notify patrol supervisor of any deficiencies found in accordance with P.G. 219-01.” The correct choice reflects this requirement.",
+    "explanation": "Paragraph 1 requires inspection of seatbelt serviceability and notification of the patrol supervisor of deficiencies in accordance with PG 219-01. The note requires safety belts for all individuals operating or riding in Department vehicles and authorized private vehicles. Removal is limited to a member involved in what appears to be a dangerous tactical situation where the belt may impair the member's ability to take police action.",
     "why": [
-      "Incorrect. PG 202-02, paragraph 1: “Inspect the serviceability of seatbelts in the radio motor patrol car. Notify patrol supervisor of any deficiencies found in accordance with P.G. 219-01.” This choice does not match the quoted PG requirement: “Inspect them only after a collision.”.",
-      "Incorrect. PG 202-02, paragraph 1: “Inspect the serviceability of seatbelts in the radio motor patrol car. Notify patrol supervisor of any deficiencies found in accordance with P.G. 219-01.” This choice does not match the quoted PG requirement: “Inspect only the driver’s belt, not passenger belts.”.",
-      "Correct. PG 202-02, paragraph 1: “Inspect the serviceability of seatbelts in the radio motor patrol car. Notify patrol supervisor of any deficiencies found in accordance with P.G. 219-01.”",
-      "Incorrect. PG 202-02, paragraph 1: “Inspect the serviceability of seatbelts in the radio motor patrol car. Notify patrol supervisor of any deficiencies found in accordance with P.G. 219-01.” This choice does not match the quoted PG requirement: “Report defects directly to Fleet Services and not the supervisor.”."
+      "Incorrect. Fleet Services is not the specified initial recipient under paragraph 1, and a radio run alone does not satisfy the tactical exception.",
+      "Incorrect. The defect must be reported, and a high-crime location alone is not the stated exception.",
+      "Correct. It states the required defect notification and confines belt removal to the narrow tactical exception.",
+      "Incorrect. A supervisor exiting the vehicle does not authorize belt removal; the defect must be reported to the patrol supervisor."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 1 and paragraph 2 note."
   },
   {
     "id": "pgx020-1",
-    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, para. 2(a)–(c)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Vehicle safety",
-    "difficulty": "Easy",
-    "prompt": "Which safety belt should be worn when a three-point belt is provided?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
+    "topic": "Required seatbelt configuration and passenger coverage",
+    "difficulty": "Hard",
+    "prompt": "An RMP has a functioning three-point belt for the operator and a two-point lap belt in a passenger position where no three-point belt is provided. A member argues that only the operator must wear a belt because the car is marked. Which direction is correct under PG 202-02?",
     "choices": [
-      "The lap belt only.",
-      "A belt extender in every circumstance.",
-      "No belt if the vehicle is marked.",
-      "The three-point safety belt."
+      "All individuals operating or riding in the Department vehicle must wear a safety belt; use the three-point belt when provided and the two-point belt when a three-point belt is not provided.",
+      "Only the operator must wear the three-point belt; passengers are covered only when transporting prisoners.",
+      "All occupants must use a three-point belt, even where one is not provided; a lap belt is not permitted.",
+      "Only uniformed members must wear belts in marked RMPs; civilians and other authorized riders are excluded."
     ],
-    "correct": 3,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” The correct choice reflects this requirement.",
+    "correct": 0,
+    "explanation": "Paragraph 2 requires safety belts and specifies the configuration: three-point when provided, two-point when a three-point belt is not provided. The accompanying note extends the requirement to all individuals operating or riding in a Department vehicle, marked or unmarked, or a private vehicle authorized for Department use.",
     "why": [
-      "Incorrect. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” This choice does not match the quoted PG requirement: “The lap belt only.”.",
-      "Incorrect. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” This choice does not match the quoted PG requirement: “A belt extender in every circumstance.”.",
-      "Incorrect. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” This choice does not match the quoted PG requirement: “No belt if the vehicle is marked.”.",
-      "Correct. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.”"
+      "Correct. It combines the universal occupant requirement with the prescribed belt configuration.",
+      "Incorrect. The note applies to all individuals operating or riding in the vehicle, not only the operator or prisoner-transport situations.",
+      "Incorrect. The procedure expressly permits a two-point lap belt when a three-point belt is not provided.",
+      "Incorrect. The note does not limit the requirement to uniformed members or marked vehicles."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 2(a)-(b) and note."
   },
   {
     "id": "pgx020-2",
@@ -2789,28 +2789,28 @@
   },
   {
     "id": "pgx021-1",
-    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, para. 2(b)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Vehicle safety",
-    "difficulty": "Easy",
-    "prompt": "If a three-point safety belt is not provided, which belt should be worn?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
+    "topic": "Ballistic window insert inspection and immediate reporting",
+    "difficulty": "Hard",
+    "prompt": "At the start of a tour, Officer Luis Ortega inspects an RMP equipped with ballistic window inserts. He finds that an insert wedge is improperly installed and that the insert appears damaged. The vehicle is otherwise operational. What must occur under PG 202-02?",
     "choices": [
-      "No belt is required.",
-      "A three-point belt taken from another vehicle.",
-      "A two-point safety belt (lap belt).",
-      "A portable restraint supplied by the command."
+      "The operator reports the problem to the desk officer at the end of tour and removes the RMP from service automatically.",
+      "The operator reports only visible damage; installation of the wedge is not part of the inspection.",
+      "The recorder alone is responsible for inspecting the inserts, and the operator may continue without notifying a supervisor.",
+      "The operator must immediately report the deficiencies to the patrol supervisor; the inspection covers proper installation and damage to both ballistic window inserts and window insert wedges."
     ],
-    "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” The correct choice reflects this requirement.",
+    "correct": 3,
+    "explanation": "Paragraph 3 requires the operator, when the vehicle is so equipped, to inspect ballistic window inserts and window insert wedges for proper installation and damage. Paragraph 3(a) requires immediate reporting of deficiencies to the patrol supervisor. The procedure does not make this a recorder-only duty or defer notification until tour end.",
     "why": [
-      "Incorrect. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” This choice does not match the quoted PG requirement: “No belt is required.”.",
-      "Incorrect. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” This choice does not match the quoted PG requirement: “A three-point belt taken from another vehicle.”.",
-      "Correct. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.”",
-      "Incorrect. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” This choice does not match the quoted PG requirement: “A portable restraint supplied by the command.”."
+      "Incorrect. The specified recipient is the patrol supervisor and the notification is immediate; automatic removal from service is not stated in this paragraph.",
+      "Incorrect. Proper installation and damage are both expressly included.",
+      "Incorrect. PG 202-02 assigns the inspection and immediate report to the RMP operator.",
+      "Correct. It identifies both inspection criteria and the immediate notification recipient."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 3(a)."
   },
   {
     "id": "pgx021-2",
@@ -2839,28 +2839,28 @@
   },
   {
     "id": "pgx022-1",
-    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, para. 2(c)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Vehicle safety",
-    "difficulty": "Medium",
-    "prompt": "When may an operator use a safety belt extender?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
+    "topic": "Assigned driver responsibilities and radio monitoring",
+    "difficulty": "Expert",
+    "prompt": "Officer Brianna Cole is assigned as driver of the ranking officer for the tour. During the tour, the ranking officer exits the RMP to handle a field matter while radio messages continue to be directed to the assigned area. Which statement correctly applies PG 202-02?",
     "choices": [
-      "Only when transporting a prisoner.",
-      "Whenever the operator prefers not to use the shoulder portion.",
-      "When space constraints make the three-point safety belt difficult to engage.",
-      "Only after receiving written authorization from Fleet Services."
+      "The driving assignment ends when the ranking officer exits; the operator may leave the RMP and need not monitor the radio.",
+      "The operator must operate the car for the entire tour and monitor radio messages directed to the assigned area while the supervisor is out of the car.",
+      "The operator monitors only messages addressed to the ranking officer by name and may transfer driving duties to any uniformed member.",
+      "The operator is required to monitor the radio only while the ranking officer is physically inside the RMP."
     ],
-    "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” The correct choice reflects this requirement.",
+    "correct": 1,
+    "explanation": "Paragraph 4 requires the assigned driver of the ranking officer to operate the car for the entire tour. Paragraph 4(a) adds that the operator must monitor radio messages directed to the assigned area when the supervisor is out of the car. The two requirements operate together.",
     "why": [
-      "Incorrect. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” This choice does not match the quoted PG requirement: “Only when transporting a prisoner.”.",
-      "Incorrect. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” This choice does not match the quoted PG requirement: “Whenever the operator prefers not to use the shoulder portion.”.",
-      "Correct. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.”",
-      "Incorrect. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” This choice does not match the quoted PG requirement: “Only after receiving written authorization from Fleet Services.”."
+      "Incorrect. The assignment lasts the entire tour; the supervisor's temporary exit does not end it.",
+      "Correct. It combines the full-tour driving assignment with the specific radio-monitoring responsibility when the supervisor is out of the vehicle.",
+      "Incorrect. The procedure refers to messages directed to the assigned area, not only messages addressed by name, and does not authorize arbitrary transfer of the assigned driving duty.",
+      "Incorrect. Paragraph 4(a) specifically applies when the supervisor is out of the car."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraphs 4 and 4(a)."
   },
   {
     "id": "pgx022-2",
@@ -2889,28 +2889,28 @@
   },
   {
     "id": "pgx023-1",
-    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, para. 2 note",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Vehicle safety",
-    "difficulty": "Medium",
-    "prompt": "Who is required to wear safety belts in Department vehicles and private vehicles authorized for Department use?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
+    "topic": "Five-block emergency response across command boundaries",
+    "difficulty": "Expert",
+    "prompt": "An RMP is operating near a precinct boundary when Communications broadcasts a serious police emergency five blocks away. The message is directed to a different RMP in another precinct and borough. The assigned operator believes the unit should remain in its sector because another car was designated. What is required?",
     "choices": [
-      "Only the driver and front-seat passenger.",
-      "All individuals operating or riding in those vehicles.",
-      "Only members in marked vehicles.",
-      "Only uniformed members on patrol."
+      "Remain in the assigned sector unless Communications specifically redirects the RMP.",
+      "Respond only if the other RMP acknowledges that it cannot handle the assignment.",
+      "Respond to the serious police emergency within five blocks even though the message is directed to another car and the location is across sector, precinct, and borough boundaries.",
+      "Notify the desk officer and wait for a supervisor's permission because the emergency is outside the assigned precinct."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” The correct choice reflects this requirement.",
+    "correct": 2,
+    "explanation": "Paragraph 6 requires an RMP to respond to messages of serious police emergency within five blocks of the location even when the message is directed to another car. The obligation applies regardless of sector, precinct, and borough boundaries. The paragraph does not condition the response on a separate redirection or the other car's inability to respond.",
     "why": [
-      "Incorrect. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” This choice does not match the quoted PG requirement: “Only the driver and front-seat passenger.”.",
-      "Correct. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.”",
-      "Incorrect. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” This choice does not match the quoted PG requirement: “Only members in marked vehicles.”.",
-      "Incorrect. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” This choice does not match the quoted PG requirement: “Only uniformed members on patrol.”."
+      "Incorrect. The procedure expressly requires response despite the message being directed to another car and regardless of boundaries.",
+      "Incorrect. The procedure does not make response dependent on the designated car's acknowledgment or inability to respond.",
+      "Correct. It applies the five-block trigger and each expressly stated boundary/assignment override.",
+      "Incorrect. The cross-boundary response is expressly required; the stated prior permission requirement is not in paragraph 6."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 6."
   },
   {
     "id": "pgx023-2",
@@ -2939,28 +2939,28 @@
   },
   {
     "id": "pgx024-1",
-    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, para. 2 note",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Vehicle safety",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
+    "topic": "Electric blasting operations and radio transmission restriction",
     "difficulty": "Hard",
-    "prompt": "Under what limited circumstance may a safety belt be removed?",
+    "prompt": "An RMP is approaching a location where an electric blasting operation is underway. A member proposes transmitting by radio while the vehicle is parked nearby and says the restriction applies only to carrying blasting caps inside the vehicle. Which statement is correct under PG 202-02?",
     "choices": [
-      "When the member is involved in what appears to be a dangerous tactical situation and the belt may impair the ability to take police action.",
-      "Whenever responding to a radio run.",
-      "Whenever the member is transporting another officer.",
-      "Whenever driving in a high-crime area."
+      "The member must not carry electric blasting caps in vehicles and must not transmit within 150 feet of any electric blasting operation.",
+      "The member may transmit from the vehicle as long as no blasting caps are carried inside it.",
+      "The restriction applies only to transmitting within 150 feet when the RMP is moving; parked vehicles are exempt.",
+      "The restriction applies only to members assigned to Highway District vehicles."
     ],
     "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” The correct choice reflects this requirement.",
+    "explanation": "Paragraph 7 contains two separate prohibitions: do not carry electric blasting caps in vehicles, and do not transmit within 150 feet of any electric blasting operation. The second restriction is not limited to a moving vehicle or a particular vehicle assignment.",
     "why": [
-      "Correct. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.”",
-      "Incorrect. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” This choice does not match the quoted PG requirement: “Whenever responding to a radio run.”.",
-      "Incorrect. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” This choice does not match the quoted PG requirement: “Whenever the member is transporting another officer.”.",
-      "Incorrect. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” This choice does not match the quoted PG requirement: “Whenever driving in a high-crime area.”."
+      "Correct. It states both restrictions and preserves the 150-foot transmission limit.",
+      "Incorrect. The paragraph separately prohibits transmitting within 150 feet, regardless of whether blasting caps are carried.",
+      "Incorrect. The procedure does not create an exemption for a parked RMP.",
+      "Incorrect. The restriction is written for RMP operators generally, not only Highway District personnel."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 7."
   },
   {
     "id": "pgx024-2",
@@ -3014,28 +3014,28 @@
   },
   {
     "id": "pgx025-2",
-    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, para. 3",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Vehicle inspections",
-    "difficulty": "Easy",
-    "prompt": "An RMP contains ballistic window inserts. What inspection does PG 202-02 require?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
+    "topic": "Fueling and cleaning without taking RMP out of service",
+    "difficulty": "Hard",
+    "prompt": "An RMP operator stops at a location within the assigned command to obtain fuel. A second member suggests placing the vehicle out of service and turning off the radio until fueling is complete. What does PG 202-02 require?",
     "choices": [
-      "Only the rear-seat prisoner partition.",
-      "Only the vehicle registration and insurance card.",
-      "Ballistic Window Inserts and Window Insert Wedges for proper installation and damage.",
-      "Only the emergency lights and siren."
+      "Turn the radio off and place the car out of service for every fueling stop, regardless of location.",
+      "Leave the radio on only when cleaning the car; fueling requires the RMP to be placed out of service.",
+      "The operator may decide whether the car remains available, but must notify Fleet Services after fueling.",
+      "Leave the radio on and keep the car ready for instant use while it is being cleaned or supplied with fuel; do not put the car out of service when fuel is being obtained in the assigned command."
     ],
-    "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 3: “Inspect Ballistic Window Inserts and Window Insert Wedges for proper installation and damage, if vehicle is so equipped. Immediately report deficiencies to the patrol supervisor.” The correct choice reflects this requirement.",
+    "correct": 3,
+    "explanation": "Paragraph 8 requires the radio to remain on and the car to be ready for instant use when being cleaned or supplied with fuel. Paragraph 8(a) specifically states not to put the car out of service if fuel is to be obtained in the assigned command. The two directions apply together in this scenario.",
     "why": [
-      "Incorrect. PG 202-02, paragraph 3: “Inspect Ballistic Window Inserts and Window Insert Wedges for proper installation and damage, if vehicle is so equipped. Immediately report deficiencies to the patrol supervisor.” This choice does not match the quoted PG requirement: “Only the rear-seat prisoner partition.”.",
-      "Incorrect. PG 202-02, paragraph 3: “Inspect Ballistic Window Inserts and Window Insert Wedges for proper installation and damage, if vehicle is so equipped. Immediately report deficiencies to the patrol supervisor.” This choice does not match the quoted PG requirement: “Only the vehicle registration and insurance card.”.",
-      "Correct. PG 202-02, paragraph 3: “Inspect Ballistic Window Inserts and Window Insert Wedges for proper installation and damage, if vehicle is so equipped. Immediately report deficiencies to the patrol supervisor.”",
-      "Incorrect. PG 202-02, paragraph 3: “Inspect Ballistic Window Inserts and Window Insert Wedges for proper installation and damage, if vehicle is so equipped. Immediately report deficiencies to the patrol supervisor.” This choice does not match the quoted PG requirement: “Only the emergency lights and siren.”."
+      "Incorrect. This reverses the express direction in paragraph 8(a).",
+      "Incorrect. Paragraph 8 applies to both cleaning and fueling, not cleaning alone.",
+      "Incorrect. The procedure does not leave the decision to operator discretion or assign this notification to Fleet Services.",
+      "Correct. It states both the ready-for-use requirement and the specific in-command fueling restriction."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraphs 8 and 8(a)."
   },
   {
     "id": "pgx026-1",
@@ -3064,28 +3064,28 @@
   },
   {
     "id": "pgx026-2",
-    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, para. 3(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Vehicle inspections",
-    "difficulty": "Easy",
-    "prompt": "The operator discovers a damaged window insert. Who must be notified immediately?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
+    "topic": "Authorized removal from assigned sector",
+    "difficulty": "Expert",
+    "prompt": "A patrol supervisor directs an RMP to leave its assigned sector for a non-emergency task. Later, the operator is asked to take the vehicle to a repair facility without first obtaining desk-officer permission. Which statement correctly distinguishes the authorized reasons for taking an RMP outside its sector?",
     "choices": [
-      "The patrol supervisor.",
-      "The telephone switchboard operator.",
-      "The vehicle passenger.",
-      "The borough court section supervisor."
+      "An RMP may leave only for an emergency call; direction by competent authority and vehicle servicing are never permitted.",
+      "An RMP may leave when directed by competent authority, answering an emergency call, or for required servicing, repairs, or cleaning with permission of the desk officer.",
+      "Any officer assigned to the RMP may leave the sector for any police purpose without direction or permission.",
+      "A vehicle may leave for servicing only with Fleet Services permission; direction by competent authority is not a separate basis."
     ],
-    "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 3: “Inspect Ballistic Window Inserts and Window Insert Wedges for proper installation and damage, if vehicle is so equipped. Immediately report deficiencies to the patrol supervisor.” The correct choice reflects this requirement.",
+    "correct": 1,
+    "explanation": "Paragraph 11 lists three bases for taking an RMP outside its assigned sector: direction by competent authority, answering an emergency call, and required servicing, repairing, or cleaning with permission of the desk officer. The permission condition is specifically attached to the servicing/repair/cleaning basis.",
     "why": [
-      "Correct. PG 202-02, paragraph 3: “Inspect Ballistic Window Inserts and Window Insert Wedges for proper installation and damage, if vehicle is so equipped. Immediately report deficiencies to the patrol supervisor.”",
-      "Incorrect. PG 202-02, paragraph 3: “Inspect Ballistic Window Inserts and Window Insert Wedges for proper installation and damage, if vehicle is so equipped. Immediately report deficiencies to the patrol supervisor.” This choice does not match the quoted PG requirement: “The telephone switchboard operator.”.",
-      "Incorrect. PG 202-02, paragraph 3: “Inspect Ballistic Window Inserts and Window Insert Wedges for proper installation and damage, if vehicle is so equipped. Immediately report deficiencies to the patrol supervisor.” This choice does not match the quoted PG requirement: “The vehicle passenger.”.",
-      "Incorrect. PG 202-02, paragraph 3: “Inspect Ballistic Window Inserts and Window Insert Wedges for proper installation and damage, if vehicle is so equipped. Immediately report deficiencies to the patrol supervisor.” This choice does not match the quoted PG requirement: “The borough court section supervisor.”."
+      "Incorrect. It omits the separate competent-authority direction and servicing/repair/cleaning bases.",
+      "Correct. It lists all three grounds and preserves the desk-officer permission condition for servicing, repairs, or cleaning.",
+      "Incorrect. The procedure does not authorize unrestricted departures by any assigned officer.",
+      "Incorrect. The procedure specifically identifies desk-officer permission for the servicing/repair/cleaning basis."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 11(a)-(c)."
   },
   {
     "id": "pgx027-1",
