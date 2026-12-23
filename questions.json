@@ -1647,22 +1647,22 @@
     "id": "pg20219-15",
     "source": "PG 202-19 · effective 10/24/25 · R.O. 109 · step 7",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=34",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "When should a patrol supervisor direct an RMP unit to resume patrol?",
+    "topic": "RMP release from assignments and supervisory notification",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Elena Vasquez responds with an RMP to a burglary scene. After the necessary police service is completed, the detective requests that the RMP remain nearby simply in case another task develops. At the same time, the Sergeant has an unresolved matter of importance that has not yet been brought to the attention of command supervision. Which course best follows PG 202-19?",
     "choices": [
-      "Only when a borough command authorizes it.",
-      "As soon as the unit arrives at a radio run.",
-      "When the services of the unit are no longer required.",
-      "Only after the end of the tour."
+      "Keep the RMP at the scene until the detective affirmatively releases it, and notify the commanding officer only at the end of the tour.",
+      "Direct the RMP to resume patrol once its services are no longer required, and keep the lieutenant platoon commander or desk officer informed of current matters of importance.",
+      "Direct the RMP to resume patrol only after Communications assigns another job, and report the matter of importance exclusively to the Communications Section.",
+      "Allow the RMP to remain at the scene for the balance of the tour, and document the matter of importance only in the digital Activity Log."
     ],
-    "correct": 2,
-    "explanation": "Paragraph 7 directs supervisors to have RMP units resume patrol when their services are no longer required.",
+    "correct": 1,
+    "explanation": "PG 202-19, steps 7–8, impose two separate supervisory responsibilities. The patrol supervisor directs an RMP unit to resume patrol when its services are no longer required; the supervisor also keeps the lieutenant platoon commander or desk officer notified of current matters of importance. A speculative possibility of future work does not itself justify holding the unit after its services are no longer needed.",
     "why": [
-      "Incorrect. No borough-level authorization condition is stated.",
-      "Incorrect. Arrival does not itself end the need for service.",
-      "Correct. This is the stated trigger in paragraph 7.",
-      "Incorrect. The direction is not delayed until tour end."
+      "Incorrect. The procedure does not require waiting for another assignment or holding the RMP for speculative future work; it also identifies specific supervisory notification recipients.",
+      "Correct. It applies the RMP release trigger and the separate notification duty to the proper recipients.",
+      "Incorrect. Resuming patrol is not contingent on receiving another assignment, and Communications is not the specified recipient for the current-matters notification.",
+      "Incorrect. The RMP should resume patrol when its services are no longer required, and an Activity Log entry does not replace the required supervisory notification."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
@@ -1671,22 +1671,22 @@
     "id": "pg20219-16",
     "source": "PG 202-19 · effective 10/24/25 · R.O. 109 · step 8",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=34",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "Whom must the patrol supervisor keep notified of current matters of importance?",
+    "topic": "Current-matters notification and supervisory accountability",
+    "difficulty": "Expert",
+    "prompt": "During a tour, Sgt. Malik Thompson learns of a developing condition that may affect deployment decisions in the command. He tells the desk officer that he will mention it during the next roll call, but does not notify the lieutenant platoon commander. Later, the RMP assigned to the original incident is no longer needed, although the Sergeant wants to keep it nearby as a precaution. Which assessment is most accurate under PG 202-19?",
     "choices": [
-      "The lieutenant platoon commander or desk officer.",
-      "The public information office.",
-      "Only the Communications Section.",
-      "Only the commanding officer."
+      "The Sergeant may defer all notification until roll call and retain the RMP until the end of the tour because the condition may develop further.",
+      "The Sergeant must notify only the commanding officer, but may retain the RMP until another unit arrives.",
+      "The Sergeant must keep the lieutenant platoon commander or desk officer notified of current matters of importance and direct the RMP to resume patrol when its services are no longer required.",
+      "The Sergeant need only enter the condition in the digital Activity Log; the RMP may remain assigned until Communications reassigns it."
     ],
-    "correct": 0,
-    "explanation": "Paragraph 8 requires the patrol supervisor to keep the lieutenant platoon commander or desk officer notified of current matters of importance.",
+    "correct": 2,
+    "explanation": "PG 202-19, steps 7–8, separately require the patrol supervisor to direct an RMP to resume patrol when its services are no longer required and to keep the lieutenant platoon commander or desk officer notified of current matters of importance. Deferring notice until a later roll call or relying solely on a log entry does not satisfy the notification duty.",
     "why": [
-      "Correct. These are the two specified supervisory contacts.",
-      "Incorrect. The public information office is not named.",
-      "Incorrect. Communications Section is not named for this notification duty.",
-      "Incorrect. The paragraph specifies the lieutenant platoon commander or desk officer."
+      "Incorrect. The procedure does not authorize delaying the current-matters notification or retaining an RMP after its services are no longer needed.",
+      "Incorrect. The procedure identifies the lieutenant platoon commander or desk officer, not only the commanding officer, and does not authorize holding the RMP on that basis.",
+      "Correct. Both requirements are applied independently and to the correct recipients/trigger.",
+      "Incorrect. A digital Activity Log entry does not replace the required notification, and the RMP release trigger is not dependent on a new Communications assignment."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
@@ -1695,22 +1695,22 @@
     "id": "pg20219-17",
     "source": "PG 202-19 · effective 10/24/25 · R.O. 109 · step 10",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=34",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "Which application does PG 202-19 direct patrol supervisors to use to assist with supervising and conducting quality-of-life operations?",
+    "topic": "Salesforce use in quality-of-life supervision",
+    "difficulty": "Expert",
+    "prompt": "A patrol supervisor is coordinating a quality-of-life operation involving recurring conditions at several locations. Another Sergeant recommends using the Domain Awareness System because DAS is also used for monitoring RMP locations. Which application does PG 202-19 identify for assisting supervisors with supervising and conducting quality-of-life operations?",
     "choices": [
-      "NYC 311.",
-      "Salesforce Application.",
-      "The Command Log application.",
-      "Domain Awareness System."
+      "Salesforce Application; DAS is separately identified for AVL monitoring of RMP locations.",
+      "Domain Awareness System for both quality-of-life operations and all supervisory activity; Salesforce is used only for arrest processing.",
+      "NYC 311, because the procedure assigns supervisors responsibility for entering all quality-of-life complaints there.",
+      "The Command Log application, because all quality-of-life activity must be recorded as a command occurrence."
     ],
-    "correct": 1,
-    "explanation": "Paragraph 10 identifies the Salesforce Application for assisting in supervising and conducting quality-of-life operations.",
+    "correct": 0,
+    "explanation": "PG 202-19, step 10, identifies the Salesforce Application to assist patrol supervisors in supervising and conducting quality-of-life operations. Step 11 separately addresses use of the AVL feature in DAS to monitor RMP locations for member safety and proper delivery of police services. The applications have distinct functions in these provisions.",
     "why": [
-      "Incorrect. NYC 311 is not named in this paragraph.",
-      "Correct. This is the application named in paragraph 10.",
-      "Incorrect. The Command Log is not the application specified for this purpose.",
-      "Incorrect. DAS is addressed separately for AVL monitoring."
+      "Correct. It identifies Salesforce for quality-of-life supervision and distinguishes DAS/AVL monitoring.",
+      "Incorrect. It conflates the separate DAS/AVL provision with the quality-of-life application and assigns Salesforce an unsupported arrest-processing purpose.",
+      "Incorrect. NYC 311 is not the application specified in step 10.",
+      "Incorrect. The Command Log is not identified as the quality-of-life operations application."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
@@ -1719,22 +1719,22 @@
     "id": "pg20219-18",
     "source": "PG 202-19 · effective 10/24/25 · R.O. 109 · step 11",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=34",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "Under PG 202-19, what is the stated purpose of using the AVL feature in DAS to monitor RMP locations?",
+    "topic": "AVL monitoring purpose and Sergeant oversight",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Priya Nair reviews the command's RMP deployment and proposes using the AVL feature in DAS only to confirm whether vehicles are physically present in their assigned sectors. She says member safety and the delivery of police services are unrelated to the monitoring requirement. Which direction is consistent with PG 202-19?",
     "choices": [
-      "To enhance member safety and ensure proper delivery of police services.",
-      "To replace radio communications.",
-      "To calculate officers’ overtime eligibility.",
-      "To determine whether a vehicle may be used for personal errands."
+      "Use AVL only to determine whether an RMP has exceeded its authorized mileage.",
+      "Use AVL in DAS to monitor RMP locations for both member safety and proper delivery of police services.",
+      "Use AVL only after a member fails to answer a radio transmission; routine monitoring is not contemplated.",
+      "Use AVL to replace radio communications and direct all units solely through DAS."
     ],
-    "correct": 0,
-    "explanation": "Paragraph 11 identifies member safety and proper delivery of police services as the purposes of monitoring RMP locations through AVL in DAS.",
+    "correct": 1,
+    "explanation": "PG 202-19, step 11, identifies two purposes for monitoring RMP locations through the AVL feature in DAS: enhancing member safety and ensuring proper delivery of police services. The provision does not limit monitoring to mileage, missed radio calls, or replacement of radio communications.",
     "why": [
-      "Correct. Both purposes are stated in paragraph 11.",
-      "Incorrect. AVL monitoring does not replace radio communications.",
-      "Incorrect. Overtime eligibility is not the stated purpose.",
-      "Incorrect. Personal use is not authorized or mentioned."
+      "Incorrect. Mileage is not the stated purpose in step 11.",
+      "Correct. It includes both purposes expressly identified in the procedure.",
+      "Incorrect. The stated monitoring purpose is not limited to situations in which a member misses a radio transmission.",
+      "Incorrect. AVL monitoring does not replace radio communications."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
@@ -1743,22 +1743,22 @@
     "id": "pg20219-19",
     "source": "PG 202-19 · effective 10/24/25 · R.O. 109 · step 11(a)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=34",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "A patrol supervisor discovers that the AVL feature is not functioning. What notification is required?",
+    "topic": "AVL malfunction: required notification and continued vehicle availability",
+    "difficulty": "Expert",
+    "prompt": "During a tour, Sgt. Daniel Kim uses DAS to monitor an RMP and discovers that its AVL feature is not functioning. The operator confirms that the vehicle is otherwise mechanically safe and operational. The Sergeant plans to notify Fleet Services Division but does not intend to advise the desk officer because the RMP can still patrol. What is the correct supervisory response under PG 202-19?",
     "choices": [
-      "Notify the public information office.",
-      "No notification is required if the RMP is operational.",
-      "Notify only Fleet Services Division.",
-      "Notify the desk officer."
+      "Notify the desk officer that AVL is not functioning; the fact that the RMP remains operational does not eliminate that notification requirement.",
+      "Notify Fleet Services Division instead of the desk officer because Fleet is responsible for all AVL malfunctions.",
+      "Make no notification unless the RMP also develops a mechanical defect.",
+      "Notify the lieutenant platoon commander only, because the desk officer is notified only when a vehicle is removed from service."
     ],
-    "correct": 3,
-    "explanation": "Paragraph 11(a) directs the patrol supervisor to notify the desk officer if AVL is not functioning.",
+    "correct": 0,
+    "explanation": "PG 202-19, step 11(a), directs the patrol supervisor to notify the desk officer when AVL is not functioning. The notification is triggered by the AVL malfunction itself; it is not conditioned on a mechanical defect or a decision to remove the vehicle from service.",
     "why": [
-      "Incorrect. The public information office is not identified.",
-      "Incorrect. The procedure requires notification even if the vehicle remains operational.",
-      "Incorrect. Fleet Services is mentioned in the separate vehicle-removal exception, not as the required initial notification.",
-      "Correct. The desk officer is the specified notification."
+      "Correct. The desk officer is the specified notification recipient even when the RMP remains mechanically operational.",
+      "Incorrect. Fleet Services Division is part of the separate exception governing removal from service; it does not replace the required desk-officer notification.",
+      "Incorrect. The AVL malfunction independently triggers notification.",
+      "Incorrect. The notification requirement is to the desk officer and does not depend on removal from service."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
@@ -1767,22 +1767,22 @@
     "id": "pg20219-20",
     "source": "PG 202-19 · effective 10/24/25 · R.O. 109 · step 11(b)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=34",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "May a Department vehicle be removed from service solely because its AVL is inoperable?",
+    "topic": "AVL malfunction: prohibition on removing an RMP from service",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Aisha Grant discovers that an RMP's AVL is inoperable. She notifies the desk officer as required, but then directs the operator to take the vehicle out of service solely because its location can no longer be monitored through DAS. No direction has been received from IAB or Fleet Services Division. Which assessment follows PG 202-19?",
     "choices": [
-      "No vehicle may ever be removed from service for any reason.",
-      "Yes, the patrol supervisor may always remove it from service.",
-      "Yes, but only after the end of the tour.",
-      "No, unless directed to do so by IAB or Fleet Services Division."
+      "The Sergeant may remove the RMP from service whenever AVL is inoperable, provided the desk officer is notified first.",
+      "The Sergeant may remove the RMP from service if the lieutenant platoon commander agrees, even without direction from IAB or Fleet Services Division.",
+      "The Sergeant must keep the RMP in service unless the operator independently requests relief.",
+      "The Sergeant must not remove the Department vehicle from service solely for an inoperable AVL unless directed to do so by IAB or Fleet Services Division."
     ],
     "correct": 3,
-    "explanation": "Paragraph 11(b) says not to remove a Department vehicle from service for inoperable AVL unless directed by the Internal Affairs Bureau or Fleet Services Division.",
+    "explanation": "PG 202-19, step 11(b), prohibits removing a Department vehicle from service because its AVL is inoperable unless directed by the Internal Affairs Bureau or Fleet Services Division. Notifying the desk officer under step 11(a) does not create authority to remove the vehicle from service.",
     "why": [
-      "Incorrect. The rule is limited to removal due to inoperable AVL and includes specified direction from IAB or Fleet Services.",
-      "Incorrect. The procedure restricts removal for this reason.",
-      "Incorrect. The procedure does not create an end-of-tour exception.",
-      "Correct. This is the stated exception in paragraph 11(b)."
+      "Incorrect. Desk-officer notification satisfies step 11(a) but does not authorize removal from service under step 11(b).",
+      "Incorrect. The specified exception is direction from IAB or Fleet Services Division, not approval from the lieutenant platoon commander.",
+      "Incorrect. The procedure does not make the operator's request the controlling condition.",
+      "Correct. It states the restriction and the two authorized sources of direction."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
