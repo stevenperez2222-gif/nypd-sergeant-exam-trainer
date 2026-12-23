@@ -3951,27 +3951,27 @@
   },
   {
     "id": "pgx044-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · steps 44–45",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner records",
-    "difficulty": "Easy",
-    "prompt": "A holdover prisoner is removed from a cell for court. What must the desk officer of the precinct of detention do with the PRISONER ROSTER?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=4",
+    "topic": "Holdover prisoner removal: roster review and initials",
+    "difficulty": "Expert",
+    "prompt": "A holdover prisoner is removed from a cell for court. The escorting officer completes the required roster captions, but the desk officer plans to leave the roster untouched because the escort has signed it. What additional action is assigned to the desk officer of the precinct of detention?",
     "choices": [
-      "Review it for accuracy and completeness and initial next to the “Time of Admission” column for each prisoner removed.",
-      "Forward the roster to the operations coordinator for approval.",
-      "Have the escorting officer initial the roster without reviewing it.",
-      "Make a Command Log entry only and leave the roster unchanged."
+      "Prepare a new roster and discard the original after the prisoner reaches court.",
+      "Forward the roster to the Operations Coordinator for approval instead of reviewing it.",
+      "Review the PRISONER ROSTER for accuracy and completeness and initial next to the Time of Admission column for each prisoner removed.",
+      "Initial only when a discrepancy is discovered; otherwise no review is required."
     ],
-    "correct": 0,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: PRISONER ROSTER (PD244-145). See page 1, para. 5.",
+    "correct": 2,
+    "explanation": "PG 210-01, steps 43-45, separates the escorting officer's duty from the desk officer's review. The escorting officer completes the captions and signs the roster when the prisoner is removed from the cell. The desk officer of the precinct of detention then reviews the roster for accuracy and completeness and initials next to the Time of Admission column for each prisoner removed.",
     "why": [
-      "Correct. Steps 44–45 require review for accuracy/completeness and the desk officer’s initials next to Time of Admission for each prisoner removed.",
-      "Incorrect. The procedure assigns this review to the desk officer, not the operations coordinator.",
-      "Incorrect. The desk officer must personally review and initial the roster.",
-      "Incorrect. The roster review and initials are expressly required in addition to other logs."
+      "Incorrect. The procedure calls for review and initials on the existing roster, not replacement after court arrival.",
+      "Incorrect. The designated reviewer is the desk officer of the precinct of detention, not the Operations Coordinator.",
+      "Correct. It states the desk officer's separate review and initials requirement after the escorting officer completes the roster.",
+      "Incorrect. Review and initials are required for each prisoner removed, not only when a discrepancy is found."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer holdover prisoner supervision scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 5, steps 43-45."
   },
   {
     "id": "pgx045-1",
@@ -3999,27 +3999,27 @@
   },
   {
     "id": "pgx045-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · step 42",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Cellblock supervision",
-    "difficulty": "Medium",
-    "prompt": "A holdover prisoner must be transported from the precinct of detention to court. Who must the desk officer assign?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=4",
+    "topic": "Holdover prisoner escort assignment",
+    "difficulty": "Hard",
+    "prompt": "A holdover prisoner is being removed from a precinct of detention for a court appearance. The desk officer asks the attendant to arrange the transport but has not designated an escorting member. Which action is required under PG 210-01?",
     "choices": [
-      "The arresting officer in every case, regardless of availability.",
-      "Member(s) to escort the prisoner to court.",
-      "The police attendant to conduct the transport alone.",
-      "The operations coordinator to select the escort after the prisoner leaves the cell."
+      "The desk officer must assign member(s) to escort the prisoner to court; the attendant's dispatch-preparation duty does not replace the escort assignment.",
+      "The police attendant transports the prisoner alone because the prisoner is already a holdover.",
+      "The arresting officer must escort the prisoner in every case, regardless of availability.",
+      "The borough court section assigns an escort only after the prisoner arrives at court."
     ],
-    "correct": 1,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: A member of the service continues to monitor the prisoner closely. See page 1, para. 6.",
+    "correct": 0,
+    "explanation": "PG 210-01, step 42, assigns the desk officer of the precinct of detention responsibility to assign member(s) to escort holdover prisoners to court. The police attendant has a separate role preparing the Prisoner Transport Dispatch. The escort assignment must be made before the prisoner is transported.",
     "why": [
-      "Incorrect. The procedure requires assigning member(s), not an automatic arresting-officer assignment.",
-      "Correct. Step 42 assigns the desk officer responsibility for assigning member(s) to escort holdover prisoners to court.",
-      "Incorrect. The police attendant prepares the dispatch; the escort assignment is a desk-officer responsibility.",
-      "Incorrect. The assignment must be made before transport and is not delegated to the operations coordinator."
+      "Correct. It identifies the designated assigning official and distinguishes the attendant's dispatch role.",
+      "Incorrect. The procedure calls for member(s) to escort the prisoner; the attendant does not transport alone.",
+      "Incorrect. The procedure does not require the arresting officer in every case; it assigns escort selection to the desk officer.",
+      "Incorrect. Escort assignment is made at the precinct of detention before transport, not after court arrival."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer holdover prisoner supervision scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 5, step 42."
   },
   {
     "id": "pgx046-1",
@@ -4047,27 +4047,27 @@
   },
   {
     "id": "pgx046-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · step 43",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Custody records",
-    "difficulty": "Easy",
-    "prompt": "A holdover prisoner is being removed from a cell for court. What direction must the desk officer give the escorting officer regarding the PRISONER ROSTER?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=4",
+    "topic": "Escort completion of Prisoner Roster at removal",
+    "difficulty": "Expert",
+    "prompt": "A holdover prisoner is removed from a cell for court. The escorting officer signs the transport dispatch but leaves the PRISONER ROSTER captions blank, intending to complete them after arrival at court. What must the desk officer direct?",
     "choices": [
-      "Have the police attendant sign the roster in place of the escorting officer.",
-      "Leave the roster unsigned until the next tour.",
-      "Prepare a new roster only after the prisoner arrives at court.",
-      "Complete the required captions and sign the roster when the prisoner is removed from the cell."
+      "The police attendant completes and signs the roster after the patrolwagon departs.",
+      "The escorting officer may defer the roster until arrival at court if the transport dispatch is complete.",
+      "The desk officer completes the roster on behalf of the escort and does not require the escorting officer's signature.",
+      "The escorting officer must complete the required captions and sign the PRISONER ROSTER when the prisoner is removed from the cell."
     ],
     "correct": 3,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: In the Command Log. See page 1, para. 7.",
+    "explanation": "PG 210-01, step 43, requires the desk officer of the precinct of detention to direct the escorting officer to complete the required captions and sign the PRISONER ROSTER when the prisoner is removed from the cell. This timing is separate from the transport dispatch and cannot be deferred until court arrival.",
     "why": [
-      "Incorrect. Step 43 assigns completion and signature to the escorting officer.",
-      "Incorrect. The procedure requires completion at the time of removal.",
-      "Incorrect. The roster must be completed at removal, not after court arrival.",
-      "Correct. Step 43 directs the desk officer to have the escorting officer complete the captions and sign the roster when the prisoner is removed."
+      "Incorrect. Step 43 assigns completion and signature to the escorting officer, not the attendant after departure.",
+      "Incorrect. The roster is completed at removal from the cell, not after arrival at court.",
+      "Incorrect. The procedure specifically directs the escorting officer to complete and sign the roster.",
+      "Correct. It identifies the responsible member, required document, and timing at cell removal."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer detention oversight scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 5, step 43."
   },
   {
     "id": "pgx047-1",
@@ -5055,75 +5055,75 @@
   },
   {
     "id": "pgx067-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · step 37",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner detention",
-    "difficulty": "Medium",
-    "prompt": "You are the desk officer at the precinct where detention cells have just been activated. What must you do after being notified?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=4",
+    "topic": "Detention-cell activation: desk officer notification and supervisory inspection",
+    "difficulty": "Expert",
+    "prompt": "The desk officer is informed that the command's detention cells have been activated. The desk officer immediately assigns the attendant to lodge prisoners but makes no Command Log entry and does not notify a supervisor because the cells were inspected during the prior tour. What is required now under PG 210-01?",
     "choices": [
-      "Make a Command Log entry and notify an available supervisory officer to inspect the cellblock.",
-      "Notify only the operations coordinator and wait until the next tour.",
-      "Make an entry in the Prisoner Roster but no Command Log entry.",
-      "Open the cells and begin lodging prisoners without notifying a supervisor."
+      "Rely on the prior tour's inspection and make a Prisoner Roster entry only after the first prisoner is lodged.",
+      "Make a Command Log entry and notify an available supervisory officer to inspect the cellblock when informed that the command's cells are activated.",
+      "Notify the Operations Coordinator at the end of tour; a supervisory inspection is required only if contraband is found.",
+      "Open the cells and begin lodging prisoners; the first-platoon supervisor will document activation later."
     ],
-    "correct": 0,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Conduct a complete search, lock the prisoner in the cell, and make entries on the Prisoner Roster and file it at the desk when completed. See page 4, para. 30–32.",
+    "correct": 1,
+    "explanation": "PG 210-01, step 37, requires the desk officer to make a Command Log entry and notify an available supervisory officer to inspect the cellblock when informed that the command's cells are activated. A prior inspection or the attendant's readiness does not eliminate the current activation notification and documentation requirements.",
     "why": [
-      "Correct. Step 37 requires a Command Log entry and notification to an available supervisory officer to inspect the cellblock.",
-      "Incorrect. The notification is to an available supervisory officer, not only the operations coordinator.",
-      "Incorrect. A Command Log entry is specifically required.",
-      "Incorrect. The procedure requires supervisory inspection when cells are activated."
+      "Incorrect. The procedure requires a Command Log entry and supervisory notification when informed of activation; a prior tour's inspection is not a substitute.",
+      "Correct. It states both required desk-officer actions at the time of activation.",
+      "Incorrect. The notification is to an available supervisory officer and is not conditioned on finding contraband.",
+      "Incorrect. The desk officer must make the entry and notification when informed; the requirement is not deferred to a later tour."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer supervisory scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 4, step 37."
   },
   {
     "id": "pgx068-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 4, para. 33",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner inspections",
-    "difficulty": "Medium",
-    "prompt": "As desk officer, you conduct a periodic personal inspection of a detained prisoner. What must you document?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=4",
+    "topic": "Periodic prisoner inspection and Prisoner Roster documentation",
+    "difficulty": "Expert",
+    "prompt": "During a tour, the desk officer personally inspects a prisoner in a detention cell and observes no injury or complaint. The desk officer records only the inspection time in the Command Log. What additional documentation is required by PG 210-01?",
     "choices": [
-      "The inspection only on the Prisoner Transport Dispatch.",
-      "Only any injury reported by the prisoner in the Activity Log.",
-      "Only the time of inspection in the Command Log.",
-      "The prisoner’s condition and the inspection under “Remarks” on the PRISONER ROSTER."
+      "No additional entry is required unless the prisoner reports an injury.",
+      "Enter the inspection only on the Prisoner Transport Dispatch.",
+      "Note the prisoner's condition and document the inspection under the Remarks caption on the PRISONER ROSTER.",
+      "Have the police attendant record the inspection in the Activity Log instead of the roster."
     ],
-    "correct": 3,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Personally inspect the prisoner periodically, note the prisoner’s condition, and document the inspection under “Remarks” on the Prisoner Roster. See page 4, para. 33.",
+    "correct": 2,
+    "explanation": "PG 210-01, step 33, requires the desk officer or borough court section supervisor to periodically conduct a personal inspection of the prisoner, note the prisoner's condition, and document the inspection under the Remarks caption on the PRISONER ROSTER. The requirement applies even when no injury is observed or reported; a Command Log entry alone does not replace the specified roster entry.",
     "why": [
-      "Incorrect. The dispatch form is not the required record for periodic inspections.",
-      "Incorrect. The procedure requires noting the prisoner’s condition whether or not an injury is reported.",
-      "Incorrect. A Command Log entry alone does not satisfy the specified roster documentation.",
-      "Correct. Step 33 requires a personal inspection, noting the prisoner’s condition, and documenting it under Remarks on the Prisoner Roster."
+      "Incorrect. The procedure requires noting the prisoner's condition at periodic inspections, not only when an injury is reported.",
+      "Incorrect. The Prisoner Transport Dispatch is not the specified record for periodic detention-cell inspections.",
+      "Correct. It identifies the required condition notation and the exact record location.",
+      "Incorrect. The procedure assigns the inspection and documentation to the desk officer/supervisor and specifies the Prisoner Roster."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer scenario; verified against official NYPD PG 210-01, page 4, step 33, effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 4, step 33."
   },
   {
     "id": "pgx068-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · step 36",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner inspections",
-    "difficulty": "Medium",
-    "prompt": "Your command’s detention cells have not been activated. What must the desk officer ensure?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=4",
+    "topic": "Security of inactive detention cells and cellblock access",
+    "difficulty": "Hard",
+    "prompt": "A command's detention cells are not activated for the current tour. A member proposes leaving the cell doors locked but propping open the other doors leading into the cellblock area for convenience. What must the desk officer ensure under PG 210-01?",
     "choices": [
-      "Only occupied cells remain locked; access doors may remain open.",
-      "All cell doors and other doors leading into the cellblock area remain locked.",
-      "Cellblock doors remain unlocked until the first prisoner arrives.",
-      "The police attendant may open cell doors for routine inspections."
+      "All cell doors and other doors leading into the cellblock area remain locked while the cells are not activated.",
+      "Only occupied cells must remain locked; access doors may be left open.",
+      "The doors may remain open until the first prisoner is lodged, provided an attendant is present.",
+      "The attendant may open cell doors for routine inspection without activation."
     ],
-    "correct": 1,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Personally inspect the prisoner periodically, note the prisoner’s condition, and document the inspection under “Remarks” on the Prisoner Roster. See page 4, para. 33.",
+    "correct": 0,
+    "explanation": "PG 210-01, step 36, requires all cell doors and other doors leading into the cellblock area to remain locked if the cells have not been activated. The requirement is not limited to occupied cells and is not suspended because an attendant is present or because the first prisoner has not yet arrived.",
     "why": [
-      "Incorrect. The requirement covers all cell doors and access doors.",
-      "Correct. Step 36 requires all cell doors and other doors leading into the cellblock area to remain locked when cells are not activated.",
-      "Incorrect. The locking requirement applies before the first prisoner arrives.",
-      "Incorrect. The doors remain locked until activation."
+      "Correct. It includes both the cell doors and the other doors leading into the cellblock area, and applies while cells are inactive.",
+      "Incorrect. Step 36 covers all cell doors and other doors leading into the cellblock area, not only occupied cells.",
+      "Incorrect. The locking requirement applies while the cells have not been activated, before the first prisoner arrives.",
+      "Incorrect. Routine inspection does not create an exception to the requirement that the doors remain locked while the cells are inactive."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer supervisory scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 4, step 36."
   },
   {
     "id": "pgx069-1",
