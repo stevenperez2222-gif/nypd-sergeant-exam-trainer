@@ -14919,10 +14919,10 @@
     "correct": 0,
     "explanation": "AG 329-14 permits application after six months in patrol but generally requires one year in patrol before transfer.",
     "why": [
-      "Correct. AG 329-14 permits application after six months in patrol but generally requires one year in patrol before transfer.",
-      "Incorrect. The sergeant must wait one full year before applying. is not the rule in AG 329-14; the procedure requires The sergeant may apply after six months in patrol but is not eligible for transfer until completing one year in patrol..",
-      "Incorrect. The sergeant may transfer immediately after applying. is not the rule in AG 329-14; the procedure requires The sergeant may apply after six months in patrol but is not eligible for transfer until completing one year in patrol..",
-      "Incorrect. The sergeant must complete two years before applying. is not the rule in AG 329-14; the procedure requires The sergeant may apply after six months in patrol but is not eligible for transfer until completing one year in patrol.."
+      "Correct. The procedure separates the application threshold from transfer eligibility: a sergeant may apply after six months in patrol, but generally must complete one year before transfer.",
+      "Incorrect. One year is the general transfer-eligibility requirement, not the minimum period before applying.",
+      "Incorrect. Six months permits an application, not an immediate transfer; the one-year patrol requirement still applies unless an exception is approved.",
+      "Incorrect. The general requirement is one year in patrol before transfer, not two years before applying."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 329-14; effective revision checked."
@@ -14943,10 +14943,10 @@
     "correct": 1,
     "explanation": "AG 329-14 allows the one-year patrol obligation to be excepted in unusual circumstances approved by the Police Commissioner.",
     "why": [
-      "Incorrect. The precinct commanding officer unilaterally. is not the rule in AG 329-14; the procedure requires The Police Commissioner, in unusual circumstances..",
-      "Correct. AG 329-14 allows the one-year patrol obligation to be excepted in unusual circumstances approved by the Police Commissioner.",
-      "Incorrect. The Supervisory Assignment Board by majority vote without further approval. is not the rule in AG 329-14; the procedure requires The Police Commissioner, in unusual circumstances..",
-      "Incorrect. Any lieutenant who recommends the candidate. is not the rule in AG 329-14; the procedure requires The Police Commissioner, in unusual circumstances.."
+      "Incorrect. The precinct CO cannot unilaterally waive the patrol-service requirement; the exception authority is reserved to the Police Commissioner in unusual circumstances.",
+      "Correct. AG 329-14 permits the one-year patrol obligation to be excepted in unusual circumstances with Police Commissioner approval.",
+      "Incorrect. The Board's role in the selection process does not give it independent authority to waive the patrol-service requirement without the specified approval.",
+      "Incorrect. A lieutenant's recommendation alone is not the approval required by the procedure."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 329-14; effective revision checked."
@@ -14967,10 +14967,10 @@
     "correct": 2,
     "explanation": "AG 329-14 directs the commanding officer to complete the recommendation and forward the original to HR Division within seven days.",
     "why": [
-      "Incorrect. Hold it until the next annual evaluation. is not the rule in AG 329-14; the procedure requires Review it, complete the Commanding Officer's Recommendation section, and forward the original to Human Resources Division within seven days..",
-      "Incorrect. Forward it directly to the Police Commissioner within 30 days. is not the rule in AG 329-14; the procedure requires Review it, complete the Commanding Officer's Recommendation section, and forward the original to Human Resources Division within seven days..",
-      "Correct. AG 329-14 directs the commanding officer to complete the recommendation and forward the original to HR Division within seven days.",
-      "Incorrect. Send it to the desk officer for a Command Discipline Log number. is not the rule in AG 329-14; the procedure requires Review it, complete the Commanding Officer's Recommendation section, and forward the original to Human Resources Division within seven days.."
+      "Incorrect. The commanding officer must process the application within the specified seven-day period; it is not held for an annual evaluation.",
+      "Incorrect. The required routing is to Human Resources Division within seven days, not directly to the Police Commissioner within thirty days.",
+      "Correct. The CO reviews the application, completes the Commanding Officer's Recommendation section, and forwards the original to Human Resources Division within seven days.",
+      "Incorrect. A Command Discipline Log number is unrelated to this career-program application; the procedure specifies CO review and HR routing."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 329-14; effective revision checked."
@@ -14991,10 +14991,10 @@
     "correct": 3,
     "explanation": "AG 329-14 assigns HR Division responsibility for acknowledging receipt and scheduling candidates before the Board.",
     "why": [
-      "Incorrect. Immediately assign the candidate to the requested bureau. is not the rule in AG 329-14; the procedure requires Acknowledge receipt by Department email or phone and schedule the candidate to appear before the Supervisory Assignment Board..",
-      "Incorrect. Return the application for a Command Discipline Log number. is not the rule in AG 329-14; the procedure requires Acknowledge receipt by Department email or phone and schedule the candidate to appear before the Supervisory Assignment Board..",
-      "Incorrect. Notify the member only by certified mail after a final transfer decision. is not the rule in AG 329-14; the procedure requires Acknowledge receipt by Department email or phone and schedule the candidate to appear before the Supervisory Assignment Board..",
-      "Correct. AG 329-14 assigns HR Division responsibility for acknowledging receipt and scheduling candidates before the Board."
+      "Incorrect. HR receipt does not itself authorize immediate assignment to the requested bureau; the candidate must proceed through the Board process.",
+      "Incorrect. A Command Discipline Log number is not part of the career-program application process.",
+      "Incorrect. HR must acknowledge receipt by Department email or phone and schedule the candidate before the Board; notification is not deferred until a final transfer decision.",
+      "Correct. HR Division acknowledges receipt by Department email or phone and schedules the candidate to appear before the Supervisory Assignment Board."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 329-14; effective revision checked."
@@ -15015,10 +15015,10 @@
     "correct": 0,
     "explanation": "AG 329-14 directs the Supervisory Assignment Board to interview each candidate.",
     "why": [
-      "Correct. AG 329-14 directs the Supervisory Assignment Board to interview each candidate.",
-      "Incorrect. Automatically approve every CO-recommended candidate. is not the rule in AG 329-14; the procedure requires Interview each candidate..",
-      "Incorrect. Select candidates solely by seniority date. is not the rule in AG 329-14; the procedure requires Interview each candidate..",
-      "Incorrect. Forward candidates to the academy for a written examination. is not the rule in AG 329-14; the procedure requires Interview each candidate.."
+      "Correct. The Supervisory Assignment Board interviews each candidate as part of the selection process.",
+      "Incorrect. A CO recommendation does not automatically approve a candidate; the Board must conduct its interview.",
+      "Incorrect. Seniority alone is not the specified Board action; the procedure directs an interview of each candidate.",
+      "Incorrect. The procedure does not direct an academy written examination as the Board's step; it requires an interview."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 329-14; effective revision checked."
