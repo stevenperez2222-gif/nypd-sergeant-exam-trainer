@@ -8063,53 +8063,51 @@
   },
   {
     "id": "pg20204-01",
-    "source": "PG 202-04 · effective 09/10/21 · I.O. 81 · p.1 steps 1–3",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "Motor scooter operations",
-    "difficulty": "Medium",
-    "prompt": "Officer Daniel Foster is assigned a three-wheel Department scooter. What is the maximum speed specified by PG 202-04?",
+    "source": "PG 202-04 · effective 09/10/21 · I.O. 81 · steps 4–7",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Road hazards and assignment fitness",
+    "difficulty": "Hard",
+    "prompt": "Officer Emily Carter arrives at a scooter post and immediately logs the road conditions. She then encounters truck spillout and construction debris, followed by rain that makes the surface slippery. The scooter operator has not ridden a Department scooter for seven months and is being considered for reassignment. Which action set is correct?",
     "choices": [
-      "Fifteen M.P.H.",
-      "Thirty M.P.H.",
-      "Twenty M.P.H.",
-      "Twenty-five M.P.H."
+      "Continue at reduced speed because the initial Activity Log entry satisfies the safety requirements; refresher training is optional.",
+      "Request reassignment because the post is hazardous; do not perform scooter duty when precipitation makes the ground slippery (subject to the stated three-wheel moderate-rain/fog exception); and receive refresher training because she has not operated a Department scooter within six months and is being considered for assignment.",
+      "Continue only if the officer wears a reflective vest; refresher training is required only after a collision.",
+      "Remain assigned until a supervisor observes an accident; the six-month refresher rule applies only after one full year away from scooter duty."
     ],
-    "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-04, p.1 steps 1–3: “Three-wheel scooters may be operated on all tours at speeds not exceeding twenty M.P.H.” The correct answer follows this specific requirement.",
+    "correct": 1,
+    "explanation": "PG 202-04 requires an immediate road-condition assessment and Activity Log entry, reassignment when the post is hazardous, weather-based restrictions, and refresher training after six months without scooter operation when being considered for assignment.",
     "why": [
-      "Incorrect. PG 202-04, p.1 steps 1–3: “Three-wheel scooters may be operated on all tours at speeds not exceeding twenty M.P.H.” This option conflicts with the stated rule: “Fifteen M.P.H.”.",
-      "Incorrect. PG 202-04, p.1 steps 1–3: “Three-wheel scooters may be operated on all tours at speeds not exceeding twenty M.P.H.” This option conflicts with the stated rule: “Thirty M.P.H.”.",
-      "Correct. PG 202-04, p.1 steps 1–3: “Three-wheel scooters may be operated on all tours at speeds not exceeding twenty M.P.H.”",
-      "Incorrect. PG 202-04, p.1 steps 1–3: “Three-wheel scooters may be operated on all tours at speeds not exceeding twenty M.P.H.” This option conflicts with the stated rule: “Twenty-five M.P.H.”."
+      "Incorrect. Logging the conditions does not eliminate the duty to request reassignment when the assignment is hazardous, nor does reduced speed override the slippery-ground restriction or refresher requirement.",
+      "Correct. Steps 4–7 cover the immediate road-condition check/log, reassignment for hazardous road conditions, restrictions when precipitation makes the ground slippery, and refresher training after six months without operating a Department scooter when considered for assignment.",
+      "Incorrect. A reflective vest does not override the weather restriction; the refresher trigger is not limited to collisions.",
+      "Incorrect. The procedure requires a reassignment request when the assignment is hazardous and sets a six-month refresher trigger when the member is being considered for scooter duty."
     ],
-    "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Operative language checked against the NYPD-hosted public Patrol Guide PDF."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as a multi-factor safety and qualification scenario; verified against current PG 202-04 steps 4–7."
   },
   {
     "id": "pg20204-02",
-    "source": "PG 202-04 · effective 09/10/21 · I.O. 81 · p.1 step 3",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "Motor scooter operations",
-    "difficulty": "Medium",
-    "prompt": "Officer Emily Carter is assigned to scooter duty and receives a request to pursue a fleeing motor vehicle. What does PG 202-04 provide?",
+    "source": "PG 202-04 · effective 09/10/21 · I.O. 81 · steps 1–3, 8–15",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Operational limits and equipment",
+    "difficulty": "Hard",
+    "prompt": "A Sergeant reviews a proposed scooter deployment. Officer Jamal Reed is qualified and assigned to a three-wheel scooter during moderate rain. The plan calls for a 25 M.P.H. patrol speed, no reflective vest after dark because the scooter has roof lights, and immediate response to all radio runs. Which corrections are required under PG 202-04?",
     "choices": [
-      "Do not use the scooter to pursue motor vehicles.",
-      "Pursue only when the vehicle is within the precinct.",
-      "Pursue only during daylight hours.",
-      "Pursue if the scooter has emergency lights."
+      "Limit speed to 20 M.P.H.; wear a reflective traffic safety vest during darkness; and do not respond to radio runs unless specifically directed by the radio dispatcher. Moderate rain alone is permitted for a three-wheel scooter.",
+      "The plan is acceptable because three-wheel scooters are exempt from speed, visibility, and radio-run restrictions.",
+      "Limit speed to 25 M.P.H. and wear a reflective vest only if the scooter lacks roof lights; radio runs may be answered whenever the operator is qualified.",
+      "Do not operate in any rain, even moderate rain, but the operator may respond to radio runs if the siren is activated."
     ],
     "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-04, p.1 step 3: “Do not use scooter to pursue motor vehicles nor be assigned to expressways or parkways.” The correct answer follows this specific requirement.",
+    "explanation": "The question combines the three-wheel speed ceiling with nighttime visibility and the radio-run restriction, while testing the limited weather exception for three-wheel scooters.",
     "why": [
-      "Correct. PG 202-04, p.1 step 3: “Do not use scooter to pursue motor vehicles nor be assigned to expressways or parkways.”",
-      "Incorrect. PG 202-04, p.1 step 3: “Do not use scooter to pursue motor vehicles nor be assigned to expressways or parkways.” This option conflicts with the stated rule: “Pursue only when the vehicle is within the precinct.”.",
-      "Incorrect. PG 202-04, p.1 step 3: “Do not use scooter to pursue motor vehicles nor be assigned to expressways or parkways.” This option conflicts with the stated rule: “Pursue only during daylight hours.”.",
-      "Incorrect. PG 202-04, p.1 step 3: “Do not use scooter to pursue motor vehicles nor be assigned to expressways or parkways.” This option conflicts with the stated rule: “Pursue if the scooter has emergency lights.”."
+      "Correct. Step 1(a) caps three-wheel scooter speed at 20 M.P.H.; step 6(a)(1) permits three-wheel scooters in moderate rain and fog; step 12 requires a reflective vest during darkness; step 15 prohibits responding to radio runs unless specifically directed by the dispatcher.",
+      "Incorrect. The three-wheel scooter does not have blanket exemptions from the listed operational limits.",
+      "Incorrect. The maximum is 20 M.P.H., the reflective vest is required during darkness, and qualification alone does not authorize responding to radio runs.",
+      "Incorrect. The procedure expressly permits three-wheel scooters in moderate rain and fog, while step 15 still requires specific dispatcher direction for radio runs."
     ],
-    "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Operative language checked against the NYPD-hosted public Patrol Guide PDF."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten to combine vehicle-specific limit, visibility requirement, weather exception and dispatch restriction; verified against current PG 202-04 steps 1, 6, 12 and 15."
   },
   {
     "id": "pg20204-03",
@@ -8213,53 +8211,51 @@
   },
   {
     "id": "pg20205-01",
-    "source": "PG 202-05 · effective 05/19/26 · R.O. 40 · p.1 step 1(b)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=8",
-    "topic": "Neighborhood Safety Team duties",
-    "difficulty": "Medium",
-    "prompt": "Officer Aaliyah Brown is assigned to a Neighborhood Safety Team and is about to take enforcement action. When feasible, what must she do first?",
+    "source": "PG 202-05 · effective 05/19/26 · R.O. 40 · scope, steps 5–8",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "NST deployment and investigative authority",
+    "difficulty": "Expert",
+    "prompt": "A precinct CO proposes assigning an NST to a command not listed in PG 202-05 because that command has experienced a sharp increase in shootings. The team would include four members in one Department vehicle and plans to show photographs based on intelligence developed with the command FIO. Which assessment is correct?",
     "choices": [
-      "Identify only her command.",
-      "Wait until after enforcement action to identify herself.",
-      "Identify herself only if requested by a supervisor.",
-      "Identify herself as a Police Officer."
+      "The CO’s direction and crime trend authorize the deployment; the four-person vehicle assignment is permitted if one member is a supervisor; photographs may be shown if the intelligence is credible.",
+      "NST deployment is limited to authorized commands; crime trends guide deployment within the command but do not independently expand the authorized scope; no more than three NST members including a supervisor may be assigned to a Department vehicle; and photo displays require permission from the precinct detective squad supervisor or a qualified supervisor of the investigating unit.",
+      "Only the photo display is restricted; the NST may deploy to any command when the Patrol Borough commander requests assistance, and four members may ride if the vehicle is an SUV.",
+      "The NST may deploy outside its authorized commands after FIO consultation, but no supervisor may be included in the three-member vehicle maximum."
     ],
-    "correct": 3,
-    "explanation": "The current Patrol Guide states: PG 202-05, p.1 step 1(b): “Identify yourself as a Police Officer prior to taking enforcement action, when feasible.” The correct choice follows this exact direction.",
+    "correct": 1,
+    "explanation": "PG 202-05 separately limits authorized deployment commands, directs crime-trend-based deployment within the command, caps vehicle assignments at three including the supervisor, and requires supervisory permission for lineups/photo displays.",
     "why": [
-      "Incorrect. PG 202-05, p.1 step 1(b): “Identify yourself as a Police Officer prior to taking enforcement action, when feasible.” This choice does not follow the stated direction: “Identify only her command.”.",
-      "Incorrect. PG 202-05, p.1 step 1(b): “Identify yourself as a Police Officer prior to taking enforcement action, when feasible.” This choice does not follow the stated direction: “Wait until after enforcement action to identify herself.”.",
-      "Incorrect. PG 202-05, p.1 step 1(b): “Identify yourself as a Police Officer prior to taking enforcement action, when feasible.” This choice does not follow the stated direction: “Identify herself only if requested by a supervisor.”.",
-      "Correct. PG 202-05, p.1 step 1(b): “Identify yourself as a Police Officer prior to taking enforcement action, when feasible.”"
+      "Incorrect. CO direction does not remove the authorized-command scope; the vehicle maximum includes the supervisor, and intelligence credibility does not replace the required permission for photo displays.",
+      "Correct. The scope is limited to listed commands; step 5 guides deployment within the assigned command; step 6 caps the vehicle at three members including a supervisor; step 8 requires permission for lineups/photo displays.",
+      "Incorrect. The procedure does not provide a general Patrol Borough request exception, and the photo-display approval requirement still applies.",
+      "Incorrect. The vehicle maximum expressly includes the supervisor, and FIO consultation does not create an exception to the authorized-command scope."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against updated PG 202-05, effective 05/19/26, R.O.40, NYPD-hosted public manual copy.",
-    "rationaleStyle": "official-PG-wording"
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as an integrated scope, staffing and investigative-approval problem; verified against current PG 202-05 scope and steps 5–8."
   },
   {
     "id": "pg20205-02",
-    "source": "PG 202-05 · effective 05/19/26 · R.O. 40 · p.1 step 3",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=8",
-    "topic": "Neighborhood Safety Team duties",
-    "difficulty": "Medium",
-    "prompt": "Officer Brandon Ellis responds to a police incident as an NST member. What communication is required?",
+    "source": "PG 202-05 · effective 05/19/26 · R.O. 40 · steps 1–4, 7, 9–10",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "NST eligibility and operational restrictions",
+    "difficulty": "Hard",
+    "prompt": "A newly assigned NST officer has not attended Department NST training. The officer proposes to work in plainclothes as a decoy, identify as a police officer only after making an enforcement stop, and omit the Activity Log because the team uses intelligence reports. Which statements are correct? I. The officer may not perform NST duty before attending Department NST training. II. The officer may not perform duty in plainclothes or conduct decoy operations. III. The officer must maintain a daily digital Activity Log. IV. The officer must identify as a police officer before enforcement action when feasible.",
     "choices": [
-      "Inform the radio dispatcher when responding to, or present at, the scene of a police incident.",
-      "No notification is needed if another unit is already present.",
-      "Notify only the commanding officer after the incident.",
-      "Notify the dispatcher only if an arrest occurs."
+      "I and II only.",
+      "I, II and III only.",
+      "I, II, III and IV.",
+      "II, III and IV only."
     ],
-    "correct": 0,
-    "explanation": "The current Patrol Guide states: PG 202-05, p.1 step 3: “Inform radio dispatcher when responding to, or present at the scene of a police incident.” The correct choice follows this exact direction.",
+    "correct": 2,
+    "explanation": "All four statements reflect distinct NST requirements: training prerequisite, no plainclothes/decoy duty, daily Activity Log, and identification before enforcement when feasible.",
     "why": [
-      "Correct. PG 202-05, p.1 step 3: “Inform radio dispatcher when responding to, or present at the scene of a police incident.”",
-      "Incorrect. PG 202-05, p.1 step 3: “Inform radio dispatcher when responding to, or present at the scene of a police incident.” This choice does not follow the stated direction: “No notification is needed if another unit is already present.”.",
-      "Incorrect. PG 202-05, p.1 step 3: “Inform radio dispatcher when responding to, or present at the scene of a police incident.” This choice does not follow the stated direction: “Notify only the commanding officer after the incident.”.",
-      "Incorrect. PG 202-05, p.1 step 3: “Inform radio dispatcher when responding to, or present at the scene of a police incident.” This choice does not follow the stated direction: “Notify the dispatcher only if an arrest occurs.”."
+      "Incorrect. It omits the daily Activity Log and identification requirements.",
+      "Incorrect. It omits statement IV, which requires identification before enforcement action when feasible.",
+      "Correct. Steps 1, 2, 9 and 10 establish all four requirements.",
+      "Incorrect. It omits statement I, which prohibits NST duty before Department NST training."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against updated PG 202-05, effective 05/19/26, R.O.40, NYPD-hosted public manual copy.",
-    "rationaleStyle": "official-PG-wording"
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as a multi-statement test of eligibility, uniform, documentation and identification; verified against current PG 202-05 steps 1–4 and 9–10."
   },
   {
     "id": "pg20205-03",
@@ -8363,27 +8359,27 @@
   },
   {
     "id": "pg20206-01",
-    "source": "PG 202-06 · effective 05/05/26 · R.O.33 · step 1",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=10",
-    "topic": "Administrative quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "You are the Sergeant supervising a command quality-of-life team. To whom does the Administrative Quality of Life Officer report?",
+    "source": "PG 202-06 · effective 05/05/26 · R.O. 33 · steps 6–11",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Crash-report routing and crossover collisions",
+    "difficulty": "Expert",
+    "prompt": "An Administrative Quality of Life Officer reviews a Police Crash Report (MV-104P) for a collision on a limited-access highway. The report contains deficiencies, and the vehicle struck a guardrail separating opposing traffic. The officer also receives a Traffic Intelligence Report about a dangerous intersection that can be addressed at the precinct level. Which routing is correct?",
     "choices": [
-      "The desk officer.",
-      "The operations coordinator.",
-      "The quality-of-life team sergeant.",
-      "The patrol borough traffic safety coordinator."
+      "Bring the MV-104P deficiencies to the precinct training sergeant; duplicate and forward the limited-access-highway collision report daily to the concerned Highway Unit; fax a copy of the crossover report to Corporation Counsel and the Highway District; analyze/process the Traffic Intelligence Report and forward the precinct-level issue to the Patrol Borough Traffic Safety Coordinator.",
+      "Forward the original MV-104P only to Corporation Counsel; send the Traffic Intelligence Report to the Highway Unit; report deficiencies to the desk officer.",
+      "Send all documents to the Department of Transportation Borough Commissioner and retain no copies at the command.",
+      "Forward the crash report to the Highway Unit only if the vehicle crossed fully into opposing traffic; report the Traffic Intelligence Report directly to Corporation Counsel."
     ],
-    "correct": 2,
-    "explanation": "Step 1 directs the administrative quality of life officer to report to the quality of life team sergeant.",
+    "correct": 0,
+    "explanation": "PG 202-06 has distinct paths for report deficiencies, limited-access-highway collisions, crossover collisions, and precinct-level Traffic Intelligence Reports. The crossover definition includes striking a median separating opposing traffic.",
     "why": [
-      "Incorrect. The desk officer is not the reporting line identified in step 1.",
-      "Incorrect. The operations coordinator is not the AQO’s reporting supervisor.",
-      "Correct. PG 202-06 step 1 establishes the reporting line to the quality-of-life team sergeant.",
-      "Incorrect. The borough traffic safety coordinator receives certain reports but is not the AQO’s command reporting supervisor."
+      "Correct. Steps 6–11 require the listed recipients and actions: deficiencies to the precinct training sergeant, daily duplicate forwarding of limited-access-highway collision reports to the concerned Highway Unit, faxing crossover reports to Corporation Counsel and the Highway District, and forwarding precinct-level Traffic Intelligence Reports to the Patrol Borough Traffic Safety Coordinator after analysis/processing.",
+      "Incorrect. It changes the recipients and omits the daily Highway Unit forwarding and the correct precinct-level Traffic Intelligence Report path.",
+      "Incorrect. The procedure does not route all these documents to DOT, and it expressly identifies other recipients for the reports described.",
+      "Incorrect. A crossover includes a vehicle striking or crossing over any median separating opposing traffic; it need not cross fully into the opposing lane. The Traffic Intelligence Report route is also incorrect."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant-centered reporting/supervisory scenario verified against current official NYPD PG 202-06, effective 05/05/26, R.O.33."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten to test multiple report types and distinct routing paths; verified against current PG 202-06 steps 6–11 and crossover definition."
   },
   {
     "id": "pg20206-02",
@@ -8411,27 +8407,27 @@
   },
   {
     "id": "pg20206-03",
-    "source": "PG 202-06 · effective 05/05/26 · R.O.33 · step 6(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=10",
-    "topic": "Administrative quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "As the precinct training sergeant, what should you expect when the Administrative Quality of Life Officer reviews Police Crash Reports and identifies deficiencies?",
+    "source": "PG 202-06 · effective 05/05/26 · R.O. 33 · steps 12–20, 29–30",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Traffic safety analysis and summons processing",
+    "difficulty": "Hard",
+    "prompt": "A Sergeant reviews the AQO’s work after several pedestrian collisions and construction-related complaints. The AQO identified collision-prone locations but did not survey them, did not share days/hours and contributing factors with enforcement units, and entered Moving summonses in FORMS using the electronic option. A missing traffic control device was also found. Which corrective direction is consistent with PG 202-06?",
     "choices": [
-      "The AQO sends them directly to the Highway Unit without notifying command training personnel.",
-      "The AQO waits until the annual Traffic Stat meeting to raise them.",
-      "The AQO brings those deficiencies to the attention of the precinct training sergeant.",
-      "The AQO forwards them only to the operations coordinator."
+      "The AQO need only issue summonses at collision-prone locations; surveys and enforcement information are optional, and the electronic option is preferred.",
+      "The AQO must survey collision-prone locations and identify contributing factors; recommend engineering, enforcement and education strategies; share necessary enforcement information with relevant units; enter each Moving summons daily in FORMS using the Paper option with the serial number and required caption; and prepare a Missing Traffic Control Device Report for the appropriate DOT Borough Commissioner.",
+      "The AQO must send the summons originals to the Patrol Borough Traffic Safety Coordinator and report missing devices to the Highway Unit.",
+      "The AQO should forward all traffic safety matters to the precinct detective squad and defer summons entry until the monthly Traffic Stat meeting."
     ],
-    "correct": 2,
-    "explanation": "Step 6(a) directs deficiencies identified during review and analysis of Police Accident Reports to the precinct training sergeant.",
+    "correct": 1,
+    "explanation": "PG 202-06 requires analysis and follow-through, not merely identifying locations or issuing summonses. It also prescribes a specific daily FORMS workflow and a designated recipient for missing traffic control device reports.",
     "why": [
-      "Incorrect. The Highway Unit receives limited-access-highway reports; it is not the recipient for crash-report deficiencies.",
-      "Incorrect. Deficiencies are brought to the training sergeant when identified, not deferred until an annual meeting.",
-      "Correct. Step 6(a) directs the AQO to bring identified deficiencies to the precinct training sergeant.",
-      "Incorrect. The procedure names the training sergeant as the recipient."
+      "Incorrect. Steps 12–16 require surveying, identifying factors, recommending strategies and sharing enforcement information; step 20 specifies daily Paper-option entry.",
+      "Correct. Steps 12–16 cover survey, contributing factors, strategies, enforcement information and DOT liaison; step 20 requires daily Paper-option entry with serial number and caption; step 30 directs the Missing Traffic Control Device Report to the appropriate DOT Borough Commissioner.",
+      "Incorrect. It names incorrect recipients and omits the required daily FORMS Paper-option entry.",
+      "Incorrect. The procedure assigns these traffic-safety responsibilities to the AQO and does not defer daily summons processing to a monthly meeting."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant-centered reporting/supervisory scenario verified against current official NYPD PG 202-06, effective 05/05/26, R.O.33."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten to combine analytical duties, summons entry and missing-device reporting; verified against current PG 202-06 steps 12–20 and 29–30."
   },
   {
     "id": "pg20206-04",
@@ -8459,78 +8455,75 @@
   },
   {
     "id": "pg20208-01",
-    "source": "PG 202-08 · effective 10/24/25 · R.O. 111 · p.1 step 1",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=13",
-    "topic": "Youth coordination officer",
-    "difficulty": "Medium",
-    "prompt": "Officer Renee Collins is newly assigned as a youth coordination officer. To whom does she report directly?",
+    "source": "PG 202-08 · effective 10/24/25 · R.O. 111 · steps 1–6",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Youth Coordination Officer scheduling and liaison",
+    "difficulty": "Hard",
+    "prompt": "A Youth Coordination Officer’s proposed schedule covers school dismissal and early evening hours but contains no third-platoon time. The officer also plans to handle youth-related cases independently without regular communication with precinct quality-of-life officers, domestic violence prevention officers or FIOs. Which assessment is correct?",
     "choices": [
-      "The patrol borough community affairs coordinator.",
-      "The desk officer on every tour.",
-      "The precinct detective squad commander.",
-      "The special operations lieutenant."
+      "The schedule and communication plan are acceptable if approved by the desk officer.",
+      "The officer must work the entire third platoon and report directly to the precinct detective squad commander.",
+      "The officer’s tours should correspond with youth-related crime and include at least four hours during the third platoon; the officer must maintain close communication and coordinate with quality-of-life officers, domestic violence prevention officers and FIOs when investigating youth-related crime.",
+      "The officer must work at least four hours during the first platoon and communicate only with the special operations lieutenant."
     ],
-    "correct": 3,
-    "explanation": "The Patrol Guide states: PG 202-08, p.1 step 1: “Report direct to special operations lieutenant and keep informed of all juvenile issues and conditions.” The correct answer reflects that specific responsibility.",
+    "correct": 2,
+    "explanation": "PG 202-08 combines crime-pattern-based tour scheduling with a minimum third-platoon requirement and cross-unit coordination responsibilities.",
     "why": [
-      "Incorrect. PG 202-08, p.1 step 1: “Report direct to special operations lieutenant and keep informed of all juvenile issues and conditions.” This option does not match the stated requirement: “The patrol borough community affairs coordinator.”.",
-      "Incorrect. PG 202-08, p.1 step 1: “Report direct to special operations lieutenant and keep informed of all juvenile issues and conditions.” This option does not match the stated requirement: “The desk officer on every tour.”.",
-      "Incorrect. PG 202-08, p.1 step 1: “Report direct to special operations lieutenant and keep informed of all juvenile issues and conditions.” This option does not match the stated requirement: “The precinct detective squad commander.”.",
-      "Correct. PG 202-08, p.1 step 1: “Report direct to special operations lieutenant and keep informed of all juvenile issues and conditions.”"
+      "Incorrect. The procedure specifies a minimum four hours during the third platoon and requires coordination with the identified units.",
+      "Incorrect. The requirement is a minimum of four hours during the third platoon, not the entire platoon; the direct reporting line is to the special operations lieutenant.",
+      "Correct. Steps 4–6 require tours corresponding with youth-related crime, a minimum of four hours during the third platoon, and close communication/coordination with the named units.",
+      "Incorrect. The minimum third-platoon time is four hours, and coordination with the listed units is required."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.111.",
-    "rationaleStyle": "official-PG-wording"
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten to combine schedule and inter-unit coordination; verified against current PG 202-08 steps 1–6."
   },
   {
     "id": "pg20208-02",
-    "source": "PG 202-08 · effective 10/24/25 · R.O. 111 · p.1 step 4(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=13",
-    "topic": "Youth coordination officer",
-    "difficulty": "Medium",
-    "prompt": "Officer Peter Walsh is reviewing his youth coordination officer tour schedule. What minimum amount of time must he perform duty during the third platoon?",
+    "source": "PG 202-08 · effective 10/24/25 · R.O. 111 · steps 7–12",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Youth follow-up and home-visit preparation",
+    "difficulty": "Expert",
+    "prompt": "A Youth Coordination Officer reviews a youth arrest notification, learns that the youth is involved in several petty offenses and may also be connected to an ongoing detective investigation. The officer plans a home visit and has not yet contacted the investigative units. Which action is required before proceeding?",
     "choices": [
-      "The entire third platoon.",
-      "Four hours.",
-      "Two hours.",
-      "Six hours."
+      "Proceed with the visit because a youth coordination officer is responsible for follow-up on petty and serious youth crimes, and notify detectives afterward.",
+      "Follow up on the youth-related crimes, confer with the precinct detective squad, domestic violence investigators and FIO before the home visit to avoid compromising an ongoing investigation, and perform the applicable review/referral and parent/guardian contact duties based on the notification and case circumstances.",
+      "Refer the youth to positive youth groups and close all follow-up because the offenses are petty.",
+      "Contact the parent or guardian first; consultation with investigative units is required only after an arrest for a serious felony."
     ],
     "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-08, p.1 step 4(a): “Perform duty for a minimum of four hours during third platoon.” The correct answer reflects that specific responsibility.",
+    "explanation": "The procedure requires follow-up on all youth crimes, review of relevant arrest notifications and appropriate referrals/parent contact, and consultation with specified investigative units before a home visit when needed to avoid compromising an investigation.",
     "why": [
-      "Incorrect. PG 202-08, p.1 step 4(a): “Perform duty for a minimum of four hours during third platoon.” This option does not match the stated requirement: “The entire third platoon.”.",
-      "Correct. PG 202-08, p.1 step 4(a): “Perform duty for a minimum of four hours during third platoon.”",
-      "Incorrect. PG 202-08, p.1 step 4(a): “Perform duty for a minimum of four hours during third platoon.” This option does not match the stated requirement: “Two hours.”.",
-      "Incorrect. PG 202-08, p.1 step 4(a): “Perform duty for a minimum of four hours during third platoon.” This option does not match the stated requirement: “Six hours.”."
+      "Incorrect. The home-visit consultation must occur before the visit when an ongoing investigation may be affected; notifying detectives afterward defeats that safeguard.",
+      "Correct. Steps 7–12 cover arrest-notification review, follow-up on petty and serious youth crimes, positive youth groups and parent/guardian contact; the home-visit provision requires consultation with the detective squad, DV investigators and FIO beforehand to avoid compromising investigations.",
+      "Incorrect. Positive youth groups are an appropriate intervention for petty offenders, not a substitute for required follow-up or investigative consultation.",
+      "Incorrect. The procedure does not limit pre-visit consultation to serious felonies, and parent/guardian contact does not replace consultation with investigative units."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.111.",
-    "rationaleStyle": "official-PG-wording"
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as a multi-stage youth case-management scenario; verified against current PG 202-08 steps 7–12."
   },
   {
     "id": "pg20208-03",
-    "source": "PG 202-08 · effective 10/24/25 · R.O. 111 · p.1 step 5",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=13",
-    "topic": "Youth coordination officer",
-    "difficulty": "Medium",
-    "prompt": "Officer Isabella Cruz is acting as the principal liaison for at-risk youth in her assigned precinct. With whom should she confer to identify home conditions contributing to youth violence, including child abuse?",
+    "source": "PG 202-08 · effective 10/24/25 · R.O. 111 · home-visit steps",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Home-visit notification and BWC",
+    "difficulty": "Expert",
+    "prompt": "Before a Youth Coordination Officer conducts a home visit, the officer consults the precinct detective squad, domestic violence investigators and FIO. The visit is unsuccessful, and an involved party asks the officer to deactivate the BWC because of privacy concerns. Which statement most accurately applies PG 202-08?",
     "choices": [
-      "Precinct domestic violence investigators.",
-      "Only the patrol borough traffic safety coordinator.",
-      "Only the school safety division.",
-      "The property clerk division."
+      "The officer must use 10-75Y2 before the visit and 10-75Y1 afterward; the BWC must remain on regardless of circumstances.",
+      "The officer must notify the dispatcher with 10-75Y before the visit and 10-75Y2 after an unsuccessful visit; activate the BWC during the visit, but may deactivate it upon an involved party’s request when safe and advisable after considering all circumstances, including privacy/confidentiality, and tag the recording appropriately.",
+      "The officer must use 10-75Y1 before the visit and 10-75Y2 after a successful visit; BWC activation is optional if a family member requests privacy.",
+      "The officer need only document the unsuccessful visit in the Activity Log; no dispatcher notification or ECMS entry is required."
     ],
-    "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-08, p.1 step 5: “Serve as principal liaison for any at risk youth within precinct or police service area of assignment. Confer with precinct domestic violence investigators to identify home conditions that contribute to youth violence, including cases involving child abuse.” The correct answer reflects that specific responsibility.",
+    "correct": 1,
+    "explanation": "PG 202-08 specifies a three-part home-visit process: pre-visit notification, outcome-specific post-visit signal, and BWC operation with a limited discretion to deactivate upon request when safe and advisable.",
     "why": [
-      "Correct. PG 202-08, p.1 step 5: “Serve as principal liaison for any at risk youth within precinct or police service area of assignment. Confer with precinct domestic violence investigators to identify home conditions that contribute to youth violence, including cases involving child abuse.”",
-      "Incorrect. PG 202-08, p.1 step 5: “Serve as principal liaison for any at risk youth within precinct or police service area of assignment. Confer with precinct domestic violence investigators to identify home conditions that contribute to youth violence, including cases involving child abuse.” This option does not match the stated requirement: “Only the patrol borough traffic safety coordinator.”.",
-      "Incorrect. PG 202-08, p.1 step 5: “Serve as principal liaison for any at risk youth within precinct or police service area of assignment. Confer with precinct domestic violence investigators to identify home conditions that contribute to youth violence, including cases involving child abuse.” This option does not match the stated requirement: “Only the school safety division.”.",
-      "Incorrect. PG 202-08, p.1 step 5: “Serve as principal liaison for any at risk youth within precinct or police service area of assignment. Confer with precinct domestic violence investigators to identify home conditions that contribute to youth violence, including cases involving child abuse.” This option does not match the stated requirement: “The property clerk division.”."
+      "Incorrect. 10-75Y is the pre-visit signal and 10-75Y2 follows an unsuccessful visit; BWC deactivation is not absolutely prohibited.",
+      "Correct. The required sequence is 10-75Y before, 10-75Y2 after an unsuccessful visit, BWC activation during the visit, and a case-by-case decision on a request to deactivate when safe/advisable, considering privacy and confidentiality; recordings must be tagged appropriately.",
+      "Incorrect. 10-75Y1 follows a successful visit, not a pre-visit notification; BWC activation is required, subject to the limited deactivation discretion.",
+      "Incorrect. The procedure requires dispatcher notifications and documentation in the digital Activity Log and ECMS as needed."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.111.",
-    "rationaleStyle": "official-PG-wording"
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten to test notification sequence, unsuccessful outcome and limited BWC discretion; verified against current PG 202-08 home-visit provisions."
   },
   {
     "id": "pg20208-04",
