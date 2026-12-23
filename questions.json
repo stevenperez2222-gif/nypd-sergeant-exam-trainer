@@ -4215,27 +4215,27 @@
   },
   {
     "id": "pgx050-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 2, para. 10",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner visits",
-    "difficulty": "Hard",
-    "prompt": "What is the maximum duration of the permitted parent or guardian visit described for a prisoner aged 18 to 21?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
+    "topic": "Parent or guardian visit: age, duration, location, and eligibility",
+    "difficulty": "Expert",
+    "prompt": "A 20-year-old prisoner has been in custody for five hours. A parent requests a visit. The prisoner is not eligible for a summons, and the visit can occur without interfering with police business. The desk officer proposes a 30-minute visit in the cellblock. What must the Sergeant direct under PG 210-01?",
     "choices": [
-      "Thirty minutes whenever the prisoner is over eighteen.",
-      "No longer than fifteen minutes, subject to all other conditions in step 10.",
-      "Fifteen minutes only after arraignment.",
-      "An unrestricted visit if the parent is identified."
+      "Permit up to thirty minutes in the cellblock if the parent presents identification.",
+      "Deny the visit because the procedure applies only to prisoners under eighteen.",
+      "Permit a visit of no longer than fifteen minutes in the muster room, after the required consultation and in the presence of the desk officer or borough court section supervisor.",
+      "Permit an unrestricted visit once the prisoner has been detained more than four hours."
     ],
-    "correct": 1,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Fifteen minutes. See page 2, para. 10.",
+    "correct": 2,
+    "explanation": "PG 210-01, step 10, permits a parent or legal guardian to visit a prisoner aged 18 to 21 for no longer than fifteen minutes in the muster room, subject to the listed conditions. Those include consultation with the designated official, presence of the desk officer or borough court section supervisor, detention for more than four hours, the summons-eligibility restriction, and no interference with police business. The proposed duration and location are not authorized.",
     "why": [
-      "Incorrect. Thirty minutes exceeds the express maximum.",
-      "Correct. Step 10 sets a fifteen-minute maximum and additional conditions.",
-      "Incorrect. The rule requires detention for more than four hours and does not make arraignment the trigger.",
-      "Incorrect. Identification alone does not remove the limit or other conditions."
+      "Incorrect. The rule limits the visit to fifteen minutes and specifies the muster room, not the cellblock.",
+      "Incorrect. Step 10 expressly addresses prisoners between 18 and 21 years of age.",
+      "Correct. It states the maximum duration and required location while preserving the consultation and supervisory-presence conditions.",
+      "Incorrect. More than four hours is only one condition; it does not remove the fifteen-minute limit or other requirements."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer scenario; verified against official NYPD PG 210-01, page 2, step 10, effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 10(a)-(e)."
   },
   {
     "id": "pgx050-2",
@@ -4263,27 +4263,27 @@
   },
   {
     "id": "pgx051-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 2, para. 10",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner visits",
-    "difficulty": "Hard",
-    "prompt": "Which condition is required for the described parent/guardian visit to a prisoner aged 18 to 21?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
+    "topic": "Parent or guardian visit: consultation and supervisory presence",
+    "difficulty": "Expert",
+    "prompt": "A parent requests to visit a 19-year-old prisoner at a command other than the precinct of arrest. The prisoner has been detained more than four hours and is not eligible for a summons. The visiting command desk officer is willing to approve the request without contacting the precinct of arrest. Which action is required before the visit proceeds?",
     "choices": [
-      "The prisoner is eligible for a summons, provided the visit is outside the muster room.",
-      "The visit may occur without desk-officer/borough court section supervisor presence if the parent is identified.",
-      "The prisoner has been detained more than four hours, is not eligible for a summons, and the visit will not interfere with police business; required consultation and supervisory presence must also occur.",
-      "The prisoner has been detained less than one hour and the arresting officer alone approves."
+      "Consult the detective squad commander or arresting officer, or, because the visit is outside the precinct of arrest, the desk officer of the precinct of arrest; the visit must occur in the presence of the desk officer or borough court section supervisor.",
+      "Obtain approval only from the desk officer at the visiting command; no other consultation or presence is required.",
+      "Have the arresting officer conduct the visit in private and record it only if the prisoner requests a lawyer.",
+      "Refer the parent to the borough court section; the procedure does not permit visits at another command."
     ],
-    "correct": 2,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: The prisoner has been detained more than four hours. See page 2, para. 10.",
+    "correct": 0,
+    "explanation": "PG 210-01, step 10(a)-(b), identifies who must be consulted and who must be present. When the visit occurs somewhere other than the precinct of arrest, the desk officer of the precinct of arrest is one of the specified consultation points. The visit must still occur in the presence of the desk officer or borough court section supervisor. Meeting the detention-time and summons conditions does not eliminate these separate safeguards.",
     "why": [
-      "Incorrect. Summons eligibility is a disqualifying condition; the location is also prescribed.",
-      "Incorrect. The desk officer or borough court section supervisor must be present.",
-      "Correct. Steps 10(a)–(e) require consultation, supervisory presence, more than four hours’ detention, no summons eligibility, and no interference with police business.",
-      "Incorrect. Less than four hours fails the threshold, and consultation is broader than arresting-officer approval alone."
+      "Correct. It applies the special consultation rule for a visit outside the precinct of arrest and preserves the required supervisory presence.",
+      "Incorrect. The procedure expressly requires consultation with the specified official and presence of the desk officer or borough court section supervisor.",
+      "Incorrect. The visit is not authorized as an unsupervised private meeting; the stated supervisory-presence requirement applies.",
+      "Incorrect. The procedure permits the visit in the muster room and specifies how consultation is handled when it occurs outside the precinct of arrest."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer scenario; verified against official NYPD PG 210-01, page 2, step 10, effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 10(a)-(b)."
   },
   {
     "id": "pgx051-2",
@@ -4311,27 +4311,27 @@
   },
   {
     "id": "pgx052-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 2, para. 11",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner visits",
-    "difficulty": "Medium",
-    "prompt": "What must be recorded about a person who visits a prisoner under paragraph 10?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
+    "topic": "Recording prisoner visits and handling visits away from precinct of arrest",
+    "difficulty": "Expert",
+    "prompt": "A legal guardian visits a 20-year-old prisoner at a command other than the precinct of arrest. The visit is properly authorized and supervised. Which documentation and follow-up are required under PG 210-01?",
     "choices": [
-      "Enter the visitor’s name, address, and relationship on the Arrest Report - Supplement.",
-      "Enter only the visitor’s telephone number in the Command Log.",
-      "No entry is needed when the visitor is a relative.",
-      "Record only the visitor’s name on the Prisoner Roster."
+      "Enter only the visitor's name in the Command Log; no further action is required because the visit was supervised.",
+      "Have the visitor complete a Prisoner Roster entry at the visiting command; the precinct of arrest does not receive notification.",
+      "Enter the visitor's name and relationship on the Arrest Report - Supplement, but do not provide the address or notify the precinct of arrest.",
+      "Enter the visitor's name, address, and relationship on the Arrest Report - Supplement; telephone the facts of the visit to the desk officer of the precinct of arrest, who must have the pertinent details entered under Details on that supplement."
     ],
-    "correct": 0,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: The visitor’s name, address, and relationship to the prisoner on the Arrest Report - Supplement. See page 2, para. 11.",
+    "correct": 3,
+    "explanation": "PG 210-01, step 11, requires the visitor's name, address, and relationship to the prisoner to be entered on the Arrest Report - Supplement. If the visit occurs somewhere other than the precinct of arrest or borough court section, the facts relating to the visit must be telephoned to the desk officer of the precinct of arrest, who ensures the pertinent details are entered under Details on the supplement.",
     "why": [
-      "Correct. Step 11 requires the visitor’s name, address, and relationship on the Arrest Report - Supplement.",
-      "Incorrect. The Command Log and telephone number do not satisfy the specified entry.",
-      "Incorrect. The procedure requires the entry even when the visitor is a relative.",
-      "Incorrect. The required record is the Arrest Report - Supplement and includes more than a name."
+      "Incorrect. The specified form entry is required, and an off-command visit triggers notification to the precinct of arrest.",
+      "Incorrect. The Prisoner Roster is not the designated record for visitor information; the precinct of arrest must be notified.",
+      "Incorrect. The address is required, and the off-command notification rule still applies.",
+      "Correct. It includes all three required visitor details and the additional telephone notification and recording step for a visit at another location."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer scenario; verified against official NYPD PG 210-01, page 2, steps 11–15, effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, steps 11 and 11(a)."
   },
   {
     "id": "pgx052-2",
@@ -4359,27 +4359,27 @@
   },
   {
     "id": "pgx053-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 2, para. 12",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner welfare",
-    "difficulty": "Medium",
-    "prompt": "When should a prisoner be advised of the availability of clergy?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
+    "topic": "Advising prisoners of clergy availability",
+    "difficulty": "Hard",
+    "prompt": "During a detention-cell check, Officer Naomi Price observes that a prisoner appears confused and despondent but has not requested clergy. The desk officer believes no action is necessary unless the prisoner specifically asks. What does PG 210-01 require?",
     "choices": [
-      "Advise only prisoners held overnight.",
-      "Advise the prisoner of clergy availability whenever the prisoner appears despondent, confused, or likely to commit suicide.",
-      "Wait until after arraignment.",
-      "Wait until the prisoner specifically asks for clergy."
+      "Wait for the prisoner to request clergy, because the procedure only permits a visit upon request.",
+      "Advise the prisoner of the availability of clergy because the listed observable indicators are present; the duty is not conditioned on a request.",
+      "Advise of clergy only if the prisoner is being held overnight as a holdover prisoner.",
+      "Notify the prisoner's family first and advise of clergy only if the family requests it."
     ],
     "correct": 1,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Whenever the prisoner appears despondent, confused, or likely to commit suicide. See page 2, para. 12.",
+    "explanation": "PG 210-01, step 12, directs the member to advise a prisoner of the availability of clergy whenever it appears the prisoner is despondent, confused, or likely to commit suicide. The trigger is the member's observation of the listed condition, not a prior request from the prisoner. This differs from the separate rule allowing an identified member of the clergy to interview a prisoner upon the prisoner's request.",
     "why": [
-      "Incorrect. Overnight detention is not the trigger.",
-      "Correct. Step 12 identifies these observable conditions as the trigger.",
-      "Incorrect. Arraignment is not a prerequisite.",
-      "Incorrect. The procedure requires advising when the listed indicators appear, not only on request."
+      "Incorrect. The procedure's separate interview provision refers to a request, but step 12 requires advising the prisoner when the listed indicators appear.",
+      "Correct. The observed confusion and despondency trigger the duty to advise; no request is required.",
+      "Incorrect. The clergy-advisement rule is not limited to holdover prisoners or overnight detention.",
+      "Incorrect. Family notification is not the prerequisite stated in step 12."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer scenario; verified against official NYPD PG 210-01, page 2, steps 11–15, effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, steps 8(h) and 12."
   },
   {
     "id": "pgx053-2",
@@ -4407,27 +4407,27 @@
   },
   {
     "id": "pgx054-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 2, para. 13",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner rights",
-    "difficulty": "Easy",
-    "prompt": "What must be permitted if a prisoner declined telephone privileges during the arrest process?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
+    "topic": "Later use of telephone privileges previously declined",
+    "difficulty": "Hard",
+    "prompt": "A prisoner declined telephone privileges during arrest processing. Several hours later, while still in Department custody, the prisoner asks to make a telephone call. A member says the earlier refusal permanently waived the privilege. Which response is consistent with PG 210-01?",
     "choices": [
-      "Treat the earlier refusal as a permanent waiver.",
-      "Restore access only after arraignment.",
-      "Permit the prisoner to use telephone privileges later, even if they were declined during arrest processing.",
-      "Require authorization from the arresting officer for any later call."
+      "Deny the request unless the prisoner has first been arraigned.",
+      "Require written approval from the arresting officer before allowing any later call.",
+      "Permit the prisoner to use the telephone privileges later; the earlier decision to decline during arrest processing does not permanently waive later use.",
+      "Honor the original refusal for the entire period of Department custody."
     ],
     "correct": 2,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: The prisoner must be permitted to use those telephone privileges later. See page 2, para. 13.",
+    "explanation": "PG 210-01, step 13, specifically directs members to permit a prisoner to make use of telephone privileges that were declined during the arrest process. The earlier refusal is not a permanent waiver of later use, and the step does not condition later access on arraignment or arresting-officer approval.",
     "why": [
-      "Incorrect. The earlier refusal does not permanently waive later use.",
-      "Incorrect. Arraignment is not a prerequisite.",
-      "Correct. Step 13 requires permitting later use of telephone privileges declined during arrest processing.",
-      "Incorrect. Step 13 does not make later access contingent on arresting-officer authorization."
+      "Incorrect. The procedure does not make arraignment a prerequisite to later use.",
+      "Incorrect. The step does not require written arresting-officer approval for later access.",
+      "Correct. It follows the express direction to permit later use of telephone privileges declined during arrest processing.",
+      "Incorrect. The procedure expressly contemplates later use despite the earlier refusal."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer scenario; verified against official NYPD PG 210-01, page 2, steps 11–15, effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 13."
   },
   {
     "id": "pgx054-2",
