@@ -15279,9 +15279,9 @@
     "correct": 3,
     "explanation": "AG 332-14 includes loss of staff, office space, equipment, or other benefits among examples of retaliation.",
     "why": [
-      "Incorrect. Only dismissal or demotion can qualify. is not the rule in AG 332-14; the procedure requires Loss of office space or equipment because of protected reporting is an example of retaliation..",
-      "Incorrect. A change in office space can never qualify. is not the rule in AG 332-14; the procedure requires Loss of office space or equipment because of protected reporting is an example of retaliation..",
-      "Incorrect. The procedure protects only members reporting directly to the Police Commissioner. is not the rule in AG 332-14; the procedure requires Loss of office space or equipment because of protected reporting is an example of retaliation..",
+      "Incorrect. Retaliation is not limited to dismissal or demotion; the procedure lists several adverse actions, including loss of staff, office space, equipment, or other benefits.",
+      "Incorrect. A loss of office space or equipment because of protected reporting is specifically included among the examples of retaliation.",
+      "Incorrect. The procedure does not limit protection to members who report directly to the Police Commissioner; it addresses voluntary reporting of specified wrongdoing within the agency.",
       "Correct. AG 332-14 includes loss of staff, office space, equipment, or other benefits among examples of retaliation."
     ],
     "reviewStatus": "source-reviewed",
@@ -15303,10 +15303,10 @@
     "correct": 0,
     "explanation": "AG 332-14 identifies failure to appoint or promote as examples of retaliation connected to protected reporting.",
     "why": [
-      "Correct. AG 332-14 identifies failure to appoint or promote as examples of retaliation connected to protected reporting.",
-      "Incorrect. It is excluded because the member was not terminated. is not the rule in AG 332-14; the procedure requires Failure to promote because of protected reporting is included among examples of retaliation..",
-      "Incorrect. It is protected only after a lawsuit is filed. is not the rule in AG 332-14; the procedure requires Failure to promote because of protected reporting is included among examples of retaliation..",
-      "Incorrect. It is not covered unless the report resulted in a conviction. is not the rule in AG 332-14; the procedure requires Failure to promote because of protected reporting is included among examples of retaliation.."
+      "Correct. AG 332-14 identifies failure to appoint or promote as examples of retaliation connected to protected reporting; termination is not required.",
+      "Incorrect. Retaliation examples include adverse actions short of termination, including failure to appoint or promote.",
+      "Incorrect. The procedure does not condition protection on filing a lawsuit; the relevant issue is retaliation for protected reporting.",
+      "Incorrect. The procedure does not require the report to result in a conviction before failure to promote can constitute an example of retaliation."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 332-14; effective revision checked."
@@ -15327,10 +15327,10 @@
     "correct": 1,
     "explanation": "AG 332-14 directs the IAB Command Center to record information, assign a log number, and have an immediate preliminary investigation conducted.",
     "why": [
-      "Incorrect. Wait for the next annual review. is not the rule in AG 332-14; the procedure requires Assign a log number and have an immediate preliminary investigation conducted to obtain available facts and evidence..",
-      "Correct. AG 332-14 directs the IAB Command Center to record information, assign a log number, and have an immediate preliminary investigation conducted.",
-      "Incorrect. Refer the allegation to the local command to close without review. is not the rule in AG 332-14; the procedure requires Assign a log number and have an immediate preliminary investigation conducted to obtain available facts and evidence..",
-      "Incorrect. Require the member to obtain a court order first. is not the rule in AG 332-14; the procedure requires Assign a log number and have an immediate preliminary investigation conducted to obtain available facts and evidence.."
+      "Incorrect. The IAB Command Center's response is immediate; the procedure does not defer preliminary investigation to an annual review.",
+      "Correct. After recording the pertinent information, the IAB Command Center assigns a log number and has an immediate preliminary investigation conducted to obtain available facts and evidence.",
+      "Incorrect. The procedure requires an immediate preliminary investigation; it does not permit the local command to close the allegation without review.",
+      "Incorrect. AG 332-14 does not require the member to obtain a court order before the IAB Command Center acts."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 332-14; effective revision checked."
@@ -15351,10 +15351,10 @@
     "correct": 2,
     "explanation": "AG 332-14 requires reasonable efforts to protect the anonymity and confidentiality of the employee making the allegation.",
     "why": [
-      "Incorrect. Promise absolute anonymity regardless of investigative needs. is not the rule in AG 332-14; the procedure requires Make reasonable efforts to protect the employee's anonymity and confidentiality..",
-      "Incorrect. Disclose the member's identity to all command personnel at roll call. is not the rule in AG 332-14; the procedure requires Make reasonable efforts to protect the employee's anonymity and confidentiality..",
+      "Incorrect. The procedure requires reasonable efforts to protect confidentiality; it does not promise absolute anonymity regardless of investigative needs.",
+      "Incorrect. Broad disclosure at roll call is inconsistent with the requirement to make reasonable efforts to protect the employee's anonymity and confidentiality.",
       "Correct. AG 332-14 requires reasonable efforts to protect the anonymity and confidentiality of the employee making the allegation.",
-      "Incorrect. Refuse to forward the allegation unless the member agrees to public disclosure. is not the rule in AG 332-14; the procedure requires Make reasonable efforts to protect the employee's anonymity and confidentiality.."
+      "Incorrect. The procedure does not condition forwarding an allegation on the member's agreement to public disclosure."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 332-14; effective revision checked."
@@ -15375,10 +15375,10 @@
     "correct": 3,
     "explanation": "AG 332-14 describes protected reporting as voluntary information about corruption, criminal activity, conflicts of interest, gross mismanagement, or abuse of authority.",
     "why": [
-      "Incorrect. A schedule preference with no allegation of wrongdoing. is not the rule in AG 332-14; the procedure requires A voluntary report of gross mismanagement or abuse of authority within the agency..",
-      "Incorrect. A vacation change request based solely on seniority. is not the rule in AG 332-14; the procedure requires A voluntary report of gross mismanagement or abuse of authority within the agency..",
-      "Incorrect. A disagreement with a routine traffic assignment. is not the rule in AG 332-14; the procedure requires A voluntary report of gross mismanagement or abuse of authority within the agency..",
-      "Correct. AG 332-14 describes protected reporting as voluntary information about corruption, criminal activity, conflicts of interest, gross mismanagement, or abuse of authority."
+      "Incorrect. A scheduling preference without an allegation of wrongdoing is not the type of voluntary disclosure described in the Whistleblowers Law section.",
+      "Incorrect. A vacation request based only on seniority is an ordinary personnel request, not a voluntary report of wrongdoing.",
+      "Incorrect. Disagreement with a routine assignment, without reporting wrongdoing, does not fit the described protected-report categories.",
+      "Correct. AG 332-14 describes voluntary reports of corruption, criminal activity, conflicts of interest, gross mismanagement, or abuse of authority within the agency."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 332-14; effective revision checked."
