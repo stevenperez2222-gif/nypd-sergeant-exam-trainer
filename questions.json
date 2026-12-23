@@ -99,25 +99,25 @@
     "id": "pg20227-01",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 18",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Patrol supervisor",
-    "difficulty": "Easy",
-    "prompt": "During a tour, what supervisory evaluation must the patrol supervisor perform regarding assigned members?",
+    "topic": "Patrol supervisor performance evaluation",
+    "difficulty": "Expert",
+    "prompt": "During a tour, Sgt. Amara Lewis reviews a member's activity and discovers that the officer can recite post orders but cannot identify a recurring robbery condition affecting the command. The officer's arrest totals are otherwise strong. Which supervisory response most closely satisfies PG 202-19?",
     "choices": [
-      "Delegate all member evaluations to the desk officer.",
-      "Supervise performance, test members’ knowledge of command conditions, and closely evaluate their activity.",
-      "Evaluate only attendance and punctuality.",
-      "Review only arrest totals at the end of each month."
+      "Treat the strong arrest totals and knowledge of post orders as sufficient, and defer any further evaluation until the monthly performance review.",
+      "Continue supervising the member's performance, test the member's knowledge of conditions within the command, and closely evaluate the member's activity rather than relying on arrest totals alone.",
+      "Refer the matter to the desk officer because patrol supervisors are responsible only for attendance and tour assignments.",
+      "Require the officer to submit a written explanation, but do not evaluate field activity unless a complaint is received."
     ],
     "correct": 1,
-    "explanation": "PG 202-19, step 18, requires the patrol supervisor to supervise member performance, test members’ knowledge of command conditions, and closely evaluate their activity. This is an ongoing supervisory responsibility, not a monthly arrest-count review.",
+    "explanation": "PG 202-19, step 18, requires the patrol supervisor to supervise members' performance, test their knowledge of command conditions, and closely evaluate their activity. The scenario distinguishes superficial familiarity with post orders and numerical output from the broader operational knowledge and performance the Sergeant must assess.",
     "why": [
-      "Incorrect. The procedure assigns these responsibilities to the patrol supervisor.",
-      "Correct. PG 202-19 step 18 requires supervision of performance, testing command-condition knowledge, and close evaluation of member activity.",
-      "Incorrect. The step includes operational knowledge and activity, not attendance alone.",
-      "Incorrect. Arrest totals alone do not satisfy the broader supervisory evaluation."
+      "Incorrect. Strong arrest totals do not replace the required evaluation of command-condition knowledge and member activity; the duty is ongoing, not deferred to a monthly review.",
+      "Correct. This response addresses all three elements in step 18: supervision of performance, testing knowledge of command conditions, and close evaluation of activity.",
+      "Incorrect. The procedure assigns this supervisory responsibility to the patrol supervisor; it is not limited to attendance or delegated entirely to the desk officer.",
+      "Incorrect. The procedure does not make evaluation contingent on a complaint or substitute a written explanation for ongoing supervisory assessment."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified.",
+    "reviewNote": "Rewritten as a multi-fact Sergeant scenario using PG 202-19, step 18; retained the procedure's three distinct evaluation duties.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -125,25 +125,25 @@
     "id": "pg20227-02",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 19",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Patrol supervisor",
-    "difficulty": "Medium",
-    "prompt": "A patrol supervisor observes repeated unsafe driving habits by a member of the platoon. What does PG 202-19 require?",
+    "topic": "Evaluation and corrective action for member driving",
+    "difficulty": "Expert",
+    "prompt": "A patrol supervisor observes an officer repeatedly accelerating aggressively and braking late while operating a Department vehicle. No collision, damage, or complaint has occurred. The officer argues that the Sergeant should wait for a documented incident before intervening. What is the proper supervisory response under PG 202-19?",
     "choices": [
-      "Refer the matter only to Fleet Services Division.",
-      "Evaluate the member’s driving habits and abilities and take corrective action as necessary.",
-      "Wait for a collision before addressing the driving.",
-      "Document the concern but take no action unless the commanding officer requests it."
+      "Evaluate the member's driving habits and abilities and take corrective action as necessary now; an accident is not a prerequisite.",
+      "Record the observations but take no action unless Fleet Services Division first determines that the vehicle is defective.",
+      "Wait for a collision or civilian complaint, because the procedure addresses driving only after an unsafe event.",
+      "Refer the officer to the desk officer and discontinue direct observation because driving evaluation is not a patrol supervisor function."
     ],
-    "correct": 1,
-    "explanation": "PG 202-19, step 19, requires the patrol supervisor to evaluate members’ driving habits and abilities and take corrective action when necessary. The supervisor should address unsafe driving before an incident occurs.",
+    "correct": 0,
+    "explanation": "PG 202-19, step 19, directs the patrol supervisor to evaluate members' driving habits and abilities and take corrective action as necessary. The duty is preventive; it is not triggered only after a collision, complaint, or mechanical finding.",
     "why": [
-      "Incorrect. Fleet Services is not the sole route for supervisory evaluation of a member’s driving.",
-      "Correct. Step 19 requires evaluation of members’ driving habits and abilities and corrective action as necessary.",
-      "Incorrect. Corrective action is not contingent on a collision.",
-      "Incorrect. The patrol supervisor has an affirmative duty to evaluate and act as necessary."
+      "Correct. The Sergeant must assess the member's driving habits and abilities and take corrective action when warranted, even before an accident occurs.",
+      "Incorrect. The issue described is the member's driving behavior, not necessarily a vehicle defect; Fleet Services review is not a prerequisite to supervisory action.",
+      "Incorrect. Waiting for an accident defeats the preventive evaluation and corrective-action responsibility in step 19.",
+      "Incorrect. Step 19 places this evaluation responsibility on the patrol supervisor."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified.",
+    "reviewNote": "Rewritten as a preventive supervisory intervention scenario using PG 202-19, step 19.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -7029,73 +7029,73 @@
     "id": "pg20227-03",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 20",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=45",
-    "topic": "Patrol supervisor",
-    "difficulty": "Medium",
-    "prompt": "A patrol supervisor believes a subordinate is suitable for a special assignment or detective designation. How must the recommendation be submitted?",
+    "topic": "Written recommendations to the commanding officer",
+    "difficulty": "Expert",
+    "prompt": "A Sergeant believes two members may be suitable for special assignments. The Sergeant discusses the matter with a colleague, who offers to make a verbal recommendation to the Personnel Bureau. The Sergeant also wants to recommend a detective designation for one member. What action follows PG 202-19?",
     "choices": [
-      "Directly to the Personnel Bureau without command review.",
-      "Verbally to the operations coordinator.",
-      "By Command Log entry to the desk officer.",
-      "In writing to the commanding officer."
+      "Submit one verbal recommendation to the Personnel Bureau covering both members and the detective designation.",
+      "Enter the recommendations in the Command Log for the desk officer to forward if the CO requests them.",
+      "Submit the recommendation in writing to the commanding officer; do not substitute an informal discussion, Command Log entry, or direct submission to Personnel.",
+      "Send the recommendation directly to the commanding officer only for the detective designation; special-assignment recommendations go to the operations coordinator."
     ],
-    "correct": 3,
-    "explanation": "202-19, 20, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “In writing to the commanding officer.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 2,
+    "explanation": "PG 202-19, step 20, directs the patrol supervisor to submit recommendations concerning special assignments, detective designation, or changes in assignment in writing to the commanding officer. The required route and format are both material.",
     "why": [
-      "Incorrect. The procedure directs the recommendation to the CO, not directly to Personnel.",
-      "Incorrect. The procedure specifies a written submission to the CO.",
-      "Incorrect. A Command Log entry to the desk officer is not the required recommendation route.",
-      "Correct. Step 20 directs written recommendations to the commanding officer for special assignment, detective designation, or change in assignment."
+      "Incorrect. The procedure specifies a written recommendation to the commanding officer, not a verbal submission to Personnel.",
+      "Incorrect. A Command Log entry and conditional forwarding do not satisfy the specified written recommendation route.",
+      "Correct. The procedure identifies the commanding officer as recipient and requires the recommendation to be in writing for the listed assignment matters.",
+      "Incorrect. The procedure does not divide the recommendation types between the CO and operations coordinator."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Rewritten to test both the required written format and recipient under PG 202-19, step 20."
   },
   {
     "id": "pg20227-04",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 21",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=45",
-    "topic": "Patrol supervisor",
-    "difficulty": "Medium",
-    "prompt": "During the first platoon, how must the patrol supervisor verify that uniformed members are performing duty at their assigned locations?",
+    "topic": "Unannounced supervisory visits to assigned locations",
+    "difficulty": "Expert",
+    "prompt": "During the first platoon, a patrol supervisor plans to verify that uniformed members are performing duty at assigned locations. The Sergeant proposes visiting the same three posts at the same time each day and relying on radio checks for all remaining locations. Which adjustment is required by PG 202-19?",
     "choices": [
-      "Remain at the desk and rely only on radio checks.",
-      "Ask the operations coordinator to inspect posts once per week.",
-      "Visit various locations within the command at different times.",
-      "Visit each location once at the same scheduled time every day."
+      "Keep the fixed schedule, because the procedure requires each post to be visited at one predictable time.",
+      "Visit various locations within the command at different times during the first platoon; radio checks alone and a fixed daily route do not meet that direction.",
+      "Ask the desk officer to make weekly visits, because the patrol supervisor's responsibility ends after roll call.",
+      "Visit only locations where a complaint or performance issue has already been reported."
     ],
-    "correct": 2,
-    "explanation": "202-19, 21, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Visit various locations within the command at different times.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 1,
+    "explanation": "PG 202-19, step 21, requires the patrol supervisor, during the first platoon, to visit various locations within the command at different times to verify uniformed members are performing duty at their assigned locations. The timing and variation are both part of the requirement.",
     "why": [
-      "Incorrect. The procedure requires personal visits, not reliance solely on radio checks.",
-      "Incorrect. The procedure assigns this duty to the patrol supervisor.",
-      "Correct. Step 21 requires visits to various command locations at different times during the first platoon.",
-      "Incorrect. Visits must occur at different times, not only at one fixed time."
+      "Incorrect. A single predictable time does not satisfy the direction to visit at different times.",
+      "Correct. This preserves the first-platoon timing, varied locations, and different visit times; radio checks alone do not replace the required visits.",
+      "Incorrect. The procedure assigns the visits to the patrol supervisor and specifies the first platoon, not weekly delegation.",
+      "Incorrect. The visits are a verification responsibility and are not limited to posts with prior complaints."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Rewritten to test the timing, location variation, and verification purpose in PG 202-19, step 21."
   },
   {
     "id": "pg20227-05",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 22(a)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=45",
-    "topic": "Patrol supervisor",
-    "difficulty": "Medium",
-    "prompt": "By what deadline must the patrol supervisor deliver completed monthly Officer Profile Reports to the platoon commander for the previous month?",
+    "topic": "Monthly Officer Profile Report deadline",
+    "difficulty": "Expert",
+    "prompt": "On the fourth day of the month, a patrol supervisor finishes the Officer Profile Reports for the preceding month. The Sergeant plans to deliver them on the sixth day because the reports are complete and the fifth day falls during a busy tour. Which correction is required by PG 202-19?",
     "choices": [
-      "Only when requested by the commanding officer.",
-      "By the end of the previous month.",
-      "By the tenth day of the month.",
-      "By the fifth day of the month."
+      "Deliver the completed reports to the platoon commander by the fifth day of the month; completion before the deadline does not authorize late delivery.",
+      "Hold the reports until the tenth day because the fifth day applies only to reports covering the current month.",
+      "Submit them directly to the commanding officer by the end of the month.",
+      "Retain them at the command until requested, because the procedure establishes no recurring delivery deadline."
     ],
-    "correct": 3,
-    "explanation": "202-19, 22(a), assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “By the fifth day of the month.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 0,
+    "explanation": "PG 202-19, step 22(a), requires completed monthly Officer Profile Reports for the previous month to be delivered to the platoon commander by the fifth day of the month. The question tests the reporting period, recipient, and deadline together.",
     "why": [
-      "Incorrect. The procedure sets a recurring deadline, not a request-based one.",
-      "Incorrect. The report covers the previous month and is delivered in the following month.",
-      "Incorrect. The deadline is the fifth day, not the tenth.",
-      "Correct. Step 22(a) requires delivery by the fifth day for the previous month."
+      "Correct. The reports cover the previous month, go to the platoon commander, and must be delivered by the fifth day of the current month.",
+      "Incorrect. The deadline is the fifth day, not the tenth, and the reports concern the previous month.",
+      "Incorrect. The specified recipient is the platoon commander, not the commanding officer, and the deadline is not month-end.",
+      "Incorrect. The procedure establishes a recurring deadline; delivery is not request-dependent."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Rewritten to combine reporting period, recipient, and delivery deadline under PG 202-19, step 22(a)."
   },
   {
     "id": "pg20227-06",
@@ -7245,25 +7245,25 @@
     "id": "pg20227-08",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 14",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=45",
-    "topic": "Patrol supervisor",
-    "difficulty": "Medium",
-    "prompt": "A patrol supervisor becomes aware of a member injury and damage to Department property. What does PG 202-19 require?",
+    "topic": "Investigations and reports: member injury and Department property damage",
+    "difficulty": "Expert",
+    "prompt": "During a tour, a patrol supervisor learns of two separate events: an officer sustains an on-duty injury that does not require hospitalization, and a Department vehicle is damaged in an unrelated incident. The Sergeant proposes documenting both matters in the Activity Log and leaving any investigation to the next tour. What does PG 202-19 require?",
     "choices": [
-      "Conduct investigations and submit reports as required, including member injuries and Department property damage.",
-      "Report only if the injury results in hospitalization.",
-      "Notify the operations coordinator and wait for a written request from the CO.",
-      "Make a Command Log entry only and leave the investigation to the next tour."
+      "Investigate and submit reports as required for both the member injury and Department property damage; an Activity Log entry alone does not replace those duties.",
+      "Investigate the vehicle damage only, because member injuries are reportable under this step only when hospitalization occurs.",
+      "Make a Command Log entry and wait for a written request from the commanding officer before investigating either matter.",
+      "Refer both matters to Fleet Services Division and take no further supervisory action."
     ],
     "correct": 0,
-    "explanation": "202-19, 14, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Conduct investigations and submit reports as required, including member injuries and Department property damage.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "explanation": "PG 202-19, step 14, requires the patrol supervisor to conduct investigations and submit reports as required, including matters involving member injuries and Department property damage. The step does not limit member-injury follow-up to hospitalization, and a log entry alone is not a substitute for required investigations and reports.",
     "why": [
-      "Correct. Step 14 requires investigations and reports, including member injuries and Department property damage.",
-      "Incorrect. The procedure is not limited to injuries requiring hospitalization.",
-      "Incorrect. The duty is not request-triggered or delegated solely to the operations coordinator.",
-      "Incorrect. A Command Log entry alone does not replace the investigation and reports."
+      "Correct. Both events fall within the expressly identified categories, and the Sergeant must conduct the required investigations and submit the required reports.",
+      "Incorrect. The requirement is not limited to injuries resulting in hospitalization.",
+      "Incorrect. The procedure does not make the responsibility contingent on a written request or permit a log entry to replace required investigative work.",
+      "Incorrect. Fleet Services may have a role in vehicle matters, but referral alone does not discharge the patrol supervisor's investigation and reporting responsibilities."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Rewritten to test application to two distinct reportable categories under PG 202-19, step 14."
   },
   {
     "id": "pg20227-09",
