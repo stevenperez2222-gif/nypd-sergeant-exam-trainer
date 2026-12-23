@@ -2039,53 +2039,53 @@
   },
   {
     "id": "pgx006-1",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 5",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Command accountability",
-    "difficulty": "Medium",
-    "prompt": "When entering or leaving a stationhouse, police service area, or transit district during the tour, whom must an officer report to and what must be provided?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Stationhouse, PSA, and Transit District entry/exit accountability",
+    "difficulty": "Expert",
+    "prompt": "Officer Keisha Brown is assigned to a precinct post but enters a Transit District stationhouse during the tour to assist with a matter. She leaves the Transit District stationhouse and returns later without reporting either movement because she remained within Department facilities. What does PG 202-01 require?",
     "choices": [
-      "The patrol supervisor, with the officer’s home address.",
-      "The desk officer, with the reason for being there.",
-      "The commanding officer, with a written report before entry.",
-      "The telephone switchboard operator, with an estimated meal time."
+      "Notify only the patrol supervisor when crossing a command boundary.",
+      "Report only when entering a command outside the officer's borough.",
+      "Report to the desk officer when entering and leaving a stationhouse, PSA, or Transit District during the tour and indicate the reason for presence.",
+      "Make one Command Log entry at the end of tour listing all stationhouse visits."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 5: “Report to desk officer when entering or leaving stationhouse/police service area/transit district during tour of duty indicating reason for presence therein.” The correct choice reflects this requirement.",
+    "correct": 2,
+    "explanation": "PG 202-01, paragraph 5, requires the officer to report to the desk officer when entering or leaving a stationhouse, Police Service Area, or Transit District during the tour and indicate the reason for being there. The duty applies to both entry and departure and is not limited to leaving a Department facility or crossing borough boundaries.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 5: “Report to desk officer when entering or leaving stationhouse/police service area/transit district during tour of duty indicating reason for presence therein.” This choice does not match the quoted PG requirement: “The patrol supervisor, with the officer’s home address.”.",
-      "Correct. PG 202-01, paragraph 5: “Report to desk officer when entering or leaving stationhouse/police service area/transit district during tour of duty indicating reason for presence therein.”",
-      "Incorrect. PG 202-01, paragraph 5: “Report to desk officer when entering or leaving stationhouse/police service area/transit district during tour of duty indicating reason for presence therein.” This choice does not match the quoted PG requirement: “The commanding officer, with a written report before entry.”.",
-      "Incorrect. PG 202-01, paragraph 5: “Report to desk officer when entering or leaving stationhouse/police service area/transit district during tour of duty indicating reason for presence therein.” This choice does not match the quoted PG requirement: “The telephone switchboard operator, with an estimated meal time.”."
+      "Incorrect. The paragraph names the desk officer, not only the patrol supervisor, and the trigger is entering/leaving a covered facility rather than crossing a command boundary.",
+      "Incorrect. The procedure does not limit the requirement to another borough; it applies to stationhouses, PSAs, and Transit Districts during the tour.",
+      "Correct. It includes the proper recipient, both entry and exit, the covered facilities, the tour timing, and the reason for presence.",
+      "Incorrect. The report is made upon entering and leaving, not reconstructed only at the end of tour."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 5."
   },
   {
     "id": "pgx006-2",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 5",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Command accountability",
-    "difficulty": "Medium",
-    "prompt": "During a tour, an officer enters a stationhouse outside the assigned post. What notification is required?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Desk officer notification: reason for presence and departure",
+    "difficulty": "Expert",
+    "prompt": "An officer enters a PSA stationhouse during the tour to use a Department resource and later leaves to return to the assigned sector. The officer tells the desk officer only the officer's name on entry and says nothing on departure. Which correction is required?",
     "choices": [
-      "The commanding officer, with a written report before entry.",
-      "The patrol supervisor, with the officer’s home address.",
-      "The telephone switchboard operator, with an estimated meal time.",
-      "The desk officer, with the reason for being there."
+      "Report to the desk officer on both entry and departure and indicate the reason for presence at the facility.",
+      "Report only on entry; the desk officer can infer departure when the officer returns to patrol.",
+      "Notify the commanding officer in writing before leaving the PSA.",
+      "Notify the telephone switchboard operator only if the officer remains more than one hour."
     ],
-    "correct": 3,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 5: “Report to desk officer when entering or leaving stationhouse/police service area/transit district during tour of duty indicating reason for presence therein.” The correct choice reflects this requirement.",
+    "correct": 0,
+    "explanation": "PG 202-01, paragraph 5, requires reporting to the desk officer when entering or leaving a stationhouse, PSA, or Transit District during the tour, indicating the reason for presence. Both movements are reportable; a name-only entry and an assumed departure are incomplete.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 5: “Report to desk officer when entering or leaving stationhouse/police service area/transit district during tour of duty indicating reason for presence therein.” This choice does not match the quoted PG requirement: “The commanding officer, with a written report before entry.”.",
-      "Incorrect. PG 202-01, paragraph 5: “Report to desk officer when entering or leaving stationhouse/police service area/transit district during tour of duty indicating reason for presence therein.” This choice does not match the quoted PG requirement: “The patrol supervisor, with the officer’s home address.”.",
-      "Incorrect. PG 202-01, paragraph 5: “Report to desk officer when entering or leaving stationhouse/police service area/transit district during tour of duty indicating reason for presence therein.” This choice does not match the quoted PG requirement: “The telephone switchboard operator, with an estimated meal time.”.",
-      "Correct. PG 202-01, paragraph 5: “Report to desk officer when entering or leaving stationhouse/police service area/transit district during tour of duty indicating reason for presence therein.”"
+      "Correct. It captures both reporting points and the reason-for-presence detail required by paragraph 5.",
+      "Incorrect. The paragraph expressly includes leaving as well as entering; departure cannot be inferred.",
+      "Incorrect. The specified recipient is the desk officer, and no prior written CO report is required by this paragraph.",
+      "Incorrect. The requirement is not based on a one-hour threshold and does not identify the switchboard operator as the recipient."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 5."
   },
   {
     "id": "pgx007-1",
@@ -2114,28 +2114,28 @@
   },
   {
     "id": "pgx007-2",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 6",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Post responsibilities",
-    "difficulty": "Easy",
-    "prompt": "A supervisor asks what ongoing post awareness requires. Which answer matches the PG?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Proactive post inspection and awareness",
+    "difficulty": "Expert",
+    "prompt": "Officer Amir Johnson is assigned to a fixed post. The officer remains at the designated corner and assumes that inspection of the surrounding area is required only after a radio run. A Sergeant observes that a damaged gate and suspicious activity are going unchecked. What duty applies under PG 202-01?",
     "choices": [
-      "Be aware of and inspect it for conditions requiring police attention.",
-      "Remain at the designated corner without inspecting surrounding conditions.",
-      "Inspect only after a radio run is received.",
-      "Inspect it only when directed by the desk officer."
+      "Inspect the post only after a complaint is received or a radio run is dispatched.",
+      "Inspect only the exact point where the officer is physically standing.",
+      "Wait for the desk officer to identify conditions requiring police attention.",
+      "Remain aware of and inspect the post or sector for conditions requiring police attention, without waiting for a radio assignment."
     ],
-    "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 6: “Be aware of, and inspect, post or sector for conditions requiring police attention.” The correct choice reflects this requirement.",
+    "correct": 3,
+    "explanation": "PG 202-01, paragraph 6, requires officers to be aware of and inspect the post or sector for conditions requiring police attention. The responsibility is proactive and is not limited to the officer's exact standing location or to conditions already reported by radio or complaint.",
     "why": [
-      "Correct. PG 202-01, paragraph 6: “Be aware of, and inspect, post or sector for conditions requiring police attention.”",
-      "Incorrect. PG 202-01, paragraph 6: “Be aware of, and inspect, post or sector for conditions requiring police attention.” This choice does not match the quoted PG requirement: “Remain at the designated corner without inspecting surrounding conditions.”.",
-      "Incorrect. PG 202-01, paragraph 6: “Be aware of, and inspect, post or sector for conditions requiring police attention.” This choice does not match the quoted PG requirement: “Inspect only after a radio run is received.”.",
-      "Incorrect. PG 202-01, paragraph 6: “Be aware of, and inspect, post or sector for conditions requiring police attention.” This choice does not match the quoted PG requirement: “Inspect it only when directed by the desk officer.”."
+      "Incorrect. The procedure requires proactive inspection; a complaint or radio run is not a prerequisite.",
+      "Incorrect. The obligation covers the assigned post or sector, not merely the physical point where the officer is standing.",
+      "Incorrect. The officer has an independent duty to remain aware of and inspect the post or sector.",
+      "Correct. It states the ongoing awareness and inspection duty and does not add a radio-run prerequisite."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 6."
   },
   {
     "id": "pgx008-1",
@@ -2164,78 +2164,78 @@
   },
   {
     "id": "pgx008-2",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 8",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Notifications",
-    "difficulty": "Easy",
-    "prompt": "An officer observes a condition on the post that does not require immediate attention. To whom should the officer report it?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Non-immediate condition reporting channel",
+    "difficulty": "Expert",
+    "prompt": "Officer Leah Thompson observes an unsecured condition on the post that does not require immediate attention. A separate unusual occurrence later develops that requires immediate attention. Which reporting sequence applies under PG 202-01?",
     "choices": [
-      "The patrol supervisor and the platoon commander immediately.",
-      "The desk officer at the end of the tour.",
-      "The telephone switchboard operator.",
-      "The borough commander directly."
+      "Report both matters to the patrol supervisor and platoon commander at the end of tour.",
+      "Report the non-immediate condition to the telephone switchboard operator; immediately report the unusual occurrence to both the patrol supervisor and platoon commander.",
+      "Report the non-immediate condition to the desk officer and the unusual occurrence to the switchboard operator.",
+      "Enter both matters in the Activity Log and wait for a supervisor to review it."
     ],
-    "correct": 2,
-    "explanation": "PG 202-01, paragraph 8, directs officers to report conditions that do not require immediate attention to the telephone switchboard operator. This is distinct from paragraph 7, which requires immediate reporting of unusual crimes, occurrences, or conditions to the patrol supervisor and platoon commander.",
+    "correct": 1,
+    "explanation": "PG 202-01, paragraphs 7-8, distinguishes the reporting channels by urgency. An unusual crime, occurrence, or condition requiring immediate attention is reported immediately to the patrol supervisor and platoon commander. A condition not requiring immediate attention is reported to the telephone switchboard operator. Activity Log entries do not replace either notification.",
     "why": [
-      "Incorrect. Paragraph 7 applies to unusual crimes, occurrences, or conditions requiring immediate attention; this question specifies a condition that does not require immediate attention.",
-      "Incorrect. The procedure does not defer this report until the end of the tour.",
-      "Correct. Paragraph 8 directs officers to report conditions not requiring immediate attention to the telephone switchboard operator.",
-      "Incorrect. The procedure does not require direct borough-commander notification for this routine condition."
+      "Incorrect. Paragraph 7 requires immediate reporting, not end-of-tour notification, and paragraph 8 specifies the switchboard operator for non-immediate conditions.",
+      "Correct. It assigns each condition to the proper recipient and preserves the immediate timing for the unusual occurrence.",
+      "Incorrect. It reverses the prescribed recipients for the two urgency categories.",
+      "Incorrect. The Activity Log is a separate recordkeeping duty and does not replace the specified notifications."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraphs 7-8."
   },
   {
     "id": "pgx009-1",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 8",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Notifications",
-    "difficulty": "Medium",
-    "prompt": "How should an officer report a condition that does not require immediate attention?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Non-immediate condition: telephone switchboard operator",
+    "difficulty": "Hard",
+    "prompt": "An officer discovers a recurring condition on the post that does not require immediate attention. The officer plans to record it in the digital Activity Log and mention it at the next roll call. What additional report does PG 202-01 require?",
     "choices": [
-      "Wait until the next roll call.",
-      "Enter it only in the personal activity log.",
-      "Report it to the telephone switchboard operator.",
-      "Notify the platoon commander in person before taking any other action."
+      "Wait for the next roll call because the condition is not urgent.",
+      "Notify the platoon commander in person before taking any other action.",
+      "Report the condition to the telephone switchboard operator.",
+      "Report it only to the desk officer if it later becomes a crime."
     ],
     "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 8: “Report conditions not requiring immediate attention to the telephone switchboard operator.” The correct choice reflects this requirement.",
+    "explanation": "PG 202-01, paragraph 8, directs officers to report conditions not requiring immediate attention to the telephone switchboard operator. The digital Activity Log and later roll-call discussion do not replace the specified reporting channel.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 8: “Report conditions not requiring immediate attention to the telephone switchboard operator.” This choice does not match the quoted PG requirement: “Wait until the next roll call.”.",
-      "Incorrect. PG 202-01, paragraph 8: “Report conditions not requiring immediate attention to the telephone switchboard operator.” This choice does not match the quoted PG requirement: “Enter it only in the personal activity log.”.",
-      "Correct. PG 202-01, paragraph 8: “Report conditions not requiring immediate attention to the telephone switchboard operator.”",
-      "Incorrect. PG 202-01, paragraph 8: “Report conditions not requiring immediate attention to the telephone switchboard operator.” This choice does not match the quoted PG requirement: “Notify the platoon commander in person before taking any other action.”."
+      "Incorrect. The absence of immediate urgency changes the recipient; it does not authorize deferring the report until roll call.",
+      "Incorrect. Immediate reporting to the patrol supervisor and platoon commander is addressed in paragraph 7 for unusual matters requiring immediate attention.",
+      "Correct. It identifies the recipient specifically assigned to non-immediate conditions.",
+      "Incorrect. The condition must be reported while it is non-immediate; the officer should not wait for it to become a crime."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 8."
   },
   {
     "id": "pgx009-2",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 8",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Notifications",
-    "difficulty": "Medium",
-    "prompt": "An officer observes a non-urgent condition on post. What reporting channel does PG 202-01 specify?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Urgency-based reporting: avoid substituting Activity Log for notification",
+    "difficulty": "Expert",
+    "prompt": "A Sergeant reviews an officer's digital Activity Log and sees an entry describing a condition that did not require immediate attention. The officer did not notify the telephone switchboard operator because the details were preserved in the log. Was the procedure satisfied?",
     "choices": [
-      "Wait until the next roll call.",
-      "Report it to the telephone switchboard operator.",
-      "Enter it only in the personal activity log.",
-      "Notify the platoon commander in person before taking any other action."
+      "No. Paragraph 8 separately requires the officer to report the non-immediate condition to the telephone switchboard operator; the Activity Log does not replace that report.",
+      "Yes. A complete digital Activity Log entry always replaces verbal notifications.",
+      "Yes, if the officer also mentioned the condition to a partner.",
+      "No. All conditions, including non-immediate ones, must be reported immediately to both the patrol supervisor and platoon commander."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 8: “Report conditions not requiring immediate attention to the telephone switchboard operator.” The correct choice reflects this requirement.",
+    "correct": 0,
+    "explanation": "PG 202-01, paragraph 8, establishes a specific reporting channel for conditions not requiring immediate attention: the telephone switchboard operator. Paragraph 16 separately requires a digital Activity Log. Satisfying the recordkeeping requirement does not satisfy the notification requirement.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 8: “Report conditions not requiring immediate attention to the telephone switchboard operator.” This choice does not match the quoted PG requirement: “Wait until the next roll call.”.",
-      "Correct. PG 202-01, paragraph 8: “Report conditions not requiring immediate attention to the telephone switchboard operator.”",
-      "Incorrect. PG 202-01, paragraph 8: “Report conditions not requiring immediate attention to the telephone switchboard operator.” This choice does not match the quoted PG requirement: “Enter it only in the personal activity log.”.",
-      "Incorrect. PG 202-01, paragraph 8: “Report conditions not requiring immediate attention to the telephone switchboard operator.” This choice does not match the quoted PG requirement: “Notify the platoon commander in person before taking any other action.”."
+      "Correct. It distinguishes the paragraph 8 notification from the separate paragraph 16 Activity Log obligation.",
+      "Incorrect. The Activity Log is a separate record; it does not automatically replace a required notification.",
+      "Incorrect. Informing a partner is not the reporting channel identified in paragraph 8.",
+      "Incorrect. Paragraph 7's immediate two-recipient rule applies to unusual matters requiring immediate attention; this scenario expressly concerns a non-immediate condition."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraphs 8 and 16."
   },
   {
     "id": "pgx010-1",
@@ -2264,78 +2264,78 @@
   },
   {
     "id": "pgx010-2",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 9",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Easy",
-    "prompt": "An officer asks whether police service is limited to the exact post. Which statement is correct?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Police service beyond assigned post when otherwise directed",
+    "difficulty": "Expert",
+    "prompt": "Officer Aisha Grant is assigned to a foot post but is directed by a supervisor to render police service outside the immediate post. During that assignment, she provides police service in a neighboring command. Which statement correctly describes her duty and the separate reporting requirement?",
     "choices": [
-      "Only when a radio assignment is transmitted.",
-      "In the assigned area and as otherwise directed.",
-      "Only within the assigned sector, regardless of further direction.",
-      "Only at locations identified during roll call."
+      "She may render service outside the exact post only during an emergency and must report only to her home-command desk officer.",
+      "She must refuse any direction outside the assigned post unless the neighboring command's CO approves it in advance.",
+      "She may render service outside her post only if the telephone switchboard operator dispatched the assignment.",
+      "She may render necessary police service in her assigned area and as otherwise directed; she must report service in another command to that command's desk officer."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 9: “Render all necessary police service in assigned area and as otherwise directed.” The correct choice reflects this requirement.",
+    "correct": 3,
+    "explanation": "PG 202-01, paragraph 9, requires necessary police service in the assigned area and as otherwise directed. Paragraph 14 separately requires reporting police services rendered in another command to the desk officer of that command. The duty is not limited to emergencies or switchboard-dispatched assignments.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 9: “Render all necessary police service in assigned area and as otherwise directed.” This choice does not match the quoted PG requirement: “Only when a radio assignment is transmitted.”.",
-      "Correct. PG 202-01, paragraph 9: “Render all necessary police service in assigned area and as otherwise directed.”",
-      "Incorrect. PG 202-01, paragraph 9: “Render all necessary police service in assigned area and as otherwise directed.” This choice does not match the quoted PG requirement: “Only within the assigned sector, regardless of further direction.”.",
-      "Incorrect. PG 202-01, paragraph 9: “Render all necessary police service in assigned area and as otherwise directed.” This choice does not match the quoted PG requirement: “Only at locations identified during roll call.”."
+      "Incorrect. Paragraph 9 includes service as otherwise directed, not only emergencies; paragraph 14 identifies the other command's desk officer.",
+      "Incorrect. The procedure does not impose the stated prior-CO-approval condition for a supervisor's direction.",
+      "Incorrect. Paragraph 9's duty is not limited to switchboard-dispatched assignments; paragraph 13 separately covers those dispatch updates.",
+      "Correct. It combines the scope of police-service duty with the distinct cross-command reporting recipient."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraphs 9 and 14."
   },
   {
     "id": "pgx011-1",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 10",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Community familiarity",
-    "difficulty": "Medium",
-    "prompt": "What should an officer learn about people connected with the assigned post or sector?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Everyday routines of people connected to assigned post",
+    "difficulty": "Expert",
+    "prompt": "A Sergeant asks an officer assigned to a commercial and residential post how the officer develops familiarity with the area. The officer says the only relevant information is the names of people previously arrested. What does PG 202-01 expect the officer to learn?",
     "choices": [
-      "Only the operating hours of businesses.",
-      "Their political affiliations and private associations.",
-      "Only the names of persons previously arrested.",
-      "Their everyday routines, including people residing, doing business, or frequenting the area."
+      "Only the names of people previously arrested in the sector.",
+      "Everyday routines of people residing, doing business, or frequenting the post or sector.",
+      "Political affiliations and private associations of people who attend public gatherings.",
+      "Only the operating hours of businesses located on the post."
     ],
-    "correct": 3,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 10: “Familiarize self with the everyday routine of people residing, doing business or frequenting post or sector.” The correct choice reflects this requirement.",
+    "correct": 1,
+    "explanation": "PG 202-01, paragraph 10, directs officers to familiarize themselves with the everyday routines of people residing, doing business, or frequenting the post or sector. The purpose is practical familiarity with the area's ordinary activity, not profiling based on political affiliation or limiting knowledge to previously arrested persons.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 10: “Familiarize self with the everyday routine of people residing, doing business or frequenting post or sector.” This choice does not match the quoted PG requirement: “Only the operating hours of businesses.”.",
-      "Incorrect. PG 202-01, paragraph 10: “Familiarize self with the everyday routine of people residing, doing business or frequenting post or sector.” This choice does not match the quoted PG requirement: “Their political affiliations and private associations.”.",
-      "Incorrect. PG 202-01, paragraph 10: “Familiarize self with the everyday routine of people residing, doing business or frequenting post or sector.” This choice does not match the quoted PG requirement: “Only the names of persons previously arrested.”.",
-      "Correct. PG 202-01, paragraph 10: “Familiarize self with the everyday routine of people residing, doing business or frequenting post or sector.”"
+      "Incorrect. The procedure is broader than previously arrested persons and includes residents, business operators, and people who frequent the area.",
+      "Correct. It includes all three groups identified in paragraph 10 and focuses on everyday routines.",
+      "Incorrect. The paragraph does not authorize collecting political affiliations or private associations as a substitute for learning everyday routines.",
+      "Incorrect. Business hours may be useful context but do not satisfy the broader requirement covering residents and people who frequent the area."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 10."
   },
   {
     "id": "pgx011-2",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 10",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Community familiarity",
-    "difficulty": "Medium",
-    "prompt": "A sergeant is evaluating neighborhood familiarity. What knowledge does PG 202-01 expect an officer to develop?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Community familiarity without political profiling",
+    "difficulty": "Expert",
+    "prompt": "An officer assigned to a mixed-use sector begins compiling a list of residents' political views and private associations, believing this satisfies the requirement to know the neighborhood. Which approach is consistent with PG 202-01?",
     "choices": [
-      "Their everyday routines, including people residing, doing business, or frequenting the area.",
-      "Only the operating hours of businesses.",
-      "Their political affiliations and private associations.",
-      "Only the names of persons previously arrested."
+      "Collect political affiliations of all people who regularly visit the sector.",
+      "Learn only the routines of people with prior arrests or outstanding warrants.",
+      "Learn the everyday routines of people residing, doing business, or frequenting the post or sector; do not substitute collection of political views for that requirement.",
+      "Focus exclusively on business hours and disregard residential and pedestrian patterns."
     ],
-    "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 10: “Familiarize self with the everyday routine of people residing, doing business or frequenting post or sector.” The correct choice reflects this requirement.",
+    "correct": 2,
+    "explanation": "PG 202-01, paragraph 10, requires familiarity with the everyday routines of people who reside, do business, or frequent the post or sector. It does not direct officers to collect political affiliations or private associations. The procedure's purpose is practical neighborhood familiarity, not political profiling.",
     "why": [
-      "Correct. PG 202-01, paragraph 10: “Familiarize self with the everyday routine of people residing, doing business or frequenting post or sector.”",
-      "Incorrect. PG 202-01, paragraph 10: “Familiarize self with the everyday routine of people residing, doing business or frequenting post or sector.” This choice does not match the quoted PG requirement: “Only the operating hours of businesses.”.",
-      "Incorrect. PG 202-01, paragraph 10: “Familiarize self with the everyday routine of people residing, doing business or frequenting post or sector.” This choice does not match the quoted PG requirement: “Their political affiliations and private associations.”.",
-      "Incorrect. PG 202-01, paragraph 10: “Familiarize self with the everyday routine of people residing, doing business or frequenting post or sector.” This choice does not match the quoted PG requirement: “Only the names of persons previously arrested.”."
+      "Incorrect. Political affiliation is not the subject of paragraph 10 and is not a substitute for understanding everyday routines.",
+      "Incorrect. The paragraph covers the broader community, not only people with prior arrests or warrants.",
+      "Correct. It states the three groups and the ordinary-routine focus while avoiding an unrelated political-information collection activity.",
+      "Incorrect. The paragraph expressly includes people residing and frequenting the area, not just business operating hours."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 10."
   },
   {
     "id": "pgx012-1",
@@ -2364,28 +2364,28 @@
   },
   {
     "id": "pgx012-2",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 11",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Field observation",
-    "difficulty": "Easy",
-    "prompt": "An officer notices circumstances on post that appear suspicious but have not yet generated a radio run. What is required?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Investigation of suspicious conditions before a crime is confirmed",
+    "difficulty": "Expert",
+    "prompt": "Officer Marcus Lee sees an individual repeatedly testing locked storefront doors and notices a damaged access gate. No complaint has been made and no radio run has been assigned. What does PG 202-01 require?",
     "choices": [
-      "Only completed crimes with an assigned complaint number.",
-      "Only conditions reported by a supervisor.",
-      "Only activity occurring inside commercial premises.",
-      "Suspicious conditions and circumstances on the post."
+      "Investigate suspicious conditions and circumstances on the post; a completed crime report or radio assignment is not a prerequisite.",
+      "Wait until a completed crime is confirmed and a complaint number is issued.",
+      "Investigate only if the desk officer specifically directs it.",
+      "Record the observations and defer investigation to the next tour."
     ],
-    "correct": 3,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 11: “Investigate suspicious conditions and circumstances on the post.” The correct choice reflects this requirement.",
+    "correct": 0,
+    "explanation": "PG 202-01, paragraph 11, directs officers to investigate suspicious conditions and circumstances on the post. This is a proactive duty and does not depend on a completed crime, complaint number, radio run, or separate desk-officer direction.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 11: “Investigate suspicious conditions and circumstances on the post.” This choice does not match the quoted PG requirement: “Only completed crimes with an assigned complaint number.”.",
-      "Incorrect. PG 202-01, paragraph 11: “Investigate suspicious conditions and circumstances on the post.” This choice does not match the quoted PG requirement: “Only conditions reported by a supervisor.”.",
-      "Incorrect. PG 202-01, paragraph 11: “Investigate suspicious conditions and circumstances on the post.” This choice does not match the quoted PG requirement: “Only activity occurring inside commercial premises.”.",
-      "Correct. PG 202-01, paragraph 11: “Investigate suspicious conditions and circumstances on the post.”"
+      "Correct. It applies the proactive investigation duty to suspicious circumstances before a crime is confirmed.",
+      "Incorrect. Paragraph 11 is not limited to completed crimes; it specifically covers suspicious conditions and circumstances.",
+      "Incorrect. The officer's duty under paragraph 11 is ongoing and does not require a separate desk-officer assignment.",
+      "Incorrect. An Activity Log entry or later-tour handoff does not replace investigation during the current tour."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 11."
   },
   {
     "id": "pgx013-1",
