@@ -16794,5 +16794,197 @@
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Tests the separate-report rules and the exception for assaults incidental to robbery or sex offense."
+  },
+  {
+    "id": "pg20201-10",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · paras. 6-12",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Sector awareness and proactive duties",
+    "difficulty": "Hard",
+    "prompt": "Officer Alvarado is assigned to a steady sector. During the tour, she notices repeated late-night activity at a closed storefront, learns the normal routine of nearby businesses, and identifies a poorly lit area where robberies have recently occurred. Which response best reflects her responsibilities under PG 202-01?",
+    "choices": [
+      "Document only the unusual storefront activity and wait for a radio assignment before taking any further action.",
+      "Investigate the suspicious conditions, remain attentive to crime hazards, inspect the sector for conditions requiring police attention, and use knowledge of the area's everyday routines to assess what is unusual.",
+      "Notify the telephone switchboard operator of every condition, but do not investigate unless the desk officer specifically directs her.",
+      "Refer all observations to the detective squad because sector officers are responsible only for responding to dispatched assignments."
+    ],
+    "correct": 1,
+    "explanation": "PG 202-01 requires officers to inspect their post or sector for conditions requiring police attention, know the everyday routine of people who live, work, or frequent the area, investigate suspicious conditions, and give attention to crime hazards. These are affirmative patrol responsibilities, not duties limited to dispatched calls.",
+    "why": [
+      "Incorrect. The procedure does not limit the officer to documenting observations or waiting for a dispatched assignment.",
+      "Correct. This response combines the officer's inspection, familiarity, investigation, and crime-hazard responsibilities.",
+      "Incorrect. The telephone switchboard operator is the recipient for conditions not requiring immediate attention; that does not replace the duty to investigate suspicious conditions or attend to crime hazards.",
+      "Incorrect. PG 202-01 requires officers to render necessary police service in their assigned area and investigate suspicious conditions; it does not reserve those tasks for detectives."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario combines paragraphs 6, 9-12. Based on current official NYPD public Patrol Guide PDF."
+  },
+  {
+    "id": "pg20201-11",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · paras. 7-8",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Urgent versus non-urgent notifications",
+    "difficulty": "Hard",
+    "prompt": "Officer Brooks discovers two unrelated conditions during the same tour: an active pattern of shots fired with an immediate public-safety concern, and a damaged street sign that does not presently create an immediate hazard. Which notification sequence is consistent with PG 202-01?",
+    "choices": [
+      "Report both conditions to the telephone switchboard operator because both were discovered while on patrol.",
+      "Report the urgent occurrence immediately to the patrol supervisor and platoon commander; report the condition not requiring immediate attention to the telephone switchboard operator.",
+      "Report the urgent occurrence only to the desk officer and hold the non-urgent condition for the next roll call.",
+      "Report the urgent occurrence to the platoon commander only, and report the non-urgent condition to the patrol supervisor."
+    ],
+    "correct": 1,
+    "explanation": "PG 202-01 distinguishes the recipient based on urgency. Unusual crime, occurrence, or condition requiring immediate attention is reported immediately to both the patrol supervisor and platoon commander. Conditions not requiring immediate attention are reported to the telephone switchboard operator.",
+    "why": [
+      "Incorrect. This collapses the two distinct notification paths and fails to make the required immediate report to the patrol supervisor and platoon commander.",
+      "Correct. The answer preserves the procedure's urgency distinction and identifies both required recipients for the urgent matter.",
+      "Incorrect. The urgent report is not limited to the desk officer, and the non-urgent matter is not deferred to roll call.",
+      "Incorrect. The urgent report must go to both the patrol supervisor and platoon commander; the non-urgent report goes to the telephone switchboard operator."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Tests both notification tiers and their distinct recipients; based on official PG 202-01 paras. 7-8."
+  },
+  {
+    "id": "pg20201-12",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · paras. 13-14",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Dispatch and outside-command reporting",
+    "difficulty": "Expert",
+    "prompt": "Officer Singh is dispatched by the telephone switchboard operator to a job in another command. After rendering police service, she returns to her assigned command without first advising the desk officer at the command where the job occurred. Which statement most accurately identifies the reporting requirements?",
+    "choices": [
+      "She must keep the telephone switchboard operator informed of the police services rendered and report the services rendered in the other command to that command's desk officer.",
+      "She satisfies both requirements by notifying only her own desk officer after returning to her assigned command.",
+      "She must report to the desk officer of the other command only if an arrest is made; otherwise, updating the telephone switchboard operator is sufficient.",
+      "She must notify the patrol supervisor and platoon commander, but has no separate reporting obligation to the telephone switchboard operator or the other command's desk officer."
+    ],
+    "correct": 0,
+    "explanation": "PG 202-01 imposes two distinct obligations: when dispatched by the telephone switchboard operator, the officer keeps that operator informed of police services rendered; when police services are rendered in another command, the officer reports those services to the desk officer of that command. One notification does not replace the other.",
+    "why": [
+      "Correct. Both obligations apply, and the scenario expressly involves a telephone-switchboard dispatch and police service in another command.",
+      "Incorrect. Reporting only to the officer's home-command desk officer does not satisfy either specified recipient requirement.",
+      "Incorrect. Paragraph 14 does not make the other-command desk officer notification contingent on an arrest.",
+      "Incorrect. The immediate notification rule for unusual crimes or conditions is separate from the dispatch and other-command reporting requirements."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Integrated application of paragraphs 13 and 14. The official text states both recipient-specific duties without an arrest exception."
+  },
+  {
+    "id": "pg20201-13",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · paras. 5, 14",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Command accountability and reporting",
+    "difficulty": "Hard",
+    "prompt": "During her tour, Officer Rivera enters a Transit District to confer with personnel and later provides police service within a different command. She then returns to her assigned precinct. Which combination of notifications is required by PG 202-01?",
+    "choices": [
+      "Report to the desk officer when entering and leaving the Transit District, stating the reason for being there; separately report police services rendered in the other command to that command's desk officer.",
+      "Notify only her assigned precinct desk officer because the Transit District and other command are outside her permanent assignment.",
+      "Report to the Transit District desk officer only upon entry, and notify the telephone switchboard operator of the police service rendered elsewhere.",
+      "Notify the patrol supervisor before entering the Transit District, but no desk-officer notification is required if she does not remain there overnight."
+    ],
+    "correct": 0,
+    "explanation": "Paragraph 5 requires an officer to report to the desk officer when entering or leaving a stationhouse, PSA, or Transit District during the tour and indicate the reason for being there. Paragraph 14 separately requires reporting police services rendered in another command to that command's desk officer.",
+    "why": [
+      "Correct. It applies both independent reporting rules and identifies the required timing and recipient.",
+      "Incorrect. The procedure requires reporting to the desk officer of the facility/command entered or left, and to the desk officer of the command where police services were rendered.",
+      "Incorrect. Paragraph 5 requires reporting both when entering and leaving; paragraph 14 directs reporting to the other command's desk officer.",
+      "Incorrect. Paragraph 5 does not create an overnight exception and specifies the desk officer, not merely the patrol supervisor."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Combines stationhouse/PSA/Transit District entry-exit accountability with other-command service reporting."
+  },
+  {
+    "id": "pg20201-14",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · paras. 15-17",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Tour completion and Activity Logs",
+    "difficulty": "Hard",
+    "prompt": "Officer Wallace is detained at court and realizes he cannot return to his command by the scheduled end of tour. Earlier that tour, he completed several digital Activity Log entries. Which course of action is consistent with PG 202-01?",
+    "choices": [
+      "Call the desk officer because he cannot return by the scheduled end of tour; maintain the digital Activity Log, preserve completed logs, and produce them when required by competent authority.",
+      "Notify the telephone switchboard operator after the scheduled end of tour; completed Activity Logs may be deleted once the tour ends.",
+      "Call the patrol supervisor only if the court detention results in overtime; Activity Logs need to be preserved only when an arrest was made.",
+      "Wait until released by the court and then notify the desk officer; completed Activity Logs need only be produced when requested by a prosecutor."
+    ],
+    "correct": 0,
+    "explanation": "Paragraph 15 requires the officer to call the desk officer when detained at court or elsewhere and unable to return to command at the scheduled end of tour. Paragraphs 16 and 17 separately require maintaining a digital Activity Log, preserving completed Activity Logs (PD112-145), and producing them as required by competent authority.",
+    "why": [
+      "Correct. It applies the tour-completion notification rule and both Activity Log obligations without adding an unsupported condition.",
+      "Incorrect. The required contact is the desk officer, and completed logs must be preserved rather than deleted at tour end.",
+      "Incorrect. The call is triggered by inability to return at scheduled tour end, not only by overtime or an arrest; log preservation is not arrest-dependent.",
+      "Incorrect. The officer must call the desk officer when the inability to return at scheduled end is known; production is required by competent authority, not only a prosecutor."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Combines paragraphs 15-17; avoids importing unrelated timing rules not stated in PG 202-01."
+  },
+  {
+    "id": "pg20201-15",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · paras. 4, 18",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Meal and post relief",
+    "difficulty": "Hard",
+    "prompt": "A commanding officer has designated meal and post relieving points. Officer Okafor is scheduled for a meal at 1400 hours, but at 1350 hours she wants to leave her post and walk to the designated meal location so she will be ready when the meal begins. Which statement is correct?",
+    "choices": [
+      "She may leave at 1350 because the commanding officer's designated relieving point includes reasonable travel time.",
+      "She must comply with the commanding officer's designated meal and post relieving points, but may not leave the post/sector until the meal actually commences and must be back on post when the meal is over; travel time is not authorized.",
+      "She may leave at 1350 if she first advises the telephone switchboard operator and returns before the end of the meal period.",
+      "She may leave once the next officer arrives in the sector, even if the meal has not commenced, because post relief takes precedence over meal timing."
+    ],
+    "correct": 1,
+    "explanation": "Paragraph 4 requires compliance with meal and post relieving points as directed by the commanding officer. Paragraph 18 separately prohibits leaving the post/sector until the meal actually commences and requires return when the meal is over; travel time is not authorized.",
+    "why": [
+      "Incorrect. Designated relieving points do not create authorized travel time before the meal commences.",
+      "Correct. Both the commanding officer's designated points and the specific meal timing restriction apply.",
+      "Incorrect. Notifying the telephone switchboard operator does not create an exception to the meal timing rule.",
+      "Incorrect. The presence of another officer does not override paragraph 18's restriction on leaving before the meal actually commences."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Tests interplay between CO-designated relieving points and explicit meal commencement/return requirements."
+  },
+  {
+    "id": "pg20201-16",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · paras. 2-3, 9",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Equipment, assignment and police service",
+    "difficulty": "Hard",
+    "prompt": "At the start of a tour, Officer Bennett discovers that his assigned portable radio is defective. His supervisor has already directed him to a specific sector, and a nearby officer offers to let him borrow a personal radio. What is the proper course under PG 202-01?",
+    "choices": [
+      "Accept the personal radio and proceed to the sector because the requirement is simply to have some means of communication.",
+      "Obtain a portable radio from the desk officer if the assigned radio is defective, proceed to the post/sector as directed by the supervisor, and render necessary police service in the assigned area.",
+      "Remain at the stationhouse until the commanding officer personally assigns a replacement radio and a new post.",
+      "Proceed to the sector without a radio and use a personal cellular telephone if an assignment arises."
+    ],
+    "correct": 1,
+    "explanation": "Paragraph 2 directs the officer to monitor the portable radio and obtain a portable radio from the desk officer if the assigned radio is defective. Paragraph 3 requires proceeding to the post, sector, or assignment as directed by the supervisor, and paragraph 9 requires rendering necessary police service in the assigned area and as otherwise directed.",
+    "why": [
+      "Incorrect. The procedure identifies the desk officer as the source of the replacement portable radio; it does not authorize substitution with a personal radio.",
+      "Correct. This follows the specified replacement-radio procedure while preserving the supervisor's assignment and the officer's service responsibilities.",
+      "Incorrect. The PG does not require the commanding officer to personally issue the radio or reassign the post.",
+      "Incorrect. The procedure directs obtaining a replacement radio from the desk officer rather than continuing without one."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Combines equipment replacement, supervisory assignment, and assigned-area police-service obligations."
+  },
+  {
+    "id": "pg20201-17",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · paras. 7-8, 11-12",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Patrol duties and escalation",
+    "difficulty": "Expert",
+    "prompt": "Officer James notices a person repeatedly testing locked business doors in the sector. The person leaves before an offense is confirmed. The officer also observes a non-urgent damaged traffic sign nearby. Which response most accurately applies PG 202-01?",
+    "choices": [
+      "Treat both matters as non-urgent conditions and report them only to the telephone switchboard operator without further investigation.",
+      "Investigate the suspicious circumstances and give attention to the potential crime hazard; if the circumstances constitute an unusual crime, occurrence, or condition requiring immediate attention, report it immediately to the patrol supervisor and platoon commander. Report the non-urgent sign condition to the telephone switchboard operator.",
+      "Report both matters immediately to the patrol supervisor and platoon commander because every suspicious condition is automatically an unusual occurrence.",
+      "Take no action on the suspicious activity unless a complainant files a report, but notify the desk officer about the traffic sign."
+    ],
+    "correct": 1,
+    "explanation": "Paragraphs 11 and 12 require officers to investigate suspicious conditions and circumstances on the post and give attention to crime hazards. Paragraphs 7 and 8 distinguish immediate unusual conditions, reported to the patrol supervisor and platoon commander, from conditions not requiring immediate attention, reported to the telephone switchboard operator. The facts require investigation; the urgency classification depends on the actual circumstances.",
+    "why": [
+      "Incorrect. The officer's affirmative duty to investigate suspicious conditions and attend to crime hazards is not displaced by routing a non-urgent notification.",
+      "Correct. It recognizes the investigative obligation, applies the urgent notification rule only when the facts warrant it, and routes the non-urgent condition to the telephone switchboard operator.",
+      "Incorrect. Suspicion alone does not automatically establish that every condition requires immediate notification under paragraph 7; the procedure distinguishes urgency.",
+      "Incorrect. PG 202-01 requires officers to investigate suspicious conditions even without a complainant, and paragraph 8 identifies the telephone switchboard operator for non-urgent conditions."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Integrates investigation/crime-hazard duties with urgency-based notifications; wording deliberately avoids assuming every suspicious condition is automatically an unusual occurrence."
   }
 ]
