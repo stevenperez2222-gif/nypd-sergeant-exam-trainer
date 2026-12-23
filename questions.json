@@ -13327,16 +13327,16 @@
     "difficulty": "Expert",
     "prompt": "Officer Alana Brooks submits a Complaint Report Worksheet. Before the desk officer signs off on the generated Complaint Report in OMNIFORM, a hospital confirms that the victim's injuries have been upgraded and a second victim is identified. A colleague begins an Omniform Complaint Revision because the worksheet was already submitted. What is the proper course?",
     "choices": [
-      "Complete the revision because submission of the worksheet closes the original reporting stage, even if the Complaint Report is not finalized.",
       "Enter the new information on the original Complaint Report; the revision process under PG 207-09 applies to additional information received after the original report has been finalized.",
+      "Complete the revision because submission of the worksheet closes the original reporting stage, even if the Complaint Report is not finalized.",
       "Prepare a second Complaint Report for the newly identified victim and use a revision only for the injury upgrade.",
       "Wait until the original report is finalized, then record both facts in ECMS without changing the Complaint Report."
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": "PG 207-09 applies when additional information is received after the Complaint Report has been finalized in OMNIFORM. Its note expressly directs arrests or other information received before the original Complaint Report is finalized to be entered on the original Complaint Report. The worksheet's submission alone does not trigger the post-finalization revision process.",
     "why": [
-      "Incorrect. The controlling event is finalization of the Complaint Report in OMNIFORM, not submission of the worksheet.",
       "Correct. Both the changed injury classification and newly identified victim are entered on the original report because it has not yet been finalized.",
+      "Incorrect. The controlling event is finalization of the Complaint Report in OMNIFORM, not submission of the worksheet.",
       "Incorrect. The procedure directs pre-finalization information to the original Complaint Report; it does not create a separate original report for each new fact in this scenario.",
       "Incorrect. The procedure does not permit the member to defer known pre-finalization information and record it only in ECMS."
     ],
@@ -13352,16 +13352,16 @@
     "prompt": "A finalized burglary complaint lists a laptop as stolen. During follow-up, the complainant provides the laptop's serial number, reports that a second laptop from the same incident was also stolen but omitted from the original report, and advises that a third laptop listed as stolen was actually recovered before the original report was finalized. Which approach best complies with PG 207-09?",
     "choices": [
       "Prepare a revision for all three items because every change to property information after finalization belongs on a revision.",
-      "Prepare a revision only for the serial number; the additional laptop requires a new complaint and the recovered laptop must remain unchanged.",
       "Prepare an Omniform Complaint Revision for the newly obtained serial number and additional stolen property; do not use the revision to report information that was known before the original report was finalized, which belongs on the original report.",
+      "Prepare a revision only for the serial number; the additional laptop requires a new complaint and the recovered laptop must remain unchanged.",
       "Void the original complaint and prepare a replacement because the property list is materially different."
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": "PG 207-09, step 1(g)-(i), permits a revision for recovered property not previously reported, additional stolen property not previously reported, and serial numbers obtained for property previously reported. The separate note states that arrests or other information received before the original report is finalized must be entered on the original Complaint Report. The scenario's third item is described as recovered before finalization, so it should have been reflected in the original report, not added through a later revision.",
     "why": [
       "Incorrect. The timing distinction matters: information received before finalization belongs on the original Complaint Report.",
-      "Incorrect. Both a newly obtained serial number and additional stolen property are listed revision categories; the extra property does not automatically require a new complaint.",
       "Correct. This answer applies the post-finalization revision categories while preserving the rule for information known before finalization.",
+      "Incorrect. Both a newly obtained serial number and additional stolen property are listed revision categories; the extra property does not automatically require a new complaint.",
       "Incorrect. Later additional property information does not make the original complaint improper or automatically require voiding."
     ],
     "reviewStatus": "source-reviewed",
@@ -15511,17 +15511,17 @@
     "difficulty": "Expert",
     "prompt": "A finalized robbery complaint remains open. During follow-up, Officer Malik Thompson makes several canvass attempts, interviews a possible witness, and later arrests a suspect. The investigation notes and canvass results are not themselves a change to the original offense, victim, offender, or property information. Which documentation approach correctly distinguishes the two types of follow-up information?",
     "choices": [
-      "Enter case progress and interview/canvass results in ECMS; prepare an Omniform Complaint Revision for the arrest because case clearance is a listed revision category.",
       "Prepare an Omniform Complaint Revision for every canvass and interview, but record the arrest only in ECMS.",
       "Enter all follow-up information only in the Activity Log because the Complaint Report has already been finalized.",
+      "Enter case progress and interview/canvass results in ECMS; prepare an Omniform Complaint Revision for the arrest because case clearance is a listed revision category.",
       "Prepare a new Complaint Report for the arrest and leave the original complaint open until the detective squad closes it."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "PG 207-09 separates routine investigative progress from information that changes the finalized complaint record. Step 2 directs members to document other types of information, such as case progress, interview results, and canvass results, in ECMS. Step 1(e) lists case clearance, including an initial arrest, as a reason to prepare an Omniform Complaint Revision.",
     "why": [
-      "Correct. The answer separates ECMS documentation of investigative progress from the formal complaint revision for case clearance.",
       "Incorrect. The procedure does not require a Complaint Revision for every interview or canvass; those progress details are documented in ECMS.",
       "Incorrect. The Activity Log is not a substitute for the specific ECMS and Complaint Revision requirements.",
+      "Correct. The answer separates ECMS documentation of investigative progress from the formal complaint revision for case clearance.",
       "Incorrect. An arrest clearance is documented through a Complaint Revision; it does not automatically require a second original Complaint Report."
     ],
     "reviewStatus": "source-reviewed",
@@ -15536,17 +15536,17 @@
     "prompt": "A complainant reports that a vehicle was stolen. The complaint is properly recorded based on the facts known at the time. Later, a tow company confirms that the vehicle had been legally towed before the complaint was made. A supervisor proposes voiding the complaint because no theft occurred. Which distinction controls under PG 207-09?",
     "choices": [
       "Void the complaint because any report later determined not to involve a crime is automatically treated as improperly prepared.",
-      "Classify the case as unfounded because the report should have been prepared when the allegation was made, but subsequent information establishes that no theft occurred; voiding is for a Complaint Report that should not have been prepared.",
       "Keep the case active until NYPD physically recovers the vehicle; neither unfounded nor voided is appropriate based on a tow company's information.",
-      "Classify the complaint as an exceptional clearance because the vehicle's location has been established."
+      "Classify the complaint as an exceptional clearance because the vehicle's location has been established.",
+      "Classify the case as unfounded because the report should have been prepared when the allegation was made, but subsequent information establishes that no theft occurred; voiding is for a Complaint Report that should not have been prepared."
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": "The PG 207-09 note distinguishes a voided complaint from an unfounded case. A voided complaint is one in which the Complaint Report should not have been prepared. An unfounded case is one in which the report should have been prepared, but subsequent information leads to the determination that the case should be classified as unfounded. The procedure specifically gives a vehicle reported stolen and later confirmed by a tow company to have been legally towed as an unfounded example.",
     "why": [
       "Incorrect. The fact that later information disproves the allegation does not mean the original report was improper when made.",
-      "Correct. The facts track the procedure's express example of an unfounded case.",
       "Incorrect. The procedure's example turns on the legal tow information, not physical recovery by NYPD.",
-      "Incorrect. Establishing that a vehicle was legally towed is not an arrest or exceptional clearance."
+      "Incorrect. Establishing that a vehicle was legally towed is not an arrest or exceptional clearance.",
+      "Correct. The facts track the procedure's express example of an unfounded case."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Rewritten against current published PG 207-09, effective 11/29/23, R.O. 54. Verified note distinguishing voided from unfounded cases and its legally towed vehicle example."
@@ -15559,16 +15559,16 @@
     "difficulty": "Expert",
     "prompt": "After a finalized larceny complaint, the assigned officer prepares an Omniform Complaint Revision adding newly reported stolen property and recording property recovered during follow-up. The original Complaint Report already contains a stolen-value total, and an earlier revision added another item's value. Before completing the new revision, what must the preparing member do?",
     "choices": [
-      "Repeat the full value of all property from the original report and prior revision in the new revision so the latest document contains a complete inventory.",
       "Enter only the newly reported and recovered property values in the appropriate Value Stolen and Value Recovered columns, examine the original report and prior revisions, and ensure previously reported values are not counted again.",
+      "Repeat the full value of all property from the original report and prior revision in the new revision so the latest document contains a complete inventory.",
       "Enter the replacement total only in the Details section; the Property Summary Section is not used on revisions.",
       "Use the estimated replacement cost for every item and leave previously reported values unchanged without reviewing earlier reports."
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": "PG 207-09's note requires proper consolidation of property values in the Value Stolen and Value Recovered columns of the Property Summary Section. The person preparing the revision must examine the original Complaint Report and prior Omniform Complaint Revisions to ensure property values are not reported more than once. Only additional information concerning property values is to be recorded.",
     "why": [
-      "Incorrect. Repeating previously reported values risks duplicate UCR reporting, which the procedure specifically directs members to avoid.",
       "Correct. The member must reconcile prior reports and revisions, consolidate the appropriate values, and record only additional property-value information.",
+      "Incorrect. Repeating previously reported values risks duplicate UCR reporting, which the procedure specifically directs members to avoid.",
       "Incorrect. The procedure expressly identifies the Property Summary Section and its Value Stolen and Value Recovered columns.",
       "Incorrect. The member must review prior reports and ensure proper consolidation; simply leaving prior figures untouched without review does not satisfy the instruction."
     ],
