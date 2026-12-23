@@ -17178,5 +17178,197 @@
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Checked against current official NYPD Patrol Guide Part 1, PG 202-02, effective 10/10/25, page 1, paragraphs 3-5."
+  },
+  {
+    "id": "pg20203-s01",
+    "source": "PG 202-03, Radio Motor Patrol Recorder · effective 05/27/21 · I.O. 27 · page 1, paras. 1-2",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Recorder responsibilities and vehicle safety",
+    "difficulty": "Hard",
+    "prompt": "At the start of the tour, the RMP recorder notices a frayed seatbelt. The operator asks what the recorder must do. Later, the recorder is assigned to the front passenger seat while the RMP transports a prisoner in a vehicle without a fiberglass partition. Which statement is correct?",
+    "choices": [
+      "Notify the desk officer of the belt defect, enter it only in the operator's Activity Log, and remain in the front seat during the prisoner transport.",
+      "Inform the operator of the deficiency, record the finding in the recorder's digital Activity Log, ensure the deficiency is reported to the patrol supervisor, and recognize the stated front-seat exception for the prisoner transport.",
+      "Report the defect directly to Fleet Services, and sit in the rear seat whenever any non-member is transported regardless of partition equipment.",
+      "Record the defect in the Activity Log but do not tell the operator; the recorder must always ride in the front seat."
+    ],
+    "correct": 1,
+    "explanation": "Paragraph 1 requires the recorder to assist with seatbelt inspection, inform the RMP operator of deficiencies, and record findings in the digital Activity Log. The note directs that seatbelt deficiencies be reported to the Patrol Supervisor. Paragraph 2 generally places the recorder in the front seat, with an exception when transporting a prisoner, EDP, etc., in an RMP not equipped with a fiberglass partition.",
+    "why": [
+      "Incorrect. It assigns the notification to the wrong recipient and omits the recorder's duty to inform the operator.",
+      "Correct. It combines the recorder's inspection, Activity Log, supervisory reporting, and front-seat exception responsibilities.",
+      "Incorrect. The procedure does not direct the recorder to report directly to Fleet Services, and the rear-seat exception is not triggered for every non-member regardless of partition.",
+      "Incorrect. The recorder must inform the operator, and the front-seat rule is subject to the specific transport exception."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Compared against current publicly posted NYPD Patrol Guide Part 1, PG 202-03, effective 05/27/21, paragraphs 1-2 and note."
+  },
+  {
+    "id": "pg20203-s02",
+    "source": "PG 202-03, Radio Motor Patrol Recorder · effective 05/27/21 · I.O. 27 · page 1, para. 3(a)-(c)",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Transporting non-members and post-trip inspection",
+    "difficulty": "Hard",
+    "prompt": "An RMP recorder transports a complainant to a hospital. The recorder notified the dispatcher when the complainant entered the vehicle but, upon arrival, immediately exits to assist medical personnel and forgets the remaining recorder duties. Which combination identifies the required actions upon arrival and after the trip?",
+    "choices": [
+      "Notify the dispatcher of the exit time and ending mileage upon arrival, then search the passenger area for contraband, weapons, or other property immediately upon conclusion of the trip, and make the required Activity Log entries.",
+      "Notify the desk officer of the exit time and ending mileage, then search the trunk before entering the hospital.",
+      "Transmit only the destination and purpose to the dispatcher; the operator is responsible for the post-trip passenger-area search and Activity Log.",
+      "Search the passenger area before the complainant exits, then report the exit time and ending mileage to the dispatcher at the end of the tour."
+    ],
+    "correct": 0,
+    "explanation": "Paragraph 3 requires the recorder to notify the radio dispatcher of the person's exit time and ending mileage upon arrival at the destination. It then requires an immediate search of the passenger area upon conclusion of the trip. The recorder must also enter the trip start time, identity of the person transported, beginning and ending locations, purpose, and results of the vehicle inspection in the digital Activity Log.",
+    "why": [
+      "Correct. It identifies the dispatcher notification, immediate post-trip passenger-area search, and Activity Log duties.",
+      "Incorrect. The procedure identifies the radio dispatcher, not the desk officer, for the exit time and ending mileage; it specifies the passenger area, not the trunk.",
+      "Incorrect. These duties are assigned to the recorder, not transferred wholesale to the operator.",
+      "Incorrect. The search is required immediately upon conclusion of the trip, and the dispatcher notification is due upon arrival, not deferred until end of tour."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Compared against current publicly posted NYPD Patrol Guide Part 1, PG 202-03, effective 05/27/21, paragraph 3(a)-(c)."
+  },
+  {
+    "id": "pg20203-s03",
+    "source": "PG 202-03, Radio Motor Patrol Recorder · effective 05/27/21 · I.O. 27 · page 1, paras. 4-6",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Radio operation and call disposition",
+    "difficulty": "Hard",
+    "prompt": "The recorder receives a radio assignment, records the message in the digital Activity Log, and completes the assignment at the scene. The operator suggests leaving immediately and entering the disposition later. Which response is consistent with PG 202-03?",
+    "choices": [
+      "Leave the scene and transmit the disposition when back in the command, provided the Activity Log is complete.",
+      "Transmit the disposition to the desk officer before leaving the scene; the radio dispatcher needs to be notified only if the assignment originated outside the command.",
+      "Transmit the disposition or interim disposition to the radio dispatcher immediately upon completion and before leaving the scene; record the disposition and completion time in the Activity Log.",
+      "Transmit only an interim disposition before leaving the scene; the final disposition is entered by the desk officer."
+    ],
+    "correct": 2,
+    "explanation": "Paragraph 5 requires recording radio messages directed to the car in the digital Activity Log, including time, location, and type of case, and entering the disposition of each call and time of completion. Paragraph 6 requires transmitting the disposition or interim disposition to the radio dispatcher immediately upon completion and before leaving the scene.",
+    "why": [
+      "Incorrect. The procedure requires the transmission before leaving the scene, not after returning to the command.",
+      "Incorrect. It substitutes the desk officer for the radio dispatcher and limits dispatcher notification without support.",
+      "Correct. It combines the Activity Log requirement with the immediate, before-leaving-the-scene transmission requirement.",
+      "Incorrect. The recorder transmits a disposition or interim disposition as applicable; the procedure does not assign final disposition transmission to the desk officer."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Compared against current publicly posted NYPD Patrol Guide Part 1, PG 202-03, effective 05/27/21, paragraphs 4-6."
+  },
+  {
+    "id": "pg20203-s04",
+    "source": "PG 202-03, Radio Motor Patrol Recorder · effective 05/27/21 · I.O. 27 · page 1, para. 6(a)-(b)",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Interim dispositions and desk officer notifications",
+    "difficulty": "Hard",
+    "prompt": "An RMP recorder completes the first part of an assignment and must proceed to a second location in connection with the same assignment. Separately, the recorder completes an assignment originating from the command that is considered unusual and important. Which notification plan is correct?",
+    "choices": [
+      "Transmit an interim disposition to the radio dispatcher when proceeding to the second location, and notify the desk officer of the disposition of the command-originated unusual assignment.",
+      "Transmit the interim disposition only to the desk officer, and notify the patrol supervisor of the unusual assignment.",
+      "Wait until both locations are completed before notifying the radio dispatcher, and notify the desk officer only if a report is prepared.",
+      "Transmit the interim disposition to the radio dispatcher only after arriving at the second location, and notify the dispatcher rather than the desk officer about the unusual command assignment."
+    ],
+    "correct": 0,
+    "explanation": "Paragraph 6(a) requires an interim disposition to the radio dispatcher if the recorder must proceed to another location in connection with the current assignment. Paragraph 6(b) separately requires notifying the desk officer of the disposition of assignments originating from the command or other important assignments of an unusual nature.",
+    "why": [
+      "Correct. It distinguishes the radio dispatcher interim-disposition requirement from the desk officer notification for command-originated or unusual important assignments.",
+      "Incorrect. It assigns both notifications to the wrong recipients.",
+      "Incorrect. The procedure specifically requires an interim disposition when proceeding to another location; it does not condition the desk officer notification on preparing a report.",
+      "Incorrect. The interim disposition is transmitted to the radio dispatcher as required, and the desk officer is the recipient for the specified unusual or command-originated assignment disposition."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Compared against current publicly posted NYPD Patrol Guide Part 1, PG 202-03, effective 05/27/21, paragraph 6(a)-(b)."
+  },
+  {
+    "id": "pg20203-s05",
+    "source": "PG 202-03, Radio Motor Patrol Recorder · effective 05/27/21 · I.O. 27 · page 2, paras. 7-9",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Delays and radio failures",
+    "difficulty": "Medium",
+    "prompt": "An RMP recorder experiences an undue delay responding to a radio message. Later, the RMP radio becomes inoperative. Which notifications are required by PG 202-03?",
+    "choices": [
+      "Notify the desk officer of the delay and the patrol supervisor of the inoperative radio.",
+      "Notify the radio dispatcher if undue delay is encountered, and notify the desk officer if the radio becomes inoperative.",
+      "Notify the radio dispatcher of both conditions and make no separate desk officer notification.",
+      "Enter both conditions in the Activity Log and notify the desk officer only at the end of the tour."
+    ],
+    "correct": 1,
+    "explanation": "Paragraph 7 requires the recorder to notify the radio dispatcher if undue delay is encountered in response to a radio message. Paragraph 9 requires notification to the desk officer if the radio becomes inoperative.",
+    "why": [
+      "Incorrect. It reverses the specified notification recipients.",
+      "Correct. It accurately distinguishes the radio dispatcher notification for undue response delay from the desk officer notification for an inoperative radio.",
+      "Incorrect. The procedure assigns the inoperative-radio notification to the desk officer.",
+      "Incorrect. The required notifications are not deferred until the end of the tour."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Compared against current publicly posted NYPD Patrol Guide Part 1, PG 202-03, effective 05/27/21, paragraphs 7-9."
+  },
+  {
+    "id": "pg20203-s06",
+    "source": "PG 202-03, Radio Motor Patrol Recorder · effective 05/27/21 · I.O. 27 · page 2, paras. 8-12",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Recorder duties and vehicle status",
+    "difficulty": "Hard",
+    "prompt": "During a tour, the recorder and operator jointly take police action requiring reports. The RMP then needs minor repairs, and the recorder is asked to take an assignment that did not originate from the Communications Section. Which statement correctly describes the recorder's obligations?",
+    "choices": [
+      "Prepare the necessary reports jointly with the operator; obtain permission from the radio dispatcher to place the RMP out of service for minor repairs; notify the dispatcher of the non-Communications assignment, including its location and nature; and carry duplicate vehicle keys throughout the tour.",
+      "Prepare reports independently of the operator; obtain desk officer permission for minor repairs; and notify the desk officer only if the assignment is a pickup.",
+      "Have the operator prepare all reports; place the RMP out of service after advising the patrol supervisor; and notify the dispatcher only of assignments originating from Communications.",
+      "Prepare the reports jointly, but obtain permission from the desk officer to place the RMP out of service and report only the location of the outside assignment."
+    ],
+    "correct": 0,
+    "explanation": "Paragraph 8 requires the recorder to prepare necessary reports and records connected with police action taken jointly with the operator. Paragraph 10 requires permission from the radio dispatcher to place the RMP out of service for minor repairs. Paragraph 11 requires notifying the radio dispatcher of all assignments, including pickup assignments, not emanating from the Communications Section, and giving the location and nature of the assignment. Paragraph 12 requires carrying duplicate keys for the assigned vehicle throughout the tour.",
+    "why": [
+      "Correct. It combines all four applicable responsibilities and identifies the correct notification/permission recipient.",
+      "Incorrect. The reports are connected with joint police action, the radio dispatcher grants permission for minor-repair out-of-service status, and the notification applies to all non-Communications assignments.",
+      "Incorrect. It transfers the recorder's report preparation duty to the operator and reverses the scope of assignments that must be reported.",
+      "Incorrect. The permission recipient is the radio dispatcher, and both the location and nature of the outside assignment must be given."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Compared against current publicly posted NYPD Patrol Guide Part 1, PG 202-03, effective 05/27/21, paragraphs 8-12."
+  },
+  {
+    "id": "pg20203-s07",
+    "source": "PG 202-03, Radio Motor Patrol Recorder · effective 05/27/21 · I.O. 27 · page 1, paras. 3-6",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Multiple recorder duties",
+    "difficulty": "Hard",
+    "prompt": "Which of the following statements concerning an RMP recorder are CORRECT? I. The recorder operates the radio. II. The recorder records radio messages directed to the car in the digital Activity Log, including the time, location, and type of case. III. The recorder enters the disposition of each call and the time of completion. IV. The recorder may leave the scene before transmitting the disposition if the Activity Log has been updated.",
+    "choices": [
+      "I and II only.",
+      "I, II and III only.",
+      "II, III and IV only.",
+      "I, II, III and IV."
+    ],
+    "correct": 1,
+    "explanation": "Statements I, II, and III are correct under paragraphs 4 and 5. Statement IV is incorrect because paragraph 6 requires transmitting the disposition or interim disposition to the radio dispatcher immediately upon completion and before leaving the scene.",
+    "why": [
+      "Incorrect. Statement III is also correct; the recorder must enter the disposition of each call and time of completion.",
+      "Correct. Statements I, II, and III accurately reflect the recorder's radio and Activity Log duties; IV conflicts with the before-leaving-the-scene transmission requirement.",
+      "Incorrect. Statement I is correct, but IV is incorrect.",
+      "Incorrect. Statement IV is false because the disposition must be transmitted before leaving the scene."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Compared against current publicly posted NYPD Patrol Guide Part 1, PG 202-03, effective 05/27/21, paragraphs 4-6."
+  },
+  {
+    "id": "pg20203-s08",
+    "source": "PG 202-03, Radio Motor Patrol Recorder · effective 05/27/21 · I.O. 27 · page 1, paras. 3-6",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Recorder accountability and trip documentation",
+    "difficulty": "Hard",
+    "prompt": "A recorder transports a witness, logs the radio assignment, and completes the trip. A supervisor later reviews the Activity Log and asks whether the record contains the required trip and call information. Which item below is NOT required by PG 202-03?",
+    "choices": [
+      "The identity of the person transported and the purpose of the trip.",
+      "The beginning and ending locations of the trip and the results of the vehicle inspection.",
+      "The time the trip starts and the radio-call disposition with its completion time.",
+      "The witness's home address and the recorder's personal assessment of the witness's credibility."
+    ],
+    "correct": 3,
+    "explanation": "Paragraph 3(c) requires the trip start time, identity of the person transported, beginning and ending locations, purpose, and results of the vehicle inspection. Paragraph 5 requires recording radio messages directed to the car, including time, location, type of case, disposition, and completion time. A witness's home address and the recorder's credibility assessment are not listed as required entries by these provisions.",
+    "why": [
+      "Incorrect. Both identity and purpose are expressly listed as required trip Activity Log entries.",
+      "Incorrect. Beginning and ending locations and vehicle-inspection results are expressly listed.",
+      "Incorrect. Trip start time and radio-call disposition/completion time are required entries.",
+      "Correct. These two details are not identified as required entries by the cited PG 202-03 provisions."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Compared against current publicly posted NYPD Patrol Guide Part 1, PG 202-03, effective 05/27/21, paragraphs 3(c) and 5."
   }
 ]
