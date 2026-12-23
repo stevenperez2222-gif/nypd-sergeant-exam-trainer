@@ -16239,10 +16239,10 @@
     "correct": 3,
     "explanation": "PG 216-01 excludes vehicle or bicycle collision sick/injury cases from its aided-case definition.",
     "why": [
-      "Incorrect. Yes. Every injured person is an aided case. is not the rule in PG 216-01; the procedure requires No. Sick or injured persons resulting from vehicle or bicycle collisions are excluded..",
-      "Incorrect. Yes, but only if the bicycle was privately owned. is not the rule in PG 216-01; the procedure requires No. Sick or injured persons resulting from vehicle or bicycle collisions are excluded..",
-      "Incorrect. It is an aided case only if no ambulance responds. is not the rule in PG 216-01; the procedure requires No. Sick or injured persons resulting from vehicle or bicycle collisions are excluded..",
-      "Correct. PG 216-01 excludes vehicle or bicycle collision sick/injury cases from its aided-case definition."
+      "Incorrect. The aided-case definition contains a specific exception for sick or injured persons resulting from vehicle or bicycle collisions; not every injury falls within this procedure.",
+      "Incorrect. The exception is based on the collision circumstance, not whether the bicycle was privately or publicly owned.",
+      "Incorrect. Ambulance availability does not determine whether the collision-related injury is included in the aided-case definition.",
+      "Correct. PG 216-01 excludes sick or injured persons resulting from vehicle or bicycle collisions from its aided-case definition."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 216-01; effective revision checked."
@@ -16263,10 +16263,10 @@
     "correct": 0,
     "explanation": "PG 216-01 includes a dead person within the aided-case definition, subject to the vehicle/bicycle collision exception.",
     "why": [
-      "Correct. PG 216-01 includes a dead person within the aided-case definition, subject to the vehicle/bicycle collision exception.",
-      "Incorrect. No. Deceased persons are never included. is not the rule in PG 216-01; the procedure requires Yes. A deceased person is included, except when the death results from a vehicle or bicycle collision..",
-      "Incorrect. Only a deceased prisoner is included. is not the rule in PG 216-01; the procedure requires Yes. A deceased person is included, except when the death results from a vehicle or bicycle collision..",
-      "Incorrect. Only a death inside a hospital is included. is not the rule in PG 216-01; the procedure requires Yes. A deceased person is included, except when the death results from a vehicle or bicycle collision.."
+      "Correct. A deceased person is included in the aided-case definition unless the death results from a vehicle or bicycle collision.",
+      "Incorrect. The procedure includes a deceased person within the definition, subject to the stated collision exception.",
+      "Incorrect. The definition is not limited to deceased prisoners; it includes deceased persons generally, subject to the vehicle/bicycle collision exception.",
+      "Incorrect. The procedure does not limit this inclusion to deaths occurring inside a hospital."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 216-01; effective revision checked."
@@ -16287,10 +16287,10 @@
     "correct": 1,
     "explanation": "PG 216-01 states uniformed members will not respond to routine sick cases in nursing homes.",
     "why": [
-      "Incorrect. Respond and prepare an AIDED REPORT for every routine sick case. is not the rule in PG 216-01; the procedure requires Uniformed members will not respond to routine sick cases in nursing homes..",
+      "Incorrect. The note directs uniformed members not to respond to routine sick cases in nursing homes; the option would require the response the note excludes.",
       "Correct. PG 216-01 states uniformed members will not respond to routine sick cases in nursing homes.",
-      "Incorrect. Respond only if the nursing home is outside the precinct. is not the rule in PG 216-01; the procedure requires Uniformed members will not respond to routine sick cases in nursing homes..",
-      "Incorrect. Send a patrol supervisor to every routine sick case. is not the rule in PG 216-01; the procedure requires Uniformed members will not respond to routine sick cases in nursing homes.."
+      "Incorrect. The routine-sick restriction is not limited by whether the nursing home is inside or outside the precinct.",
+      "Incorrect. The procedure does not direct a patrol supervisor to respond to every routine nursing-home sick case."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 216-01; effective revision checked."
@@ -16311,10 +16311,10 @@
     "correct": 2,
     "explanation": "PG 216-01 distinguishes routine sick cases from other nursing-home cases, for which a member responds and prepares an AIDED REPORT.",
     "why": [
-      "Incorrect. No police response is permitted for any nursing-home incident. is not the rule in PG 216-01; the procedure requires A uniformed member responds, prepares an AIDED REPORT, and makes necessary notifications..",
-      "Incorrect. Only the desk officer completes an Activity Log entry. is not the rule in PG 216-01; the procedure requires A uniformed member responds, prepares an AIDED REPORT, and makes necessary notifications..",
-      "Correct. PG 216-01 distinguishes routine sick cases from other nursing-home cases, for which a member responds and prepares an AIDED REPORT.",
-      "Incorrect. Treat it as a prisoner transport. is not the rule in PG 216-01; the procedure requires A uniformed member responds, prepares an AIDED REPORT, and makes necessary notifications.."
+      "Incorrect. The procedure distinguishes routine sick cases from other nursing-home incidents; it does not bar police response to every incident.",
+      "Incorrect. For non-routine cases, the procedure requires a member response and an AIDED REPORT; a desk-only Activity Log entry is insufficient.",
+      "Correct. PG 216-01 distinguishes routine sick cases from other nursing-home cases, for which a uniformed member responds, prepares an AIDED REPORT, and makes necessary notifications.",
+      "Incorrect. A nursing-home medical incident is not automatically a prisoner-transport matter."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 216-01; effective revision checked."
@@ -16335,10 +16335,10 @@
     "correct": 3,
     "explanation": "PG 216-01 directs the member to ascertain that an ambulance is responding and resume patrol.",
     "why": [
-      "Incorrect. That the patient has been transported by police vehicle. is not the rule in PG 216-01; the procedure requires That an ambulance is responding..",
-      "Incorrect. That a supervisor prepared a complaint report. is not the rule in PG 216-01; the procedure requires That an ambulance is responding..",
-      "Incorrect. That a refusal form was signed in every case. is not the rule in PG 216-01; the procedure requires That an ambulance is responding..",
-      "Correct. PG 216-01 directs the member to ascertain that an ambulance is responding and resume patrol."
+      "Incorrect. The procedure does not direct police transport as the prerequisite for resuming patrol in this routine sick-at-home circumstance.",
+      "Incorrect. A complaint report is not the condition the member must verify before resuming patrol under this note.",
+      "Incorrect. The procedure does not require a refusal form in every routine sick-at-home case as the stated prerequisite to resuming patrol.",
+      "Correct. Before resuming patrol in the specified routine sick-at-home circumstance, the member must ascertain that an ambulance is responding."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 216-01; effective revision checked."
