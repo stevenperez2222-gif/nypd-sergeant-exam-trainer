@@ -25,27 +25,27 @@
   },
   {
     "id": "pg20219-02",
-    "source": "PG 202-19 · effective 06/02/26 · R.O. 48 · step 5(b)",
+    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 5, 5(b)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "A patrol supervisor is unavailable in the command of occurrence when a weapons-related radio run requires a supervisor. What does PG 202-19 state Communications Section will do?",
+    "topic": "Immediate response and cross-command supervisor dispatch",
+    "difficulty": "Hard",
+    "prompt": "A patrol supervisor is already handling a serious incident when Communications broadcasts a second run involving a knife in an adjoining sector. The patrol supervisor of the command of occurrence is also unavailable. Which statement correctly applies PG 202-19?",
     "choices": [
-      "Immediately dispatch a patrol supervisor from an adjoining command.",
-      "Wait until the command supervisor becomes available.",
-      "Send the operations coordinator instead.",
-      "Cancel the request unless the incident commander asks again."
+      "The available supervisor must immediately respond and direct activities at the weapons-related run; if the command-of-occurrence supervisor is unavailable, Communications Section will immediately dispatch a patrol supervisor from an adjoining command.",
+      "The supervisor may wait until the first incident is cleared because the adjoining-command dispatch applies only to firearms.",
+      "The desk officer must respond instead, and Communications may request an adjoining supervisor only after the run is upgraded.",
+      "The sector officer may handle the weapons run without supervisory response unless a serious crime is confirmed."
     ],
     "correct": 0,
-    "explanation": "PG 202-19 states Communications Section will immediately dispatch a patrol supervisor from an adjoining command if the patrol supervisor of the command of occurrence is unavailable.",
+    "explanation": "Step 5 requires immediate response and direction at radio runs involving any weapons, serious crimes, burglaries and emergencies. Step 5(b) provides that Communications Section will immediately dispatch a patrol supervisor from an adjoining command if the patrol supervisor of the command of occurrence is unavailable. The weapons category expressly includes knives, not only firearms.",
     "why": [
-      "Correct. This is the stated contingency in PG 202-19.",
-      "Incorrect. The procedure calls for an immediate response from an adjoining command.",
-      "Incorrect. The procedure specifies an adjoining-command patrol supervisor.",
-      "Incorrect. The procedure does not describe cancelling the request."
+      "Correct. It combines the immediate-response duty with the adjoining-command contingency and correctly recognizes knives as weapons.",
+      "Incorrect. Step 5 does not create a firearms-only rule or permit deferral simply because another incident is underway.",
+      "Incorrect. The procedure calls for an adjoining-command patrol supervisor when the command supervisor is unavailable; it does not substitute the desk officer.",
+      "Incorrect. The patrol supervisor’s response is mandatory for the listed categories and is not conditioned on a later confirmation."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against official NYPD PG 202-19, effective 06/02/26, R.O.48, current steps cited in source field. Sergeant/patrol-supervisor duties; chain-of-command and direct CO notification distinctions retained."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as a multi-condition scenario and checked against current PG 202-19, effective 06/02/26, R.O.48."
   },
   {
     "id": "pg20219-03",
@@ -73,33 +73,33 @@
   },
   {
     "id": "pg20219-04",
-    "source": "PG 202-19 · effective 06/02/26 · R.O. 48 · step 11(a)–(b)",
+    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 11–11(b)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "A patrol supervisor finds that a department vehicle's AVL is not functioning. What does PG 202-19 direct?",
+    "topic": "AVL malfunction and vehicle availability",
+    "difficulty": "Hard",
+    "prompt": "A patrol supervisor uses DAS to monitor RMP locations and discovers that one unit’s AVL is inoperable. The vehicle remains mechanically safe and available for patrol. What must the Sergeant do?",
     "choices": [
-      "Notify the patrol borough commander only.",
-      "Immediately remove the vehicle from service in every instance.",
-      "Continue monitoring the vehicle and make no notification.",
-      "Notify the desk officer; do not remove the vehicle from service for inoperable AVL unless directed by IAB or Fleet Services Division."
+      "Remove the RMP from service immediately and notify the desk officer after the tour.",
+      "Notify the desk officer that AVL is not functioning; do not remove the Department vehicle from service for the AVL failure unless directed by IAB or Fleet Services Division.",
+      "Notify only the RMP operator and suspend DAS monitoring for the entire command.",
+      "Notify Fleet Services Division and remove the RMP from service unless the Operations Coordinator approves continued use."
     ],
-    "correct": 3,
-    "explanation": "PG 202-19 directs the supervisor to notify the desk officer if AVL is not functioning. It also states not to remove the department vehicle from service for inoperable AVL unless directed by IAB or Fleet Services Division.",
+    "correct": 1,
+    "explanation": "Step 11 requires use of the AVL feature in DAS to monitor RMP locations for member safety and proper police service. Under step 11(a), a nonfunctioning AVL must be reported to the desk officer. Step 11(b) prohibits taking the vehicle out of service solely for an inoperable AVL unless IAB or Fleet Services Division directs it.",
     "why": [
-      "Incorrect. The specified notification is to the desk officer.",
-      "Incorrect. The procedure does not require automatic removal from service.",
-      "Incorrect. The procedure requires notification.",
-      "Correct. This choice includes both the notification and restriction stated in PG 202-19."
+      "Incorrect. The procedure expressly says not to remove the vehicle from service for an inoperable AVL unless IAB or Fleet Services directs it.",
+      "Correct. It includes the required desk-officer notification and the specific restriction on removing the vehicle from service.",
+      "Incorrect. The desk officer is the required notification recipient; the procedure does not direct suspension of command-wide monitoring.",
+      "Incorrect. The exception is direction from IAB or Fleet Services Division, not discretionary Operations Coordinator approval."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against official NYPD PG 202-19, effective 06/02/26, R.O.48, current steps cited in source field. Sergeant/patrol-supervisor duties; chain-of-command and direct CO notification distinctions retained."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against current PG 202-19, effective 06/02/26, R.O.48."
   },
   {
     "id": "pg20227-01",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 18",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Duties and responsibilities",
+    "topic": "Patrol supervisor",
     "difficulty": "Easy",
     "prompt": "During a tour, what supervisory evaluation must the patrol supervisor perform regarding assigned members?",
     "choices": [
@@ -117,7 +117,7 @@
       "Incorrect. Arrest totals alone do not satisfy the broader supervisory evaluation."
     ],
     "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/patrol-supervisor scenario verified against current official NYPD PG 202-19; replaces Special Operations Lieutenant duties.",
+    "reviewNote": "Replacement Sergeant/patrol-supervisor scenario verified against current official NYPD PG 202-19; replaces Special Operations Lieutenant duties. Legacy ID retained to preserve user progress; topic normalized to PG 202-19 Patrol Supervisor.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -125,7 +125,7 @@
     "id": "pg20227-02",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 19",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Duties and responsibilities",
+    "topic": "Patrol supervisor",
     "difficulty": "Medium",
     "prompt": "A patrol supervisor observes repeated unsafe driving habits by a member of the platoon. What does PG 202-19 require?",
     "choices": [
@@ -143,7 +143,7 @@
       "Incorrect. The patrol supervisor has an affirmative duty to evaluate and act as necessary."
     ],
     "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/patrol-supervisor scenario verified against current official NYPD PG 202-19; replaces Special Operations Lieutenant duties.",
+    "reviewNote": "Replacement Sergeant/patrol-supervisor scenario verified against current official NYPD PG 202-19; replaces Special Operations Lieutenant duties. Legacy ID retained to preserve user progress; topic normalized to PG 202-19 Patrol Supervisor.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -589,51 +589,51 @@
   },
   {
     "id": "pg20219-05",
-    "source": "PG 202-19 · effective 06/02/26 · R.O. 48 · step 12(1)",
+    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 12(a)–(b)(1)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "How must a patrol supervisor document a visit to a uniformed member under PG 202-19?",
+    "topic": "Supervisory field visits and Activity Log entries",
+    "difficulty": "Expert",
+    "prompt": "During one tour, Sgt. Diaz visits foot-post and RMP members at irregular intervals, then checks on an officer assigned to a hospital post. Which documentation and frequency requirements apply?",
     "choices": [
-      "Enter the time, name, and assignment in the digital Activity Log and sign the member’s digital Activity Log",
-      "No documentation is required for routine visits",
-      "Submit a monthly paper report to the patrol borough",
-      "Only by a verbal report to the desk officer"
+      "All visits are required only once per tour and need only a verbal report to the desk officer.",
+      "Foot and RMP visits must occur at fixed scheduled times; hospital-post visits are required weekly and recorded in a paper log.",
+      "Foot and RMP members must be visited frequently and at irregular intervals; hospital and special posts must be visited at least once each tour, with each visit recorded by time, name and assignment in the digital Activity Log and by signing the member’s digital Activity Log.",
+      "Only hospital-post visits require documentation, and the member’s digital Activity Log is signed only if a deficiency is found."
     ],
-    "correct": 0,
-    "explanation": "The continuation of PG 202-19 directs the supervisor to record the time, name, and assignment in the digital Activity Log and sign the member’s digital Activity Log.",
+    "correct": 2,
+    "explanation": "Step 12(a) requires frequent, irregular visits to foot and RMP members and attention to unnecessary congregation or conversation absent police necessity. Step 12(b) requires hospital and special-post visits at least once each tour. Step 12(b)(1) requires recording each visit’s time, name and assignment in the supervisor’s digital Activity Log and signing the member’s digital Activity Log.",
     "why": [
-      "Correct. This is the documentation method stated in PG 202-19.",
-      "Incorrect. The procedure expressly requires recording and signing the digital Activity Log.",
-      "Incorrect. The cited step does not substitute a monthly paper report.",
-      "Incorrect. The procedure specifies digital Activity Log documentation."
+      "Incorrect. It omits the frequent/irregular standard for foot and RMP members and the specified digital documentation.",
+      "Incorrect. The procedure does not prescribe fixed visit times or weekly hospital visits, and it specifies digital Activity Log entries.",
+      "Correct. It accurately distinguishes the visit frequency for each assignment and includes both required digital records.",
+      "Incorrect. The documentation requirement applies to all visits under step 12(b)(1), not only visits where a deficiency is found."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against official NYPD PG 202-19, effective 06/02/26, R.O.48, current steps cited in source field. Sergeant/patrol-supervisor duties; chain-of-command and direct CO notification distinctions retained."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten to test frequency differences and dual digital-log documentation; checked against current PG 202-19."
   },
   {
     "id": "pg20219-06",
-    "source": "PG 202-19 · effective 06/02/26 · R.O. 48 · step 13(a)",
+    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 13(a)–(b) and note",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "What should a patrol supervisor do with serious deficiencies in RMP seatbelts?",
+    "topic": "Seatbelt deficiencies versus vandalism",
+    "difficulty": "Expert",
+    "prompt": "During platoon vehicle inspections, a patrol supervisor discovers (1) a serious RMP seatbelt defect inconsistent with normal usage and (2) evidence that another RMP’s seatbelt was deliberately vandalized. Which reporting sequence is correct?",
     "choices": [
-      "Report them only to Fleet Services at the end of the month",
-      "Report them to the lieutenant platoon commander or, if unavailable, directly to the commanding officer",
-      "Ignore them unless a collision occurs",
-      "Immediately remove every RMP from service"
+      "Report both matters to Fleet Services Division only.",
+      "Report the serious deficiency to the lieutenant platoon commander, or directly to the CO if that lieutenant is absent; report all RMP seatbelt vandalism to IAB.",
+      "Report both matters to IAB and do not notify the lieutenant platoon commander or CO.",
+      "Report the serious deficiency to the desk officer and the vandalism to the Operations Coordinator."
     ],
     "correct": 1,
-    "explanation": "PG 202-19 directs serious RMP seatbelt deficiencies to be reported to the lieutenant platoon commander or, in their absence, directly to the commanding officer.",
+    "explanation": "Step 13(a) directs serious RMP seatbelt deficiencies to the lieutenant platoon commander or, in that officer’s absence, directly to the commanding officer. The accompanying note requires appropriate action for defects inconsistent with normal usage and vigilance for disabling or improper use. Step 13(b) separately requires all RMP seatbelt vandalism to be reported to IAB.",
     "why": [
-      "Incorrect. The cited procedure identifies the lieutenant platoon commander/commanding officer.",
-      "Correct. This is the reporting chain specified by the procedure.",
-      "Incorrect. The procedure requires reporting serious deficiencies.",
-      "Incorrect. The procedure does not impose automatic removal of every vehicle."
+      "Incorrect. The procedure specifies different reporting paths for a serious deficiency and vandalism.",
+      "Correct. It preserves the chain for serious deficiencies, including the direct-to-CO exception when the lieutenant platoon commander is absent, and the separate IAB report for vandalism.",
+      "Incorrect. The IAB notification applies to vandalism; it does not replace the serious-deficiency reporting route.",
+      "Incorrect. Neither recipient is the one specified for the two conditions."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against official NYPD PG 202-19, effective 06/02/26, R.O.48, current steps cited in source field. Sergeant/patrol-supervisor duties; chain-of-command and direct CO notification distinctions retained."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten to test Sergeant-facing chain-of-command and direct-CO exception; checked against current PG 202-19."
   },
   {
     "id": "pg20219-07",
@@ -7029,7 +7029,7 @@
     "id": "pg20227-03",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 20",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=45",
-    "topic": "Duties and responsibilities",
+    "topic": "Patrol supervisor",
     "difficulty": "Medium",
     "prompt": "A patrol supervisor believes a subordinate is suitable for a special assignment or detective designation. How must the recommendation be submitted?",
     "choices": [
@@ -7047,13 +7047,13 @@
       "Correct. Step 20 directs written recommendations to the commanding officer for special assignment, detective designation, or change in assignment."
     ],
     "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/patrol-supervisor scenario verified against current official NYPD PG 202-19; replaces Special Operations Lieutenant duties."
+    "reviewNote": "Replacement Sergeant/patrol-supervisor scenario verified against current official NYPD PG 202-19; replaces Special Operations Lieutenant duties. Legacy ID retained to preserve user progress; topic normalized to PG 202-19 Patrol Supervisor."
   },
   {
     "id": "pg20227-04",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 21",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=45",
-    "topic": "Duties and responsibilities",
+    "topic": "Patrol supervisor",
     "difficulty": "Medium",
     "prompt": "During the first platoon, how must the patrol supervisor verify that uniformed members are performing duty at their assigned locations?",
     "choices": [
@@ -7071,13 +7071,13 @@
       "Incorrect. Visits must occur at different times, not only at one fixed time."
     ],
     "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/patrol-supervisor scenario verified against current official NYPD PG 202-19; replaces Special Operations Lieutenant duties."
+    "reviewNote": "Replacement Sergeant/patrol-supervisor scenario verified against current official NYPD PG 202-19; replaces Special Operations Lieutenant duties. Legacy ID retained to preserve user progress; topic normalized to PG 202-19 Patrol Supervisor."
   },
   {
     "id": "pg20227-05",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 22(a)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=45",
-    "topic": "Duties and responsibilities",
+    "topic": "Patrol supervisor",
     "difficulty": "Medium",
     "prompt": "By what deadline must the patrol supervisor deliver completed monthly Officer Profile Reports to the platoon commander for the previous month?",
     "choices": [
@@ -7095,31 +7095,31 @@
       "Correct. Step 22(a) requires delivery by the fifth day for the previous month."
     ],
     "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/patrol-supervisor scenario verified against current official NYPD PG 202-19; replaces Special Operations Lieutenant duties."
+    "reviewNote": "Replacement Sergeant/patrol-supervisor scenario verified against current official NYPD PG 202-19; replaces Special Operations Lieutenant duties. Legacy ID retained to preserve user progress; topic normalized to PG 202-19 Patrol Supervisor."
   },
   {
     "id": "pg20227-06",
-    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 23",
+    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 23–23(a)(1)–(2)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=45",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "A patrol supervisor is notified that an on-duty School Safety Division member made an arrest. What must the patrol supervisor do?",
+    "topic": "Patrol supervisor",
+    "difficulty": "Expert",
+    "prompt": "A patrol supervisor responds to an arrest made by an on-duty School Safety Division member. The charge is a felony. The school safety agent has obtained video, witness interviews and several points of contact. What must the patrol supervisor ensure?",
     "choices": [
-      "Have the desk officer review the arrest after the prisoner is arraigned.",
-      "Reassign every misdemeanor and felony arrest to a detective squad member.",
-      "Respond only if the arrest involves a felony and allow the school safety agent to process it alone.",
-      "Respond to all such arrests; for a felony arrest, reassign it to a uniformed member and ensure evidence, interviews, and points of contact are preserved and forwarded."
+      "Reassign the felony arrest to a uniformed member of the service, direct the agent to confer with the assigned arresting officer about the circumstances, and ensure the evidence, interviews and points of contact are identified, preserved and forwarded to that officer.",
+      "Allow the school safety agent to retain the felony arrest and forward only the video to the detective squad.",
+      "Respond only if requested by the desk officer and have the agent complete the arrest without a uniformed member.",
+      "Reassign the arrest to a detective and require the agent to submit a summary after arraignment."
     ],
-    "correct": 3,
-    "explanation": "202-19, 23, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Respond to all such arrests; for a felony arrest, reassign it to a uniformed member and ensure evidence, interviews, and points of contact are preserved and forwarded.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 0,
+    "explanation": "Step 23 requires the patrol supervisor to respond to all arrests effected by on-duty School Safety Division personnel. For felony arrests, step 23(a) requires reassignment to a uniformed member of the service, direction for the agent to confer with the assigned arresting officer, and preservation/forwarding of all evidence, interviews and points of contact obtained by the agent.",
     "why": [
-      "Incorrect. The patrol supervisor has an immediate response and supervisory role; the task is not deferred until arraignment.",
-      "Incorrect. The procedure specifies reassignment of felony arrests to a uniformed member, not every arrest to a detective.",
-      "Incorrect. The supervisor responds to all such arrests, not only felonies.",
-      "Correct. Step 23 requires response to all arrests by on-duty School Safety Division personnel and specifies reassignment/ preservation duties for felony arrests."
+      "Correct. It includes all three felony-specific actions while recognizing that the supervisor responds to all School Safety Division arrests.",
+      "Incorrect. The procedure requires reassignment to a uniformed member and preservation/forwarding of all identified evidence, interviews and points of contact.",
+      "Incorrect. The response requirement applies to all such arrests and is not request-dependent.",
+      "Incorrect. The specified recipient is the assigned uniformed arresting officer, not automatically a detective; the procedure does not defer the process until arraignment."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/patrol-supervisor scenario verified against current official NYPD PG 202-19; replaces Special Operations Lieutenant duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as a felony-arrest evidence-preservation scenario and checked against current PG 202-19. Legacy ID retained to preserve user progress; topic normalized to PG 202-19 Patrol Supervisor."
   },
   {
     "id": "pg20228-03",
@@ -7221,31 +7221,31 @@
     "id": "pg20227-07",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 13(b)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=45",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "A patrol supervisor discovers that an RMP seatbelt has been vandalized. To whom must the supervisor report the vandalism?",
+    "topic": "Patrol supervisor",
+    "difficulty": "Hard",
+    "prompt": "A patrol supervisor notices that an RMP seatbelt has been deliberately cut. The seatbelt is otherwise not reported as mechanically defective. Which action is specifically required?",
     "choices": [
-      "Internal Affairs Bureau.",
-      "Fleet Services Division only.",
-      "The lieutenant platoon commander only.",
-      "The operations coordinator."
+      "Report the vandalism to IAB; do not treat the vandalism report as interchangeable with the separate reporting route for serious seatbelt deficiencies.",
+      "Report it to the lieutenant platoon commander only because all seatbelt issues follow the same chain.",
+      "Notify Fleet Services Division only and wait for a vehicle inspection.",
+      "Document it in the digital Activity Log without notifying any unit."
     ],
     "correct": 0,
-    "explanation": "202-19, 13(b), assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Internal Affairs Bureau.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "explanation": "Step 13(b) specifically requires all vandalism of RMP seatbelts to be reported to IAB. Step 13(a) addresses serious deficiencies and provides a different route through the lieutenant platoon commander or, in that officer’s absence, directly to the CO.",
     "why": [
-      "Correct. Step 13(b) directs all RMP seatbelt vandalism to IAB.",
-      "Incorrect. Fleet Services is not the required recipient for vandalism.",
-      "Incorrect. The lieutenant platoon commander or CO is the route for serious deficiencies, not the specific vandalism report.",
-      "Incorrect. The operations coordinator is not the designated recipient."
+      "Correct. The condition is vandalism, so the specific IAB reporting requirement applies.",
+      "Incorrect. The lieutenant/CO route applies to serious deficiencies, not as a substitute for the IAB vandalism report.",
+      "Incorrect. Fleet Services is not the specified recipient for seatbelt vandalism.",
+      "Incorrect. A log entry alone does not satisfy the express IAB notification requirement."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/patrol-supervisor scenario verified against current official NYPD PG 202-19; replaces Special Operations Lieutenant duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten to distinguish vandalism from serious deficiency reporting; checked against current PG 202-19. Legacy ID retained to preserve user progress; topic normalized to PG 202-19 Patrol Supervisor."
   },
   {
     "id": "pg20227-08",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 14",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=45",
-    "topic": "Duties and responsibilities",
+    "topic": "Patrol supervisor",
     "difficulty": "Medium",
     "prompt": "A patrol supervisor becomes aware of a member injury and damage to Department property. What does PG 202-19 require?",
     "choices": [
@@ -7263,31 +7263,31 @@
       "Incorrect. A Command Log entry alone does not replace the investigation and reports."
     ],
     "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/patrol-supervisor scenario verified against current official NYPD PG 202-19; replaces Special Operations Lieutenant duties."
+    "reviewNote": "Replacement Sergeant/patrol-supervisor scenario verified against current official NYPD PG 202-19; replaces Special Operations Lieutenant duties. Legacy ID retained to preserve user progress; topic normalized to PG 202-19 Patrol Supervisor."
   },
   {
     "id": "pg20227-09",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 17",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=45",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "Weather and road conditions make scooter operation dangerous. What direction must the patrol supervisor give members assigned to scooter duty?",
+    "topic": "Patrol supervisor",
+    "difficulty": "Hard",
+    "prompt": "A patrol supervisor learns that weather and road conditions have made scooter operation dangerous for members assigned to scooter duty. Which direction is required?",
     "choices": [
-      "Report to the lieutenant platoon commander or desk officer for reassignment.",
-      "Ask the operations coordinator to assign a desk post.",
-      "Continue scooter patrol until a collision occurs.",
-      "Return home and end the tour."
+      "Direct the members to report to the lieutenant platoon commander or desk officer for reassignment.",
+      "Allow the members to continue until a collision or injury occurs, then notify the CO.",
+      "Direct the members to return to the command and end their tours.",
+      "Ask the Operations Coordinator to approve continued scooter operation."
     ],
     "correct": 0,
-    "explanation": "202-19, 17, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Report to the lieutenant platoon commander or desk officer for reassignment.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "explanation": "Step 17 requires the patrol supervisor to direct uniformed members assigned to scooter duty to report to the lieutenant platoon commander or desk officer for reassignment when weather or road conditions make scooter operation dangerous.",
     "why": [
-      "Correct. Step 17 directs scooter-duty members to report to the lieutenant platoon commander or desk officer for reassignment when conditions make operation dangerous.",
-      "Incorrect. The specified reassignment authority is the lieutenant platoon commander or desk officer.",
-      "Incorrect. Reassignment is required before unsafe operation continues.",
-      "Incorrect. The procedure directs reassignment, not ending the tour."
+      "Correct. This is the specified reassignment route when conditions make scooter operation dangerous.",
+      "Incorrect. The procedure requires reassignment before members continue operating under dangerous conditions.",
+      "Incorrect. The procedure directs members to report for reassignment; it does not direct them to end their tours.",
+      "Incorrect. The named recipients are the lieutenant platoon commander or desk officer, not the Operations Coordinator."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/patrol-supervisor scenario verified against current official NYPD PG 202-19; replaces Special Operations Lieutenant duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as a practical reassignment scenario and checked against current PG 202-19. Legacy ID retained to preserve user progress; topic normalized to PG 202-19 Patrol Supervisor."
   },
   {
     "id": "pg20228-07",
@@ -8654,7 +8654,7 @@
     "id": "pg20238-01",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 9–11",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Patrol supervisor responsibilities",
+    "topic": "Patrol supervisor",
     "difficulty": "Hard",
     "prompt": "Which Department application must a Patrol Supervisor use to assist in supervising and conducting quality-of-life operations?",
     "choices": [
@@ -8672,13 +8672,13 @@
       "Incorrect. Vehicle inspections are a separate duty; Salesforce is named for quality-of-life operations."
     ],
     "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced QOL officer task with Sergeant-facing Patrol Supervisor scenario; checked against current PG 202-19, effective 06/02/26, R.O.48."
+    "reviewNote": "Replaced QOL officer task with Sergeant-facing Patrol Supervisor scenario; checked against current PG 202-19, effective 06/02/26, R.O.48. Legacy ID retained to preserve user progress; topic normalized to PG 202-19 Patrol Supervisor."
   },
   {
     "id": "pg20238-02",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 9–11",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Patrol supervisor responsibilities",
+    "topic": "Patrol supervisor",
     "difficulty": "Hard",
     "prompt": "A Sergeant is monitoring RMP units to enhance member safety and ensure proper delivery of police services. Which system feature does PG 202-19 direct the Sergeant to use?",
     "choices": [
@@ -8696,13 +8696,13 @@
       "Incorrect. Attendance tracking does not monitor RMP locations."
     ],
     "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced QOL officer task with Sergeant-facing Patrol Supervisor scenario; checked against current PG 202-19, effective 06/02/26, R.O.48."
+    "reviewNote": "Replaced QOL officer task with Sergeant-facing Patrol Supervisor scenario; checked against current PG 202-19, effective 06/02/26, R.O.48. Legacy ID retained to preserve user progress; topic normalized to PG 202-19 Patrol Supervisor."
   },
   {
     "id": "pg20238-03",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 11(a)–(b)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Patrol supervisor notifications",
+    "topic": "Patrol supervisor",
     "difficulty": "Hard",
     "prompt": "A patrol supervisor discovers that the AVL feature in DAS is not functioning during the tour. What must the Sergeant do?",
     "choices": [
@@ -8720,7 +8720,7 @@
       "Incorrect. Step 11(a) identifies the desk officer, not only the Operations Coordinator."
     ],
     "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced QOL officer task with Sergeant-facing Patrol Supervisor scenario; checked against current PG 202-19, effective 06/02/26, R.O.48."
+    "reviewNote": "Replaced QOL officer task with Sergeant-facing Patrol Supervisor scenario; checked against current PG 202-19, effective 06/02/26, R.O.48. Legacy ID retained to preserve user progress; topic normalized to PG 202-19 Patrol Supervisor."
   },
   {
     "id": "pg20238-04",
@@ -10206,7 +10206,7 @@
     "id": "pg20216-01",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 2–5",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Patrol supervision",
+    "topic": "Patrol supervisor",
     "difficulty": "Hard",
     "prompt": "A Sergeant is the patrol supervisor for a precinct tour. Which statement best describes the supervisor’s overall field responsibility?",
     "choices": [
@@ -10224,13 +10224,13 @@
       "Incorrect. The duty applies to all field operations within the command, not only a former sector."
     ],
     "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced FIO-only task with Sergeant-facing Patrol Supervisor scenario; checked against current PG 202-19, effective 06/02/26, R.O.48."
+    "reviewNote": "Replaced FIO-only task with Sergeant-facing Patrol Supervisor scenario; checked against current PG 202-19, effective 06/02/26, R.O.48. Legacy ID retained to preserve user progress; topic normalized to PG 202-19 Patrol Supervisor."
   },
   {
     "id": "pg20216-02",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 2–5",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Patrol supervision",
+    "topic": "Patrol supervisor",
     "difficulty": "Hard",
     "prompt": "During a tour, Communications broadcasts a radio run involving a firearm. The assigned patrol supervisor is available. What must the Sergeant do?",
     "choices": [
@@ -10248,7 +10248,7 @@
       "Incorrect. The Patrol Supervisor must personally respond and direct activities, not defer the matter to a sector officer."
     ],
     "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced FIO-only task with Sergeant-facing Patrol Supervisor scenario; checked against current PG 202-19, effective 06/02/26, R.O.48."
+    "reviewNote": "Replaced FIO-only task with Sergeant-facing Patrol Supervisor scenario; checked against current PG 202-19, effective 06/02/26, R.O.48. Legacy ID retained to preserve user progress; topic normalized to PG 202-19 Patrol Supervisor."
   },
   {
     "id": "pg20216-03",
@@ -10278,7 +10278,7 @@
     "id": "pg20216-04",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 8",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Patrol supervisor notifications",
+    "topic": "Patrol supervisor",
     "difficulty": "Hard",
     "prompt": "A patrol supervisor learns of an important developing condition in the command that may affect field operations. Which notification is required by PG 202-19?",
     "choices": [
@@ -10296,7 +10296,7 @@
       "Incorrect. The detective squad supervisor is not the recipient identified in this general notification requirement."
     ],
     "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced FIO-only task with Sergeant-facing Patrol Supervisor notification scenario; checked against current PG 202-19, effective 06/02/26, R.O.48, step 8."
+    "reviewNote": "Replaced FIO-only task with Sergeant-facing Patrol Supervisor notification scenario; checked against current PG 202-19, effective 06/02/26, R.O.48, step 8. Legacy ID retained to preserve user progress; topic normalized to PG 202-19 Patrol Supervisor."
   },
   {
     "id": "pg20216-05",
@@ -11737,25 +11737,25 @@
     "id": "pg20227-10",
     "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 16",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=46",
-    "topic": "Special operations lieutenant",
-    "difficulty": "Medium",
-    "prompt": "When designated to relieve the lieutenant platoon commander or desk officer for a meal, what must the patrol supervisor do?",
+    "topic": "Patrol supervisor",
+    "difficulty": "Hard",
+    "prompt": "A patrol supervisor is designated to relieve the desk officer for a meal. Before leaving, the Sergeant selects a meal location and plans to remain reachable by radio. What additional action is required?",
     "choices": [
-      "Notify only the operations coordinator after returning.",
-      "Enter the location in the Activity Log but do not notify the switchboard.",
-      "Notify the switchboard operator of the meal location and provide the designated meal relief.",
-      "Take the meal only at the command and never relieve another supervisor."
+      "Notify the switchboard operator of the location where the meal will be taken and provide the designated relief.",
+      "Notify the Operations Coordinator after returning from the meal; no prior notification is required.",
+      "Enter the location only in the Activity Log and leave the desk officer to arrange alternate relief.",
+      "Notify the CO only if the meal is taken outside the command."
     ],
-    "correct": 2,
-    "explanation": "202-19, 16, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Notify the switchboard operator of the meal location and provide the designated meal relief.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 0,
+    "explanation": "Step 16 requires the patrol supervisor to notify the switchboard operator of the location where the meal will be taken and to relieve the lieutenant platoon commander or desk officer for a meal when designated. Radio availability or an Activity Log entry does not replace the switchboard notification.",
     "why": [
-      "Incorrect. Notification is required when the meal is taken, not only after returning.",
-      "Incorrect. Switchboard notification is required; an Activity Log entry alone is insufficient.",
-      "Correct. Step 16 requires notifying the switchboard operator of meal location and relieving the lieutenant platoon commander or desk officer when designated.",
-      "Incorrect. The procedure expressly contemplates designated meal relief."
+      "Correct. It includes both the required location notification and the designated relief function.",
+      "Incorrect. Notification is to the switchboard operator and is tied to the meal location, not deferred until after the meal.",
+      "Incorrect. The switchboard notification is expressly required, and the relief is the supervisor’s assigned responsibility.",
+      "Incorrect. The procedure does not limit notification to meals outside the command."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/patrol-supervisor scenario verified against current official NYPD PG 202-19; replaces Special Operations Lieutenant duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten to test both meal-location notification and designated relief; checked against current PG 202-19. Legacy ID retained to preserve user progress; topic normalized to PG 202-19 Patrol Supervisor."
   },
   {
     "id": "pg20227-11",
@@ -18502,5 +18502,197 @@
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Checked against current PG 202-18, effective 06/02/26, R.O.48, steps 36, 37 and 40."
+  },
+  {
+    "id": "pg20219-21",
+    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 6, 8–10",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Field supervision, command trends and QOL operations",
+    "difficulty": "Expert",
+    "prompt": "During a tour, Sgt. Lewis observes a recurring pattern of robberies and quality-of-life complaints affecting several sectors. Officers are unaware of recent conditions in their posts, and the Sergeant has information relevant to other command supervisors. Which supervisory approach best follows PG 202-19?",
+    "choices": [
+      "Use Salesforce to assist with quality-of-life operations, remain cognizant of command crime/conditions and instruct officers about matters affecting their sectors/posts, and confer with the specified command supervisors about observed trends or matters of mutual importance.",
+      "Refer all quality-of-life activity to the desk officer and discuss trends only with the CO at the end of the month.",
+      "Use DAS AVL as the sole quality-of-life tool and instruct officers only after a complaint is formally filed.",
+      "Direct officers to handle their own sectors independently and notify the Operations Coordinator only if an arrest occurs."
+    ],
+    "correct": 0,
+    "explanation": "Step 6 requires the patrol supervisor to be cognizant of crimes and other conditions within the command and instruct officers concerning activities affecting their sectors/posts. Step 9 requires conferring with the CO, XO, Operations Coordinator, lieutenant platoon commander, desk officer and quality-of-life Sergeants concerning trends or matters of mutual interest and importance. Step 10 directs use of Salesforce to assist in supervising and conducting quality-of-life operations.",
+    "why": [
+      "Correct. It combines command-condition awareness, officer instruction, the specified trend-conference group and the Salesforce QOL tool.",
+      "Incorrect. The procedure does not transfer these field-supervision responsibilities to the desk officer or limit consultation to a monthly CO briefing.",
+      "Incorrect. DAS AVL is for monitoring RMP locations under step 11; Salesforce is specifically named for QOL operations, and instruction is not complaint-dependent.",
+      "Incorrect. The patrol supervisor has an affirmative duty to supervise field operations and confer about trends, not wait for arrests."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current PG 202-19, effective 06/02/26, R.O.48, steps 6, 9 and 10."
+  },
+  {
+    "id": "pg20219-22",
+    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 8, 15",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Chain of command and direct CO notification",
+    "difficulty": "Expert",
+    "prompt": "A patrol supervisor learns that an officer deliberately failed to perform an assigned duty. Separately, a developing operational issue requires the next-level supervisor to remain informed. Which notification approach correctly distinguishes these obligations?",
+    "choices": [
+      "Notify the commanding officer of the dereliction of duty, and keep the lieutenant platoon commander or desk officer notified of current matters of importance.",
+      "Notify only the desk officer of both matters because all patrol-supervisor notifications follow the same chain.",
+      "Notify the CO of every routine operational update and notify the Operations Coordinator only about derelictions.",
+      "Wait until the end of tour to report the dereliction and discuss the operational issue at the next roll call."
+    ],
+    "correct": 0,
+    "explanation": "Step 15 specifically directs the patrol supervisor to report derelictions of duty to the commanding officer. Step 8 separately requires keeping the lieutenant platoon commander or desk officer notified of current matters of importance. The procedure therefore distinguishes direct CO reporting for derelictions from the routine current-matters notification path.",
+    "why": [
+      "Correct. It applies the direct CO reporting requirement to a dereliction while retaining the separate notification route for current matters of importance.",
+      "Incorrect. The direct CO requirement for derelictions cannot be replaced by notifying only the desk officer.",
+      "Incorrect. Step 8 identifies the lieutenant platoon commander or desk officer for current matters; it does not require CO notification for every routine update or assign derelictions to the Operations Coordinator.",
+      "Incorrect. The procedure does not permit deferring the dereliction report until end of tour or waiting for a later roll call."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current PG 202-19, effective 06/02/26, R.O.48, steps 8 and 15."
+  },
+  {
+    "id": "pg20219-23",
+    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 13(a)–(b), 15",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Direct CO reporting versus IAB notification",
+    "difficulty": "Expert",
+    "prompt": "A patrol supervisor discovers a serious seatbelt deficiency. The lieutenant platoon commander is on duty. The supervisor also learns that a different RMP seatbelt was vandalized and that an officer committed a separate dereliction of duty. Which set of notifications is correct?",
+    "choices": [
+      "Report the serious deficiency to the lieutenant platoon commander; report the vandalism to IAB; and report the dereliction of duty to the CO.",
+      "Report all three matters to the desk officer and let the CO decide whether to notify IAB.",
+      "Report the serious deficiency directly to the CO even though the lieutenant platoon commander is available; report the vandalism to Fleet Services; report the dereliction to the lieutenant.",
+      "Report the serious deficiency to IAB, the vandalism to the CO, and the dereliction to the Operations Coordinator."
+    ],
+    "correct": 0,
+    "explanation": "Step 13(a) requires a serious RMP seatbelt deficiency to be reported to the lieutenant platoon commander, with direct CO notification only in that officer’s absence. Step 13(b) separately requires all seatbelt vandalism to be reported to IAB. Step 15 requires derelictions of duty to be reported to the CO.",
+    "why": [
+      "Correct. It distinguishes the normal chain for serious deficiencies, the IAB route for vandalism, and the direct CO reporting duty for derelictions.",
+      "Incorrect. These specified recipients cannot be replaced by a single desk-officer notification.",
+      "Incorrect. Direct CO notification for the serious deficiency is triggered by the lieutenant’s absence, and the other two recipients are wrong.",
+      "Incorrect. Each of the three notifications is assigned to a different recipient than the one listed."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current PG 202-19, effective 06/02/26, R.O.48, steps 13(a)–(b) and 15."
+  },
+  {
+    "id": "pg20219-24",
+    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 14, 18–19",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Member injury, performance supervision and driving evaluation",
+    "difficulty": "Expert",
+    "prompt": "A patrol supervisor learns that a member was injured during a tour and that the same member has repeatedly demonstrated unsafe driving. The supervisor also observes that the member is unfamiliar with current crime conditions in the assigned sector. Which response best reflects the patrol supervisor’s responsibilities?",
+    "choices": [
+      "Conduct the required investigation and submit reports concerning the member injury; supervise and closely evaluate the member’s performance and knowledge of command conditions; and evaluate driving habits/abilities and take corrective action as necessary.",
+      "Make only a Command Log entry and wait for the CO to request an investigation; driving evaluation is required only after a collision.",
+      "Refer the injury to the desk officer, test only the member’s knowledge of Department rules, and send the driving issue to Fleet Services without corrective action.",
+      "Prepare a monthly Officer Profile Report instead of investigating the injury, and restrict all evaluation to attendance and punctuality."
+    ],
+    "correct": 0,
+    "explanation": "Step 14 requires investigations and reports as required, including injuries to uniformed or civilian members and damage to Department property. Step 18 requires supervising performance, testing knowledge of command conditions and closely evaluating activity. Step 19 requires evaluating driving habits and abilities and taking corrective action as necessary.",
+    "why": [
+      "Correct. It applies the injury investigation/reporting duty and the ongoing performance, command-condition and driving-supervision responsibilities.",
+      "Incorrect. A Command Log entry does not replace the required investigation/reports, and corrective driving evaluation is not limited to post-collision situations.",
+      "Incorrect. The procedure assigns these responsibilities to the patrol supervisor and requires evaluation of command conditions and driving abilities.",
+      "Incorrect. Monthly Officer Profile Reports are a separate step 22 responsibility and do not replace the investigation or ongoing supervision."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current PG 202-19, effective 06/02/26, R.O.48, steps 14, 18 and 19."
+  },
+  {
+    "id": "pg20219-25",
+    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 20–22(a)",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Written recommendations and monthly Officer Profile Reports",
+    "difficulty": "Expert",
+    "prompt": "A patrol supervisor believes an officer should receive a detective designation. The supervisor is also completing the monthly Officer Profile Reports for the previous month. Which statement correctly describes the required process?",
+    "choices": [
+      "Submit the recommendation to the CO in writing; review and sign the Officer Profile Reports monthly, make required entries, and deliver the completed reports to the platoon commander for review by the fifth day.",
+      "Submit the recommendation verbally to the Operations Coordinator and deliver Officer Profile Reports to the CO by the tenth day.",
+      "Submit the recommendation in writing to the platoon commander and complete Officer Profile Reports only when requested.",
+      "Submit the recommendation directly to the detective squad and deliver the reports by the last day of the same month."
+    ],
+    "correct": 0,
+    "explanation": "Step 20 requires written recommendations to the CO for special assignment, detective designation or change in assignment for members under the supervisor. Step 22 requires monthly review and signature of Officer Profile Reports, with required entries and delivery to the platoon commander for review by the fifth day for the previous month.",
+    "why": [
+      "Correct. It preserves the written recipient for recommendations and the monthly report review/signature and fifth-day delivery requirement.",
+      "Incorrect. The recommendation recipient is the CO, and the report deadline is the fifth day, not the tenth.",
+      "Incorrect. The recommendation is submitted to the CO, not the platoon commander, and the reports are reviewed monthly, not only on request.",
+      "Incorrect. The recommendation is not submitted directly to the detective squad, and the report deadline is the fifth day of the following month."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current PG 202-19, effective 06/02/26, R.O.48, steps 20, 22 and 22(a)."
+  },
+  {
+    "id": "pg20219-26",
+    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 3–5(a)",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Roll call, radio acknowledgments and activity logs",
+    "difficulty": "Hard",
+    "prompt": "A patrol supervisor conducts roll call at the required time. During the tour, a radio run involving a burglary is broadcast, and a radio message directed to an officer assigned to a sector remains unacknowledged. Which actions are required?",
+    "choices": [
+      "Conduct roll call five minutes after the start of tour, ensure the sector officer acknowledges the directed radio message, and immediately respond to and direct activities at the burglary run with appropriate digital Activity Log entries.",
+      "Conduct roll call at the end of the tour, acknowledge the message for the officer, and respond to the burglary only if a lieutenant requests it.",
+      "Conduct roll call immediately upon arrival, have the desk officer acknowledge all sector messages, and direct the sector officer to handle the burglary.",
+      "Conduct roll call five minutes before the tour, record the radio message in a paper memo book, and wait for a detective supervisor to respond to the burglary."
+    ],
+    "correct": 0,
+    "explanation": "Step 3 sets roll call five minutes after the start of tour. Step 4(a) requires the patrol supervisor to ensure radio messages directed to a member assigned to a sector/post are acknowledged. Step 5 requires immediate response and direction at burglaries, with appropriate digital Activity Log entries under step 5(a).",
+    "why": [
+      "Correct. It combines the precise roll-call timing, acknowledgment supervision and immediate burglary response/logging duties.",
+      "Incorrect. The procedure specifies roll call five minutes after tour start, places acknowledgment responsibility on the supervisor to ensure the assigned member acknowledges, and does not make burglary response request-dependent.",
+      "Incorrect. The desk officer does not replace the supervisor’s step 4(a) responsibility, and a burglary triggers immediate supervisory response.",
+      "Incorrect. The timing is five minutes after start, and the procedure requires digital Activity Log entries and immediate response."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current PG 202-19, effective 06/02/26, R.O.48, steps 3, 4(a), 5 and 5(a)."
+  },
+  {
+    "id": "pg20219-27",
+    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 1–2, 4, 7",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Tour accountability and field patrol supervision",
+    "difficulty": "Hard",
+    "prompt": "A patrol supervisor reports for duty, then receives information that an RMP unit has completed a radio run and is remaining at the location despite no further police service being required. Which actions are consistent with PG 202-19?",
+    "choices": [
+      "Comply with AG 322-20 when reporting for and completing the tour, supervise all police field operations in the command, patrol in uniform as directed, and direct the RMP unit to resume patrol when services are no longer required.",
+      "Remain at the command desk, allow the RMP unit to remain until the next roll call, and update attendance only at end of tour.",
+      "Direct the RMP unit to resume patrol only after the CO personally approves, and supervise only the sector assigned to the Sergeant.",
+      "Have the desk officer supervise field operations and direct the RMP unit to resume patrol only if a second call is received."
+    ],
+    "correct": 0,
+    "explanation": "Step 1 requires compliance with AG 322-20 at the start and completion of the tour. Step 2 assigns supervision of all police field operations within the command. Step 4 directs patrol in uniform as directed, and step 7 requires directing RMP units to resume patrol when their services are no longer required.",
+    "why": [
+      "Correct. It captures tour attendance, command-wide field supervision, uniformed patrol and the direction to resume patrol when the service is complete.",
+      "Incorrect. The procedure requires active field supervision and resumption of patrol when no longer needed, not waiting until the next roll call.",
+      "Incorrect. The step does not require CO approval or limit the supervisor to one sector.",
+      "Incorrect. The patrol supervisor—not the desk officer—has the field-supervision responsibility, and a second call is not a prerequisite."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current PG 202-19, effective 06/02/26, R.O.48, steps 1, 2, 4 and 7."
+  },
+  {
+    "id": "pg20219-28",
+    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 12(a)–(b), 21",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Irregular post checks and first-platoon location visits",
+    "difficulty": "Expert",
+    "prompt": "A patrol supervisor is preparing the first-platoon deployment plan. The Sergeant intends to visit each sector location at the same time every day and to visit hospital posts only when a complaint is received. Which correction is required by PG 202-19?",
+    "choices": [
+      "Visit foot and RMP members frequently at irregular intervals; visit hospital and special posts at least once each tour; and during the first platoon visit various command locations at different times to ascertain members are performing duty.",
+      "Visit every post once at a fixed time and hospital posts once per week; first-platoon location checks are optional.",
+      "Visit only foot posts irregularly, because RMP members are monitored by AVL and hospital posts are covered by desk officers.",
+      "Visit hospital posts at least twice per tour and conduct first-platoon checks only when a member is unaccounted for."
+    ],
+    "correct": 0,
+    "explanation": "Step 12(a) requires frequent, irregular visits to foot and RMP members. Step 12(b) requires hospital and special-post visits at least once each tour. Step 21 separately requires visits to various locations within the command at different times during the first platoon to ascertain that uniformed members are performing duty at all times.",
+    "why": [
+      "Correct. It distinguishes the separate frequency/timing standards and recognizes that AVL does not replace physical supervisory visits.",
+      "Incorrect. The procedure calls for irregular visits and at least once each tour for hospital/special posts, not fixed daily or weekly visits.",
+      "Incorrect. Step 12(a) expressly includes RMP members, and step 12(b) assigns the hospital/special-post visit requirement to the patrol supervisor.",
+      "Incorrect. The procedure says at least once each tour for hospital/special posts and requires first-platoon location visits at different times, not only upon an absence."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current PG 202-19, effective 06/02/26, R.O.48, steps 12(a)–(b) and 21."
   }
 ]
