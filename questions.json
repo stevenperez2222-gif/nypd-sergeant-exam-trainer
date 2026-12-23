@@ -16986,5 +16986,197 @@
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Integrates investigation/crime-hazard duties with urgency-based notifications; wording deliberately avoids assuming every suspicious condition is automatically an unusual occurrence."
+  },
+  {
+    "id": "pg20202-s01",
+    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, para. 2 and note",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Vehicle safety and tactical exceptions",
+    "difficulty": "Hard",
+    "prompt": "During a routine patrol, Officer Malik removes his safety belt because he wants to exit the RMP more quickly if a call comes in. Later, while involved in what appears to be a dangerous tactical situation, he determines that the belt may impair his ability to take police action. Which statement most accurately applies PG 202-02?",
+    "choices": [
+      "Both decisions are permitted because an RMP operator may remove the belt whenever rapid deployment could be useful.",
+      "The routine decision is not authorized; the narrow exception applies only when the member is involved in what appears to be a dangerous tactical situation and the belt may impair police action.",
+      "The belt may be removed during any emergency response, whether or not the member is involved in a dangerous tactical situation.",
+      "The belt may be removed only after a patrol supervisor gives permission, regardless of the tactical circumstances."
+    ],
+    "correct": 1,
+    "explanation": "PG 202-02 requires safety belts for individuals operating or riding in Department vehicles. The note provides a narrow exception: the member must be involved in what appears to be a dangerous tactical situation, and wearing the belt may impair the member's ability to take police action. Convenience or a desire to exit quickly is insufficient.",
+    "why": [
+      "Incorrect. The procedure does not create a general rapid-deployment or convenience exception.",
+      "Correct. This choice includes both required elements of the narrow exception and rejects routine removal.",
+      "Incorrect. An emergency response alone is not the stated exception; the dangerous tactical situation and impairment of police action must both be present.",
+      "Incorrect. The cited exception is based on the tactical circumstances and potential impairment, not a stated prior-permission requirement."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current official NYPD Patrol Guide Part 1, PG 202-02, effective 10/10/25, paragraph 2 and accompanying note."
+  },
+  {
+    "id": "pg20202-s02",
+    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, paras. 4 and 6",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Emergency response and assigned driver duties",
+    "difficulty": "Hard",
+    "prompt": "Officer Chen is assigned as the driver of the ranking officer for the entire tour. While the supervisor is outside the RMP, the radio broadcasts a serious police emergency five blocks away. The message is directed to a different car in another precinct. What is the operator required to do?",
+    "choices": [
+      "Remain with the assigned supervisor because the emergency message was directed to another car.",
+      "Respond only if the emergency is within the operator's assigned sector and precinct.",
+      "Monitor messages directed to the assigned area while the supervisor is out of the car and respond to the serious police emergency within five blocks, notwithstanding the other car designation and precinct boundary.",
+      "Ask the desk officer to reassign the RMP before responding because the message is outside the assigned precinct."
+    ],
+    "correct": 2,
+    "explanation": "Paragraph 4 requires the operator assigned as driver of the ranking officer to operate the car for the entire tour and monitor radio messages directed to the assigned area when the supervisor is out of the car. Paragraph 6 separately requires response to messages of serious police emergencies within five blocks even when directed to another car, regardless of sector, precinct, or borough boundaries.",
+    "why": [
+      "Incorrect. The assigned-driver responsibility does not cancel the separate five-block serious-emergency response requirement.",
+      "Incorrect. Paragraph 6 expressly makes the response obligation independent of sector, precinct, and borough boundaries.",
+      "Correct. It applies both relevant provisions without treating the other car designation or precinct boundary as an exception.",
+      "Incorrect. The procedure does not condition the five-block response on prior reassignment by the desk officer."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current official NYPD Patrol Guide Part 1, PG 202-02, effective 10/10/25, paragraphs 4 and 6."
+  },
+  {
+    "id": "pg20202-s03",
+    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, paras. 8 and 11(c)",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "RMP availability and sector assignments",
+    "difficulty": "Hard",
+    "prompt": "An RMP operator is in the assigned command and needs fuel. Later in the tour, the vehicle requires servicing that cannot be completed in the sector. Which course of action is consistent with PG 202-02?",
+    "choices": [
+      "Place the RMP out of service for fuel, but leave the sector for servicing without notifying the desk officer.",
+      "Keep the radio on and the car ready for instant use while obtaining fuel in the assigned command; leave the assigned sector for servicing only with the desk officer's permission.",
+      "Turn off the radio while fueling, and obtain patrol supervisor permission before leaving the sector for servicing.",
+      "Keep the radio on while fueling, but leave the assigned sector for servicing only when directed by competent authority."
+    ],
+    "correct": 1,
+    "explanation": "Paragraph 8 requires the radio to remain on and the car ready for instant use while being cleaned or supplied with fuel; it specifically says not to put the car out of service when obtaining fuel in the assigned command. Paragraph 11(c) permits taking the RMP out of the assigned sector when servicing, repairing, or cleaning is required, with permission of the desk officer.",
+    "why": [
+      "Incorrect. It reverses the fueling rule and omits the desk officer's permission requirement for servicing.",
+      "Correct. It accurately combines the distinct fueling-readiness rule and the permission requirement for servicing outside the sector.",
+      "Incorrect. The procedure does not direct the operator to turn off the radio while fueling, and it specifies desk officer permission for servicing.",
+      "Incorrect. Paragraph 11(c) identifies desk officer permission for servicing, repairing, or cleaning; it does not limit this situation to direction by competent authority."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current official NYPD Patrol Guide Part 1, PG 202-02, effective 10/10/25, paragraphs 8 and 11(c)."
+  },
+  {
+    "id": "pg20202-s04",
+    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, paras. 10 and 14",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Emergency scene response",
+    "difficulty": "Medium",
+    "prompt": "An RMP is dispatched to a reported crime at a location where emergency apparatus is already responding. The operator is approaching the scene. Which action best complies with PG 202-02?",
+    "choices": [
+      "Use the siren continuously to alert the public, then park wherever the first available space is located.",
+      "Approach with due caution, avoid unnecessary siren use and approach the reported-crime scene quietly, then position the RMP so it does not obstruct or become blocked by emergency apparatus.",
+      "Approach quietly but position the RMP directly behind the first arriving emergency vehicle to preserve access to the scene.",
+      "Proceed at the fastest available speed and leave the RMP in the travel lane if doing so keeps it close to the incident."
+    ],
+    "correct": 1,
+    "explanation": "Paragraph 10 directs the operator to proceed to an emergency scene with due caution, avoid unnecessary siren use, and approach a reported-crime scene quietly. Paragraph 14 requires positioning the RMP to avoid obstructing, or being blocked by, emergency apparatus.",
+    "why": [
+      "Incorrect. Continuous siren use conflicts with the direction not to use it unnecessarily, and the parking instruction ignores apparatus access.",
+      "Correct. It combines the approach requirements in paragraph 10 with the vehicle-positioning requirement in paragraph 14.",
+      "Incorrect. Quiet approach alone is insufficient; positioning directly behind emergency apparatus risks the obstruction or blockage the procedure says to avoid.",
+      "Incorrect. The procedure requires due caution and proper positioning; it does not authorize unnecessary speed or obstructive parking."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current official NYPD Patrol Guide Part 1, PG 202-02, effective 10/10/25, paragraphs 10 and 14."
+  },
+  {
+    "id": "pg20202-s05",
+    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, paras. 12 and 13(a)-(b)",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "RMP security and sector patrol",
+    "difficulty": "Medium",
+    "prompt": "An RMP operator stops to answer a call. The operator leaves the vehicle, takes the portable radio, but leaves the keys in the ignition and the vehicle unlocked. Which assessment is correct?",
+    "choices": [
+      "The operator complied because taking the portable radio is the only required precaution when answering a call.",
+      "The operator complied if the stop is brief and the vehicle remains within the assigned sector.",
+      "The operator failed to comply: when answering a call, the operator must remove the keys and lock the car, and must not leave the portable radio in the car.",
+      "The operator is required to remove the keys and lock the car only when leaving the assigned sector."
+    ],
+    "correct": 2,
+    "explanation": "Paragraph 13 prohibits unnecessarily leaving the car unattended and specifically directs the operator to remove the keys and lock the car when answering a call, and not to leave the portable radio in the car. Paragraph 12 separately requires constant patrol of the assigned sector.",
+    "why": [
+      "Incorrect. Taking the radio satisfies only one of the specific precautions; keys must also be removed and the car locked.",
+      "Incorrect. The procedure does not provide a brief-stop or within-sector exception to the stated precautions.",
+      "Correct. It identifies all three relevant requirements: remove keys, lock the car, and take the portable radio rather than leaving it inside.",
+      "Incorrect. Paragraph 13(a) applies when answering a call; it is not limited to leaving the assigned sector."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current official NYPD Patrol Guide Part 1, PG 202-02, effective 10/10/25, paragraphs 12 and 13."
+  },
+  {
+    "id": "pg20202-s06",
+    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 2, paras. 16-19",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "RMP tour documentation and vehicle defects",
+    "difficulty": "Hard",
+    "prompt": "At the start of the tour, Officer Rivera inspects the RMP and discovers a defect requiring repair. The operator is also assigned to perform recorder duties because no recorder has been assigned. Which statement correctly describes the operator's responsibilities under PG 202-02?",
+    "choices": [
+      "Record the vehicle defect only in the Activity Log and notify the patrol supervisor; the operator does not perform recorder duties when no recorder is assigned.",
+      "Perform recorder duties when none is assigned, make the required digital Activity Log entries including inspection findings, odometer reading and fuel level, and notify the desk officer when repairs or replacement of parts or accessories are required.",
+      "Perform recorder duties only after receiving permission from the desk officer, and notify Fleet Services directly of all vehicle defects.",
+      "Make an Activity Log entry only if the vehicle is taken out of service, and notify the desk officer only for speedometer defects."
+    ],
+    "correct": 1,
+    "explanation": "Paragraph 16 requires the operator to perform recorder duties when none is assigned. Paragraph 18 requires a digital Activity Log entry of findings, odometer reading, and the gasoline amount shown by the indicator, in addition to other required entries. Paragraph 19 requires notification to the desk officer when the car needs speedometer repairs or other repairs or replacement of parts or accessories, including tires and tubes.",
+    "why": [
+      "Incorrect. It omits the operator's recorder duty and assigns the defect notification to the wrong supervisor.",
+      "Correct. It accurately combines paragraphs 16, 18, and 19, including the specific Activity Log information and the desk officer notification.",
+      "Incorrect. Paragraph 16 does not state a permission prerequisite, and paragraph 19 identifies the desk officer as the notification recipient.",
+      "Incorrect. Paragraph 18 requires the specified entries in addition to all other required entries; paragraph 19 covers more than speedometer defects."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current official NYPD Patrol Guide Part 1, PG 202-02, effective 10/10/25, page 2, paragraphs 16-19."
+  },
+  {
+    "id": "pg20202-s07",
+    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 2, para. 28 and note",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "RMP towing restrictions and exception",
+    "difficulty": "Hard",
+    "prompt": "A standard precinct RMP encounters a disabled vehicle obstructing an active traffic lane. A nearby Highway District vehicle is equipped with protective bumper guards. Which statement accurately reflects PG 202-02?",
+    "choices": [
+      "Both vehicles may push the disabled vehicle to a repair shop if traffic is obstructed.",
+      "Neither vehicle may push the disabled vehicle under any circumstances because paragraph 28 contains no exception.",
+      "The standard RMP may push the vehicle to the nearest safe parking location, while the Highway District vehicle may tow it to a repair shop.",
+      "The standard RMP may not tow or push another vehicle; the qualifying Highway District vehicle may push a disabled vehicle obstructing active traffic lanes only to the nearest location where it can be parked safely, never to a repair shop or private property."
+    ],
+    "correct": 3,
+    "explanation": "Paragraph 28 generally prohibits towing or pushing another vehicle with an RMP. The accompanying note creates a limited exception for Highway District vehicles equipped with protective bumper guards: they may push disabled vehicles obstructing active traffic lanes to the nearest safe parking location. The note expressly prohibits pushing them to repair shops or private property.",
+    "why": [
+      "Incorrect. The note expressly prohibits pushing disabled vehicles to repair shops or private property.",
+      "Incorrect. This overlooks the limited Highway District vehicle exception in the note.",
+      "Incorrect. It improperly extends the exception to a standard RMP and permits a destination expressly prohibited by the note.",
+      "Correct. It preserves the general prohibition and accurately states the narrow Highway District exception and its destination limits."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current official NYPD Patrol Guide Part 1, PG 202-02, effective 10/10/25, page 2, paragraph 28 and accompanying note."
+  },
+  {
+    "id": "pg20202-s08",
+    "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, paras. 3-5",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "RMP equipment and authorized passengers",
+    "difficulty": "Medium",
+    "prompt": "An RMP is equipped with ballistic window inserts and wedges. During the tour, the operator notices a damaged insert and a plainclothes employee who is not performing a related police duty asks to ride along. Which response is required by PG 202-02?",
+    "choices": [
+      "Report the ballistic equipment deficiency immediately to the patrol supervisor and permit only uniformed members of the service performing related police duty to enter or ride in an RMP on patrol.",
+      "Record the ballistic equipment damage at the end of the tour and permit any Department employee to ride if the operator approves.",
+      "Notify the desk officer of the ballistic damage and permit the plainclothes employee because Department employment alone is sufficient.",
+      "Remove the insert from service without notification and permit the employee if the ride is limited to one sector."
+    ],
+    "correct": 0,
+    "explanation": "Paragraph 3 requires inspection of ballistic window inserts and wedges for proper installation and damage, if equipped, and immediate reporting of deficiencies to the patrol supervisor. Paragraph 5 permits only uniformed members of the service performing related police duty to enter or ride in an RMP on patrol.",
+    "why": [
+      "Correct. It states both the immediate notification recipient and the limited class of authorized passengers.",
+      "Incorrect. The procedure requires immediate reporting to the patrol supervisor, not delayed end-of-tour reporting, and does not authorize any Department employee to ride.",
+      "Incorrect. Paragraph 3 specifies the patrol supervisor, and paragraph 5 requires both uniformed status and related police duty.",
+      "Incorrect. The procedure does not authorize unilateral removal without notification or create a one-sector exception to the passenger restriction."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current official NYPD Patrol Guide Part 1, PG 202-02, effective 10/10/25, page 1, paragraphs 3-5."
   }
 ]
