@@ -7651,53 +7651,51 @@
   },
   {
     "id": "pg20201-01",
-    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · p.1 step 2(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "Radio communications",
-    "difficulty": "Easy",
-    "prompt": "Officer Maya Thompson discovers her assigned portable radio is defective. What should she do?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · steps 2, 7–8",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Notification and escalation",
+    "difficulty": "Hard",
+    "prompt": "Sgt. Rivera reviews three events from Officer Maya Thompson’s tour: (1) a robbery pattern is developing and an immediate public-safety concern exists; (2) a damaged sign is not an immediate hazard; and (3) the officer’s assigned portable radio stops working. Which set of actions correctly applies PG 202-01?",
     "choices": [
-      "Borrow a radio from a civilian employee.",
-      "Obtain a portable radio from the desk officer.",
-      "Continue without monitoring a radio.",
-      "Purchase a replacement herself."
+      "Immediately report the unusual crime/condition to the patrol supervisor and platoon commander; report the non-urgent condition to the telephone switchboard operator; obtain a replacement portable radio from the desk officer.",
+      "Report both conditions to the telephone switchboard operator and borrow a radio from another officer.",
+      "Immediately report the robbery pattern only to the desk officer; defer the damaged sign until the next tour; continue without a radio.",
+      "Report the robbery pattern to the patrol supervisor only, report the sign to the platoon commander, and request a replacement radio from the telephone switchboard operator."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 2: “Monitor portable radio. Obtain a portable radio from desk officer, if assigned radio is defective.” The correct choice reflects this requirement.",
+    "correct": 0,
+    "explanation": "PG 202-01 separates urgent from non-urgent reporting and provides a specific replacement-radio route. These are three distinct requirements.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 2: “Monitor portable radio. Obtain a portable radio from desk officer, if assigned radio is defective.” This choice does not match the quoted PG requirement: “Borrow a radio from a civilian employee.”.",
-      "Correct. PG 202-01, paragraph 2: “Monitor portable radio. Obtain a portable radio from desk officer, if assigned radio is defective.”",
-      "Incorrect. PG 202-01, paragraph 2: “Monitor portable radio. Obtain a portable radio from desk officer, if assigned radio is defective.” This choice does not match the quoted PG requirement: “Continue without monitoring a radio.”.",
-      "Incorrect. PG 202-01, paragraph 2: “Monitor portable radio. Obtain a portable radio from desk officer, if assigned radio is defective.” This choice does not match the quoted PG requirement: “Purchase a replacement herself.”."
+      "Correct. Paragraph 7 requires immediate reporting of unusual crime, occurrence, or condition to both the patrol supervisor and platoon commander; paragraph 8 sends non-urgent conditions to the telephone switchboard operator; paragraph 2(a) directs the member to obtain a portable radio from the desk officer if the assigned radio is defective.",
+      "Incorrect. It sends the urgent matter to the wrong recipient and substitutes an unauthorized source for the replacement radio.",
+      "Incorrect. It omits the required immediate dual notification, delays the non-urgent report, and disregards the defective-radio procedure.",
+      "Incorrect. It omits the platoon commander from the urgent notification and assigns the non-urgent condition to the wrong recipient; the replacement radio must come from the desk officer."
     ],
-    "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten as a three-issue application question; verified against current PG 202-01 paragraphs 2, 7 and 8."
   },
   {
     "id": "pg20201-02",
-    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · p.1 step 3(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "Post responsibilities",
-    "difficulty": "Medium",
-    "prompt": "Officers Luis Hernandez and Erin Walsh begin an unnecessary conversation while assigned to a fixed post. Which rule applies?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · steps 5, 14",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Stationhouse and other-command accountability",
+    "difficulty": "Hard",
+    "prompt": "Officer Luis Hernandez enters a Transit District stationhouse during his precinct tour, explains his reason for being there to the desk officer, and later renders police service in a different command. He leaves the Transit District without reporting his departure and returns to his assigned precinct. Which assessment is most accurate?",
     "choices": [
-      "Conversation is permitted whenever both are in uniform.",
-      "The restriction applies only during meal periods.",
-      "Members should not congregate or engage in unnecessary conversation while on post absent police necessity.",
-      "Only the senior officer is prohibited from conversing."
+      "Only the police service in the other command must be reported; stationhouse entry and departure are not reportable if the visit is brief.",
+      "He must report to the desk officer when entering and leaving the stationhouse during the tour, stating the reason for his presence; he must also report police services rendered in another command to that command’s desk officer.",
+      "He must notify only his assigned precinct desk officer of both the Transit District visit and the other-command service.",
+      "He must report entry to the Transit District desk officer, but departure is required only when he leaves the city; police service in another command is reported to the radio dispatcher."
     ],
-    "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” The correct choice reflects this requirement.",
+    "correct": 1,
+    "explanation": "The procedure imposes separate accountability requirements for entering/leaving a stationhouse, PSA, or Transit District during the tour and for police service rendered in another command.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” This choice does not match the quoted PG requirement: “Conversation is permitted whenever both are in uniform.”.",
-      "Incorrect. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” This choice does not match the quoted PG requirement: “The restriction applies only during meal periods.”.",
-      "Correct. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.”",
-      "Incorrect. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” This choice does not match the quoted PG requirement: “Only the senior officer is prohibited from conversing.”."
+      "Incorrect. Paragraph 5 applies to both entering and leaving the stationhouse/PSA/Transit District during the tour; paragraph 14 separately covers service rendered in another command.",
+      "Correct. Paragraph 5 requires reporting to the desk officer on both entry and departure, with the reason for presence; paragraph 14 requires reporting police services rendered in another command to that command’s desk officer.",
+      "Incorrect. It directs the officer to report the other-command service to the desk officer of that command, not solely to the officer’s assigned command.",
+      "Incorrect. The requirement applies to entering and leaving during the tour, not merely leaving the city, and the other-command report goes to that command’s desk officer."
     ],
-    "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten to combine separate accountability rules; verified against current PG 202-01 paragraphs 5 and 14."
   },
   {
     "id": "pg20201-03",
@@ -7876,53 +7874,51 @@
   },
   {
     "id": "pg20202-01",
-    "source": "PG 202-02 · effective 10/10/25 · R.O. 101 · p.1 step 2(c)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "RMP operations",
-    "difficulty": "Medium",
-    "prompt": "Officer Malik Johnson finds the three-point belt difficult to engage because of space constraints. What should he use?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101 · steps 1–3, 17–18",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Vehicle inspection and safety",
+    "difficulty": "Hard",
+    "prompt": "At the start of a tour, Officer Malik Johnson discovers that an RMP’s seatbelt is defective and a ballistic window insert is damaged. The vehicle is also due for inspection, and the operator is preparing the digital Activity Log. Which course of action correctly applies PG 202-02?",
     "choices": [
-      "A lap belt even though a three-point belt is provided.",
-      "A safety belt extender.",
-      "A restraint supplied by the recorder.",
-      "No belt until the vehicle is replaced."
+      "Record both defects in the Activity Log and continue operating until the next scheduled maintenance.",
+      "Immediately notify the patrol supervisor of the seatbelt and ballistic insert deficiencies, comply with the vehicle inspection procedure, and enter the inspection findings, odometer reading, and fuel level in the digital Activity Log.",
+      "Notify only the desk officer at the end of the tour; the ballistic insert is reported only if it becomes detached.",
+      "Remove the damaged insert, place the RMP out of service, and report the defects to the radio dispatcher."
     ],
     "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” The correct choice reflects this requirement.",
+    "explanation": "PG 202-02 requires inspection of seatbelts and ballistic inserts, immediate reporting of deficiencies to the patrol supervisor, compliance with PG 219-01 vehicle inspection, and specified Activity Log entries.",
     "why": [
-      "Incorrect. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” This choice does not match the quoted PG requirement: “A lap belt even though a three-point belt is provided.”.",
-      "Correct. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.”",
-      "Incorrect. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” This choice does not match the quoted PG requirement: “A restraint supplied by the recorder.”.",
-      "Incorrect. PG 202-02, paragraph 2: “Wear safety belts. Wear three-point safety belts, when provided. Wear two-point safety belts (lap belts) if three-point safety belts are not provided. Use safety belt extender when three-point safety belt becomes difficult to engage due to space constraints.” This choice does not match the quoted PG requirement: “No belt until the vehicle is replaced.”."
+      "Incorrect. The procedure requires immediate notification of deficiencies to the patrol supervisor; merely recording them and continuing is insufficient.",
+      "Correct. Paragraph 1(a) requires seatbelt deficiencies to be reported to the patrol supervisor under PG 219-01; paragraph 3(a) requires immediate reporting of ballistic insert/wedge deficiencies to the patrol supervisor; paragraphs 17–18 require inspection and recording findings, odometer and fuel level.",
+      "Incorrect. Both deficiencies require prompt supervisor notification; the procedure does not defer them to end of tour or condition reporting on detachment.",
+      "Incorrect. The specified recipient is the patrol supervisor, and the procedure does not direct the operator to remove the insert or automatically place the vehicle out of service."
     ],
-    "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten to integrate two vehicle inspection requirements and Activity Log entries; verified against current PG 202-02 paragraphs 1, 3 and 17–18."
   },
   {
     "id": "pg20202-02",
-    "source": "PG 202-02 · effective 10/10/25 · R.O. 101 · p.1 step 6",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "RMP operations",
-    "difficulty": "Medium",
-    "prompt": "An RMP operator hears a serious police emergency five blocks away, directed to another car in a different sector. What is required?",
+    "source": "PG 202-02 · effective 10/10/25 · R.O. 101 · steps 4–6",
+    "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Ranking officer driver and emergency response",
+    "difficulty": "Hard",
+    "prompt": "Officer Rachel Green is assigned as the driver of the ranking officer for the entire tour. While the supervisor is outside the RMP, the radio broadcasts a serious police emergency five blocks away, directed to another car in a different borough. Which statement is correct?",
     "choices": [
-      "Remain in sector unless the desk officer calls.",
-      "Respond regardless of sector, precinct, or borough boundaries.",
-      "Respond only if it is in the same precinct.",
-      "Wait for the assigned car to request help."
+      "The operator may remain with the ranking officer because the emergency is outside the assigned precinct.",
+      "The operator must respond to the serious police emergency within five blocks regardless of sector, precinct, or borough boundaries, and must monitor radio messages directed to the assigned area while the supervisor is out of the car.",
+      "The operator responds only if the assigned supervisor authorizes it; the five-block rule applies only to calls directed to the assigned RMP.",
+      "The operator must respond only if the emergency is within five blocks and is directed to the assigned car."
     ],
     "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-02, paragraph 6: “Respond to messages of serious police emergency within five blocks of location even if messages are directed to another car, regardless of sector, precinct and borough boundaries.” The correct choice reflects this requirement.",
+    "explanation": "The driver assignment does not erase the separate obligation to respond to a serious police emergency within five blocks, even when another car is the addressee and boundaries differ.",
     "why": [
-      "Incorrect. PG 202-02, paragraph 6: “Respond to messages of serious police emergency within five blocks of location even if messages are directed to another car, regardless of sector, precinct and borough boundaries.” This choice does not match the quoted PG requirement: “Remain in sector unless the desk officer calls.”.",
-      "Correct. PG 202-02, paragraph 6: “Respond to messages of serious police emergency within five blocks of location even if messages are directed to another car, regardless of sector, precinct and borough boundaries.”",
-      "Incorrect. PG 202-02, paragraph 6: “Respond to messages of serious police emergency within five blocks of location even if messages are directed to another car, regardless of sector, precinct and borough boundaries.” This choice does not match the quoted PG requirement: “Respond only if it is in the same precinct.”.",
-      "Incorrect. PG 202-02, paragraph 6: “Respond to messages of serious police emergency within five blocks of location even if messages are directed to another car, regardless of sector, precinct and borough boundaries.” This choice does not match the quoted PG requirement: “Wait for the assigned car to request help.”."
+      "Incorrect. Paragraph 6 expressly makes the response obligation independent of sector, precinct and borough boundaries.",
+      "Correct. Paragraph 4 requires the operator to operate the car for the entire tour when assigned as driver of the ranking officer and monitor messages directed to the assigned area when the supervisor is out of the car; paragraph 6 separately requires response to serious police emergencies within five blocks, even when directed to another car and across boundaries.",
+      "Incorrect. Paragraph 6 does not make the five-block response contingent on separate supervisor authorization or limit it to calls directed to the assigned RMP.",
+      "Incorrect. Paragraph 6 specifically applies even when the message is directed to another car."
     ],
-    "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten to combine ranking-officer assignment with cross-boundary emergency response; verified against current PG 202-02 paragraphs 4 and 6."
   },
   {
     "id": "pg20202-03",
