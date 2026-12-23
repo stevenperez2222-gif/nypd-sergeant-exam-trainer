@@ -10300,99 +10300,99 @@
   },
   {
     "id": "pg20216-05",
-    "source": "PG 202-25 · effective 10/24/25 · R.O.109 · steps 8, 12–13, 24",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Field intelligence supervision",
-    "difficulty": "Hard",
-    "prompt": "A Field Intelligence Sergeant learns that an assigned FIO has actionable intelligence but has not conducted necessary follow-up. What must the Sergeant ensure?",
+    "source": "PG 202-25 · effective 10/24/25 · R.O. 109",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=41",
+    "topic": "Actionable intelligence: FIO follow-up and supervisory accountability",
+    "difficulty": "Expert",
+    "prompt": "An FIO gathers information about a recurring robbery pattern and enters it into ECMS. The FIO does not conduct any follow-up, believing that database entry completes the assignment. What must the Field Intelligence Sergeant ensure?",
     "choices": [
-      "The FIO appropriately follows up on the actionable intelligence gathered.",
-      "The information is retained until a completed arrest report exists.",
-      "The FIO waits until the next quarterly Command Recidivist List update.",
-      "The detective squad commander assumes all FIO supervisory duties."
+      "The FIO waits until the next weekly Intelligence Division Activity Report before taking further action.",
+      "The Sergeant closes the matter once the information is transmitted to the assigned-command CO.",
+      "The FIO appropriately follows up on actionable intelligence gathered; initial entry alone does not complete the supervisory responsibility.",
+      "The Detective Bureau automatically assumes all follow-up responsibility once ECMS is updated."
     ],
-    "correct": 0,
-    "explanation": "PG 202-25, step 8, requires the Field Intelligence Sergeant to ensure FIOs appropriately follow up on actionable intelligence.",
+    "correct": 2,
+    "explanation": "PG 202-25, step 8, requires the Field Intelligence Sergeant to ensure FIOs appropriately follow up on any actionable intelligence gathered. ECMS entry and transmission are separate requirements and do not replace the Sergeant's follow-up oversight.",
     "why": [
-      "Correct. Step 8 assigns follow-up oversight to the Field Intelligence Sergeant.",
-      "Incorrect. Follow-up is not conditioned on a completed arrest report.",
-      "Incorrect. Quarterly list maintenance does not delay follow-up on actionable intelligence.",
-      "Incorrect. The Sergeant retains responsibility for supervising FIO performance."
+      "Incorrect. The procedure does not defer actionable follow-up until the weekly report; the Sergeant must ensure appropriate follow-up.",
+      "Incorrect. The CO's receipt of information does not end the FIO follow-up responsibility under step 8.",
+      "Correct. It states the specific supervisory responsibility and distinguishes follow-up from initial database entry.",
+      "Incorrect. Detective Bureau coordination may be necessary for debriefings, but step 8 assigns the Sergeant responsibility to ensure appropriate FIO follow-up."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced FIO-only duty with explicit Field Intelligence Sergeant responsibility; verified against current PG 202-25."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-25, effective 10/24/25, R.O.109, page 1, step 8."
   },
   {
     "id": "pg20216-06",
-    "source": "PG 202-25 · effective 10/24/25 · R.O.109 · steps 8, 12–13, 24",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Field intelligence supervision",
-    "difficulty": "Hard",
-    "prompt": "A Field Intelligence Sergeant reviews ECMS and finds Positive Debriefing entries related to active criminal investigations. What must the Sergeant do?",
+    "source": "PG 202-25 · effective 10/24/25 · R.O. 109",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=41",
+    "topic": "ECMS Positive Debriefing: active-investigation review and forwarding sequence",
+    "difficulty": "Expert",
+    "prompt": "A Sergeant reviews ECMS and finds Positive Debriefing entries related to active criminal investigations. One entry has not been reviewed; another has been reviewed but not electronically forwarded. Which sequence must the Sergeant ensure?",
     "choices": [
+      "Track and review all entries related to active criminal investigations, then ensure copies are electronically forwarded to the appropriate investigative units after review.",
       "Forward every entry immediately without review, regardless of whether it relates to an active investigation.",
-      "Track and review all such entries and ensure copies are electronically forwarded to the appropriate investigative units after review.",
       "Leave review and forwarding entirely to the arresting officer.",
-      "Delete duplicate entries after notifying the desk officer."
+      "Delete entries that do not result in an arrest and retain active-investigation entries locally until the investigation is closed."
     ],
-    "correct": 1,
-    "explanation": "PG 202-25, steps 12–13, requires tracking and reviewing these entries and ensuring copies are electronically forwarded to the appropriate investigative units after review.",
+    "correct": 0,
+    "explanation": "PG 202-25, steps 12-13, requires the Field Intelligence Sergeant to track and review all ECMS Positive Debriefing entries related to active criminal investigations and ensure copies are electronically forwarded to appropriate investigative units after review. The order matters: review precedes forwarding.",
     "why": [
-      "Incorrect. The procedure requires review first and concerns entries related to active investigations.",
-      "Correct. This combines the required tracking, review, and post-review forwarding.",
-      "Incorrect. These are express supervisory duties of the Field Intelligence Sergeant.",
-      "Incorrect. The procedure requires forwarding after review, not deletion."
+      "Correct. It includes the active-investigation scope, tracking/review, and post-review electronic forwarding.",
+      "Incorrect. The procedure requires review before forwarding and limits this tracking/review duty to entries related to active criminal investigations.",
+      "Incorrect. The procedure assigns these supervisory tasks to the Field Intelligence Sergeant, not solely to the arresting officer.",
+      "Incorrect. The procedure does not direct deletion of entries that do not result in arrests or retention of reviewed entries until case closure."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced FIO-only duty with explicit Field Intelligence Sergeant responsibility; verified against current PG 202-25."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-25, effective 10/24/25, R.O.109, page 1, steps 12-13."
   },
   {
     "id": "pg20216-07",
-    "source": "PG 202-25 · effective 10/24/25 · R.O.109 · steps 6, 24",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Field intelligence supervision",
-    "difficulty": "Hard",
-    "prompt": "A Field Intelligence Sergeant is coordinating intelligence work across the command. To whom must the Sergeant ensure intelligence is disseminated?",
+    "source": "PG 202-25 · effective 10/24/25 · R.O. 109",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=42",
+    "topic": "Intelligence dissemination: three required destinations",
+    "difficulty": "Expert",
+    "prompt": "An FIO obtains information relevant to a neighboring command, an active investigation, and a separate precinct concern. The Sergeant confirms that the information has been entered into ECMS. What additional dissemination must be ensured?",
     "choices": [
-      "The proper command field intelligence sergeant, appropriate investigative unit, and precinct concerned.",
-      "Only the Intelligence Division, regardless of the intelligence involved.",
-      "Only the commanding officer of the assigned precinct.",
-      "Only the FIO who initially obtained the information."
+      "Send the information only to the Intelligence Division because ECMS entry satisfies all other routing obligations.",
+      "Send the information only to the command that originally collected it and allow other units to request it.",
+      "Forward the information to the Operations Coordinator, who decides whether the other precinct should receive it.",
+      "Disseminate the information to the proper command field intelligence sergeant, the appropriate investigative unit, and the precinct concerned."
     ],
-    "correct": 0,
-    "explanation": "PG 202-25, step 24, requires dissemination to the proper command field intelligence sergeant, appropriate investigative unit, and precinct concerned.",
+    "correct": 3,
+    "explanation": "PG 202-25, step 24, requires the Field Intelligence Sergeant to ensure all intelligence is disseminated to three appropriate destinations: the proper command field intelligence sergeant, the appropriate investigative unit, and the precinct concerned. ECMS entry does not replace this dissemination obligation.",
     "why": [
-      "Correct. Step 24 identifies all three dissemination destinations.",
-      "Incorrect. The procedure requires dissemination to the appropriate investigative unit and precinct as well.",
-      "Incorrect. Dissemination is not limited to the assigned-command CO.",
-      "Incorrect. Dissemination cannot be limited to the FIO who initially obtained the information."
+      "Incorrect. The procedure requires dissemination to the proper command FIS, appropriate investigative unit, and precinct concerned; ECMS entry alone is not sufficient.",
+      "Incorrect. The procedure requires affirmative dissemination to the appropriate recipients rather than waiting for requests.",
+      "Incorrect. The Operations Coordinator is not the substitute for the three destinations specified in step 24.",
+      "Correct. It identifies each of the three destinations expressly named in step 24."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced FIO-only duty with explicit Field Intelligence Sergeant responsibility; verified against current PG 202-25."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-25, effective 10/24/25, R.O.109, page 2, step 24."
   },
   {
     "id": "pg20216-08",
-    "source": "PG 202-25 · effective 10/24/25 · R.O.109 · steps 6, 24",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Field intelligence supervision",
-    "difficulty": "Hard",
-    "prompt": "A Field Intelligence Sergeant is evaluating an FIO assigned to the command. Which responsibility does PG 202-25 expressly assign to the Sergeant?",
+    "source": "PG 202-25 · effective 10/24/25 · R.O. 109",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=42",
+    "topic": "FIO performance: direct supervision and evaluation",
+    "difficulty": "Expert",
+    "prompt": "The Field Intelligence Sergeant reviews an FIO's case activity and discovers repeated missed follow-ups and incomplete intelligence entries. The Sergeant believes performance evaluation belongs exclusively to the assigned-command CO. Which responsibility does PG 202-25 expressly assign?",
     "choices": [
       "Approve all arrests made by members assigned to the command.",
+      "Supervise and evaluate the performance of FIOs within the assigned command.",
       "Conduct every field interview personally and prohibit FIO participation.",
-      "Prepare the precinct detective squad’s monthly case-tracking report.",
-      "Supervise and evaluate the performance of FIOs within the assigned command."
+      "Prepare the precinct detective squad's monthly case-tracking report."
     ],
-    "correct": 3,
-    "explanation": "PG 202-25, step 6, expressly assigns the Field Intelligence Sergeant responsibility to supervise and evaluate FIO performance within the assigned command.",
+    "correct": 1,
+    "explanation": "PG 202-25, step 6, expressly assigns the Field Intelligence Sergeant responsibility to supervise and evaluate the performance of FIOs within the assigned command. This is distinct from the Sergeant's duty to confer with the assigned-command CO under step 1.",
     "why": [
-      "Incorrect. Arrest approval is not the FIS Sergeant duty described in step 6.",
-      "Incorrect. The Sergeant supervises FIOs; the procedure does not require personally conducting every field interview.",
-      "Incorrect. The detective squad’s case-tracking report is not assigned by this procedure.",
-      "Correct. This is the direct supervisory responsibility stated in step 6."
+      "Incorrect. Arrest approval is not the FIS Sergeant's supervisory function under step 6.",
+      "Correct. It states the direct supervisory responsibility assigned by step 6.",
+      "Incorrect. The Sergeant supervises and evaluates FIO performance; the procedure does not require personally conducting every field interview.",
+      "Incorrect. The detective squad's case-tracking report is not assigned by this procedure."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced FIO-only duty with explicit Field Intelligence Sergeant responsibility; verified against current PG 202-25."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-25, effective 10/24/25, R.O.109, page 1, step 6."
   },
   {
     "id": "pg20216-09",
@@ -10444,51 +10444,51 @@
   },
   {
     "id": "pg20216-11",
-    "source": "PG 202-25 · effective 10/24/25 · R.O.109 · page 1, steps 4, 7, 11",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Field Intelligence Sergeant supervision",
-    "difficulty": "Hard",
-    "prompt": "A Field Intelligence Sergeant is preparing an FIO for an assigned tour. Which equipment-related responsibility does PG 202-25 place on the Sergeant?",
+    "source": "PG 202-25 · effective 10/24/25 · R.O. 109",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=41",
+    "topic": "FIO equipment readiness and tour scheduling",
+    "difficulty": "Expert",
+    "prompt": "A Field Intelligence Sergeant is preparing an FIO for an assigned tour. The FIO reports without required equipment and asks to choose a different tour. Which two responsibilities does PG 202-25 place on the Sergeant?",
     "choices": [
-      "Defer all equipment checks to the precinct property clerk.",
-      "Ensure the FIO is appropriately equipped while on duty.",
-      "Ensure the FIO carries only a Department radio and no other required equipment.",
-      "Personally issue all firearms and approve each member’s off-duty weapon."
+      "Defer equipment checks to the precinct property clerk and allow each FIO to select any tour without coordination.",
+      "Ensure the FIO carries only a Department radio and schedule tours only after the CO assigns each daily task.",
+      "Ensure the FIO is appropriately equipped while on duty and schedule FIO tours of duty as appropriate.",
+      "Personally issue all firearms and approve each member's off-duty weapon."
     ],
-    "correct": 1,
-    "explanation": "PG 202-25, step 4, requires the Field Intelligence Sergeant to ensure the Field Intelligence Officer is appropriately equipped while on duty.",
+    "correct": 2,
+    "explanation": "PG 202-25, steps 4 and 7, assigns the Field Intelligence Sergeant responsibility to ensure the FIO is appropriately equipped while on duty and to schedule tours of duty for FIOs as appropriate. The procedure does not transfer either duty to the property clerk or leave scheduling entirely to individual FIO preference.",
     "why": [
-      "Incorrect. The Sergeant has an express responsibility and cannot simply defer it to the property clerk.",
-      "Correct. Step 4 assigns this equipment-readiness oversight to the Field Intelligence Sergeant.",
-      "Incorrect. The standard is appropriately equipped, not restricted to a radio.",
+      "Incorrect. The Sergeant has express responsibilities for equipment readiness and scheduling; neither is transferred exclusively to the property clerk or the FIO.",
+      "Incorrect. The standard is appropriately equipped, not limited to a radio, and step 7 assigns tour scheduling to the Sergeant.",
+      "Correct. It combines the equipment-readiness duty and the FIO tour-scheduling responsibility.",
       "Incorrect. The procedure does not assign firearms issuance or off-duty weapon approval to the FIS Sergeant."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced FIO-only duties with direct Field Intelligence Sergeant supervisory requirements; verified against current PG 202-25, effective 10/24/25, R.O.109."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-25, effective 10/24/25, R.O.109, page 1, steps 4 and 7."
   },
   {
     "id": "pg20216-12",
-    "source": "PG 202-25 · effective 10/24/25 · R.O.109 · page 1, steps 4, 7, 11",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Field Intelligence Sergeant supervision",
-    "difficulty": "Hard",
-    "prompt": "A Field Intelligence Sergeant is organizing staffing for the command’s FIO function. Which scheduling responsibility is expressly assigned?",
+    "source": "PG 202-25 · effective 10/24/25 · R.O. 109",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=41",
+    "topic": "ECMS and other Department database entry",
+    "difficulty": "Expert",
+    "prompt": "A Field Intelligence Sergeant reviews an FIO's work and discovers that relevant intelligence has been retained in personal notes and verbally forwarded, but not entered into ECMS or other appropriate Department databases. What must the Sergeant ensure?",
     "choices": [
-      "Allow each FIO to select any tour without supervisory coordination.",
-      "Schedule tours of duty for field intelligence officers, as appropriate.",
-      "Have the desk officer prepare and approve all FIO tour schedules.",
-      "Schedule FIO tours only after the commanding officer personally assigns each daily task."
+      "The FIO enters the information into ECMS and other Department databases, as appropriate.",
+      "The information remains in personal notes until an arrest occurs.",
+      "The desk officer enters all intelligence into ICAD instead of ECMS.",
+      "Verbal forwarding is sufficient if the Operations Coordinator acknowledges receipt."
     ],
-    "correct": 1,
-    "explanation": "PG 202-25, step 7, assigns the Field Intelligence Sergeant responsibility to schedule tours of duty for FIOs, as appropriate.",
+    "correct": 0,
+    "explanation": "PG 202-25, step 11, requires the Field Intelligence Sergeant to ensure FIOs enter information into ECMS and other Department databases, as appropriate. Personal notes or verbal forwarding do not replace the required database entry.",
     "why": [
-      "Incorrect. FIO tours are subject to the Sergeant’s scheduling responsibility.",
-      "Correct. This is the scheduling responsibility expressly stated in step 7.",
-      "Incorrect. The desk officer is not assigned this FIO scheduling function.",
-      "Incorrect. The procedure gives the Sergeant the scheduling duty; it does not require daily personal CO approval."
+      "Correct. It states the required ECMS and other appropriate Department database entry.",
+      "Incorrect. The procedure does not permit relevant intelligence to remain solely in personal notes pending an arrest.",
+      "Incorrect. The procedure specifically identifies ECMS and other appropriate Department databases; an ICAD-only entry by the desk officer is not a substitute.",
+      "Incorrect. Acknowledgment of verbal information does not replace the database-entry requirement."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced FIO-only duties with direct Field Intelligence Sergeant supervisory requirements; verified against current PG 202-25, effective 10/24/25, R.O.109."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-25, effective 10/24/25, R.O.109, page 1, step 11."
   },
   {
     "id": "pg20216-13",
@@ -10516,27 +10516,27 @@
   },
   {
     "id": "pg20216-14",
-    "source": "PG 202-25 · effective 10/24/25 · R.O.109 · page 1, step 18(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Field Intelligence Sergeant search-warrant oversight",
-    "difficulty": "Hard",
-    "prompt": "A Field Intelligence Officer prepares a SEARCH WARRANT REQUEST (PD374-162). What review responsibility does PG 202-25 assign to the Field Intelligence Sergeant?",
+    "source": "PG 202-25 · effective 10/24/25 · R.O. 109",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=41",
+    "topic": "Search warrant request review and pre-execution notification",
+    "difficulty": "Expert",
+    "prompt": "An FIO prepares a SEARCH WARRANT REQUEST (PD374-162). The Sergeant reviews and signs it, but plans to notify the Commanding Officer, Criminal Intelligence Section only after execution because the operation is sensitive. Which statement correctly applies PG 202-25?",
     "choices": [
-      "Review and sign the SEARCH WARRANT REQUEST and comply with PG 212-75 when applicable.",
-      "Forward the request unsigned directly to the court.",
-      "Have the arresting officer sign the request in place of the FIS Sergeant.",
-      "Approve execution verbally without reviewing the written request."
+      "The Sergeant may forward the request unsigned and notify the CIS CO only after execution.",
+      "The Sergeant must notify the District Attorney instead of the CIS CO before execution.",
+      "Confidentiality prohibits all pre-execution notification, even when it is possible to notify the CIS CO securely.",
+      "The Sergeant must review and sign the request, comply with PG 212-75 when applicable, and notify the CIS CO before execution if possible while maintaining confidentiality to protect member safety and investigative integrity."
     ],
-    "correct": 0,
-    "explanation": "PG 202-25, step 18, requires the Field Intelligence Sergeant to review and sign the SEARCH WARRANT REQUEST (PD374-162) and comply with PG 212-75 when applicable.",
+    "correct": 3,
+    "explanation": "PG 202-25, step 18 and 18(a), requires the Field Intelligence Sergeant to review and sign the SEARCH WARRANT REQUEST (PD374-162), comply with PG 212-75 when applicable, and notify the Commanding Officer, Criminal Intelligence Section prior to execution if possible. Confidentiality must be maintained to protect involved members and investigative integrity; it does not automatically cancel the notification when possible.",
     "why": [
-      "Correct. Step 18 expressly assigns review and signature of the request to the FIS Sergeant.",
-      "Incorrect. The Sergeant must review and sign the request; bypassing that review is not compliant.",
-      "Incorrect. The procedure assigns this review/signature to the Field Intelligence Sergeant, not the arresting officer.",
-      "Incorrect. Verbal approval does not replace review and signature of the required form."
+      "Incorrect. The procedure expressly requires review and signature and calls for pre-execution notification if possible.",
+      "Incorrect. The specified recipient is the Commanding Officer, Criminal Intelligence Section, not the District Attorney.",
+      "Incorrect. Confidentiality is required, but the procedure still directs pre-execution notification to the CIS CO if possible.",
+      "Correct. It combines the written-request review/signature, cross-reference, conditional pre-execution notification, and confidentiality requirement."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced FIO-only duties with direct Field Intelligence Sergeant search-warrant review/notification requirements; verified against current PG 202-25."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-25, effective 10/24/25, R.O.109, page 1, steps 18 and 18(a)."
   },
   {
     "id": "pg20216-15",
@@ -10564,27 +10564,27 @@
   },
   {
     "id": "pg20216-16",
-    "source": "PG 202-25 · effective 10/24/25 · R.O.109 · page 1, step 18(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Field Intelligence Sergeant search-warrant oversight",
-    "difficulty": "Hard",
-    "prompt": "A search warrant is scheduled for execution following approval of the request. If possible, whom must the Field Intelligence Sergeant notify before execution?",
+    "source": "PG 202-25 · effective 10/24/25 · R.O. 109",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=42",
+    "topic": "Search warrant execution: FIO supervision and Intelligence Division representation",
+    "difficulty": "Expert",
+    "prompt": "A search warrant supported by intelligence developed by the command is being executed. The Sergeant has already reviewed and signed the request. Which additional responsibility applies at the scene?",
     "choices": [
-      "The District Attorney’s Office, instead of the Intelligence Division command.",
-      "Only the desk officer of the precinct where the warrant will be executed.",
-      "The Operations Coordinator of the assigned precinct.",
-      "The Commanding Officer, Criminal Intelligence Section."
+      "Remain at the command and delegate all Intelligence Division representation to the precinct desk officer.",
+      "Supervise field intelligence officers and represent the Intelligence Division at the scene of the search warrant execution, complying with PG 221-17.",
+      "Assume command of the entire search regardless of the designated incident commander and disregard PG 221-17 once the warrant is signed.",
+      "Attend only if the District Attorney requests a personal appearance, because scene supervision is assigned exclusively to the FIO."
     ],
-    "correct": 3,
-    "explanation": "PG 202-25, step 18(a), directs the Field Intelligence Sergeant to notify the Commanding Officer, Criminal Intelligence Section, prior to execution of the search warrant, if possible.",
+    "correct": 1,
+    "explanation": "PG 202-25, step 19 and 19(a), requires the Field Intelligence Sergeant to supervise FIOs and represent the Intelligence Division at the scene of search warrant execution, while complying with PG 221-17, Search Warrant Execution. This does not make the Sergeant the automatic overall incident commander.",
     "why": [
-      "Incorrect. The required notification is to the Commanding Officer, Criminal Intelligence Section; other notifications do not replace it.",
-      "Incorrect. The desk officer is not the recipient specified in step 18(a).",
-      "Incorrect. The Operations Coordinator is not the designated notification recipient.",
-      "Correct. Step 18(a) identifies this specific notification recipient and timing."
+      "Incorrect. The procedure expressly assigns Intelligence Division representation and FIO supervision at the scene to the Field Intelligence Sergeant.",
+      "Correct. It states both scene responsibilities and the required cross-reference governing search warrant execution.",
+      "Incorrect. The Sergeant must comply with PG 221-17; the procedure does not transfer overall command authority or permit disregarding the execution procedure.",
+      "Incorrect. The procedure does not condition attendance on a District Attorney request or assign this supervisory responsibility exclusively to the FIO."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced FIO-only duties with direct Field Intelligence Sergeant search-warrant review/notification requirements; verified against current PG 202-25."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-25, effective 10/24/25, R.O.109, page 2, steps 19 and 19(a)."
   },
   {
     "id": "pg20215-01",
