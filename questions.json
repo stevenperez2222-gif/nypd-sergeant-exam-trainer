@@ -14665,123 +14665,123 @@
   },
   {
     "id": "extra-ag-318-02-011",
-    "source": "AG 318-02 · effective 08/12/25 · R.O. 71 · steps 6-7",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Command discipline process",
-    "difficulty": "Medium",
-    "prompt": "Sergeant Kim prepares a Supervisor's Complaint Report concerning an officer assigned to another command. To whom must the report be submitted?",
+    "source": "AG 318-02 · effective 08/12/25 · R.O. 71",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=135",
+    "topic": "Commanding/executive officer independent review and disposition eligibility",
+    "difficulty": "Expert",
+    "prompt": "The commanding officer receives a Supervisor's Complaint Report with a recommended command-discipline penalty. The CO is inclined to accept the supervisor's conclusion without further review. What does AG 318-02 assign to the commanding/executive officer?",
     "choices": [
-      "Only to the sergeant's own commanding officer.",
-      "Directly to the Command Discipline Review Panel.",
-      "To the commanding officer of the subject member.",
-      "To the desk officer, who decides the penalty."
+      "Automatically approve the recommended penalty because the supervisor has already investigated.",
+      "Return the matter to the desk officer to decide whether the allegation is substantiated.",
+      "Investigate whether the allegation is substantiated and determine whether the substantiated violation may be disposed of under command discipline as described in AG 318-01.",
+      "Forward every allegation for formal charges, regardless of findings or eligibility."
     ],
     "correct": 2,
-    "explanation": "AG 318-02 directs submission to the commanding officer of the subject member.",
+    "explanation": "AG 318-02, steps 8-9, assigns the commanding/executive officer an independent review: investigate to determine whether the allegation is substantiated and determine whether a substantiated violation may be disposed of under command discipline as described in AG 318-01. The supervisor's recommendation does not eliminate the CO/EO's review.",
     "why": [
-      "Incorrect. Only to the sergeant's own commanding officer. is not the rule in AG 318-02; the procedure requires To the commanding officer of the subject member..",
-      "Incorrect. Directly to the Command Discipline Review Panel. is not the rule in AG 318-02; the procedure requires To the commanding officer of the subject member..",
-      "Correct. AG 318-02 directs submission to the commanding officer of the subject member.",
-      "Incorrect. To the desk officer, who decides the penalty. is not the rule in AG 318-02; the procedure requires To the commanding officer of the subject member.."
+      "Incorrect. The procedure requires the CO/EO to investigate and make the eligibility determination; automatic approval is not authorized.",
+      "Incorrect. The desk officer's role is Command Discipline Log entries, not adjudicating substantiation.",
+      "Correct. It includes both the substantiation investigation and the separate determination of command-discipline eligibility under AG 318-01.",
+      "Incorrect. AG 318-02 permits command discipline for eligible substantiated violations and does not require formal charges in every case."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 318-02; effective revision checked."
+    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 1, steps 8-9."
   },
   {
     "id": "extra-ag-318-02-012",
-    "source": "AG 318-02 · effective 08/12/25 · R.O. 71 · steps 12-15",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Command discipline interview",
-    "difficulty": "Hard",
-    "prompt": "During a command-discipline interview, what representation may the member concerned have present?",
+    "source": "AG 318-02 · effective 08/12/25 · R.O. 71",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=136",
+    "topic": "Command discipline interview: representative and scheduling",
+    "difficulty": "Expert",
+    "prompt": "The commanding officer schedules an interview with the subject member but selects a date when the supervisor who prepared the report is unavailable. The CO also tells the member that no representative may attend. Which correction is required under AG 318-02?",
     "choices": [
-      "Any number of attorneys and witnesses selected by the member.",
-      "Only the member's immediate supervisor.",
-      "No representative is permitted.",
-      "One local representative of a line organization."
+      "If possible, schedule the interview when the preparing supervisor is available and advise the member that one local representative of a line organization may be present.",
+      "The preparing supervisor must be excluded, and the member may bring any number of representatives.",
+      "The interview must be postponed until the subject member's attorney and all witnesses can attend.",
+      "The member may have only the immediate supervisor present as a representative."
     ],
-    "correct": 3,
-    "explanation": "AG 318-02 requires advising the member that one local representative of a line organization may be present.",
+    "correct": 0,
+    "explanation": "AG 318-02, steps 11-13, directs the commanding/executive officer to confer with the preparing supervisor if necessary, schedule the interview if possible on a date when that supervisor is available, and advise the member that one local representative of a line organization may be present. The procedure does not authorize an unlimited number of representatives or prohibit representation.",
     "why": [
-      "Incorrect. Any number of attorneys and witnesses selected by the member. is not the rule in AG 318-02; the procedure requires One local representative of a line organization..",
-      "Incorrect. Only the member's immediate supervisor. is not the rule in AG 318-02; the procedure requires One local representative of a line organization..",
-      "Incorrect. No representative is permitted. is not the rule in AG 318-02; the procedure requires One local representative of a line organization..",
-      "Correct. AG 318-02 requires advising the member that one local representative of a line organization may be present."
+      "Correct. It states both the scheduling preference and the specific representation allowance.",
+      "Incorrect. The procedure contemplates the preparing supervisor's availability and allows one local line-organization representative; it does not require excluding the supervisor or permit unlimited representatives.",
+      "Incorrect. The procedure does not impose the stated attorney-and-witness attendance requirement.",
+      "Incorrect. The specified representative is one local representative of a line organization, not necessarily the immediate supervisor."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 318-02; effective revision checked."
+    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 2, steps 11-13."
   },
   {
     "id": "extra-ag-318-02-013",
-    "source": "AG 318-02 · effective 08/12/25 · R.O. 71 · steps 14-15",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Command discipline interview",
-    "difficulty": "Medium",
-    "prompt": "At a command-discipline interview, Sergeant Rivera is asked to record formal minutes. What does AG 318-02 direct?",
+    "source": "AG 318-02 · effective 08/12/25 · R.O. 71",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=136",
+    "topic": "Command discipline interview: informal format, no minutes, and rebuttal",
+    "difficulty": "Expert",
+    "prompt": "During a command-discipline interview, the CO advises the member of the alleged violations. The supervisor begins taking formal minutes and conducts the interview as an adversarial hearing. The member asks for an opportunity to respond to the allegations. What does AG 318-02 require?",
     "choices": [
-      "The interview is informal and non-adversarial, and minutes are not recorded.",
-      "The interview must be transcribed verbatim.",
-      "The interview must be conducted as a formal trial.",
-      "The member may not make a rebuttal statement."
+      "Conduct a formal trial and record verbatim minutes, but permit rebuttal only after the penalty is imposed.",
+      "Do not record minutes, but do not permit a rebuttal statement.",
+      "Permit the member to make a statement only through the line-organization representative.",
+      "Conduct an informal, non-adversarial interview without recording minutes and give the member an opportunity to make a statement in rebuttal."
     ],
-    "correct": 0,
-    "explanation": "AG 318-02 specifies an informal, non-adversarial interview, no minutes, and an opportunity for rebuttal.",
+    "correct": 3,
+    "explanation": "AG 318-02, steps 14-15, directs the CO/EO to inform the member of the alleged violations and conduct an informal, non-adversarial interview without recording minutes. The member must also be given an opportunity to make a statement in rebuttal. Both features are required.",
     "why": [
-      "Correct. AG 318-02 specifies an informal, non-adversarial interview, no minutes, and an opportunity for rebuttal.",
-      "Incorrect. The interview must be transcribed verbatim. is not the rule in AG 318-02; the procedure requires The interview is informal and non-adversarial, and minutes are not recorded..",
-      "Incorrect. The interview must be conducted as a formal trial. is not the rule in AG 318-02; the procedure requires The interview is informal and non-adversarial, and minutes are not recorded..",
-      "Incorrect. The member may not make a rebuttal statement. is not the rule in AG 318-02; the procedure requires The interview is informal and non-adversarial, and minutes are not recorded.."
+      "Incorrect. The procedure expressly makes the interview informal and non-adversarial and says not to record minutes.",
+      "Incorrect. Although minutes are not recorded, the member must be given an opportunity to make a rebuttal statement.",
+      "Incorrect. The member personally must be given the opportunity to make a rebuttal statement; it is not restricted to the representative.",
+      "Correct. It combines the prescribed interview format, no-minutes rule, and member's opportunity for rebuttal."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 318-02; effective revision checked."
+    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 2, steps 14-15."
   },
   {
     "id": "extra-ag-318-02-014",
-    "source": "AG 318-02 · effective 08/12/25 · R.O. 71 · steps 18-20",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Command discipline disposition",
-    "difficulty": "Hard",
-    "prompt": "A member accepts the finding but disagrees with the proposed penalty. Which option must the member be advised is available?",
+    "source": "AG 318-02 · effective 08/12/25 · R.O. 71",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=136",
+    "topic": "Member election options and Command Discipline Review Panel authority",
+    "difficulty": "Expert",
+    "prompt": "After the commanding/executive officer informs a member of the investigation results and proposed penalty, the member accepts the finding but disputes the penalty. Which option must the member be advised is available, and what is the panel's authority?",
     "choices": [
-      "Reject the finding but accept the penalty without review.",
-      "Accept the finding but appeal the proposed penalty to the Command Discipline Review Panel.",
-      "Appeal the finding and penalty automatically to the Police Commissioner.",
-      "Ask the investigating supervisor to independently impose a different penalty."
+      "Reject the finding but accept the penalty; the panel may only affirm the CO's recommendation.",
+      "Accept the finding and appeal the proposed penalty to the Command Discipline Review Panel; the panel's decision is final and it may approve, reduce, or increase the proposed penalty up to double the CO's proposed penalty.",
+      "Appeal both the finding and penalty automatically to the Police Commissioner; the panel has no role.",
+      "Ask the investigating supervisor to impose a different penalty without review."
     ],
     "correct": 1,
-    "explanation": "AG 318-02 provides the option to accept the finding while appealing the proposed penalty to the Review Panel.",
+    "explanation": "AG 318-02, steps 19-20, provides three elections. A member may accept the finding but appeal the proposed penalty to the Command Discipline Review Panel. The panel's decision is final and not subject to review; it may approve the proposed penalty, reduce it to any corrective measure the CO was authorized to impose, or increase it to no more than double the proposed penalty.",
     "why": [
-      "Incorrect. Reject the finding but accept the penalty without review. is not the rule in AG 318-02; the procedure requires Accept the finding but appeal the proposed penalty to the Command Discipline Review Panel..",
-      "Correct. AG 318-02 provides the option to accept the finding while appealing the proposed penalty to the Review Panel.",
-      "Incorrect. Appeal the finding and penalty automatically to the Police Commissioner. is not the rule in AG 318-02; the procedure requires Accept the finding but appeal the proposed penalty to the Command Discipline Review Panel..",
-      "Incorrect. Ask the investigating supervisor to independently impose a different penalty. is not the rule in AG 318-02; the procedure requires Accept the finding but appeal the proposed penalty to the Command Discipline Review Panel.."
+      "Incorrect. The procedure does not offer the stated combination; the member may accept the finding and appeal the penalty, and the panel can reduce or increase within the specified limit.",
+      "Correct. It states the exact election and the panel's finality and full range of penalty authority.",
+      "Incorrect. The appeal route is to the Command Discipline Review Panel for the penalty election; the panel's decision is final and not subject to review.",
+      "Incorrect. The proposed penalty appeal is handled by the Command Discipline Review Panel, not by an informal redecision by the investigating supervisor."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 318-02; effective revision checked."
+    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 2, steps 18-20."
   },
   {
     "id": "extra-ag-318-02-015",
-    "source": "AG 318-02 · effective 08/12/25 · R.O. 71 · steps 18-20",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Command discipline disposition",
-    "difficulty": "Hard",
-    "prompt": "A member declines to accept both the finding and proposed penalty. What alternative does AG 318-02 identify?",
+    "source": "AG 318-02 · effective 08/12/25 · R.O. 71",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=136",
+    "topic": "Member election: formal charges and written election deadline",
+    "difficulty": "Expert",
+    "prompt": "A member declines to accept both the finding and proposed penalty. The member tells the commanding officer verbally on the day of the interview but does not submit the election in writing within three working days. Which statement correctly applies AG 318-02?",
     "choices": [
-      "Have the matter automatically dismissed.",
-      "Require the desk officer to conduct a new interview.",
-      "Have the matter resolved through formal charges and specifications.",
-      "Transfer the matter to the member's union for final adjudication."
+      "The matter is automatically dismissed because the member declined the finding and penalty.",
+      "The member has thirty calendar days to make the election, and verbal notice is sufficient.",
+      "Declining both results in resolution through formal charges and specifications; the member must notify the commanding officer in writing of the option elected within three working days of the CO/EO's decision.",
+      "The desk officer selects the election if the member does not submit a written response."
     ],
     "correct": 2,
-    "explanation": "AG 318-02 advises that declining the finding and proposed penalty results in resolution through formal charges and specifications.",
+    "explanation": "AG 318-02, step 19(c), provides that a member may decline both the finding and proposed penalty and have the matter resolved through formal charges and specifications. Step 22 requires the uniformed member to notify the commanding officer in writing on the report of the option elected within three working days of the commanding/executive officer's decision. A verbal statement alone does not meet the written-notification requirement.",
     "why": [
-      "Incorrect. Have the matter automatically dismissed. is not the rule in AG 318-02; the procedure requires Have the matter resolved through formal charges and specifications..",
-      "Incorrect. Require the desk officer to conduct a new interview. is not the rule in AG 318-02; the procedure requires Have the matter resolved through formal charges and specifications..",
-      "Correct. AG 318-02 advises that declining the finding and proposed penalty results in resolution through formal charges and specifications.",
-      "Incorrect. Transfer the matter to the member's union for final adjudication. is not the rule in AG 318-02; the procedure requires Have the matter resolved through formal charges and specifications.."
+      "Incorrect. The procedure provides formal charges and specifications as the alternative, not automatic dismissal.",
+      "Incorrect. The deadline is three working days, and the election must be in writing on the specified report.",
+      "Correct. It identifies the consequence of declining both and the separate written-election deadline.",
+      "Incorrect. The member makes the election; the desk officer does not choose on the member's behalf."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 318-02; effective revision checked."
+    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 2, steps 19(c) and 22."
   },
   {
     "id": "extra-ag-324-01-016",
