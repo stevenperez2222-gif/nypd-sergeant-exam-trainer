@@ -4383,27 +4383,27 @@
   },
   {
     "id": "pgx053-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · Additional Data, Handcuffing Protocol",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner welfare",
-    "difficulty": "Medium",
-    "prompt": "A prisoner surrenders at a law enforcement facility accompanied by an attorney. The member requests authorization not to use handcuffs. What must you evaluate as the immediate supervisor before deciding?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=7",
+    "topic": "Attorney-accompanied surrender: supervisor review before authorizing no handcuffs",
+    "difficulty": "Expert",
+    "prompt": "A prisoner voluntarily surrenders at a law enforcement facility accompanied by an attorney. The member requests authorization not to use handcuffs. The supervisor is told that the prisoner's attorney is present and that the prisoner has been cooperative. What must the supervisor and member evaluate before the supervisor decides whether to authorize no handcuffs under PG 210-01?",
     "choices": [
-      "The potential threat to the officer, prisoner, and others, and the possibility of escape.",
-      "Only whether the attorney agrees to the request.",
-      "Only whether the prisoner has a felony charge.",
-      "Only whether the prisoner has previously been handcuffed."
+      "Only whether the attorney agrees to the request and whether the prisoner has a felony charge.",
+      "Only the prisoner's cooperation and whether the interview will occur in a private room.",
+      "The potential threat to the officer, prisoner, and other persons, and the possibility of the prisoner escaping; a search of the prisoner should still be conducted in all circumstances.",
+      "Whether the prisoner has previously been handcuffed; if not, no search is required."
     ],
-    "correct": 0,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Whenever the prisoner appears despondent, confused, or likely to commit suicide. See page 2, para. 12.",
+    "correct": 2,
+    "explanation": "PG 210-01, Additional Data, Handcuffing Protocol, allows a member to request immediate-supervisor authorization not to use handcuffs when a prisoner surrenders at a law enforcement facility accompanied by an attorney. Before deciding, the supervisor and member evaluate two factors: potential threat to the officer, prisoner, and other persons, and the possibility of escape. The procedure separately states that the prisoner should be searched in all circumstances; the attorney's presence or a decision not to handcuff does not eliminate the search.",
     "why": [
-      "Correct. The handcuffing protocol allows the member to request supervisor authorization after the supervisor and member evaluate potential threats and escape risk.",
-      "Incorrect. The attorney’s agreement is not the stated decision criterion.",
-      "Incorrect. Charge severity alone is not the complete assessment required by the protocol.",
-      "Incorrect. Prior restraint history is not the stated test."
+      "Incorrect. Attorney agreement and charge level are not the two listed criteria; the potential threat and escape possibility must be assessed.",
+      "Incorrect. Interview location and cooperation are not substitutes for the required threat and escape assessment.",
+      "Correct. It includes both specified evaluation factors and the independent search requirement.",
+      "Incorrect. Prior handcuffing history is not the stated test, and the procedure calls for a search in all circumstances."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rewritten as immediate-supervisor/Sergeant decision and response scenarios; verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 7, Additional Data, Handcuffing Protocol."
   },
   {
     "id": "pgx054-1",
