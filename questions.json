@@ -18511,17 +18511,17 @@
     "difficulty": "Expert",
     "prompt": "During a tour, Sgt. Lewis observes a recurring pattern of robberies and quality-of-life complaints affecting several sectors. Officers are unaware of recent conditions in their posts, and the Sergeant has information relevant to other command supervisors. Which supervisory approach best follows PG 202-19?",
     "choices": [
-      "Use Salesforce to assist with quality-of-life operations, remain cognizant of command crime/conditions and instruct officers about matters affecting their sectors/posts, and confer with the specified command supervisors about observed trends or matters of mutual importance.",
       "Refer all quality-of-life activity to the desk officer and discuss trends only with the CO at the end of the month.",
       "Use DAS AVL as the sole quality-of-life tool and instruct officers only after a complaint is formally filed.",
+      "Use Salesforce to assist with quality-of-life operations, remain cognizant of command crime/conditions and instruct officers about matters affecting their sectors/posts, and confer with the specified command supervisors about observed trends or matters of mutual importance.",
       "Direct officers to handle their own sectors independently and notify the Operations Coordinator only if an arrest occurs."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "Step 6 requires the patrol supervisor to be cognizant of crimes and other conditions within the command and instruct officers concerning activities affecting their sectors/posts. Step 9 requires conferring with the CO, XO, Operations Coordinator, lieutenant platoon commander, desk officer and quality-of-life Sergeants concerning trends or matters of mutual interest and importance. Step 10 directs use of Salesforce to assist in supervising and conducting quality-of-life operations.",
     "why": [
-      "Correct. It combines command-condition awareness, officer instruction, the specified trend-conference group and the Salesforce QOL tool.",
       "Incorrect. The procedure does not transfer these field-supervision responsibilities to the desk officer or limit consultation to a monthly CO briefing.",
       "Incorrect. DAS AVL is for monitoring RMP locations under step 11; Salesforce is specifically named for QOL operations, and instruction is not complaint-dependent.",
+      "Correct. It combines command-condition awareness, officer instruction, the specified trend-conference group and the Salesforce QOL tool.",
       "Incorrect. The patrol supervisor has an affirmative duty to supervise field operations and confer about trends, not wait for arrests."
     ],
     "reviewStatus": "source-reviewed",
@@ -18535,16 +18535,16 @@
     "difficulty": "Expert",
     "prompt": "A patrol supervisor learns that an officer deliberately failed to perform an assigned duty. Separately, a developing operational issue requires the next-level supervisor to remain informed. Which notification approach correctly distinguishes these obligations?",
     "choices": [
-      "Notify the commanding officer of the dereliction of duty, and keep the lieutenant platoon commander or desk officer notified of current matters of importance.",
       "Notify only the desk officer of both matters because all patrol-supervisor notifications follow the same chain.",
+      "Notify the commanding officer of the dereliction of duty, and keep the lieutenant platoon commander or desk officer notified of current matters of importance.",
       "Notify the CO of every routine operational update and notify the Operations Coordinator only about derelictions.",
       "Wait until the end of tour to report the dereliction and discuss the operational issue at the next roll call."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "Step 15 specifically directs the patrol supervisor to report derelictions of duty to the commanding officer. Step 8 separately requires keeping the lieutenant platoon commander or desk officer notified of current matters of importance. The procedure therefore distinguishes direct CO reporting for derelictions from the routine current-matters notification path.",
     "why": [
-      "Correct. It applies the direct CO reporting requirement to a dereliction while retaining the separate notification route for current matters of importance.",
       "Incorrect. The direct CO requirement for derelictions cannot be replaced by notifying only the desk officer.",
+      "Correct. It applies the direct CO reporting requirement to a dereliction while retaining the separate notification route for current matters of importance.",
       "Incorrect. Step 8 identifies the lieutenant platoon commander or desk officer for current matters; it does not require CO notification for every routine update or assign derelictions to the Operations Coordinator.",
       "Incorrect. The procedure does not permit deferring the dereliction report until end of tour or waiting for a later roll call."
     ],
@@ -18559,18 +18559,18 @@
     "difficulty": "Expert",
     "prompt": "A patrol supervisor discovers a serious seatbelt deficiency. The lieutenant platoon commander is on duty. The supervisor also learns that a different RMP seatbelt was vandalized and that an officer committed a separate dereliction of duty. Which set of notifications is correct?",
     "choices": [
-      "Report the serious deficiency to the lieutenant platoon commander; report the vandalism to IAB; and report the dereliction of duty to the CO.",
       "Report all three matters to the desk officer and let the CO decide whether to notify IAB.",
       "Report the serious deficiency directly to the CO even though the lieutenant platoon commander is available; report the vandalism to Fleet Services; report the dereliction to the lieutenant.",
-      "Report the serious deficiency to IAB, the vandalism to the CO, and the dereliction to the Operations Coordinator."
+      "Report the serious deficiency to IAB, the vandalism to the CO, and the dereliction to the Operations Coordinator.",
+      "Report the serious deficiency to the lieutenant platoon commander; report the vandalism to IAB; and report the dereliction of duty to the CO."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "Step 13(a) requires a serious RMP seatbelt deficiency to be reported to the lieutenant platoon commander, with direct CO notification only in that officer’s absence. Step 13(b) separately requires all seatbelt vandalism to be reported to IAB. Step 15 requires derelictions of duty to be reported to the CO.",
     "why": [
-      "Correct. It distinguishes the normal chain for serious deficiencies, the IAB route for vandalism, and the direct CO reporting duty for derelictions.",
       "Incorrect. These specified recipients cannot be replaced by a single desk-officer notification.",
       "Incorrect. Direct CO notification for the serious deficiency is triggered by the lieutenant’s absence, and the other two recipients are wrong.",
-      "Incorrect. Each of the three notifications is assigned to a different recipient than the one listed."
+      "Incorrect. Each of the three notifications is assigned to a different recipient than the one listed.",
+      "Correct. It distinguishes the normal chain for serious deficiencies, the IAB route for vandalism, and the direct CO reporting duty for derelictions."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Checked against current PG 202-19, effective 06/02/26, R.O.48, steps 13(a)–(b) and 15."
@@ -18607,16 +18607,16 @@
     "difficulty": "Expert",
     "prompt": "A patrol supervisor believes an officer should receive a detective designation. The supervisor is also completing the monthly Officer Profile Reports for the previous month. Which statement correctly describes the required process?",
     "choices": [
-      "Submit the recommendation to the CO in writing; review and sign the Officer Profile Reports monthly, make required entries, and deliver the completed reports to the platoon commander for review by the fifth day.",
       "Submit the recommendation verbally to the Operations Coordinator and deliver Officer Profile Reports to the CO by the tenth day.",
+      "Submit the recommendation to the CO in writing; review and sign the Officer Profile Reports monthly, make required entries, and deliver the completed reports to the platoon commander for review by the fifth day.",
       "Submit the recommendation in writing to the platoon commander and complete Officer Profile Reports only when requested.",
       "Submit the recommendation directly to the detective squad and deliver the reports by the last day of the same month."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "Step 20 requires written recommendations to the CO for special assignment, detective designation or change in assignment for members under the supervisor. Step 22 requires monthly review and signature of Officer Profile Reports, with required entries and delivery to the platoon commander for review by the fifth day for the previous month.",
     "why": [
-      "Correct. It preserves the written recipient for recommendations and the monthly report review/signature and fifth-day delivery requirement.",
       "Incorrect. The recommendation recipient is the CO, and the report deadline is the fifth day, not the tenth.",
+      "Correct. It preserves the written recipient for recommendations and the monthly report review/signature and fifth-day delivery requirement.",
       "Incorrect. The recommendation is submitted to the CO, not the platoon commander, and the reports are reviewed monthly, not only on request.",
       "Incorrect. The recommendation is not submitted directly to the detective squad, and the report deadline is the fifth day of the following month."
     ],
@@ -18631,17 +18631,17 @@
     "difficulty": "Hard",
     "prompt": "A patrol supervisor conducts roll call at the required time. During the tour, a radio run involving a burglary is broadcast, and a radio message directed to an officer assigned to a sector remains unacknowledged. Which actions are required?",
     "choices": [
-      "Conduct roll call five minutes after the start of tour, ensure the sector officer acknowledges the directed radio message, and immediately respond to and direct activities at the burglary run with appropriate digital Activity Log entries.",
       "Conduct roll call at the end of the tour, acknowledge the message for the officer, and respond to the burglary only if a lieutenant requests it.",
       "Conduct roll call immediately upon arrival, have the desk officer acknowledge all sector messages, and direct the sector officer to handle the burglary.",
+      "Conduct roll call five minutes after the start of tour, ensure the sector officer acknowledges the directed radio message, and immediately respond to and direct activities at the burglary run with appropriate digital Activity Log entries.",
       "Conduct roll call five minutes before the tour, record the radio message in a paper memo book, and wait for a detective supervisor to respond to the burglary."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "Step 3 sets roll call five minutes after the start of tour. Step 4(a) requires the patrol supervisor to ensure radio messages directed to a member assigned to a sector/post are acknowledged. Step 5 requires immediate response and direction at burglaries, with appropriate digital Activity Log entries under step 5(a).",
     "why": [
-      "Correct. It combines the precise roll-call timing, acknowledgment supervision and immediate burglary response/logging duties.",
       "Incorrect. The procedure specifies roll call five minutes after tour start, places acknowledgment responsibility on the supervisor to ensure the assigned member acknowledges, and does not make burglary response request-dependent.",
       "Incorrect. The desk officer does not replace the supervisor’s step 4(a) responsibility, and a burglary triggers immediate supervisory response.",
+      "Correct. It combines the precise roll-call timing, acknowledgment supervision and immediate burglary response/logging duties.",
       "Incorrect. The timing is five minutes after start, and the procedure requires digital Activity Log entries and immediate response."
     ],
     "reviewStatus": "source-reviewed",
@@ -18655,18 +18655,18 @@
     "difficulty": "Hard",
     "prompt": "A patrol supervisor reports for duty, then receives information that an RMP unit has completed a radio run and is remaining at the location despite no further police service being required. Which actions are consistent with PG 202-19?",
     "choices": [
-      "Comply with AG 322-20 when reporting for and completing the tour, supervise all police field operations in the command, patrol in uniform as directed, and direct the RMP unit to resume patrol when services are no longer required.",
       "Remain at the command desk, allow the RMP unit to remain until the next roll call, and update attendance only at end of tour.",
       "Direct the RMP unit to resume patrol only after the CO personally approves, and supervise only the sector assigned to the Sergeant.",
-      "Have the desk officer supervise field operations and direct the RMP unit to resume patrol only if a second call is received."
+      "Have the desk officer supervise field operations and direct the RMP unit to resume patrol only if a second call is received.",
+      "Comply with AG 322-20 when reporting for and completing the tour, supervise all police field operations in the command, patrol in uniform as directed, and direct the RMP unit to resume patrol when services are no longer required."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "Step 1 requires compliance with AG 322-20 at the start and completion of the tour. Step 2 assigns supervision of all police field operations within the command. Step 4 directs patrol in uniform as directed, and step 7 requires directing RMP units to resume patrol when their services are no longer required.",
     "why": [
-      "Correct. It captures tour attendance, command-wide field supervision, uniformed patrol and the direction to resume patrol when the service is complete.",
       "Incorrect. The procedure requires active field supervision and resumption of patrol when no longer needed, not waiting until the next roll call.",
       "Incorrect. The step does not require CO approval or limit the supervisor to one sector.",
-      "Incorrect. The patrol supervisor—not the desk officer—has the field-supervision responsibility, and a second call is not a prerequisite."
+      "Incorrect. The patrol supervisor—not the desk officer—has the field-supervision responsibility, and a second call is not a prerequisite.",
+      "Correct. It captures tour attendance, command-wide field supervision, uniformed patrol and the direction to resume patrol when the service is complete."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Checked against current PG 202-19, effective 06/02/26, R.O.48, steps 1, 2, 4 and 7."
