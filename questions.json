@@ -14799,10 +14799,10 @@
     "correct": 3,
     "explanation": "AG 324-01 gives specified prior-service members appointed off a promotional exam seniority over members with the same appointment date.",
     "why": [
-      "Incorrect. The officer with the lower tax registry number in every case. is not the rule in AG 324-01; the procedure requires The officer with qualifying prior service who was appointed off a promotional exam..",
-      "Incorrect. The officer who first submits a vacation request. is not the rule in AG 324-01; the procedure requires The officer with qualifying prior service who was appointed off a promotional exam..",
-      "Incorrect. The officer with more overtime hours. is not the rule in AG 324-01; the procedure requires The officer with qualifying prior service who was appointed off a promotional exam..",
-      "Correct. AG 324-01 gives specified prior-service members appointed off a promotional exam seniority over members with the same appointment date."
+      "Incorrect. The lower tax registry number is not the controlling tie-breaker in the stated circumstance; the procedure gives priority to qualifying prior service when the member was appointed off a promotional exam.",
+      "Incorrect. The order in which a vacation request is submitted does not determine seniority under this rule.",
+      "Incorrect. Overtime hours are not a seniority factor under the procedure.",
+      "Correct. When appointment dates are the same, the specified prior-service member appointed off a promotional exam receives seniority over the member without that qualifying prior service."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 324-01; effective revision checked."
@@ -14823,10 +14823,10 @@
     "correct": 0,
     "explanation": "AG 324-01 directs commands to contact Uniform Exams & Promotions Unit to obtain exam and list numbers.",
     "why": [
-      "Correct. AG 324-01 directs commands to contact Uniform Exams & Promotions Unit to obtain exam and list numbers.",
-      "Incorrect. Internal Affairs Bureau. is not the rule in AG 324-01; the procedure requires Uniform Exams & Promotions Unit..",
-      "Incorrect. Medical Division. is not the rule in AG 324-01; the procedure requires Uniform Exams & Promotions Unit..",
-      "Incorrect. Community Affairs. is not the rule in AG 324-01; the procedure requires Uniform Exams & Promotions Unit.."
+      "Correct. The Uniform Exams & Promotions Unit is the designated source for verifying exam and list numbers when the command cannot determine them.",
+      "Incorrect. Internal Affairs Bureau investigates misconduct; it does not provide the exam/list-number verification specified in AG 324-01.",
+      "Incorrect. Medical Division handles medical matters and is not the unit identified for exam and list-number information.",
+      "Incorrect. Community Affairs is not responsible for exam/list-number verification; the procedure names Uniform Exams & Promotions Unit."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 324-01; effective revision checked."
@@ -14847,10 +14847,10 @@
     "correct": 1,
     "explanation": "AG 324-01 expressly prohibits vacation while probationary officers are in Academy training.",
     "why": [
-      "Incorrect. Vacation is permitted if the command remains below 12%. is not the rule in AG 324-01; the procedure requires Probationary police officers are not permitted to take vacation while in training at the Police Academy..",
-      "Correct. AG 324-01 expressly prohibits vacation while probationary officers are in Academy training.",
-      "Incorrect. Vacation is permitted with duty-captain approval. is not the rule in AG 324-01; the procedure requires Probationary police officers are not permitted to take vacation while in training at the Police Academy..",
-      "Incorrect. Vacation is permitted after one month of academy training. is not the rule in AG 324-01; the procedure requires Probationary police officers are not permitted to take vacation while in training at the Police Academy.."
+      "Incorrect. The 12% command limitation does not create an exception for probationary officers who are still training at the Police Academy.",
+      "Correct. AG 324-01 prohibits probationary police officers from taking vacation while they are in training at the Police Academy.",
+      "Incorrect. Duty-captain approval does not override the Academy-training prohibition stated in the procedure.",
+      "Incorrect. The procedure does not create a one-month waiting period; the prohibition lasts while the probationary officer is in Academy training."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 324-01; effective revision checked."
@@ -14871,10 +14871,10 @@
     "correct": 2,
     "explanation": "AG 324-01 allows probationary officers to take vacation in excess of the 12% limitation after assignment to a permanent command.",
     "why": [
-      "Incorrect. The officer remains prohibited until probation ends. is not the rule in AG 324-01; the procedure requires The officer may take vacation in excess of the 12% limitation after assignment to a permanent command..",
-      "Incorrect. The officer may take vacation only by displacing a supervisor. is not the rule in AG 324-01; the procedure requires The officer may take vacation in excess of the 12% limitation after assignment to a permanent command..",
-      "Correct. AG 324-01 allows probationary officers to take vacation in excess of the 12% limitation after assignment to a permanent command.",
-      "Incorrect. The 12% limit is absolute with no probationary exception. is not the rule in AG 324-01; the procedure requires The officer may take vacation in excess of the 12% limitation after assignment to a permanent command.."
+      "Incorrect. The procedure provides a specific vacation exception after assignment to a permanent command; the member is not required to complete the entire probationary period first.",
+      "Incorrect. The provision does not require a probationary officer to displace a supervisor to use this vacation exception.",
+      "Correct. After assignment to a permanent command, the probationary officer may take vacation in excess of the 12% limitation under the stated exception.",
+      "Incorrect. The procedure expressly recognizes an exception to the 12% limitation after assignment to a permanent command."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 324-01; effective revision checked."
@@ -14895,10 +14895,10 @@
     "correct": 3,
     "explanation": "AG 324-01 requires separate selection for these groups and says the 12% limitation will be maintained, if possible.",
     "why": [
-      "Incorrect. Together with all other command members under one seniority list. is not the rule in AG 324-01; the procedure requires Separately from other uniformed members of the command, maintaining the 12% limitation if possible..",
-      "Incorrect. Only after all patrol officers complete their selections. is not the rule in AG 324-01; the procedure requires Separately from other uniformed members of the command, maintaining the 12% limitation if possible..",
-      "Incorrect. Without regard to the 12% limitation in every circumstance. is not the rule in AG 324-01; the procedure requires Separately from other uniformed members of the command, maintaining the 12% limitation if possible..",
-      "Correct. AG 324-01 requires separate selection for these groups and says the 12% limitation will be maintained, if possible."
+      "Correct. The specified command staff and special-tour members make vacation selections separately from other uniformed command members, while the 12% limitation is maintained if possible.",
+      "Incorrect. The procedure calls for separate selection rather than combining these members into the same seniority list as all other uniformed members.",
+      "Incorrect. The 12% limitation is still to be maintained if possible; separate selection does not remove it in every circumstance.",
+      "Incorrect. The procedure does not require these members to wait until all patrol officers finish; it directs a separate selection process."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 324-01; effective revision checked."
