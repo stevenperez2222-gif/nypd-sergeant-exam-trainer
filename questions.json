@@ -7963,103 +7963,103 @@
   },
   {
     "id": "pg20203-01",
-    "source": "PG 202-03 · effective 05/27/21 · I.O. 27 · p.1 step 3",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "RMP recorder duties",
-    "difficulty": "Medium",
-    "prompt": "Officer Victor Alvarez is the RMP recorder transporting a witness. What details must be relayed when the person enters the vehicle?",
+    "source": "PG 202-03 · effective 05/27/21 · I.O. 27",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=5",
+    "topic": "Non-member transport: dispatcher notifications, search, and trip log",
+    "difficulty": "Expert",
+    "prompt": "Officer Victor Alvarez is the RMP recorder. A witness enters the vehicle for transport to a hospital. At pickup, the recorder tells the dispatcher only the witness's name and destination. On arrival, the recorder radios the ending mileage but omits the exit time, then leaves to assist hospital staff without searching the passenger area. Which correction identifies the complete required sequence?",
     "choices": [
-      "Only the beginning mileage after arrival.",
-      "No notification is required for a witness.",
-      "The non-member notification, time of entry, gender, and beginning mileage.",
-      "Only the person’s name and destination."
+      "Notify the dispatcher of the non-member's presence, entry time, gender, and beginning mileage; upon arrival notify the dispatcher of exit time and ending mileage; immediately search the passenger area after the trip; and enter the prescribed trip details and inspection results in the digital Activity Log.",
+      "Notify the desk officer of the person's identity and beginning mileage; search the passenger area before arrival; and enter only the destination and purpose in the Activity Log.",
+      "Notify the dispatcher of the person's presence and destination only; the operator reports exit time and mileage, while the recorder enters the person's identity only if property is found.",
+      "Notify the dispatcher of entry time and beginning mileage; after arrival, defer the search until the vehicle returns to the command and record only the start and end locations."
     ],
-    "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-03, p.1 step 3: “Notify radio dispatcher of the presence of a non-member of the service (e.g., prisoner, complainant, witness, abandoned child, emotionally disturbed person, etc.), the time entering the RMP, their gender and the beginning mileage.” The correct answer follows this specific requirement.",
+    "correct": 0,
+    "explanation": "PG 202-03, paragraph 3 and subparagraphs (a)-(c), establishes distinct pickup, arrival, post-trip, and Activity Log duties. At entry, the dispatcher is told the non-member's presence, entry time, gender, and beginning mileage. Upon arrival, the dispatcher is told the exit time and ending mileage. The recorder searches the passenger area immediately upon conclusion of the trip and records the trip start time, transported person's identity, beginning and ending locations, purpose, and results of the vehicle inspection.",
     "why": [
-      "Incorrect. PG 202-03, p.1 step 3: “Notify radio dispatcher of the presence of a non-member of the service (e.g., prisoner, complainant, witness, abandoned child, emotionally disturbed person, etc.), the time entering the RMP, their gender and the beginning mileage.” This option conflicts with the stated rule: “Only the beginning mileage after arrival.”.",
-      "Incorrect. PG 202-03, p.1 step 3: “Notify radio dispatcher of the presence of a non-member of the service (e.g., prisoner, complainant, witness, abandoned child, emotionally disturbed person, etc.), the time entering the RMP, their gender and the beginning mileage.” This option conflicts with the stated rule: “No notification is required for a witness.”.",
-      "Correct. PG 202-03, p.1 step 3: “Notify radio dispatcher of the presence of a non-member of the service (e.g., prisoner, complainant, witness, abandoned child, emotionally disturbed person, etc.), the time entering the RMP, their gender and the beginning mileage.”",
-      "Incorrect. PG 202-03, p.1 step 3: “Notify radio dispatcher of the presence of a non-member of the service (e.g., prisoner, complainant, witness, abandoned child, emotionally disturbed person, etc.), the time entering the RMP, their gender and the beginning mileage.” This option conflicts with the stated rule: “Only the person’s name and destination.”."
+      "Correct. It preserves every required stage and distinguishes the dispatcher notifications from the immediate passenger-area search and complete trip log.",
+      "Incorrect. The procedure names the radio dispatcher for both notifications, requires the search after conclusion of the trip, and lists more Activity Log details.",
+      "Incorrect. The recorder has the stated notification, search, and logging duties; these are not transferred to the operator or conditioned on property being found.",
+      "Incorrect. The search is immediate upon conclusion of the trip, and the Activity Log requires all five listed categories, not just the locations."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Operative language checked against the NYPD-hosted public Patrol Guide PDF."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against official NYPD PG 202-03, effective 05/27/21, I.O.27, paragraph 3(a)-(c)."
   },
   {
     "id": "pg20203-02",
-    "source": "PG 202-03 · effective 05/27/21 · I.O. 27 · p.1 step 3(b)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "RMP recorder duties",
-    "difficulty": "Medium",
-    "prompt": "After transporting a prisoner, what must the RMP recorder do immediately upon conclusion of the trip?",
+    "source": "PG 202-03 · effective 05/27/21 · I.O. 27",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=5",
+    "topic": "Radio call documentation versus mandatory scene transmission",
+    "difficulty": "Expert",
+    "prompt": "The recorder logs a radio message directed to the RMP, including the time, call location, and case type. The assignment is completed at the scene. The operator says the Activity Log already contains the disposition and completion time, so the RMP may leave and the recorder can transmit the disposition later. What must the Sergeant require?",
     "choices": [
-      "Search only if the prisoner reports missing property.",
-      "Ask the desk officer to search instead.",
-      "Search the passenger area for contraband, weapons, or other property.",
-      "Leave the vehicle untouched until the next tour."
+      "The recorder must transmit the disposition or interim disposition to the desk officer before leaving, because the dispatcher is responsible only for initial assignment details.",
+      "The recorder may leave once the Activity Log is updated, provided the desk officer is notified before the end of tour.",
+      "The recorder must transmit the disposition or interim disposition to the radio dispatcher immediately upon completion and before leaving the scene, while separately recording the disposition and completion time in the digital Activity Log.",
+      "The recorder must transmit only an interim disposition before leaving; the final disposition is entered by the desk officer after the RMP clears."
     ],
     "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-03, p.1 step 3(b): “Search passenger area of RMP for contraband, weapons or other property immediately upon conclusion of trip.” The correct answer follows this specific requirement.",
+    "explanation": "PG 202-03, paragraph 5 and 5(a), requires the recorder to log radio messages directed to the car, including time, location, and type of case, and enter each call's disposition and completion time. Paragraph 6 separately requires transmission of the disposition or interim disposition to the radio dispatcher immediately upon completion and before leaving the scene. Completing the log does not satisfy or replace the radio transmission.",
     "why": [
-      "Incorrect. PG 202-03, p.1 step 3(b): “Search passenger area of RMP for contraband, weapons or other property immediately upon conclusion of trip.” This option conflicts with the stated rule: “Search only if the prisoner reports missing property.”.",
-      "Incorrect. PG 202-03, p.1 step 3(b): “Search passenger area of RMP for contraband, weapons or other property immediately upon conclusion of trip.” This option conflicts with the stated rule: “Ask the desk officer to search instead.”.",
-      "Correct. PG 202-03, p.1 step 3(b): “Search passenger area of RMP for contraband, weapons or other property immediately upon conclusion of trip.”",
-      "Incorrect. PG 202-03, p.1 step 3(b): “Search passenger area of RMP for contraband, weapons or other property immediately upon conclusion of trip.” This option conflicts with the stated rule: “Leave the vehicle untouched until the next tour.”."
+      "Incorrect. Paragraph 6 identifies the radio dispatcher, not the desk officer, as the recipient of the disposition or interim disposition.",
+      "Incorrect. The transmission is required before leaving the scene; a later desk-officer notification is not a substitute.",
+      "Correct. It recognizes two independent obligations: the Activity Log entry and the immediate radio transmission before leaving the scene.",
+      "Incorrect. The procedure permits a disposition or interim disposition as applicable; it does not assign final disposition entry to the desk officer."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Operative language checked against the NYPD-hosted public Patrol Guide PDF."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against official NYPD PG 202-03, effective 05/27/21, I.O.27, paragraphs 5, 5(a), and 6."
   },
   {
     "id": "pg20203-03",
-    "source": "PG 202-03 · effective 05/27/21 · I.O. 27 · p.1 step 5",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "RMP recorder duties",
-    "difficulty": "Medium",
-    "prompt": "Officer Kiara Davis is the RMP recorder. Which information must be entered in the digital Activity Log for radio messages directed to the car?",
+    "source": "PG 202-03 · effective 05/27/21 · I.O. 27",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=5",
+    "topic": "Interim disposition and unusual command assignment reporting",
+    "difficulty": "Expert",
+    "prompt": "An RMP completes the first location of an assignment and must proceed to a second location in connection with that same assignment. Later, the recorder completes an unusual assignment originating from the command. Which combination of notifications is required?",
     "choices": [
-      "Only the final disposition.",
-      "Time, call location, and type of case, in addition to other required entries.",
-      "Only calls resulting in an arrest.",
-      "Only the responding officer’s name."
+      "Transmit a final disposition to the radio dispatcher before proceeding to the second location; notify the patrol supervisor of the unusual assignment's disposition.",
+      "Transmit an interim disposition to the desk officer when arriving at the second location; notify the radio dispatcher of the unusual command assignment's disposition.",
+      "Wait until both locations are completed before transmitting to the radio dispatcher; notify the desk officer only if a formal report is prepared.",
+      "Transmit an interim disposition to the radio dispatcher when proceeding to the second location; notify the desk officer of the disposition of the command-originated unusual assignment."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-03, p.1 step 5: “Record in digital Activity Log, radio messages directed to car, including time, location of call and type of case, in addition to all other required entries as per P.G. 212-08, “Activity Logs.”” The correct answer follows this specific requirement.",
+    "correct": 3,
+    "explanation": "PG 202-03, paragraph 6(a), requires an interim disposition to the radio dispatcher when the RMP must proceed to another location in connection with the current assignment. Paragraph 6(b) separately requires notification to the desk officer of the disposition of assignments originating from the command or other important assignments of an unusual nature. The two events have different triggers and recipients.",
     "why": [
-      "Incorrect. PG 202-03, p.1 step 5: “Record in digital Activity Log, radio messages directed to car, including time, location of call and type of case, in addition to all other required entries as per P.G. 212-08, “Activity Logs.”” This option conflicts with the stated rule: “Only the final disposition.”.",
-      "Correct. PG 202-03, p.1 step 5: “Record in digital Activity Log, radio messages directed to car, including time, location of call and type of case, in addition to all other required entries as per P.G. 212-08, “Activity Logs.””",
-      "Incorrect. PG 202-03, p.1 step 5: “Record in digital Activity Log, radio messages directed to car, including time, location of call and type of case, in addition to all other required entries as per P.G. 212-08, “Activity Logs.”” This option conflicts with the stated rule: “Only calls resulting in an arrest.”.",
-      "Incorrect. PG 202-03, p.1 step 5: “Record in digital Activity Log, radio messages directed to car, including time, location of call and type of case, in addition to all other required entries as per P.G. 212-08, “Activity Logs.”” This option conflicts with the stated rule: “Only the responding officer’s name.”."
+      "Incorrect. The procedure calls for an interim disposition when continuing to another location, and paragraph 6(b) names the desk officer for the specified unusual assignment disposition.",
+      "Incorrect. The interim disposition goes to the radio dispatcher, not the desk officer; the unusual assignment disposition goes to the desk officer.",
+      "Incorrect. The interim disposition is required when proceeding to the next location, not deferred until both locations are complete; the desk officer notification is not conditioned on a formal report.",
+      "Correct. It correctly applies the interim-disposition rule and the separate desk-officer notification rule."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Operative language checked against the NYPD-hosted public Patrol Guide PDF."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against official NYPD PG 202-03, effective 05/27/21, I.O.27, paragraphs 6(a)-(b)."
   },
   {
     "id": "pg20203-04",
-    "source": "PG 202-03 · effective 05/27/21 · I.O. 27 · p.1 step 6(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "RMP recorder duties",
-    "difficulty": "Medium",
-    "prompt": "An RMP completes one part of an assignment and must proceed to another location for the same assignment. What should the recorder transmit?",
+    "source": "PG 202-03 · effective 05/27/21 · I.O. 27",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=5",
+    "topic": "Recorder notification recipients, vehicle status, and tour-long accountability",
+    "difficulty": "Expert",
+    "prompt": "During one tour, the recorder encounters an undue delay responding to a radio message, discovers that the radio has become inoperative, is asked to place the RMP out of service for minor repairs, and receives a pickup assignment that did not originate from the Communications Section. Which plan correctly applies PG 202-03?",
     "choices": [
-      "A message only to the desk officer.",
-      "A final disposition before proceeding.",
-      "An interim disposition to the radio dispatcher.",
-      "No transmission until all locations are visited."
+      "Notify the desk officer of the undue delay and radio failure, obtain desk officer permission for minor repairs, and notify the radio dispatcher only if the pickup assignment results in an arrest.",
+      "Notify the radio dispatcher of the undue delay; notify the desk officer if the radio becomes inoperative; obtain radio dispatcher permission before placing the RMP out of service for minor repairs; notify the radio dispatcher of the pickup assignment with its location and nature; and carry duplicate keys throughout the tour.",
+      "Notify the radio dispatcher of the undue delay and inoperative radio, obtain patrol supervisor permission for minor repairs, and report the pickup assignment to the desk officer.",
+      "Notify the radio dispatcher of the delay and pickup assignment, but the RMP may be placed out of service after logging the repair request; duplicate keys need only be carried while the vehicle is moving."
     ],
-    "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-03, p.1 step 6(a): “Transmit interim disposition to radio dispatcher if required to proceed to another location in connection with current assignment.” The correct answer follows this specific requirement.",
+    "correct": 1,
+    "explanation": "PG 202-03 assigns different actions to different recipients. Paragraph 7: undue response delay goes to the radio dispatcher. Paragraph 9: an inoperative radio is reported to the desk officer. Paragraph 10: permission from the radio dispatcher is required to place the RMP out of service for minor repairs. Paragraph 11 and 11(a): all assignments not emanating from Communications, including pickup assignments, are reported to the radio dispatcher with location and nature. Paragraph 12 requires duplicate vehicle keys throughout the entire tour.",
     "why": [
-      "Incorrect. PG 202-03, p.1 step 6(a): “Transmit interim disposition to radio dispatcher if required to proceed to another location in connection with current assignment.” This option conflicts with the stated rule: “A message only to the desk officer.”.",
-      "Incorrect. PG 202-03, p.1 step 6(a): “Transmit interim disposition to radio dispatcher if required to proceed to another location in connection with current assignment.” This option conflicts with the stated rule: “A final disposition before proceeding.”.",
-      "Correct. PG 202-03, p.1 step 6(a): “Transmit interim disposition to radio dispatcher if required to proceed to another location in connection with current assignment.”",
-      "Incorrect. PG 202-03, p.1 step 6(a): “Transmit interim disposition to radio dispatcher if required to proceed to another location in connection with current assignment.” This option conflicts with the stated rule: “No transmission until all locations are visited.”."
+      "Incorrect. It assigns the delay and repair permission to the wrong official and improperly narrows the outside-assignment notification requirement.",
+      "Correct. It distinguishes all notification and permission recipients and includes the tour-long duplicate-key requirement.",
+      "Incorrect. The inoperative-radio notification goes to the desk officer, minor-repair permission comes from the radio dispatcher, and the non-Communications assignment is reported to the radio dispatcher.",
+      "Incorrect. Logging a repair request does not replace radio dispatcher permission, and duplicate keys must be carried throughout the entire tour."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Operative language checked against the NYPD-hosted public Patrol Guide PDF."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against official NYPD PG 202-03, effective 05/27/21, I.O.27, paragraphs 7, 9-12."
   },
   {
     "id": "pg20204-01",
