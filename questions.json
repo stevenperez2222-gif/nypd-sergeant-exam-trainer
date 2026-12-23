@@ -12481,123 +12481,123 @@
   },
   {
     "id": "ag318-02-012",
-    "source": "AG 318-02 · effective 08/12/25 · R.O. 71 · scope",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Disciplinary matters",
-    "difficulty": "Easy",
-    "prompt": "A sergeant observes a rule violation by a police officer and considers recommending command discipline. What rank relationship is required by AG 318-02?",
+    "source": "AG 318-02 · effective 08/12/25 · R.O. 71",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=135",
+    "topic": "Command discipline eligibility: rank of recommending supervisor",
+    "difficulty": "Expert",
+    "prompt": "A sergeant assigned to Precinct A learns that a police officer assigned to Precinct B may have violated a Department procedure. The sergeant is considering preparing a Supervisor's Complaint Report. The officer is not the sergeant's subordinate. Does the command assignment difference change the rank requirement under AG 318-02?",
     "choices": [
-      "The supervisor must be at least two ranks above the violator.",
-      "The supervisor must hold the rank of lieutenant or higher.",
-      "The supervisor must be at least one rank above the violator.",
-      "Any member may recommend command discipline regardless of rank."
+      "Yes. The supervisor must be two ranks above a member assigned to another command.",
+      "Yes. A supervisor may recommend command discipline only for a member assigned to the same command.",
+      "No. The supervisor recommending command discipline must be at least one rank above the member alleged to have violated the rule or procedure, regardless of command assignment.",
+      "No. Any supervisor may recommend command discipline regardless of rank if the violation occurred in public."
     ],
     "correct": 2,
-    "explanation": "AG 318-02 requires a supervisor recommending command discipline to be at least one rank above the violator.",
+    "explanation": "AG 318-02's Scope requires the supervisor who observes or becomes aware of a rule/procedure violation to be at least one rank above the violator in order to recommend command discipline. The requirement is based on rank, not whether the supervisor and subject member are assigned to the same command.",
     "why": [
-      "Incorrect. One rank above is the stated threshold.",
-      "Incorrect. The procedure does not require a two-rank difference.",
-      "Correct. AG 318-02 requires a supervisor recommending command discipline to be at least one rank above the violator.",
-      "Incorrect. A sergeant may satisfy the requirement for a police officer."
+      "Incorrect. The Scope requires at least one rank above, not two, and does not create a special cross-command threshold.",
+      "Incorrect. The Scope does not require the recommending supervisor and subject member to share a command.",
+      "Correct. It applies the one-rank-above rule without adding a same-command limitation.",
+      "Incorrect. Rank is an express eligibility requirement; the public location of the incident does not waive it."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 318-02; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 1, Scope."
   },
   {
     "id": "ag318-02-013",
-    "source": "AG 318-02 · effective 08/12/25 · R.O. 71 · step 1",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Disciplinary matters",
-    "difficulty": "Medium",
-    "prompt": "After observing a potential violation, what is the first action assigned to the supervisory member under AG 318-02?",
+    "source": "AG 318-02 · effective 08/12/25 · R.O. 71",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=135",
+    "topic": "Supervisor's initial investigation before report preparation",
+    "difficulty": "Expert",
+    "prompt": "A sergeant receives information that a lower-ranking officer may have violated a Department rule. Before deciding whether a Supervisor's Complaint Report is necessary, the sergeant asks the desk officer to assign a Command Discipline Log number. Which sequence does AG 318-02 establish?",
     "choices": [
-      "Immediately impose a Schedule B penalty.",
-      "Conduct an investigation.",
-      "Enter the matter in the command discipline log personally.",
-      "Forward the allegation directly to the Police Commissioner."
+      "The supervisory member first conducts an investigation, then prepares the report if necessary; if preparing it, the supervisor notifies the violator and obtains the next serial number through the desk officer of the subject member's command.",
+      "The desk officer first assigns a serial number, after which the supervisor determines whether any investigation is necessary.",
+      "The commanding officer investigates first, then the supervisor prepares a report only if a penalty has already been selected.",
+      "The supervisor prepares the report before investigating and notifies the violator only after the CO makes a finding."
     ],
-    "correct": 1,
-    "explanation": "The supervisory member is directed first to conduct an investigation.",
+    "correct": 0,
+    "explanation": "AG 318-02, steps 1-4, begins with the supervisory member conducting an investigation. The supervisor prepares the report if necessary, notifies the violator if preparing it, and then notifies the desk officer of the subject member's command to obtain the next serial number. The serial-number request is not the first step.",
     "why": [
-      "Incorrect. The procedure assigns investigation before the commanding/executive officer determines disposition.",
-      "Correct. The supervisory member is directed first to conduct an investigation.",
-      "Incorrect. The desk officer makes the required log entries.",
-      "Incorrect. The procedure routes the report to the subject member's commanding officer."
+      "Correct. It preserves the sequence and the condition that the report is prepared if necessary.",
+      "Incorrect. The investigation is the first assigned action; serial-number coordination follows the decision to prepare the report.",
+      "Incorrect. The initial investigation is assigned to the supervisory member, not the commanding officer, and occurs before disposition.",
+      "Incorrect. The procedure requires an investigation first and notification of the violator when preparing the report, not after a CO finding."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 318-02; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 1, steps 1-4."
   },
   {
     "id": "ag318-02-014",
-    "source": "AG 318-02 · effective 08/12/25 · R.O. 71 · steps 2-4",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Disciplinary matters",
-    "difficulty": "Medium",
-    "prompt": "A sergeant decides to prepare a SUPERVISOR'S COMPLAINT REPORT/COMMAND DISCIPLINE ELECTION REPORT. Which additional action is required by AG 318-02?",
+    "source": "AG 318-02 · effective 08/12/25 · R.O. 71",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=135",
+    "topic": "Report preparation: violator notification and serial-number source",
+    "difficulty": "Expert",
+    "prompt": "A supervisor has completed the initial investigation and determined that a Supervisor's Complaint Report is necessary for an officer assigned to another command. The supervisor notifies the officer but asks the desk officer of the supervisor's own command for the serial number. What must be corrected?",
     "choices": [
-      "Notify the violator, then notify the desk officer of the member's command and obtain the next serial number.",
-      "Obtain the serial number from the next higher command and notify the violator after disposition.",
-      "Send the report to the desk officer without notifying the violator.",
-      "Use the same serial number assigned to the prior year's last report."
+      "Use the supervisor's own command log because the supervisor prepared the report.",
+      "Obtain a serial number from the next higher command and restart the sequence only after a Schedule B disposition.",
+      "Do not obtain a serial number until the commanding officer determines the penalty.",
+      "Notify the desk officer of the subject member's command and obtain the next serial number from that command's Command Discipline Log; serial numbers commence with one each year."
     ],
-    "correct": 0,
-    "explanation": "AG 318-02 directs the supervisory member to notify the violator when preparing the report, then notify the desk officer of the member's command and obtain the next serial number.",
+    "correct": 3,
+    "explanation": "AG 318-02, steps 3-4 and 4(a), requires notification of the violator when preparing the report and notification to the desk officer of the subject member's command to obtain the next serial number from that command's Command Discipline Log. Serial numbers commence with number one each year.",
     "why": [
-      "Correct. AG 318-02 directs the supervisory member to notify the violator when preparing the report, then notify the desk officer of the member's command and obtain the next serial number.",
-      "Incorrect. The serial number comes through the desk officer of the subject member's command.",
-      "Incorrect. The violator is to be notified when the report is prepared.",
-      "Incorrect. Serial numbers restart at one each year."
+      "Incorrect. The serial number comes from the subject member's command, not the supervisor's command.",
+      "Incorrect. The procedure does not identify the next higher command as the source, and the annual sequence restarts at one each year.",
+      "Incorrect. Serial-number coordination occurs during report preparation, before the CO's disposition decision.",
+      "Correct. It identifies the proper desk officer, source log, and annual serial-number reset."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 318-02; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 1, steps 3-4(a)."
   },
   {
     "id": "ag318-02-015",
-    "source": "AG 318-02 · effective 08/12/25 · R.O. 71 · step 5",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Disciplinary matters",
-    "difficulty": "Easy",
-    "prompt": "Who makes the required entries in the COMMAND DISCIPLINE LOG under AG 318-02?",
+    "source": "AG 318-02 · effective 08/12/25 · R.O. 71",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=135",
+    "topic": "Command Discipline Log: desk officer's separate recordkeeping role",
+    "difficulty": "Expert",
+    "prompt": "A supervisory member completes a report, notifies the violator, and obtains the serial number from the desk officer. The supervisor then tells the desk officer that the supervisor will make the Command Discipline Log entry personally. Which allocation of duties is correct under AG 318-02?",
     "choices": [
-      "The investigating supervisor only.",
-      "The subject member.",
-      "The next higher command's executive officer.",
-      "The desk officer."
+      "The supervisory member must make all Command Discipline Log entries because the supervisor prepared the report.",
+      "The desk officer makes the required Command Discipline Log entries; the supervisory member remains responsible for the investigation and report process.",
+      "The subject member makes the log entry after receiving notice of the allegation.",
+      "The commanding officer's executive officer makes the entry after the penalty is imposed."
     ],
-    "correct": 3,
-    "explanation": "AG 318-02 assigns the required COMMAND DISCIPLINE LOG entries to the desk officer.",
+    "correct": 1,
+    "explanation": "AG 318-02, step 5, assigns the required Command Discipline Log entries to the desk officer. The supervisory member's responsibilities include investigation, report preparation if necessary, notification, serial-number coordination, and submission. The log-entry task is separately assigned to the desk officer.",
     "why": [
-      "Incorrect. The supervisor obtains the serial number and submits the report; the desk officer makes the log entries.",
-      "Incorrect. The subject member has no log-entry role in this step.",
-      "Incorrect. The procedure identifies the desk officer of the subject member's command.",
-      "Correct. AG 318-02 assigns the required COMMAND DISCIPLINE LOG entries to the desk officer."
+      "Incorrect. Preparing the report does not transfer the step 5 log-entry responsibility from the desk officer.",
+      "Correct. It distinguishes the desk officer's log-entry duty from the supervisory member's investigative and report duties.",
+      "Incorrect. The subject member does not make the official Command Discipline Log entries.",
+      "Incorrect. Step 5 assigns the entries to the desk officer, not the executive officer after disposition."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 318-02; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 1, step 5."
   },
   {
     "id": "ag318-02-016",
-    "source": "AG 318-02 · effective 08/12/25 · R.O. 71 · steps 8-10",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Disciplinary matters",
-    "difficulty": "Hard",
-    "prompt": "After receiving the report, what must the commanding/executive officer do under AG 318-02?",
+    "source": "AG 318-02 · effective 08/12/25 · R.O. 71",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=135",
+    "topic": "CO/EO review: substantiation and command-discipline eligibility",
+    "difficulty": "Expert",
+    "prompt": "A commanding officer receives a Supervisor's Complaint Report recommending a Schedule B command discipline. The CO believes the recommendation itself establishes that the violation occurred and proceeds directly to select a penalty. Which two determinations must the CO/EO make under AG 318-02 before disposition?",
     "choices": [
-      "Automatically approve the recommended penalty without further review.",
-      "Return the report to the supervisor for a final decision.",
-      "Investigate whether the allegation is substantiated and determine whether the violation may be disposed of under command discipline.",
-      "Forward every allegation for formal charges regardless of findings."
+      "Accept the supervisor's finding and select a penalty from Schedule B without further investigation.",
+      "Ask the desk officer to decide whether the allegation is substantiated and whether Schedule B applies.",
+      "Investigate whether the allegation is substantiated and determine whether the substantiated violation may be disposed of under command discipline as described in AG 318-01.",
+      "Forward the report for formal charges in every case, without considering whether command discipline is authorized."
     ],
     "correct": 2,
-    "explanation": "AG 318-02 directs the commanding/executive officer to investigate substantiation and determine whether a substantiated violation may be handled through command discipline.",
+    "explanation": "AG 318-02, steps 8-9, requires the commanding/executive officer to investigate to determine whether the allegation is substantiated and then determine whether the substantiated violation may be disposed of under command discipline as described in AG 318-01. These are separate determinations; the supervisor's recommendation does not replace either one.",
     "why": [
-      "Incorrect. The procedure requires an independent review and determination.",
-      "Incorrect. The final determination belongs to the commanding/executive officer, not solely the supervisor.",
-      "Correct. AG 318-02 directs the commanding/executive officer to investigate substantiation and determine whether a substantiated violation may be handled through command discipline.",
-      "Incorrect. The procedure expressly allows command discipline when authorized."
+      "Incorrect. The CO/EO must conduct the required investigation and make an independent eligibility determination.",
+      "Incorrect. The desk officer's assigned role is Command Discipline Log entries, not determining substantiation or penalty eligibility.",
+      "Correct. It identifies both required decisions and their sequence: substantiation first, then command-discipline eligibility.",
+      "Incorrect. AG 318-02 allows command discipline when the violation is substantiated and eligible under AG 318-01; formal charges are not automatic in every case."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 318-02; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 1, steps 8-9."
   },
   {
     "id": "ag324-01-017",
