@@ -7177,16 +7177,16 @@
     "difficulty": "Hard",
     "prompt": "At the start of the tour, Officer Bennett is not at the assigned post and cannot be located during initial checks. The desk officer records the absence but decides to wait two hours before taking further action because A.G. 324-17 may apply. What is the correct response?",
     "choices": [
-      "Begin an immediate investigation to locate the member; if the member remains unaccounted for after two hours, comply with A.G. 324-17.",
       "Wait two hours before beginning an investigation, then notify the CO only if the member has not called.",
+      "Begin an immediate investigation to locate the member; if the member remains unaccounted for after two hours, comply with A.G. 324-17.",
       "Treat the absence as an Interrupted Patrol Log matter only and defer investigation to the next desk officer.",
       "Immediately classify the member as AWOL and complete A.G. 324-17 without first investigating."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "Step 10 requires an immediate investigation when a member is unaccounted for at the start of tour. Step 10(a) adds compliance with A.G. 324-17 if the member remains unaccounted for after two hours. The two-hour point is the trigger for the additional procedure, not a waiting period before investigating.",
     "why": [
-      "Correct. It applies the immediate-investigation requirement and the separate two-hour escalation threshold in the proper order.",
       "Incorrect. It reverses the sequence: the investigation begins immediately, not after two hours.",
+      "Correct. It applies the immediate-investigation requirement and the separate two-hour escalation threshold in the proper order.",
       "Incorrect. A log entry does not replace the immediate investigation, and the matter cannot simply be deferred to the next tour.",
       "Incorrect. The procedure calls for immediate investigation first and only directs compliance with A.G. 324-17 if the member remains unaccounted for after two hours."
     ],
@@ -7346,16 +7346,16 @@
     "prompt": "The arrest processing area is busy, and the Operations Coordinator tells the desk officer that the arrest processing officer is already being supervised. The desk officer observes several prisoners waiting, some for an extended period. What must the desk officer do?",
     "choices": [
       "Leave all oversight to the Operations Coordinator and review completed arrest paperwork at tour end.",
-      "Directly supervise the arrest processing officer in conjunction with the Operations Coordinator, monitor processing, and periodically inspect the area to ascertain the number of prisoners on hand and their length of time in the command.",
       "Inspect the area only when a prisoner complains or the Operations Coordinator requests assistance.",
+      "Directly supervise the arrest processing officer in conjunction with the Operations Coordinator, monitor processing, and periodically inspect the area to ascertain the number of prisoners on hand and their length of time in the command.",
       "Transfer supervision to the patrol supervisor and record only the total prisoner count in the Command Log."
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": "Step 14(e) requires the desk officer to directly supervise the arrest processing officer in conjunction with the Operations Coordinator and monitor arrest processing. Step 14(e)(1) requires periodic inspection to ascertain the number of prisoners on hand and the length of time each has been in the command.",
     "why": [
       "Incorrect. Supervision is shared with the Operations Coordinator, not transferred entirely to that coordinator; monitoring continues during the tour.",
-      "Correct. It states the shared direct-supervision responsibility and the two specific facts to ascertain during periodic inspections.",
       "Incorrect. Inspections are periodic supervisory checks, not complaint-triggered or dependent on a request.",
+      "Correct. It states the shared direct-supervision responsibility and the two specific facts to ascertain during periodic inspections.",
       "Incorrect. The procedure does not transfer supervision to the patrol supervisor, and the check includes length of time in command, not just a total count."
     ],
     "reviewStatus": "source-reviewed",
@@ -11281,18 +11281,18 @@
     "difficulty": "Hard",
     "prompt": "During the tour, Sgt. Williams conducts the required command-facility and surrounding-area inspections. The Sergeant discovers a locker-room partition defect that allows outside visual access, an obstructed ADA-accessible path, and an NYPD vehicle parked across a pedestrian ramp. Which response best follows PG 202-18?",
     "choices": [
-      "Take immediate corrective action for the privacy defect when circumstances dictate, ensure public and ADA-accessible paths are clear of obstacles, address the improperly parked Department vehicle, and document the step 17 inspection and corrective action in the Command Log.",
       "Record all three conditions in the Command Log and defer corrective action to the next tour because the inspections are informational.",
       "Notify only the CO; the desk officer is not responsible for corrective action or parking issues.",
-      "Correct the locker-room defect but leave the accessible path and vehicle issue to the property clerk because step 16 covers only the interior."
+      "Correct the locker-room defect but leave the accessible path and vehicle issue to the property clerk because step 16 covers only the interior.",
+      "Take immediate corrective action for the privacy defect when circumstances dictate, ensure public and ADA-accessible paths are clear of obstacles, address the improperly parked Department vehicle, and document the step 17 inspection and corrective action in the Command Log."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "Step 16 requires a tour visit to all command-facility areas, including personal checks of restrooms and locker rooms for structural defects permitting outside visual access and immediate corrective action when circumstances dictate. Step 17 requires inspection of parking facilities and nearby streets/sidewalks for illegal Department or restricted-permit vehicle parking and equipment violations, and ensuring public/ADA-accessible areas are clear. Step 17(b) requires Command Log documentation of the inspection and corrective action.",
     "why": [
-      "Correct. It distinguishes the privacy-related corrective response from the broader parking/accessibility inspection and required Command Log documentation.",
       "Incorrect. The procedure calls for immediate corrective action for the specified privacy defect when circumstances dictate; the other inspection duties are not merely informational.",
       "Incorrect. These are desk-officer inspection duties; the procedure does not replace them with a notification-only response to the CO.",
-      "Incorrect. Step 17 expressly covers surrounding parking, streets/sidewalks, and accessible paths; these duties are not assigned to the property clerk."
+      "Incorrect. Step 17 expressly covers surrounding parking, streets/sidewalks, and accessible paths; these duties are not assigned to the property clerk.",
+      "Correct. It distinguishes the privacy-related corrective response from the broader parking/accessibility inspection and required Command Log documentation."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Rewritten and checked against official current PG 202-18 (effective 06/02/26, R.O.48), steps 16–17(b). Tests linked supervisory responsibilities and distinguishes related records, recipients, and timing."
@@ -11305,16 +11305,16 @@
     "difficulty": "Hard",
     "prompt": "A member returns from court and is reassigned to a fixed post. The desk officer updates CPR System Roll Call and the Command Log but does not notify the telephone switchboard operator or patrol supervisor. The incoming platoon is due to begin shortly. What remains to be done?",
     "choices": [
-      "Notify the communications dispatcher only; the CPR and Command Log entries eliminate the need for any other notification.",
       "Notify the telephone switchboard operator of the post change, notify the patrol supervisor because the member is returning from court and being reassigned, and ensure required CPR System Roll Call changes are made before the incoming platoon starts.",
+      "Notify the communications dispatcher only; the CPR and Command Log entries eliminate the need for any other notification.",
       "Notify the CO and leave all CPR changes for the incoming desk officer because the reassignment occurred during the prior tour.",
       "Notify the patrol supervisor only; the switchboard operator is notified only when a member is assigned to a new command."
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": "Step 18 requires recording post adjustments/changes in CPR System Roll Call and the Command Log as they occur, notifying the telephone switchboard operator of all post changes, and notifying the patrol supervisor when members returning from court or other details are reassigned. Step 41 requires required CPR System Roll Call entries and changes before the incoming platoon starts.",
     "why": [
-      "Incorrect. The dispatcher is not the specified recipient for these post-change notifications, and the two record entries do not replace the switchboard-operator and patrol-supervisor notifications.",
       "Correct. It includes both specific notifications and the deadline for completing CPR changes before the incoming platoon begins.",
+      "Incorrect. The dispatcher is not the specified recipient for these post-change notifications, and the two record entries do not replace the switchboard-operator and patrol-supervisor notifications.",
       "Incorrect. The procedure does not defer required changes to the incoming desk officer or replace the specified notifications with CO notification.",
       "Incorrect. Step 18 requires the switchboard operator to be notified of all post changes, not only changes involving a new command."
     ],
@@ -11377,16 +11377,16 @@
     "difficulty": "Hard",
     "prompt": "An RMP reports that its Automatic Vehicle Location device has stopped functioning. The desk officer contacts the ITB Service Desk and follows the instructions provided. The desk officer then makes a Command Log entry but no other record or notification. Which additional actions are required?",
     "choices": [
-      "Enter the ITB notification in the Telephone Record and inform the patrol supervisor; the desk officer must also maintain the Telephone Record.",
       "Notify Fleet Services Division, Fuel Control and enter the defect in the Daily Vehicle Assignment Sheet.",
+      "Enter the ITB notification in the Telephone Record and inform the patrol supervisor; the desk officer must also maintain the Telephone Record.",
       "Notify the communications dispatcher and enter the incident in the Interrupted Patrol Log; no further notification is necessary.",
       "Notify the CO only if the ITB Service Desk cannot repair the device remotely."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "Step 21 requires the desk officer to notify the ITB Service Desk about any non-functioning AVL device and follow its instructions. Step 21(a) separately requires a Telephone Record entry regarding the notification and informing the patrol supervisor. Step 26 requires maintaining the Telephone Record.",
     "why": [
-      "Correct. It identifies both follow-up actions specifically required after ITB notification and recognizes the separate duty to maintain the Telephone Record.",
       "Incorrect. Fleet Services Division, Fuel Control is designated for defective gas-pumping equipment under step 40, not AVL malfunctions.",
+      "Correct. It identifies both follow-up actions specifically required after ITB notification and recognizes the separate duty to maintain the Telephone Record.",
       "Incorrect. The Interrupted Patrol Log tracks members entering the command; it is not the specified record for an AVL/ITB notification.",
       "Incorrect. Step 21 requires ITB notification for any non-functioning AVL device and does not make the Telephone Record and patrol-supervisor notification conditional on repair failure."
     ],
