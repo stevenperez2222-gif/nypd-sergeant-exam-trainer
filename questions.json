@@ -14439,10 +14439,10 @@
     "correct": 0,
     "explanation": "AG 304-06 prohibits consuming any amount of intoxicants while on duty, whether in uniform or civilian clothes.",
     "why": [
-      "Correct. AG 304-06 prohibits consuming any amount of intoxicants while on duty, whether in uniform or civilian clothes.",
-      "Incorrect. A single drink is permitted if the member is not driving. is not the rule in AG 304-06; the procedure requires Consuming any amount of intoxicants while on duty is prohibited..",
-      "Incorrect. The restriction applies only while in uniform and dealing with the public. is not the rule in AG 304-06; the procedure requires Consuming any amount of intoxicants while on duty is prohibited..",
-      "Incorrect. Alcohol may be consumed during a meal break without permission. is not the rule in AG 304-06; the procedure requires Consuming any amount of intoxicants while on duty is prohibited.."
+      "Correct. The prohibition applies to any amount of intoxicants while the member is on duty; it is not limited to intoxication, driving, or public-facing duties.",
+      "Incorrect. The rule is not based on whether the member drives; consuming any amount while on duty is prohibited.",
+      "Incorrect. The prohibition applies whether the member is in uniform or civilian clothes, not only while interacting with the public.",
+      "Incorrect. A meal break does not create an exception to the on-duty prohibition."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 304-06; effective revision checked."
@@ -14463,10 +14463,10 @@
     "correct": 1,
     "explanation": "The procedure restricts entry into premises serving intoxicants, subject to the listed exceptions.",
     "why": [
-      "Incorrect. Entry is allowed if no alcohol is consumed. is not the rule in AG 304-06; the procedure requires AG 304-06 prohibits entering premises serving intoxicants except for a meal, personal necessity, or performance of duty..",
-      "Correct. The procedure restricts entry into premises serving intoxicants, subject to the listed exceptions.",
-      "Incorrect. The restriction applies only to Department buildings and vehicles. is not the rule in AG 304-06; the procedure requires AG 304-06 prohibits entering premises serving intoxicants except for a meal, personal necessity, or performance of duty..",
-      "Incorrect. Entry is allowed if accompanied by another uniformed member. is not the rule in AG 304-06; the procedure requires AG 304-06 prohibits entering premises serving intoxicants except for a meal, personal necessity, or performance of duty.."
+      "Incorrect. The restriction concerns entering premises serving intoxicants while in uniform; refraining from drinking does not by itself authorize entry.",
+      "Correct. The stated exceptions are a meal, personal necessity, or performance of duty; none is present in the scenario.",
+      "Incorrect. The rule concerns premises serving intoxicants, not only Department property.",
+      "Incorrect. Accompaniment by another uniformed member is not one of the listed exceptions."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 304-06; effective revision checked."
@@ -14487,10 +14487,10 @@
     "correct": 2,
     "explanation": "AG 304-06 states that romantic relationships between supervisors and subordinates routinely under their direct supervision will result in transfer of one party.",
     "why": [
-      "Incorrect. The relationship is permitted if disclosed only to the desk officer. is not the rule in AG 304-06; the procedure requires One of the involved parties will be transferred..",
-      "Incorrect. The subordinate must automatically be placed on modified assignment. is not the rule in AG 304-06; the procedure requires One of the involved parties will be transferred..",
-      "Correct. AG 304-06 states that romantic relationships between supervisors and subordinates routinely under their direct supervision will result in transfer of one party.",
-      "Incorrect. Transfer is required only after formal disciplinary charges. is not the rule in AG 304-06; the procedure requires One of the involved parties will be transferred.."
+      "Incorrect. Disclosure to the desk officer does not cure the prohibited supervisory relationship; the procedure identifies transfer of one party as the consequence.",
+      "Incorrect. The procedure specifies transfer of one of the involved parties; it does not automatically place the subordinate on modified assignment.",
+      "Correct. When a supervisor has a romantic relationship with a subordinate routinely under the supervisor's direct supervision, one of the involved parties will be transferred.",
+      "Incorrect. The transfer consequence is not conditioned on formal disciplinary charges being filed."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 304-06; effective revision checked."
@@ -14511,10 +14511,10 @@
     "correct": 3,
     "explanation": "AG 304-06 prohibits relationships beyond official duties with confidential informants, witnesses, or victims on or off duty.",
     "why": [
-      "Incorrect. The restriction applies only while on duty. is not the rule in AG 304-06; the procedure requires Members may not engage in relationships beyond official duties with confidential informants, witnesses, or victims, on or off duty..",
-      "Incorrect. The restriction applies only if the informant is currently active. is not the rule in AG 304-06; the procedure requires Members may not engage in relationships beyond official duties with confidential informants, witnesses, or victims, on or off duty..",
-      "Incorrect. Off-duty social contact is allowed outside the member's command. is not the rule in AG 304-06; the procedure requires Members may not engage in relationships beyond official duties with confidential informants, witnesses, or victims, on or off duty..",
-      "Correct. AG 304-06 prohibits relationships beyond official duties with confidential informants, witnesses, or victims on or off duty."
+      "Incorrect. The restriction expressly applies on and off duty, so being off duty does not create an exception.",
+      "Incorrect. The rule covers confidential informants, witnesses, and victims; it is not limited to informants who are currently active.",
+      "Incorrect. Moving the social contact outside the member's command does not make a relationship beyond official duties permissible.",
+      "Correct. AG 304-06 prohibits members from engaging in relationships beyond official duties with confidential informants, witnesses, or victims, whether on or off duty."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 304-06; effective revision checked."
@@ -14535,10 +14535,10 @@
     "correct": 0,
     "explanation": "AG 304-06 identifies the nature of the crime, rehabilitation, relationship, and frequency/nature of contact as relevant factors.",
     "why": [
-      "Correct. AG 304-06 identifies the nature of the crime, rehabilitation, relationship, and frequency/nature of contact as relevant factors.",
-      "Incorrect. Only whether the person has ever been arrested. is not the rule in AG 304-06; the procedure requires The totality of circumstances, including crime type, rehabilitation, the relationship, and frequency and nature of contact..",
-      "Incorrect. Only whether the member and person are related. is not the rule in AG 304-06; the procedure requires The totality of circumstances, including crime type, rehabilitation, the relationship, and frequency and nature of contact..",
-      "Incorrect. An automatic prohibition whenever the person has any criminal history. is not the rule in AG 304-06; the procedure requires The totality of circumstances, including crime type, rehabilitation, the relationship, and frequency and nature of contact.."
+      "Correct. The procedure calls for considering the totality of circumstances, including the nature of the prior crime, rehabilitation, the relationship, and the frequency and nature of contact; it is not an automatic ban based solely on criminal history.",
+      "Incorrect. An arrest record alone does not resolve the issue; the procedure identifies several circumstances that must be considered.",
+      "Incorrect. The relationship is one factor, but the procedure also considers the person's prior conduct, rehabilitation, and the frequency and nature of contact.",
+      "Incorrect. The procedure does not establish an automatic prohibition for every person with any criminal history; it requires a totality-of-circumstances assessment."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 304-06; effective revision checked."
