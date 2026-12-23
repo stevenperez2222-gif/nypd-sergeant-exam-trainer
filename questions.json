@@ -18943,17 +18943,17 @@
     "difficulty": "Hard",
     "prompt": "A member assigned to signal the command does not comply. The switchboard operator has no specific time interval in the procedure and is unsure whether the member's delay has become unreasonable. Which action is expressly required once the member has failed to signal within a reasonable time?",
     "choices": [
-      "Notify the desk officer.",
       "Notify the commanding officer and Patrol Borough command simultaneously.",
       "Enter the failure in the Outgoing Toll Calls record and wait until the member returns.",
+      "Notify the desk officer.",
       "Dispatch another patrol unit to locate the member before making any notification."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "PG 202-14, step 6, requires the telephone switchboard operator to notify the desk officer when a member required to signal fails to comply within a reasonable time. The procedure does not set a fixed minute threshold or substitute a different recipient.",
     "why": [
-      "Correct. The desk officer is the specified notification recipient once the reasonable-time condition is met.",
       "Incorrect. Step 6 specifies the desk officer, not simultaneous notification to the CO and Patrol Borough command.",
       "Incorrect. The procedure does not direct the operator to use the Outgoing Toll Calls record or defer notification until the member returns.",
+      "Correct. The desk officer is the specified notification recipient once the reasonable-time condition is met.",
       "Incorrect. Step 6 requires notifying the desk officer; it does not make a separate dispatch/search action a prerequisite."
     ],
     "reviewStatus": "source-reviewed",
@@ -19064,17 +19064,17 @@
     "prompt": "A command has a civilian member available to perform telephone switchboard duties. A supervisor states that PG 202-14 requires a civilian operator without exception, regardless of feasibility or command circumstances. Which interpretation is correct?",
     "choices": [
       "The procedure establishes an absolute requirement that only a civilian may serve as operator.",
-      "The procedure states that a civilian member will be assigned as operator when feasible; it does not phrase the staffing note as an unconditional rule without regard to feasibility.",
       "The procedure requires a uniformed member to serve as operator whenever a civilian is available.",
-      "The procedure leaves the staffing decision entirely to the telephone operator and contains no civilian staffing preference."
+      "The procedure leaves the staffing decision entirely to the telephone operator and contains no civilian staffing preference.",
+      "The procedure states that a civilian member will be assigned as operator when feasible; it does not phrase the staffing note as an unconditional rule without regard to feasibility."
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": "The note following PG 202-14 states: “A civilian member of the service will be assigned as the telephone switchboard operator, when feasible.” The qualification “when feasible” is part of the rule and should not be omitted or converted into an absolute requirement.",
     "why": [
       "Incorrect. The procedure expressly qualifies the civilian assignment with “when feasible.”",
-      "Correct. It preserves the exact qualification in the staffing note without turning it into an unconditional requirement.",
       "Incorrect. This reverses the stated preference for a civilian operator when feasible.",
-      "Incorrect. The procedure does contain a civilian staffing note, and the decision is not assigned to the operator."
+      "Incorrect. The procedure does contain a civilian staffing note, and the decision is not assigned to the operator.",
+      "Correct. It preserves the exact qualification in the staffing note without turning it into an unconditional requirement."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, staffing note."
