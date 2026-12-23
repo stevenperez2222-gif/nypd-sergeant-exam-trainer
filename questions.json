@@ -12243,16 +12243,16 @@
     "difficulty": "Easy",
     "prompt": "A sergeant gives Officer Malik a lawful instruction while supervising the tour. What does AG 304-03 require?",
     "choices": [
-      "Obey the lawful order and instruction of the supervising officer.",
       "Follow the order only if repeated by the commanding officer.",
+      "Obey the lawful order and instruction of the supervising officer.",
       "Disregard the order if it differs from the officer's usual assignment.",
       "Seek written approval from the duty captain before complying."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "AG 304-03 directs members to obey lawful orders and instructions of supervising officers.",
     "why": [
-      "Correct. AG 304-03 directs members to obey lawful orders and instructions of supervising officers.",
       "Incorrect. A second order from the commanding officer is not required.",
+      "Correct. AG 304-03 directs members to obey lawful orders and instructions of supervising officers.",
       "Incorrect. Assignment preferences do not excuse disobedience to a lawful order.",
       "Incorrect. The procedure does not impose a written-approval prerequisite."
     ],
@@ -12291,18 +12291,18 @@
     "difficulty": "Medium",
     "prompt": "A sergeant is temporarily assigned to perform the duties of a lieutenant. Which rule applies under AG 304-03?",
     "choices": [
-      "The sergeant is governed by orders affecting the rank whose duties are being performed, unless otherwise indicated.",
       "The sergeant remains governed only by orders applicable to police officers.",
       "The sergeant may choose which rank's orders to follow.",
-      "The temporary assignment automatically suspends all rank-specific orders."
+      "The temporary assignment automatically suspends all rank-specific orders.",
+      "The sergeant is governed by orders affecting the rank whose duties are being performed, unless otherwise indicated."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "A member temporarily assigned to perform another rank's duties is governed by orders affecting that rank, except as otherwise indicated.",
     "why": [
-      "Correct. A member temporarily assigned to perform another rank's duties is governed by orders affecting that rank, except as otherwise indicated.",
       "Incorrect. The procedure expressly addresses temporary performance of another rank's duties.",
       "Incorrect. The procedure does not make compliance optional.",
-      "Incorrect. The procedure does not suspend rank-specific orders."
+      "Incorrect. The procedure does not suspend rank-specific orders.",
+      "Correct. A member temporarily assigned to perform another rank's duties is governed by orders affecting that rank, except as otherwise indicated."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for AG 304-03; source and effective date checked. Sergeant-level application."
@@ -12315,17 +12315,17 @@
     "difficulty": "Hard",
     "prompt": "A sergeant is assigned to participate in an internal disciplinary investigation and realizes the respondent is a close personal friend. What is the required immediate action under AG 304-06?",
     "choices": [
-      "Notify the commanding officer or executive officer immediately because the relationship may require recusal.",
       "Continue the investigation unless the respondent submits a written objection.",
       "Notify the respondent and allow the respondent to select another investigator.",
+      "Notify the commanding officer or executive officer immediately because the relationship may require recusal.",
       "Wait until the investigation is completed and disclose the relationship in the final report."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "AG 304-06 requires immediate notification to the commanding officer or executive officer when a familial or personal relationship is discovered that may require recusal.",
     "why": [
-      "Correct. AG 304-06 requires immediate notification to the commanding officer or executive officer when a familial or personal relationship is discovered that may require recusal.",
       "Incorrect. The conflict must be disclosed promptly; respondent objection is not a prerequisite.",
       "Incorrect. The respondent does not select the investigator.",
+      "Correct. AG 304-06 requires immediate notification to the commanding officer or executive officer when a familial or personal relationship is discovered that may require recusal.",
       "Incorrect. Disclosure is required immediately, not deferred."
     ],
     "reviewStatus": "source-reviewed",
@@ -12339,16 +12339,16 @@
     "difficulty": "Medium",
     "prompt": "A uniformed member reports for duty wearing personally owned smart glasses with video and audio recording capability. The device is not approved for Department use. What does AG 304-06 prohibit?",
     "choices": [
-      "Wearing or possessing the device while on duty, performing or representing official capacity, or within Department facilities or vehicles.",
       "Wearing the device only while inside a stationhouse.",
+      "Wearing or possessing the device while on duty, performing or representing official capacity, or within Department facilities or vehicles.",
       "Using the device only while interacting with the public.",
       "Possessing the device only when assigned to patrol."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "AG 304-06 prohibits unauthorized video-, photographic-, audio-, live-streaming-, or data-transmission-capable eyewear or head/body-mounted devices in the listed duty and Department settings.",
     "why": [
-      "Correct. AG 304-06 prohibits unauthorized video-, photographic-, audio-, live-streaming-, or data-transmission-capable eyewear or head/body-mounted devices in the listed duty and Department settings.",
       "Incorrect. The restriction also applies while on duty and in official capacity, not just inside a stationhouse.",
+      "Correct. AG 304-06 prohibits unauthorized video-, photographic-, audio-, live-streaming-, or data-transmission-capable eyewear or head/body-mounted devices in the listed duty and Department settings.",
       "Incorrect. The prohibition is not limited to public interactions.",
       "Incorrect. The rule is not limited to patrol assignments."
     ],
@@ -12387,18 +12387,18 @@
     "difficulty": "Easy",
     "prompt": "A newly assigned patrol officer has not completed Department training for a less-lethal device. What does AG 305-08 require before the officer carries that device?",
     "choices": [
-      "The officer must be properly trained by the Department.",
       "The officer may carry it after receiving a briefing from a partner.",
       "The officer may carry it if the desk officer approves verbally.",
-      "The officer may carry it after completing one tour of patrol."
+      "The officer may carry it after completing one tour of patrol.",
+      "The officer must be properly trained by the Department."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "AG 305-08 states firearms, body-worn cameras, and less-lethal devices are carried only when the member is properly trained by the Department.",
     "why": [
-      "Correct. AG 305-08 states firearms, body-worn cameras, and less-lethal devices are carried only when the member is properly trained by the Department.",
       "Incorrect. A partner briefing is not a substitute for Department training.",
       "Incorrect. Verbal approval does not replace training.",
-      "Incorrect. Completing a tour does not establish qualification."
+      "Incorrect. Completing a tour does not establish qualification.",
+      "Correct. AG 305-08 states firearms, body-worn cameras, and less-lethal devices are carried only when the member is properly trained by the Department."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for AG 305-08; source and effective date checked. Sergeant-level application."
@@ -12411,17 +12411,17 @@
     "difficulty": "Easy",
     "prompt": "During roll call, a sergeant notices an officer's assigned Department smartphone is not charged. Which equipment requirement applies?",
     "choices": [
-      "The assigned Department smartphone must be charged.",
       "The smartphone is required only when the officer is assigned to a vehicle.",
       "A personal phone may replace the assigned phone for the tour.",
+      "The assigned Department smartphone must be charged.",
       "The phone may remain uncharged if the officer has a portable radio."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "AG 305-08 lists the assigned Department smartphone, charged, as equipment to be carried on the person.",
     "why": [
-      "Correct. AG 305-08 lists the assigned Department smartphone, charged, as equipment to be carried on the person.",
       "Incorrect. The requirement is not limited to vehicle assignments.",
       "Incorrect. A personal phone is not identified as a substitute.",
+      "Correct. AG 305-08 lists the assigned Department smartphone, charged, as equipment to be carried on the person.",
       "Incorrect. The portable radio does not replace the smartphone requirement."
     ],
     "reviewStatus": "source-reviewed",
@@ -12435,16 +12435,16 @@
     "difficulty": "Medium",
     "prompt": "A patrol officer reports without Right to Know Business Cards. Which statement best reflects AG 305-08?",
     "choices": [
-      "An appropriate amount of both types of Right to Know Business Cards is required equipment.",
       "Only supervisors are required to carry the cards.",
+      "An appropriate amount of both types of Right to Know Business Cards is required equipment.",
       "The cards are required only when conducting an arrest.",
       "The cards may be kept at the command rather than carried."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "AG 305-08 requires an appropriate amount of both RIGHT TO KNOW BUSINESS CARDS (PD142-012) and RIGHT TO KNOW BUSINESS CARDS - GENERAL (PD142-013).",
     "why": [
-      "Correct. AG 305-08 requires an appropriate amount of both RIGHT TO KNOW BUSINESS CARDS (PD142-012) and RIGHT TO KNOW BUSINESS CARDS - GENERAL (PD142-013).",
       "Incorrect. The provision applies to uniformed patrol members, not only supervisors.",
+      "Correct. AG 305-08 requires an appropriate amount of both RIGHT TO KNOW BUSINESS CARDS (PD142-012) and RIGHT TO KNOW BUSINESS CARDS - GENERAL (PD142-013).",
       "Incorrect. The requirement is not limited to arrests.",
       "Incorrect. The procedure lists the cards as equipment on the person."
     ],
@@ -12483,18 +12483,18 @@
     "difficulty": "Medium",
     "prompt": "A uniformed member below captain is assigned to enforcement duties. Which item must be readily available under AG 305-08?",
     "choices": [
-      "A sufficient amount of summonses.",
       "A second set of handcuffs in every case.",
       "A personal laptop for report writing.",
-      "A spare Department smartphone."
+      "A spare Department smartphone.",
+      "A sufficient amount of summonses."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "AG 305-08 requires a sufficient amount of summonses to be readily available for members below captain assigned to enforcement duties.",
     "why": [
-      "Correct. AG 305-08 requires a sufficient amount of summonses to be readily available for members below captain assigned to enforcement duties.",
       "Incorrect. A second set of handcuffs is optional, not mandatory.",
       "Incorrect. A personal laptop is not listed in this requirement.",
-      "Incorrect. A spare smartphone is not listed as required equipment."
+      "Incorrect. A spare smartphone is not listed as required equipment.",
+      "Correct. AG 305-08 requires a sufficient amount of summonses to be readily available for members below captain assigned to enforcement duties."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for AG 305-08; source and effective date checked. Sergeant-level application."
@@ -12507,17 +12507,17 @@
     "difficulty": "Easy",
     "prompt": "A sergeant observes a rule violation by a police officer and considers recommending command discipline. What rank relationship is required by AG 318-02?",
     "choices": [
-      "The supervisor must be at least one rank above the violator.",
       "The supervisor must be at least two ranks above the violator.",
       "The supervisor must hold the rank of lieutenant or higher.",
+      "The supervisor must be at least one rank above the violator.",
       "Any member may recommend command discipline regardless of rank."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "AG 318-02 requires a supervisor recommending command discipline to be at least one rank above the violator.",
     "why": [
-      "Correct. AG 318-02 requires a supervisor recommending command discipline to be at least one rank above the violator.",
       "Incorrect. One rank above is the stated threshold.",
       "Incorrect. The procedure does not require a two-rank difference.",
+      "Correct. AG 318-02 requires a supervisor recommending command discipline to be at least one rank above the violator.",
       "Incorrect. A sergeant may satisfy the requirement for a police officer."
     ],
     "reviewStatus": "source-reviewed",
@@ -12531,16 +12531,16 @@
     "difficulty": "Medium",
     "prompt": "After observing a potential violation, what is the first action assigned to the supervisory member under AG 318-02?",
     "choices": [
-      "Conduct an investigation.",
       "Immediately impose a Schedule B penalty.",
+      "Conduct an investigation.",
       "Enter the matter in the command discipline log personally.",
       "Forward the allegation directly to the Police Commissioner."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "The supervisory member is directed first to conduct an investigation.",
     "why": [
-      "Correct. The supervisory member is directed first to conduct an investigation.",
       "Incorrect. The procedure assigns investigation before the commanding/executive officer determines disposition.",
+      "Correct. The supervisory member is directed first to conduct an investigation.",
       "Incorrect. The desk officer makes the required log entries.",
       "Incorrect. The procedure routes the report to the subject member's commanding officer."
     ],
@@ -12579,18 +12579,18 @@
     "difficulty": "Easy",
     "prompt": "Who makes the required entries in the COMMAND DISCIPLINE LOG under AG 318-02?",
     "choices": [
-      "The desk officer.",
       "The investigating supervisor only.",
       "The subject member.",
-      "The next higher command's executive officer."
+      "The next higher command's executive officer.",
+      "The desk officer."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "AG 318-02 assigns the required COMMAND DISCIPLINE LOG entries to the desk officer.",
     "why": [
-      "Correct. AG 318-02 assigns the required COMMAND DISCIPLINE LOG entries to the desk officer.",
       "Incorrect. The supervisor obtains the serial number and submits the report; the desk officer makes the log entries.",
       "Incorrect. The subject member has no log-entry role in this step.",
-      "Incorrect. The procedure identifies the desk officer of the subject member's command."
+      "Incorrect. The procedure identifies the desk officer of the subject member's command.",
+      "Correct. AG 318-02 assigns the required COMMAND DISCIPLINE LOG entries to the desk officer."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for AG 318-02; source and effective date checked. Sergeant-level application."
@@ -12603,17 +12603,17 @@
     "difficulty": "Hard",
     "prompt": "After receiving the report, what must the commanding/executive officer do under AG 318-02?",
     "choices": [
-      "Investigate whether the allegation is substantiated and determine whether the violation may be disposed of under command discipline.",
       "Automatically approve the recommended penalty without further review.",
       "Return the report to the supervisor for a final decision.",
+      "Investigate whether the allegation is substantiated and determine whether the violation may be disposed of under command discipline.",
       "Forward every allegation for formal charges regardless of findings."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "AG 318-02 directs the commanding/executive officer to investigate substantiation and determine whether a substantiated violation may be handled through command discipline.",
     "why": [
-      "Correct. AG 318-02 directs the commanding/executive officer to investigate substantiation and determine whether a substantiated violation may be handled through command discipline.",
       "Incorrect. The procedure requires an independent review and determination.",
       "Incorrect. The final determination belongs to the commanding/executive officer, not solely the supervisor.",
+      "Correct. AG 318-02 directs the commanding/executive officer to investigate substantiation and determine whether a substantiated violation may be handled through command discipline.",
       "Incorrect. The procedure expressly allows command discipline when authorized."
     ],
     "reviewStatus": "source-reviewed",
@@ -12627,16 +12627,16 @@
     "difficulty": "Medium",
     "prompt": "Two police officers appointed on the same date from different exams are selecting vacation. Which factor determines seniority under AG 324-01?",
     "choices": [
-      "The officer hired from the older exam has seniority.",
       "The officer with the higher shield number has seniority.",
+      "The officer hired from the older exam has seniority.",
       "The officer with the earlier date of birth has seniority.",
       "The officer with more overtime hours has seniority."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "For members with the same appointment date, AG 324-01 uses exam numbers; the member hired from the older exam has seniority.",
     "why": [
-      "Correct. For members with the same appointment date, AG 324-01 uses exam numbers; the member hired from the older exam has seniority.",
       "Incorrect. Shield number is not the stated tie-breaker.",
+      "Correct. For members with the same appointment date, AG 324-01 uses exam numbers; the member hired from the older exam has seniority.",
       "Incorrect. Date of birth is not the stated tie-breaker.",
       "Incorrect. Overtime hours do not determine vacation seniority."
     ],
@@ -12675,18 +12675,18 @@
     "difficulty": "Easy",
     "prompt": "A sergeant asks how supervisors' vacation selections are prioritized. Which standard applies under AG 324-01?",
     "choices": [
-      "Seniority in rank.",
       "Date of appointment as a police officer.",
       "Exam number from the original police officer exam.",
-      "Total years of Department service, regardless of rank."
+      "Total years of Department service, regardless of rank.",
+      "Seniority in rank."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "AG 324-01 bases vacation selections for supervisors on seniority in rank.",
     "why": [
-      "Correct. AG 324-01 bases vacation selections for supervisors on seniority in rank.",
       "Incorrect. Appointment date to police officer rank is the rule for officers and detectives.",
       "Incorrect. Exam numbers are used for officer/detective tie-breaking, not supervisor selection.",
-      "Incorrect. The procedure specifies seniority in rank."
+      "Incorrect. The procedure specifies seniority in rank.",
+      "Correct. AG 324-01 bases vacation selections for supervisors on seniority in rank."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for AG 324-01; source and effective date checked. Sergeant-level application."
@@ -12699,17 +12699,17 @@
     "difficulty": "Medium",
     "prompt": "A command is planning vacation selections for police officers and detectives. What is the maximum percentage permitted to take vacation at the same time under AG 324-01?",
     "choices": [
-      "12%.",
       "10%.",
       "15%.",
+      "12%.",
       "20%."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "AG 324-01 states that no more than 12% of police officers and detectives may be permitted to take vacation at the same time.",
     "why": [
-      "Correct. AG 324-01 states that no more than 12% of police officers and detectives may be permitted to take vacation at the same time.",
       "Incorrect. The stated cap is 12%, not 10%.",
       "Incorrect. The stated cap is 12%, not 15%.",
+      "Correct. AG 324-01 states that no more than 12% of police officers and detectives may be permitted to take vacation at the same time.",
       "Incorrect. The stated cap is 12%, not 20%."
     ],
     "reviewStatus": "source-reviewed",
@@ -12723,16 +12723,16 @@
     "difficulty": "Medium",
     "prompt": "Uniformed patrol command staff and members performing special tours ask whether they select vacation with the rest of the command. What does AG 324-01 provide?",
     "choices": [
-      "They select vacation separately from other uniformed members of the command.",
       "They must select vacation after all other members.",
+      "They select vacation separately from other uniformed members of the command.",
       "They select vacation solely by shield number.",
       "They are excluded from vacation selection."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "AG 324-01 provides that staff members of uniformed patrol commands and uniformed members performing special tours select vacation separately from other uniformed members of the command.",
     "why": [
-      "Correct. AG 324-01 provides that staff members of uniformed patrol commands and uniformed members performing special tours select vacation separately from other uniformed members of the command.",
       "Incorrect. The procedure calls for separate selection, not a later combined selection.",
+      "Correct. AG 324-01 provides that staff members of uniformed patrol commands and uniformed members performing special tours select vacation separately from other uniformed members of the command.",
       "Incorrect. Shield number is not the stated method.",
       "Incorrect. The procedure does not exclude these members."
     ],
@@ -12771,18 +12771,18 @@
     "difficulty": "Hard",
     "prompt": "A sergeant seeks an assignment to the Intelligence Division through the career path in AG 329-14. What is the board's role?",
     "choices": [
-      "Screen and select highly motivated supervisors with the skills and potential for the specialized assignments.",
       "Guarantee assignment to any applicant with a minimum number of years on the job.",
       "Select only members recommended by their union representative.",
-      "Approve applications solely in order of submission."
+      "Approve applications solely in order of submission.",
+      "Screen and select highly motivated supervisors with the skills and potential for the specialized assignments."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "The Supervisory Assignment Board screens and selects supervisors based on motivation, skills, and potential for the covered assignments.",
     "why": [
-      "Correct. The Supervisory Assignment Board screens and selects supervisors based on motivation, skills, and potential for the covered assignments.",
       "Incorrect. The process is selective and does not guarantee placement based on tenure.",
       "Incorrect. Union recommendation is not the stated selection standard.",
-      "Incorrect. The procedure describes evaluation of records and suitability, not first-come order."
+      "Incorrect. The procedure describes evaluation of records and suitability, not first-come order.",
+      "Correct. The Supervisory Assignment Board screens and selects supervisors based on motivation, skills, and potential for the covered assignments."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for AG 329-14; source and effective date checked. Sergeant-level application."
@@ -12795,17 +12795,17 @@
     "difficulty": "Medium",
     "prompt": "Under AG 329-14, from which pool may the covered bureaus/divisions select new supervisors?",
     "choices": [
-      "Only supervisors approved by the Supervisory Assignment Board.",
       "Any supervisor who submits a transfer request.",
       "Only supervisors with a prior detective assignment.",
+      "Only supervisors approved by the Supervisory Assignment Board.",
       "Any supervisor whose commanding officer approves the request."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "The covered units may select new supervisors only from among those approved by the Supervisory Assignment Board.",
     "why": [
-      "Correct. The covered units may select new supervisors only from among those approved by the Supervisory Assignment Board.",
       "Incorrect. Submitting a request alone is not enough.",
       "Incorrect. Prior detective assignment is not an absolute prerequisite.",
+      "Correct. The covered units may select new supervisors only from among those approved by the Supervisory Assignment Board.",
       "Incorrect. A command recommendation does not replace board approval."
     ],
     "reviewStatus": "source-reviewed",
@@ -12819,16 +12819,16 @@
     "difficulty": "Medium",
     "prompt": "A lieutenant begins the AG 329-14 career-path application. Which form is identified for the application?",
     "choices": [
-      "CAREER PROGRAM APPLICATION FOR TRANSFER OF SERGEANT/LIEUTENANT (PD406-1416).",
       "PERSONNEL CHANGE REPORT (PD407-150).",
+      "CAREER PROGRAM APPLICATION FOR TRANSFER OF SERGEANT/LIEUTENANT (PD406-1416).",
       "SUPERVISOR'S COMPLAINT REPORT (PD468-123).",
       "REQUEST FOR TRANSFER (PD406-140)."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "AG 329-14 directs the member to prepare the CAREER PROGRAM APPLICATION FOR TRANSFER OF SERGEANT/LIEUTENANT (PD406-1416).",
     "why": [
-      "Correct. AG 329-14 directs the member to prepare the CAREER PROGRAM APPLICATION FOR TRANSFER OF SERGEANT/LIEUTENANT (PD406-1416).",
       "Incorrect. The procedure identifies PD406-1416 specifically.",
+      "Correct. AG 329-14 directs the member to prepare the CAREER PROGRAM APPLICATION FOR TRANSFER OF SERGEANT/LIEUTENANT (PD406-1416).",
       "Incorrect. PD407-150 is not the form identified here.",
       "Incorrect. PD468-123 is a command discipline report."
     ],
@@ -12867,18 +12867,18 @@
     "difficulty": "Medium",
     "prompt": "Officer Rivera is injured while performing police duty. What should the officer do under AG 330-03?",
     "choices": [
-      "Request a supervisor to respond and notify the desk officer of the circumstances and witness information.",
       "Leave the scene immediately and submit a report at the end of tour.",
       "Ask a witness to notify the commanding officer instead of contacting the desk officer.",
-      "Wait for EMS to complete its paperwork before requesting a supervisor."
+      "Wait for EMS to complete its paperwork before requesting a supervisor.",
+      "Request a supervisor to respond and notify the desk officer of the circumstances and witness information."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "AG 330-03 directs the member to request a supervisor, notify the desk officer of the circumstances and witness names/addresses, and ask witnesses to await the supervisor.",
     "why": [
-      "Correct. AG 330-03 directs the member to request a supervisor, notify the desk officer of the circumstances and witness names/addresses, and ask witnesses to await the supervisor.",
       "Incorrect. The member remains unless medical attention or further police action requires departure.",
       "Incorrect. Direct notification to the desk officer is required.",
-      "Incorrect. The supervisor should be requested promptly."
+      "Incorrect. The supervisor should be requested promptly.",
+      "Correct. AG 330-03 directs the member to request a supervisor, notify the desk officer of the circumstances and witness names/addresses, and ask witnesses to await the supervisor."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for AG 330-03; source and effective date checked. Sergeant-level application."
@@ -12891,17 +12891,17 @@
     "difficulty": "Medium",
     "prompt": "An injured officer is at the scene of a line-of-duty injury and does not require hospitalization or medical attention. No further police action is necessary. What does AG 330-03 direct?",
     "choices": [
-      "Remain at the scene.",
       "Leave once the desk officer has been notified.",
       "Return to the command and complete the report there.",
+      "Remain at the scene.",
       "Leave after obtaining one witness's telephone number."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "AG 330-03 directs the member to remain at the scene unless hospitalization/medical attention is required or further police action is necessary.",
     "why": [
-      "Correct. AG 330-03 directs the member to remain at the scene unless hospitalization/medical attention is required or further police action is necessary.",
       "Incorrect. Notification alone is not an exception.",
       "Incorrect. The procedure does not direct departure for report preparation.",
+      "Correct. AG 330-03 directs the member to remain at the scene unless hospitalization/medical attention is required or further police action is necessary.",
       "Incorrect. Obtaining one witness's number is not a listed exception."
     ],
     "reviewStatus": "source-reviewed",
@@ -12915,16 +12915,16 @@
     "difficulty": "Hard",
     "prompt": "An NYPD member sustains a line-of-duty injury while outside New York City. Which immediate notifications are required under AG 330-03?",
     "choices": [
-      "Notify local police authorities and the Operations Unit immediately.",
       "Notify only the member's precinct desk officer after returning to New York City.",
+      "Notify local police authorities and the Operations Unit immediately.",
       "Notify only the Operations Unit by the end of the next tour.",
       "Notify the local hospital and media relations office."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "AG 330-03 requires immediate notification of local police authorities and the Operations Unit for an out-of-city line-of-duty injury.",
     "why": [
-      "Correct. AG 330-03 requires immediate notification of local police authorities and the Operations Unit for an out-of-city line-of-duty injury.",
       "Incorrect. The requirement is immediate and includes local police authorities.",
+      "Correct. AG 330-03 requires immediate notification of local police authorities and the Operations Unit for an out-of-city line-of-duty injury.",
       "Incorrect. The procedure does not permit delaying the Operations Unit notification.",
       "Incorrect. The specified recipients are local police authorities and Operations Unit."
     ],
@@ -12963,18 +12963,18 @@
     "difficulty": "Hard",
     "prompt": "A sergeant is the investigating supervisor for a line-of-duty injury. Absent exceptional circumstances, when must the supervisor review and electronically sign the Line of Duty Injury Report?",
     "choices": [
-      "Prior to completion of the supervisor's tour.",
       "Within 24 hours after the tour.",
       "Before the injured member leaves the hospital.",
-      "At the next monthly command review."
+      "At the next monthly command review.",
+      "Prior to completion of the supervisor's tour."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "AG 330-03 directs the investigating supervisor to review the report and electronically sign it prior to completion of tour, absent exceptional circumstances.",
     "why": [
-      "Correct. AG 330-03 directs the investigating supervisor to review the report and electronically sign it prior to completion of tour, absent exceptional circumstances.",
       "Incorrect. The stated deadline is before completion of tour.",
       "Incorrect. The procedure does not set a 24-hour deadline for this sign-off.",
-      "Incorrect. Hospital discharge is not the stated deadline."
+      "Incorrect. Hospital discharge is not the stated deadline.",
+      "Correct. AG 330-03 directs the investigating supervisor to review the report and electronically sign it prior to completion of tour, absent exceptional circumstances."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for AG 330-03; source and effective date checked. Sergeant-level application."
@@ -12987,17 +12987,17 @@
     "difficulty": "Easy",
     "prompt": "What is the minimum evaluation frequency for uniformed sergeants and lieutenants under AG 331-05?",
     "choices": [
-      "At least once each year.",
       "Once every two years.",
       "Only when promoted.",
+      "At least once each year.",
       "Only when the commanding officer requests one."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "AG 331-05 is intended to ensure each uniformed sergeant and lieutenant is evaluated at least once each year.",
     "why": [
-      "Correct. AG 331-05 is intended to ensure each uniformed sergeant and lieutenant is evaluated at least once each year.",
       "Incorrect. The procedure requires annual evaluation.",
       "Incorrect. The interval is annual, not biennial.",
+      "Correct. AG 331-05 is intended to ensure each uniformed sergeant and lieutenant is evaluated at least once each year.",
       "Incorrect. Evaluation is not limited to promotion events."
     ],
     "reviewStatus": "source-reviewed",
@@ -13011,16 +13011,16 @@
     "difficulty": "Medium",
     "prompt": "A probationary sergeant has completed the fourth month of probation. When does AG 331-05 require the next scheduled probationary evaluation?",
     "choices": [
-      "At the tenth month.",
       "At the eighth month.",
+      "At the tenth month.",
       "At the twelfth month.",
       "Only at the sixteenth month."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "AG 331-05 requires probationary sergeant evaluations at the fourth and tenth months; a sixteenth-month evaluation is required only if probation is extended.",
     "why": [
-      "Correct. AG 331-05 requires probationary sergeant evaluations at the fourth and tenth months; a sixteenth-month evaluation is required only if probation is extended.",
       "Incorrect. The next standard evaluation is at month ten.",
+      "Correct. AG 331-05 requires probationary sergeant evaluations at the fourth and tenth months; a sixteenth-month evaluation is required only if probation is extended.",
       "Incorrect. Month eight is not the stated schedule.",
       "Incorrect. Month twelve is not the stated schedule."
     ],
@@ -13059,18 +13059,18 @@
     "difficulty": "Medium",
     "prompt": "A sergeant being evaluated is assigned as a precinct detective squad supervisor. What additional action is required of the rater under AG 331-05?",
     "choices": [
-      "Confer with the commanding officer and record the conferral in the Overall Rater's Comments section.",
       "Obtain a written evaluation from every detective squad member.",
       "Have the desk officer complete the evaluation instead.",
-      "Submit the evaluation directly to the Chief of Detectives for rating."
+      "Submit the evaluation directly to the Chief of Detectives for rating.",
+      "Confer with the commanding officer and record the conferral in the Overall Rater's Comments section."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "AG 331-05 requires the rater to confer with the commanding officer for sergeants/lieutenants assigned as precinct detective squad supervisors/commanders and record the conferral in Overall Rater's Comments.",
     "why": [
-      "Correct. AG 331-05 requires the rater to confer with the commanding officer for sergeants/lieutenants assigned as precinct detective squad supervisors/commanders and record the conferral in Overall Rater's Comments.",
       "Incorrect. The procedure specifies a conferral with the commanding officer, not every squad member.",
       "Incorrect. The rater retains responsibility for the evaluation.",
-      "Incorrect. The desk officer is not assigned as rater by this provision."
+      "Incorrect. The desk officer is not assigned as rater by this provision.",
+      "Correct. AG 331-05 requires the rater to confer with the commanding officer for sergeants/lieutenants assigned as precinct detective squad supervisors/commanders and record the conferral in Overall Rater's Comments."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for AG 331-05; source and effective date checked. Sergeant-level application."
@@ -13083,17 +13083,17 @@
     "difficulty": "Easy",
     "prompt": "Who reviews and signs the evaluation under AG 331-05?",
     "choices": [
-      "The reviewer.",
       "The ratee's desk officer.",
       "The training sergeant in every case.",
+      "The reviewer.",
       "The next higher borough command."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "AG 331-05 assigns review and signature of the evaluation to the reviewer.",
     "why": [
-      "Correct. AG 331-05 assigns review and signature of the evaluation to the reviewer.",
       "Incorrect. The procedure identifies the reviewer for this step.",
       "Incorrect. The desk officer is not assigned this responsibility.",
+      "Correct. AG 331-05 assigns review and signature of the evaluation to the reviewer.",
       "Incorrect. The training sergeant is not the universal reviewer."
     ],
     "reviewStatus": "source-reviewed",
@@ -13107,16 +13107,16 @@
     "difficulty": "Medium",
     "prompt": "A member voluntarily reports suspected corruption and later alleges a retaliatory transfer. Which principle governs under AG 332-14?",
     "choices": [
-      "Retaliation against a member for voluntarily providing information about misconduct or corruption will not be tolerated.",
       "Only dismissal or demotion can qualify as retaliation.",
+      "Retaliation against a member for voluntarily providing information about misconduct or corruption will not be tolerated.",
       "Protection applies only when the report is made to an outside agency.",
       "A transfer can never constitute retaliation."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "AG 332-14 states retaliation for voluntarily providing information regarding misconduct or corruption will not be tolerated and includes unwanted transfers or assignments among protected interests.",
     "why": [
-      "Correct. AG 332-14 states retaliation for voluntarily providing information regarding misconduct or corruption will not be tolerated and includes unwanted transfers or assignments among protected interests.",
       "Incorrect. The definition is broader than dismissal or demotion.",
+      "Correct. AG 332-14 states retaliation for voluntarily providing information regarding misconduct or corruption will not be tolerated and includes unwanted transfers or assignments among protected interests.",
       "Incorrect. The procedure addresses voluntary reporting within the Department context.",
       "Incorrect. The definition specifically includes certain transfers and assignments."
     ],
@@ -13155,18 +13155,18 @@
     "difficulty": "Easy",
     "prompt": "A member believes they are being retaliated against for voluntarily reporting misconduct. What does AG 332-14 direct the member to do?",
     "choices": [
-      "Notify the Internal Affairs Bureau Command Center.",
       "Notify only the union delegate.",
       "Submit a complaint to the precinct desk officer and take no further action.",
-      "Wait for an annual performance review before reporting."
+      "Wait for an annual performance review before reporting.",
+      "Notify the Internal Affairs Bureau Command Center."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "AG 332-14 directs the member concerned to notify the Internal Affairs Bureau Command Center.",
     "why": [
-      "Correct. AG 332-14 directs the member concerned to notify the Internal Affairs Bureau Command Center.",
       "Incorrect. The procedure names the IAB Command Center as recipient.",
       "Incorrect. The union is not the designated recipient in this step.",
-      "Incorrect. The required notification is to IAB Command Center."
+      "Incorrect. The required notification is to IAB Command Center.",
+      "Correct. AG 332-14 directs the member concerned to notify the Internal Affairs Bureau Command Center."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for AG 332-14; source and effective date checked. Sergeant-level application."
@@ -13179,17 +13179,17 @@
     "difficulty": "Hard",
     "prompt": "A unit receives a retaliation allegation from a member. What confidentiality obligation applies under AG 332-14?",
     "choices": [
-      "Make reasonable efforts to protect the anonymity and confidentiality of the employee making the allegation.",
       "Disclose the employee's identity to all command personnel as a matter of routine.",
       "Protect identity only if the member requests it in writing.",
+      "Make reasonable efforts to protect the anonymity and confidentiality of the employee making the allegation.",
       "Release the member's identity to the subject immediately."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "AG 332-14 requires the unit receiving notification to make reasonable efforts to protect the employee's anonymity and confidentiality.",
     "why": [
-      "Correct. AG 332-14 requires the unit receiving notification to make reasonable efforts to protect the employee's anonymity and confidentiality.",
       "Incorrect. The procedure requires reasonable protective efforts, not broad disclosure.",
       "Incorrect. The obligation is not conditioned on a written request.",
+      "Correct. AG 332-14 requires the unit receiving notification to make reasonable efforts to protect the employee's anonymity and confidentiality.",
       "Incorrect. Immediate disclosure is inconsistent with the confidentiality requirement."
     ],
     "reviewStatus": "source-reviewed",
@@ -13203,16 +13203,16 @@
     "difficulty": "Medium",
     "prompt": "After a member notifies a unit of alleged retaliation, what must the receiving unit do under AG 332-14?",
     "choices": [
-      "Notify the Internal Affairs Bureau and forward all pertinent information.",
       "Refer the matter to the subject's immediate supervisor only.",
+      "Notify the Internal Affairs Bureau and forward all pertinent information.",
       "Close the matter if no written complaint form is attached.",
       "Forward only the member's name without supporting details."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "AG 332-14 directs the unit receiving notification to notify IAB and forward all pertinent information.",
     "why": [
-      "Correct. AG 332-14 directs the unit receiving notification to notify IAB and forward all pertinent information.",
       "Incorrect. The procedure requires IAB notification and pertinent information.",
+      "Correct. AG 332-14 directs the unit receiving notification to notify IAB and forward all pertinent information.",
       "Incorrect. The procedure does not limit notification to the subject's supervisor.",
       "Incorrect. A written form is not stated as a condition to forwarding."
     ],
@@ -13251,18 +13251,18 @@
     "difficulty": "Medium",
     "prompt": "An officer arrests a person for an offense that had not previously been reported. What term does PG 207-01 use for this arrest?",
     "choices": [
-      "Pick-up arrest.",
       "Follow-up arrest.",
       "Exceptional clearance.",
-      "Complaint revision."
+      "Complaint revision.",
+      "Pick-up arrest."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "PG 207-01 defines a pick-up arrest as an arrest for an offense or juvenile delinquency not previously reported.",
     "why": [
-      "Correct. PG 207-01 defines a pick-up arrest as an arrest for an offense or juvenile delinquency not previously reported.",
       "Incorrect. This is the exact defined term.",
       "Incorrect. A follow-up arrest is not the term used in the definition.",
-      "Incorrect. Exceptional clearance is a case disposition."
+      "Incorrect. Exceptional clearance is a case disposition.",
+      "Correct. PG 207-01 defines a pick-up arrest as an arrest for an offense or juvenile delinquency not previously reported."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for PG 207-01; source and effective date checked. Sergeant-level application."
@@ -13275,17 +13275,17 @@
     "difficulty": "Hard",
     "prompt": "A complaint has been investigated, results were obtained in part, and no further results can be obtained. How may the case be classified under PG 207-07?",
     "choices": [
-      "Closed case.",
       "Active case.",
       "Unfounded case automatically.",
+      "Closed case.",
       "Voided complaint."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "PG 207-07 includes a complaint with partial results and no further obtainable results within the definition of a closed case.",
     "why": [
-      "Correct. PG 207-07 includes a complaint with partial results and no further obtainable results within the definition of a closed case.",
       "Incorrect. The procedure includes partial results when no further results can be obtained.",
       "Incorrect. An active case has not exhausted investigation or been classified closed.",
+      "Correct. PG 207-07 includes a complaint with partial results and no further obtainable results within the definition of a closed case.",
       "Incorrect. Partial results alone do not establish that the complaint was unfounded."
     ],
     "reviewStatus": "source-reviewed",
@@ -13299,16 +13299,16 @@
     "difficulty": "Medium",
     "prompt": "A complaint report was properly prepared, but later investigation establishes that the reported event did not occur as alleged. Which classification concept is distinct from voiding under PG 207-07?",
     "choices": [
-      "Unfounded case.",
       "Duplicate complaint.",
+      "Unfounded case.",
       "Pick-up arrest.",
       "Unrecorded complaint."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "PG 207-07 distinguishes an unfounded case, where the report should have been prepared but later information supports an unfounded disposition, from a voided complaint that should not have been prepared.",
     "why": [
-      "Correct. PG 207-07 distinguishes an unfounded case, where the report should have been prepared but later information supports an unfounded disposition, from a voided complaint that should not have been prepared.",
       "Incorrect. An unfounded case is the proper distinction described.",
+      "Correct. PG 207-07 distinguishes an unfounded case, where the report should have been prepared but later information supports an unfounded disposition, from a voided complaint that should not have been prepared.",
       "Incorrect. A duplicate complaint is a separate reporting issue.",
       "Incorrect. A pick-up arrest is an arrest for an unreported offense."
     ],
@@ -13347,18 +13347,18 @@
     "difficulty": "Hard",
     "prompt": "A finalized complaint report later requires adding a previously unreported stolen item. What report mechanism does PG 207-09 require?",
     "choices": [
-      "An Omniform Complaint Revision.",
       "A new unrelated complaint report without reference to the original.",
       "A handwritten activity log entry only.",
-      "A voiding of the original complaint in every case."
+      "A voiding of the original complaint in every case.",
+      "An Omniform Complaint Revision."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "PG 207-09 identifies additional stolen property not previously reported as a reason to prepare an Omniform Complaint Revision after the original complaint is finalized.",
     "why": [
-      "Correct. PG 207-09 identifies additional stolen property not previously reported as a reason to prepare an Omniform Complaint Revision after the original complaint is finalized.",
       "Incorrect. The procedure directs a revision tied to the finalized complaint.",
       "Incorrect. The added property belongs in a revision to the existing complaint.",
-      "Incorrect. A log entry alone does not replace the prescribed revision."
+      "Incorrect. A log entry alone does not replace the prescribed revision.",
+      "Correct. PG 207-09 identifies additional stolen property not previously reported as a reason to prepare an Omniform Complaint Revision after the original complaint is finalized."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for PG 207-09; source and effective date checked. Sergeant-level application."
@@ -13371,17 +13371,17 @@
     "difficulty": "Hard",
     "prompt": "A vehicle was reported stolen and a complaint report was properly prepared. Later, a tow company establishes that the vehicle had been legally towed. How does PG 207-09 distinguish this from a voided complaint?",
     "choices": [
-      "The case may be unfounded because the report should have been prepared, but later information changes the finding.",
       "The complaint must be voided because any recovery means the report was improper.",
       "The case is automatically cleared by arrest.",
+      "The case may be unfounded because the report should have been prepared, but later information changes the finding.",
       "The original complaint must remain active regardless of the new information."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "PG 207-09 explains that an unfounded case is one where the report should have been prepared but subsequent information leads to an unfounded determination; a voided case is one where the report should not have been prepared.",
     "why": [
-      "Correct. PG 207-09 explains that an unfounded case is one where the report should have been prepared but subsequent information leads to an unfounded determination; a voided case is one where the report should not have been prepared.",
       "Incorrect. This is the procedure's example of an unfounded case.",
       "Incorrect. A legally towed vehicle does not mean the initial report was improper when made.",
+      "Correct. PG 207-09 explains that an unfounded case is one where the report should have been prepared but subsequent information leads to an unfounded determination; a voided case is one where the report should not have been prepared.",
       "Incorrect. No arrest clearance is described."
     ],
     "reviewStatus": "source-reviewed",
@@ -13395,16 +13395,16 @@
     "difficulty": "Hard",
     "prompt": "An officer responds to an incident with facts suggesting a possible bias motivation. What supervisory sequence does PG 207-10 require?",
     "choices": [
-      "Request a patrol supervisor; the patrol supervisor requests the commanding officer/duty captain to respond and notifies the desk officer.",
       "Notify the desk officer only and allow the responding officer to decide whether it is a bias incident.",
+      "Request a patrol supervisor; the patrol supervisor requests the commanding officer/duty captain to respond and notifies the desk officer.",
       "Request the Hate Crimes Task Force directly without notifying a supervisor.",
       "Have the desk officer make the final bias determination before a supervisor responds."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "PG 207-10 directs the responding member to request a patrol supervisor when bias is suspected; the patrol supervisor requests the commanding officer/duty captain to respond and notifies the desk officer.",
     "why": [
-      "Correct. PG 207-10 directs the responding member to request a patrol supervisor when bias is suspected; the patrol supervisor requests the commanding officer/duty captain to respond and notifies the desk officer.",
       "Incorrect. The procedure calls for supervisor response and escalation.",
+      "Correct. PG 207-10 directs the responding member to request a patrol supervisor when bias is suspected; the patrol supervisor requests the commanding officer/duty captain to respond and notifies the desk officer.",
       "Incorrect. The responding officer does not bypass the required supervisory steps.",
       "Incorrect. The patrol supervisor and command/duty captain response are part of the procedure."
     ],
@@ -13443,18 +13443,18 @@
     "difficulty": "Hard",
     "prompt": "Following a possible bias incident, within what period must the commanding officer of the command concerned forward the comprehensive follow-up report on Typed Letterhead?",
     "choices": [
-      "Within ten days of the incident.",
       "Within 24 hours of the incident.",
       "Within five business days after the investigation is closed.",
-      "Within thirty calendar days of the incident."
+      "Within thirty calendar days of the incident.",
+      "Within ten days of the incident."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "PG 207-10 requires the command concerned's comprehensive follow-up report on Typed Letterhead within ten days of the incident.",
     "why": [
-      "Correct. PG 207-10 requires the command concerned's comprehensive follow-up report on Typed Letterhead within ten days of the incident.",
       "Incorrect. The procedure sets a ten-day deadline.",
       "Incorrect. Twenty-four hours is not the stated deadline for this report.",
-      "Incorrect. The deadline runs from the incident, not solely from closure."
+      "Incorrect. The deadline runs from the incident, not solely from closure.",
+      "Correct. PG 207-10 requires the command concerned's comprehensive follow-up report on Typed Letterhead within ten days of the incident."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for PG 207-10; source and effective date checked. Sergeant-level application."
@@ -13467,17 +13467,17 @@
     "difficulty": "Medium",
     "prompt": "Which person falls within PG 207-23's listed definition of a missing person?",
     "choices": [
-      "A person aged 65 or older who is missing from a New York residence.",
       "Any adult who is late returning from work, regardless of circumstances.",
       "Any person who leaves a public event without telling a friend.",
+      "A person aged 65 or older who is missing from a New York residence.",
       "Any person who refuses to disclose their destination."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "PG 207-23 includes a person 65 years of age or older who is missing from a New York residence in its definition.",
     "why": [
-      "Correct. PG 207-23 includes a person 65 years of age or older who is missing from a New York residence in its definition.",
       "Incorrect. Age 65 or older is an expressly listed category.",
       "Incorrect. Lateness alone is not one of the listed criteria.",
+      "Correct. PG 207-23 includes a person 65 years of age or older who is missing from a New York residence in its definition.",
       "Incorrect. Leaving an event without notifying a friend does not automatically meet the definition."
     ],
     "reviewStatus": "source-reviewed",
@@ -13491,16 +13491,16 @@
     "difficulty": "Medium",
     "prompt": "Under PG 209-07, a vehicle with no license plates has been left unattended on a public highway for more than six hours. How is it classified?",
     "choices": [
-      "Abandoned vehicle.",
       "Derelict vehicle only.",
+      "Abandoned vehicle.",
       "Stolen vehicle automatically.",
       "Improperly registered vehicle only."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "PG 209-07 defines a motor vehicle left unattended with no license plates for more than six hours on a highway or other public place as abandoned.",
     "why": [
-      "Correct. PG 209-07 defines a motor vehicle left unattended with no license plates for more than six hours on a highway or other public place as abandoned.",
       "Incorrect. This matches the abandoned-vehicle definition.",
+      "Correct. PG 209-07 defines a motor vehicle left unattended with no license plates for more than six hours on a highway or other public place as abandoned.",
       "Incorrect. Derelict describes a dilapidated or damaged condition, not simply missing plates.",
       "Incorrect. Missing plates do not automatically establish that the vehicle is stolen."
     ],
@@ -13539,18 +13539,18 @@
     "difficulty": "Medium",
     "prompt": "A vehicle is left unattended on another person's property without permission for 100 hours. Which PG 209-07 definition is implicated?",
     "choices": [
-      "Abandoned vehicle.",
       "Derelict vehicle.",
       "Recovered stolen vehicle.",
-      "Commercial vehicle."
+      "Commercial vehicle.",
+      "Abandoned vehicle."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "PG 209-07 includes a vehicle left on another person's property without permission for more than 96 hours in its abandoned-vehicle definition.",
     "why": [
-      "Correct. PG 209-07 includes a vehicle left on another person's property without permission for more than 96 hours in its abandoned-vehicle definition.",
       "Incorrect. One hundred hours exceeds the 96-hour threshold.",
       "Incorrect. Derelict requires a dilapidated or damaged condition.",
-      "Incorrect. No stolen status is established."
+      "Incorrect. No stolen status is established.",
+      "Correct. PG 209-07 includes a vehicle left on another person's property without permission for more than 96 hours in its abandoned-vehicle definition."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for PG 209-07; source and effective date checked. Sergeant-level application."
@@ -13563,17 +13563,17 @@
     "difficulty": "Easy",
     "prompt": "What does PG 209-07 mean by a 'highway' for purposes of the procedure?",
     "choices": [
-      "Any public roadway, street, or avenue.",
       "Only a limited-access expressway.",
       "Only a state-maintained road.",
+      "Any public roadway, street, or avenue.",
       "Any private driveway open to delivery vehicles."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "PG 209-07 defines highway as any public roadway, street, or avenue.",
     "why": [
-      "Correct. PG 209-07 defines highway as any public roadway, street, or avenue.",
       "Incorrect. This is the definition used in the procedure.",
       "Incorrect. The definition is broader than expressways.",
+      "Correct. PG 209-07 defines highway as any public roadway, street, or avenue.",
       "Incorrect. It is not limited to state-maintained roads."
     ],
     "reviewStatus": "source-reviewed",
@@ -13587,16 +13587,16 @@
     "difficulty": "Medium",
     "prompt": "A uniformed member observes an unoccupied vehicle illegally parked on a public highway. What is the subject of PG 209-07?",
     "choices": [
-      "The proper preparation of a parking summons and processing of related papers.",
       "The investigation of stolen vehicles only.",
+      "The proper preparation of a parking summons and processing of related papers.",
       "The towing of vehicles involved in collisions.",
       "The processing of criminal court summonses for moving violations."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "PG 209-07 governs the proper manner of preparing parking summonses and processing related papers for parking violations.",
     "why": [
-      "Correct. PG 209-07 governs the proper manner of preparing parking summonses and processing related papers for parking violations.",
       "Incorrect. This is the stated purpose.",
+      "Correct. PG 209-07 governs the proper manner of preparing parking summonses and processing related papers for parking violations.",
       "Incorrect. Stolen-vehicle investigations are addressed elsewhere.",
       "Incorrect. Collision towing is outside this procedure's stated purpose."
     ],
@@ -13635,18 +13635,18 @@
     "difficulty": "Hard",
     "prompt": "How far in advance must the written request/notification ordinarily be forwarded under PG 211-09?",
     "choices": [
-      "No later than 60 business days before the testimony or statement.",
       "No later than 30 calendar days before the appearance.",
       "At least 10 business days before the appearance.",
-      "Within five days after receiving the invitation."
+      "Within five days after receiving the invitation.",
+      "No later than 60 business days before the testimony or statement."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "PG 211-09 sets the ordinary submission deadline at no later than 60 business days before the date of testimony or statement.",
     "why": [
-      "Correct. PG 211-09 sets the ordinary submission deadline at no later than 60 business days before the date of testimony or statement.",
       "Incorrect. The stated period is 60 business days.",
       "Incorrect. The procedure does not use a 30-calendar-day period.",
-      "Incorrect. Ten business days is not the specified deadline."
+      "Incorrect. Ten business days is not the specified deadline.",
+      "Correct. PG 211-09 sets the ordinary submission deadline at no later than 60 business days before the date of testimony or statement."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for PG 211-09; source and effective date checked. Sergeant-level application."
@@ -13659,17 +13659,17 @@
     "difficulty": "Medium",
     "prompt": "Under PG 211-09, where are the original and copies of the request/notification sent?",
     "choices": [
-      "Original to the Police Commissioner direct; copy to the Police Commissioner through channels; copy to the Deputy Commissioner, Public Information direct.",
       "Original to the commanding officer; copies to the borough commander and desk officer.",
       "Original to the Legal Bureau; copies to Internal Affairs and the Chief of Patrol.",
+      "Original to the Police Commissioner direct; copy to the Police Commissioner through channels; copy to the Deputy Commissioner, Public Information direct.",
       "All three copies through the chain of command only."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "PG 211-09 specifies the original to the Police Commissioner direct, a copy through channels to the Police Commissioner, and a copy direct to the Deputy Commissioner, Public Information.",
     "why": [
-      "Correct. PG 211-09 specifies the original to the Police Commissioner direct, a copy through channels to the Police Commissioner, and a copy direct to the Deputy Commissioner, Public Information.",
       "Incorrect. This is the exact distribution required.",
       "Incorrect. The listed recipients are not the commanding officer and borough commander.",
+      "Correct. PG 211-09 specifies the original to the Police Commissioner direct, a copy through channels to the Police Commissioner, and a copy direct to the Deputy Commissioner, Public Information.",
       "Incorrect. The procedure does not direct those recipients."
     ],
     "reviewStatus": "source-reviewed",
@@ -13683,16 +13683,16 @@
     "difficulty": "Hard",
     "prompt": "A member receives a personal subpoena requiring testimony about Department policy, and the appearance date makes the 60-business-day notice impossible. What must the member do under PG 211-09?",
     "choices": [
-      "Immediately notify the Office of the Police Commissioner or Legal Bureau by telephone and still send the written request/notification through channels.",
       "Ignore the notice requirement because a subpoena was served.",
+      "Immediately notify the Office of the Police Commissioner or Legal Bureau by telephone and still send the written request/notification through channels.",
       "Notify the precinct desk officer and wait for the appearance date.",
       "Submit only a written request after the appearance."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "PG 211-09 directs immediate telephone notification to the Office of the Police Commissioner or Legal Bureau when the 60-business-day requirement cannot be met, while still requiring the written request/notification through channels.",
     "why": [
-      "Correct. PG 211-09 directs immediate telephone notification to the Office of the Police Commissioner or Legal Bureau when the 60-business-day requirement cannot be met, while still requiring the written request/notification through channels.",
       "Incorrect. The procedure requires both immediate phone notification and written submission.",
+      "Correct. PG 211-09 directs immediate telephone notification to the Office of the Police Commissioner or Legal Bureau when the 60-business-day requirement cannot be met, while still requiring the written request/notification through channels.",
       "Incorrect. The procedure does not waive notification because a subpoena was served.",
       "Incorrect. The specified contacts are the Police Commissioner's Office or Legal Bureau."
     ],
@@ -13731,18 +13731,18 @@
     "difficulty": "Medium",
     "prompt": "A patrol supervisor determines that immediate assistance is needed at an unusual disorder scene. Who is authorized to activate Mobilization Level 1?",
     "choices": [
-      "The patrol supervisor, through the radio dispatcher.",
       "Only the commanding officer.",
       "Only the duty captain after written approval.",
-      "The desk officer after consulting the operations coordinator."
+      "The desk officer after consulting the operations coordinator.",
+      "The patrol supervisor, through the radio dispatcher."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "PG 213-03 authorizes patrol supervisors to activate Mobilization Level 1 through the radio dispatcher when needed.",
     "why": [
-      "Correct. PG 213-03 authorizes patrol supervisors to activate Mobilization Level 1 through the radio dispatcher when needed.",
       "Incorrect. The procedure expressly authorizes the patrol supervisor.",
       "Incorrect. A CO is not the only authorized activator.",
-      "Incorrect. Written approval is not specified for ordinary Level 1 activation."
+      "Incorrect. Written approval is not specified for ordinary Level 1 activation.",
+      "Correct. PG 213-03 authorizes patrol supervisors to activate Mobilization Level 1 through the radio dispatcher when needed."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for PG 213-03; source and effective date checked. Sergeant-level application."
@@ -13755,17 +13755,17 @@
     "difficulty": "Hard",
     "prompt": "A patrol supervisor is considering Level 1 mobilization for a missing person investigation. There are no exigent circumstances. What must occur before activation under PG 213-03?",
     "choices": [
-      "Consult with the commanding officer or duty captain.",
       "Activate immediately and notify the commanding officer after the fact.",
       "Obtain approval from the Operations Unit only.",
+      "Consult with the commanding officer or duty captain.",
       "Wait for the next tour's platoon commander."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "PG 213-03 requires consultation with the commanding officer/duty captain before activating Level 1 for a missing person investigation absent exigent circumstances.",
     "why": [
-      "Correct. PG 213-03 requires consultation with the commanding officer/duty captain before activating Level 1 for a missing person investigation absent exigent circumstances.",
       "Incorrect. The procedure calls for prior consultation absent exigency.",
       "Incorrect. The after-the-fact approach reverses the required sequence.",
+      "Correct. PG 213-03 requires consultation with the commanding officer/duty captain before activating Level 1 for a missing person investigation absent exigent circumstances.",
       "Incorrect. The specified consultation is with the CO or duty captain."
     ],
     "reviewStatus": "source-reviewed",
@@ -13779,16 +13779,16 @@
     "difficulty": "Medium",
     "prompt": "A Level 1 mobilization is active, but the patrol supervisor determines assistance beyond Level 1 is required. What does PG 213-03 direct?",
     "choices": [
-      "Notify the commanding officer or duty captain.",
       "Activate Level 2 without notifying anyone.",
+      "Notify the commanding officer or duty captain.",
       "Cancel Level 1 and restart the request through the desk officer.",
       "Notify only the radio dispatcher."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "PG 213-03 directs the patrol supervisor to notify the commanding officer/duty captain when assistance beyond Level 1 is required.",
     "why": [
-      "Correct. PG 213-03 directs the patrol supervisor to notify the commanding officer/duty captain when assistance beyond Level 1 is required.",
       "Incorrect. This is the escalation notification stated in the procedure.",
+      "Correct. PG 213-03 directs the patrol supervisor to notify the commanding officer/duty captain when assistance beyond Level 1 is required.",
       "Incorrect. The procedure does not authorize unilateral Level 2 activation without the required notification.",
       "Incorrect. There is no restart requirement described."
     ],
@@ -13827,18 +13827,18 @@
     "difficulty": "Hard",
     "prompt": "A patrol supervisor believes Level 1 mobilization is warranted at a rapidly developing disorder. Which statement is accurate under PG 213-03?",
     "choices": [
-      "The patrol supervisor may activate Level 1 through the radio dispatcher, subject to the special missing-person consultation rule absent exigency.",
       "The patrol supervisor must always obtain written CO approval before Level 1.",
       "Only the duty captain may activate Level 1.",
-      "Level 1 may be activated only after a borough-wide mobilization."
+      "Level 1 may be activated only after a borough-wide mobilization.",
+      "The patrol supervisor may activate Level 1 through the radio dispatcher, subject to the special missing-person consultation rule absent exigency."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "PG 213-03 grants patrol supervisors Level 1 activation authority; it separately requires consultation before Level 1 for a missing-person investigation absent exigent circumstances.",
     "why": [
-      "Correct. PG 213-03 grants patrol supervisors Level 1 activation authority; it separately requires consultation before Level 1 for a missing-person investigation absent exigent circumstances.",
       "Incorrect. This accurately states the general authority and the stated exception.",
       "Incorrect. Written approval is not the general prerequisite.",
-      "Incorrect. The procedure expressly authorizes patrol supervisors."
+      "Incorrect. The procedure expressly authorizes patrol supervisors.",
+      "Correct. PG 213-03 grants patrol supervisors Level 1 activation authority; it separately requires consultation before Level 1 for a missing-person investigation absent exigent circumstances."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for PG 213-03; source and effective date checked. Sergeant-level application."
@@ -13851,17 +13851,17 @@
     "difficulty": "Medium",
     "prompt": "Under PG 214-06, which interaction is expressly included in the definition of a contact with a homeless individual?",
     "choices": [
-      "A member requests that the individual leave private property.",
       "A member sees an individual from a patrol vehicle but has no interaction.",
       "A member observes an individual sleeping in a public park without engaging them.",
+      "A member requests that the individual leave private property.",
       "A member hears a third party describe an individual as homeless."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "PG 214-06 includes an interaction in which the individual is requested to leave private property or publicly owned property not usually open to the public or not open at that time.",
     "why": [
-      "Correct. PG 214-06 includes an interaction in which the individual is requested to leave private property or publicly owned property not usually open to the public or not open at that time.",
       "Incorrect. This is an expressly included contact type.",
       "Incorrect. The definition requires an interaction, not mere observation.",
+      "Correct. PG 214-06 includes an interaction in which the individual is requested to leave private property or publicly owned property not usually open to the public or not open at that time.",
       "Incorrect. Mere observation without interaction is not one of the listed categories."
     ],
     "reviewStatus": "source-reviewed",
@@ -13875,16 +13875,16 @@
     "difficulty": "Medium",
     "prompt": "An officer contacts a homeless individual who appears intoxicated and whose behavior suggests risk of serious injury to the individual or others. Which additional procedure does PG 214-06 direct the officer to follow?",
     "choices": [
-      "PG 221-13, Mentally Ill or Emotionally Disturbed Persons.",
       "PG 209-07, Parking Summonses.",
+      "PG 221-13, Mentally Ill or Emotionally Disturbed Persons.",
       "PG 218-01, Invoicing Property.",
       "PG 211-09, Agency Appearances."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "PG 214-06 directs compliance with PG 221-13 when the homeless individual is intoxicated and the circumstances indicate risk of serious injury to self or others.",
     "why": [
-      "Correct. PG 214-06 directs compliance with PG 221-13 when the homeless individual is intoxicated and the circumstances indicate risk of serious injury to self or others.",
       "Incorrect. This is the cross-referenced procedure for the described circumstance.",
+      "Correct. PG 214-06 directs compliance with PG 221-13 when the homeless individual is intoxicated and the circumstances indicate risk of serious injury to self or others.",
       "Incorrect. Parking summonses are unrelated.",
       "Incorrect. Property invoicing is unrelated."
     ],
@@ -13923,18 +13923,18 @@
     "difficulty": "Hard",
     "prompt": "A homeless individual repeatedly refuses available services after multiple encounters. What referral does PG 214-06 direct?",
     "choices": [
-      "Refer the individual to Department of Homeless Services personnel.",
       "Issue a summons solely because services were refused.",
       "Transport the individual to a shelter against their wishes.",
-      "Make no further referral because the individual declined."
+      "Make no further referral because the individual declined.",
+      "Refer the individual to Department of Homeless Services personnel."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "PG 214-06 directs referral to Department of Homeless Services personnel when an individual refuses services after repeated encounters.",
     "why": [
-      "Correct. PG 214-06 directs referral to Department of Homeless Services personnel when an individual refuses services after repeated encounters.",
       "Incorrect. This is the specified referral.",
       "Incorrect. Refusal of services alone is not a summons basis under this procedure.",
-      "Incorrect. The procedure does not authorize involuntary shelter transport based solely on refusal."
+      "Incorrect. The procedure does not authorize involuntary shelter transport based solely on refusal.",
+      "Correct. PG 214-06 directs referral to Department of Homeless Services personnel when an individual refuses services after repeated encounters."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for PG 214-06; source and effective date checked. Sergeant-level application."
@@ -13947,17 +13947,17 @@
     "difficulty": "Medium",
     "prompt": "A homeless individual accepts an offer of shelter. What transportation destination does PG 214-06 identify?",
     "choices": [
-      "The nearest 24-hour Intake Shelter or Drop-in Center.",
       "The nearest precinct stationhouse.",
       "Any shelter selected by the responding officer, regardless of availability.",
+      "The nearest 24-hour Intake Shelter or Drop-in Center.",
       "The Department of Homeless Services central office."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "PG 214-06 directs transportation to the nearest 24-hour Intake Shelter or Drop-in Center when the individual requests or accepts shelter.",
     "why": [
-      "Correct. PG 214-06 directs transportation to the nearest 24-hour Intake Shelter or Drop-in Center when the individual requests or accepts shelter.",
       "Incorrect. This is the stated destination.",
       "Incorrect. A precinct is not the shelter destination.",
+      "Correct. PG 214-06 directs transportation to the nearest 24-hour Intake Shelter or Drop-in Center when the individual requests or accepts shelter.",
       "Incorrect. The procedure specifies nearest 24-hour intake or drop-in location."
     ],
     "reviewStatus": "source-reviewed",
@@ -13971,16 +13971,16 @@
     "difficulty": "Medium",
     "prompt": "What is the central distinction PG 215-03 makes when responding to suspected child abuse or neglect?",
     "choices": [
-      "Emergency removal proceedings are instituted when the child is in imminent danger; otherwise, an investigation is conducted and findings reported.",
       "Every allegation requires immediate removal regardless of danger.",
+      "Emergency removal proceedings are instituted when the child is in imminent danger; otherwise, an investigation is conducted and findings reported.",
       "Police investigate only when ACS requests an escort.",
       "No investigation is conducted unless a criminal arrest is made."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "PG 215-03 distinguishes emergency removal when a child is in imminent danger from investigation and reporting when the child is not in imminent danger.",
     "why": [
-      "Correct. PG 215-03 distinguishes emergency removal when a child is in imminent danger from investigation and reporting when the child is not in imminent danger.",
       "Incorrect. This accurately reflects the purpose statement.",
+      "Correct. PG 215-03 distinguishes emergency removal when a child is in imminent danger from investigation and reporting when the child is not in imminent danger.",
       "Incorrect. The procedure does not require removal in every allegation.",
       "Incorrect. The procedure covers investigations beyond escort requests."
     ],
@@ -14019,18 +14019,18 @@
     "difficulty": "Hard",
     "prompt": "An ACS caseworker reports information suggesting drugs, guns, or violence in a household and requests a police escort. Where must the caseworker present to request the escort under PG 215-03?",
     "choices": [
-      "The desk officer in the precinct of occurrence.",
       "The borough command operations unit.",
       "The Special Victims Squad office in every case.",
-      "The nearest Family Court."
+      "The nearest Family Court.",
+      "The desk officer in the precinct of occurrence."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "PG 215-03 states that ACS caseworkers in these circumstances present themselves to the desk officer in the precinct of occurrence and request a police escort.",
     "why": [
-      "Correct. PG 215-03 states that ACS caseworkers in these circumstances present themselves to the desk officer in the precinct of occurrence and request a police escort.",
       "Incorrect. This is the designated request point.",
       "Incorrect. The procedure specifies the precinct of occurrence desk officer.",
-      "Incorrect. The Special Victims Squad may be involved but is not the required initial presentation point."
+      "Incorrect. The Special Victims Squad may be involved but is not the required initial presentation point.",
+      "Correct. PG 215-03 states that ACS caseworkers in these circumstances present themselves to the desk officer in the precinct of occurrence and request a police escort."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for PG 215-03; source and effective date checked. Sergeant-level application."
@@ -14043,17 +14043,17 @@
     "difficulty": "Medium",
     "prompt": "What is the primary responsibility of police assigned to escort ACS caseworkers under PG 215-03?",
     "choices": [
-      "Ensure the safety of all concerned and investigate possible criminal activity.",
       "Conduct the ACS caseworker's entire child-welfare investigation.",
       "Remove the child from the home in every case.",
+      "Ensure the safety of all concerned and investigate possible criminal activity.",
       "Determine final Family Court custody arrangements."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "PG 215-03 states that police escort personnel ensure the safety of all concerned and investigate possible criminal activity.",
     "why": [
-      "Correct. PG 215-03 states that police escort personnel ensure the safety of all concerned and investigate possible criminal activity.",
       "Incorrect. This is the stated police escort role.",
       "Incorrect. The child-welfare investigation remains an ACS function, with police investigating possible crimes.",
+      "Correct. PG 215-03 states that police escort personnel ensure the safety of all concerned and investigate possible criminal activity.",
       "Incorrect. Removal is not automatic in every case."
     ],
     "reviewStatus": "source-reviewed",
@@ -14067,16 +14067,16 @@
     "difficulty": "Hard",
     "prompt": "Under the quoted Family Court Act definition in PG 215-03, which circumstance can constitute an abused child?",
     "choices": [
-      "A parent or legally responsible person inflicts or allows non-accidental physical injury creating a substantial risk of death or serious/protracted harm.",
       "A child sustains an accidental minor scrape while playing.",
+      "A parent or legally responsible person inflicts or allows non-accidental physical injury creating a substantial risk of death or serious/protracted harm.",
       "A child is disciplined with a lawful, non-injurious consequence.",
       "A child disagrees with a parent about household rules."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "PG 215-03's definition includes non-accidental injury or risk of injury by a parent or legally responsible person meeting the substantial-risk or serious/protracted-harm threshold.",
     "why": [
-      "Correct. PG 215-03's definition includes non-accidental injury or risk of injury by a parent or legally responsible person meeting the substantial-risk or serious/protracted-harm threshold.",
       "Incorrect. The described non-accidental injury/risk meets the definition's core threshold.",
+      "Correct. PG 215-03's definition includes non-accidental injury or risk of injury by a parent or legally responsible person meeting the substantial-risk or serious/protracted-harm threshold.",
       "Incorrect. An accidental minor injury does not meet the quoted definition by itself.",
       "Incorrect. A non-injurious lawful consequence is not the described injury."
     ],
@@ -14115,18 +14115,18 @@
     "difficulty": "Medium",
     "prompt": "Which person is excluded from PG 216-01's definition of an aided case?",
     "choices": [
-      "A prisoner.",
       "A lost person.",
       "A person who is mentally ill.",
-      "A runaway child."
+      "A runaway child.",
+      "A prisoner."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "PG 216-01 defines an aided case as requiring assistance to a person other than a prisoner.",
     "why": [
-      "Correct. PG 216-01 defines an aided case as requiring assistance to a person other than a prisoner.",
       "Incorrect. The definition expressly excludes prisoners.",
       "Incorrect. Lost persons are included.",
-      "Incorrect. Mentally ill persons are included."
+      "Incorrect. Mentally ill persons are included.",
+      "Correct. PG 216-01 defines an aided case as requiring assistance to a person other than a prisoner."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for PG 216-01; source and effective date checked. Sergeant-level application."
@@ -14139,17 +14139,17 @@
     "difficulty": "Medium",
     "prompt": "Which situation is included in PG 216-01's aided-case definition?",
     "choices": [
-      "A lost person requiring assistance.",
       "A prisoner requesting medical treatment while in custody.",
       "A vehicle collision victim, which is excluded from this aided-case definition.",
+      "A lost person requiring assistance.",
       "A routine parking complaint."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "PG 216-01 includes a lost person among aided-case categories.",
     "why": [
-      "Correct. PG 216-01 includes a lost person among aided-case categories.",
       "Incorrect. A lost person is expressly listed.",
       "Incorrect. Prisoners are excluded from the aided-case definition.",
+      "Correct. PG 216-01 includes a lost person among aided-case categories.",
       "Incorrect. Vehicle and bicycle collision sick/injury cases are excluded from this definition."
     ],
     "reviewStatus": "source-reviewed",
@@ -14163,16 +14163,16 @@
     "difficulty": "Hard",
     "prompt": "A member conducts outreach contact with a homeless individual. How is the contact recorded under PG 216-01?",
     "choices": [
-      "Select 'Other (Explain in Details)' on the AIDED REPORT and describe the circumstances in the Details section.",
       "Prepare a complaint report in every instance.",
+      "Select 'Other (Explain in Details)' on the AIDED REPORT and describe the circumstances in the Details section.",
       "Enter only a brief radio transmission and no written record.",
       "Use the prisoner property invoice."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "PG 216-01 directs outreach contacts with homeless individuals to be recorded using the Other (Explain in Details) checkbox on the AIDED REPORT, with circumstances in Details.",
     "why": [
-      "Correct. PG 216-01 directs outreach contacts with homeless individuals to be recorded using the Other (Explain in Details) checkbox on the AIDED REPORT, with circumstances in Details.",
       "Incorrect. This is the specific recording instruction.",
+      "Correct. PG 216-01 directs outreach contacts with homeless individuals to be recorded using the Other (Explain in Details) checkbox on the AIDED REPORT, with circumstances in Details.",
       "Incorrect. A complaint report is not required in every outreach contact.",
       "Incorrect. The procedure specifies an AIDED REPORT entry."
     ],
@@ -14211,18 +14211,18 @@
     "difficulty": "Medium",
     "prompt": "A vehicle collision occurs near a precinct boundary. Which unit has responsibility under PG 217-01 for interviewing motorists and witnesses and preparing the Police Crash Report if required?",
     "choices": [
-      "The first responding unit, regardless of command, assignment, or boundary location.",
       "Only a unit assigned to the precinct of occurrence.",
       "Only Highway personnel.",
-      "The first unit dispatched by the precinct of occurrence, even if another unit arrived first."
+      "The first unit dispatched by the precinct of occurrence, even if another unit arrived first.",
+      "The first responding unit, regardless of command, assignment, or boundary location."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "PG 217-01 assigns the first responding unit, regardless of command, assignment, or whether the collision is on a precinct boundary, to conduct interviews and prepare the Police Crash Report if required.",
     "why": [
-      "Correct. PG 217-01 assigns the first responding unit, regardless of command, assignment, or whether the collision is on a precinct boundary, to conduct interviews and prepare the Police Crash Report if required.",
       "Incorrect. This is the explicit first-responder rule.",
       "Incorrect. The procedure does not restrict responsibility to the precinct of occurrence.",
-      "Incorrect. Highway personnel are not the exclusive reporting unit."
+      "Incorrect. Highway personnel are not the exclusive reporting unit.",
+      "Correct. PG 217-01 assigns the first responding unit, regardless of command, assignment, or whether the collision is on a precinct boundary, to conduct interviews and prepare the Police Crash Report if required."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for PG 217-01; source and effective date checked. Sergeant-level application."
@@ -14235,17 +14235,17 @@
     "difficulty": "Hard",
     "prompt": "A collision is determined to be property-damage-only and no disqualifying condition exists. What must the officer advise motorists about an MV-104 when damage exceeds $1,000?",
     "choices": [
-      "They must prepare and forward it to the New York State DMV within ten days.",
       "They must submit it to the precinct within 48 hours.",
       "They must file it with the District Attorney within five business days.",
+      "They must prepare and forward it to the New York State DMV within ten days.",
       "They may submit it only if an officer issues a summons."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "PG 217-01 directs officers to inform motorists that they must prepare and forward an MV-104 to NYS DMV within ten days for collisions resulting in damage over $1,000.",
     "why": [
-      "Correct. PG 217-01 directs officers to inform motorists that they must prepare and forward an MV-104 to NYS DMV within ten days for collisions resulting in damage over $1,000.",
       "Incorrect. This is the deadline and recipient stated in the procedure.",
       "Incorrect. The procedure directs filing with NYS DMV, not the precinct.",
+      "Correct. PG 217-01 directs officers to inform motorists that they must prepare and forward an MV-104 to NYS DMV within ten days for collisions resulting in damage over $1,000.",
       "Incorrect. The District Attorney is not the recipient."
     ],
     "reviewStatus": "source-reviewed",
@@ -14259,16 +14259,16 @@
     "difficulty": "Hard",
     "prompt": "A property-damage-only collision occurs, but the motorist asks the officer to wait for the precinct of occurrence or Highway personnel to prepare the report. What does PG 217-01 prohibit?",
     "choices": [
-      "Instructing the motorist to wait for a response from the precinct of occurrence or Highway personnel for preparation of the Police Crash Report.",
       "Providing the motorist with DMV reporting information.",
+      "Instructing the motorist to wait for a response from the precinct of occurrence or Highway personnel for preparation of the Police Crash Report.",
       "Exchanging information between motorists.",
       "Moving vehicles from the roadway when practical."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "PG 217-01 states that under no circumstances will a motorist be instructed to wait for a response from the precinct of occurrence or Highway personnel for preparation of a Police Crash Report.",
     "why": [
-      "Correct. PG 217-01 states that under no circumstances will a motorist be instructed to wait for a response from the precinct of occurrence or Highway personnel for preparation of a Police Crash Report.",
       "Incorrect. This is the express prohibition.",
+      "Correct. PG 217-01 states that under no circumstances will a motorist be instructed to wait for a response from the precinct of occurrence or Highway personnel for preparation of a Police Crash Report.",
       "Incorrect. Providing DMV information is required.",
       "Incorrect. Motorists are instructed to exchange pertinent information."
     ],
@@ -14307,18 +14307,18 @@
     "difficulty": "Medium",
     "prompt": "Which vehicle qualifies as a 'qualifying vehicle' under PG 217-01?",
     "choices": [
-      "A commercial truck with a Gross Weight Rating or Gross Combined Weight Rating greater than 10,000 pounds.",
       "Any passenger car weighing more than 5,000 pounds.",
       "Any vehicle with a New York City commercial plate.",
-      "Any vehicle towing a small trailer."
+      "Any vehicle towing a small trailer.",
+      "A commercial truck with a Gross Weight Rating or Gross Combined Weight Rating greater than 10,000 pounds."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "PG 217-01 defines a qualifying vehicle to include a commercial truck with a Gross Weight Rating or Gross Combined Weight Rating more than 10,000 pounds.",
     "why": [
-      "Correct. PG 217-01 defines a qualifying vehicle to include a commercial truck with a Gross Weight Rating or Gross Combined Weight Rating more than 10,000 pounds.",
       "Incorrect. This matches the stated threshold and vehicle type.",
       "Incorrect. A passenger car is not included by that criterion.",
-      "Incorrect. A commercial plate alone is not the definition."
+      "Incorrect. A commercial plate alone is not the definition.",
+      "Correct. PG 217-01 defines a qualifying vehicle to include a commercial truck with a Gross Weight Rating or Gross Combined Weight Rating more than 10,000 pounds."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for PG 217-01; source and effective date checked. Sergeant-level application."
@@ -14331,17 +14331,17 @@
     "difficulty": "Easy",
     "prompt": "What is the purpose of PG 218-01?",
     "choices": [
-      "To record and process property coming into police custody.",
       "To govern only the return of property to claimants.",
       "To establish procedures for towing abandoned vehicles.",
+      "To record and process property coming into police custody.",
       "To regulate the storage of Department-issued equipment."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "PG 218-01 governs recording and processing property coming into police custody.",
     "why": [
-      "Correct. PG 218-01 governs recording and processing property coming into police custody.",
       "Incorrect. This is the stated purpose.",
       "Incorrect. Return of property is covered by a separate procedure.",
+      "Correct. PG 218-01 governs recording and processing property coming into police custody.",
       "Incorrect. Abandoned vehicle enforcement is not the stated purpose."
     ],
     "reviewStatus": "source-reviewed",
@@ -14355,16 +14355,16 @@
     "difficulty": "Hard",
     "prompt": "Property is seized for investigation, and a COMPLAINT REPORT has been prepared but no ONLINE BOOKING SYSTEM ARREST WORKSHEET has been prepared. Which property category does PG 218-01 define?",
     "choices": [
-      "Investigatory.",
       "Arrest Evidence.",
+      "Investigatory.",
       "Found Property.",
       "Safekeeping."
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": "PG 218-01 defines Investigatory property as property seized for investigation where a Complaint Report and no Online Booking System Arrest Worksheet has been prepared.",
     "why": [
-      "Correct. PG 218-01 defines Investigatory property as property seized for investigation where a Complaint Report and no Online Booking System Arrest Worksheet has been prepared.",
       "Incorrect. This matches the Investigatory definition.",
+      "Correct. PG 218-01 defines Investigatory property as property seized for investigation where a Complaint Report and no Online Booking System Arrest Worksheet has been prepared.",
       "Incorrect. Arrest Evidence is property seized for court presentation.",
       "Incorrect. Found Property is non-contraband property found by a member or civilian."
     ],
@@ -14403,18 +14403,18 @@
     "difficulty": "Medium",
     "prompt": "A member takes custody of non-contraband property found by a civilian. Which category is described in PG 218-01?",
     "choices": [
-      "Found Property.",
       "Arrest Evidence.",
       "Forfeiture.",
-      "Peddler's Property."
+      "Peddler's Property.",
+      "Found Property."
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": "PG 218-01 defines Found Property as non-contraband property found by a member of the service or civilian.",
     "why": [
-      "Correct. PG 218-01 defines Found Property as non-contraband property found by a member of the service or civilian.",
       "Incorrect. This is the definition.",
       "Incorrect. Arrest Evidence is seized for court presentation.",
-      "Incorrect. Forfeiture involves property connected to criminal activity or proceeds."
+      "Incorrect. Forfeiture involves property connected to criminal activity or proceeds.",
+      "Correct. PG 218-01 defines Found Property as non-contraband property found by a member of the service or civilian."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Drafted against current published Department Manual text for PG 218-01; source and effective date checked. Sergeant-level application."
@@ -14427,17 +14427,17 @@
     "difficulty": "Hard",
     "prompt": "Property is seized when probable cause exists to believe it was used to facilitate a crime or represents proceeds or substituted proceeds of a crime. Which category does PG 218-01 identify?",
     "choices": [
-      "Forfeiture.",
       "Safekeeping.",
       "Decedent's Property.",
+      "Forfeiture.",
       "Photo Release."
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "PG 218-01 defines Forfeiture as arrest or investigatory evidence seized when probable cause exists to believe it facilitated a crime or represents proceeds or substituted proceeds.",
     "why": [
-      "Correct. PG 218-01 defines Forfeiture as arrest or investigatory evidence seized when probable cause exists to believe it facilitated a crime or represents proceeds or substituted proceeds.",
       "Incorrect. This matches the forfeiture definition.",
       "Incorrect. Safekeeping is a distinct category.",
+      "Correct. PG 218-01 defines Forfeiture as arrest or investigatory evidence seized when probable cause exists to believe it facilitated a crime or represents proceeds or substituted proceeds.",
       "Incorrect. Decedent's Property is personal property of a decedent."
     ],
     "reviewStatus": "source-reviewed",
