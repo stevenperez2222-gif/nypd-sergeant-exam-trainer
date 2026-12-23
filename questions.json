@@ -13321,51 +13321,51 @@
   },
   {
     "id": "pg207-09-047",
-    "source": "PG 207-09 · effective 11/29/23 · R.O. 54 · step 1 and note",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Complaint revisions",
-    "difficulty": "Hard",
-    "prompt": "Officer Martinez obtains a new witness statement and learns the identity of a previously unknown offender while the original Complaint Report is still awaiting desk-officer finalization in OMNIFORM. A colleague starts an Omniform Complaint Revision. What should Martinez do?",
+    "source": "PG 207-09 · effective 11/29/23 · R.O. 54",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=96",
+    "topic": "Pre-finalization information vs. complaint revision",
+    "difficulty": "Expert",
+    "prompt": "Officer Alana Brooks submits a Complaint Report Worksheet. Before the desk officer signs off on the generated Complaint Report in OMNIFORM, a hospital confirms that the victim's injuries have been upgraded and a second victim is identified. A colleague begins an Omniform Complaint Revision because the worksheet was already submitted. What is the proper course?",
     "choices": [
-      "Continue with the revision because any new information requires a separate revision once a worksheet has been submitted.",
-      "Enter the new information on the original Complaint Report because the report has not yet been finalized.",
-      "Prepare a second Complaint Report with a new serial number to preserve the original entry.",
-      "Wait until the original report is finalized, then submit the information as a handwritten supplement."
+      "Complete the revision because submission of the worksheet closes the original reporting stage, even if the Complaint Report is not finalized.",
+      "Enter the new information on the original Complaint Report; the revision process under PG 207-09 applies to additional information received after the original report has been finalized.",
+      "Prepare a second Complaint Report for the newly identified victim and use a revision only for the injury upgrade.",
+      "Wait until the original report is finalized, then record both facts in ECMS without changing the Complaint Report."
     ],
     "correct": 1,
-    "explanation": "PG 207-09 states that arrests or other information received before the original Complaint Report is finalized are entered on the original Complaint Report. The revision procedure applies to additional information after finalization.",
+    "explanation": "PG 207-09 applies when additional information is received after the Complaint Report has been finalized in OMNIFORM. Its note expressly directs arrests or other information received before the original Complaint Report is finalized to be entered on the original Complaint Report. The worksheet's submission alone does not trigger the post-finalization revision process.",
     "why": [
-      "Incorrect. Submission of the worksheet alone does not trigger the finalized-report revision process.",
-      "Correct. The original report remains the proper place for information received before finalization.",
-      "Incorrect. A second original report is not the prescribed way to add information to this same complaint.",
-      "Incorrect. The procedure directs the information to the original report before finalization."
+      "Incorrect. The controlling event is finalization of the Complaint Report in OMNIFORM, not submission of the worksheet.",
+      "Correct. Both the changed injury classification and newly identified victim are entered on the original report because it has not yet been finalized.",
+      "Incorrect. The procedure directs pre-finalization information to the original Complaint Report; it does not create a separate original report for each new fact in this scenario.",
+      "Incorrect. The procedure does not permit the member to defer known pre-finalization information and record it only in ECMS."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-09 step 1 precondition and note."
+    "reviewNote": "Rewritten against current published PG 207-09, effective 11/29/23, R.O. 54. Verified step 1 precondition and note directing pre-finalization information to the original Complaint Report."
   },
   {
     "id": "pg207-09-048",
-    "source": "PG 207-09 · effective 11/29/23 · R.O. 54 · step 1(g)-(i)",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Complaint revisions",
-    "difficulty": "Hard",
-    "prompt": "After a larceny Complaint Report has been finalized, the complainant provides a serial number for a laptop already listed as stolen. The property itself has not been recovered. Which action is authorized under PG 207-09?",
+    "source": "PG 207-09 · effective 11/29/23 · R.O. 54",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=96",
+    "topic": "Omniform Complaint Revision eligibility",
+    "difficulty": "Expert",
+    "prompt": "A finalized burglary complaint lists a laptop as stolen. During follow-up, the complainant provides the laptop's serial number, reports that a second laptop from the same incident was also stolen but omitted from the original report, and advises that a third laptop listed as stolen was actually recovered before the original report was finalized. Which approach best complies with PG 207-09?",
     "choices": [
-      "Prepare an Omniform Complaint Revision to add the serial number for the previously reported property.",
-      "Prepare a new Complaint Report because the serial number creates a new property item.",
-      "Reopen the original worksheet and replace the finalized report without a revision.",
-      "Make an Activity Log entry and wait until the laptop is recovered before changing the complaint."
+      "Prepare a revision for all three items because every change to property information after finalization belongs on a revision.",
+      "Prepare a revision only for the serial number; the additional laptop requires a new complaint and the recovered laptop must remain unchanged.",
+      "Prepare an Omniform Complaint Revision for the newly obtained serial number and additional stolen property; do not use the revision to report information that was known before the original report was finalized, which belongs on the original report.",
+      "Void the original complaint and prepare a replacement because the property list is materially different."
     ],
-    "correct": 0,
-    "explanation": "PG 207-09 expressly includes serial numbers obtained for property previously reported as a category for an Omniform Complaint Revision after finalization.",
+    "correct": 2,
+    "explanation": "PG 207-09, step 1(g)-(i), permits a revision for recovered property not previously reported, additional stolen property not previously reported, and serial numbers obtained for property previously reported. The separate note states that arrests or other information received before the original report is finalized must be entered on the original Complaint Report. The scenario's third item is described as recovered before finalization, so it should have been reflected in the original report, not added through a later revision.",
     "why": [
-      "Correct. The serial number is additional information about property already reported and is specifically covered.",
-      "Incorrect. A serial number for the same previously reported property does not create a separate complaint.",
-      "Incorrect. The report has already been finalized; the prescribed mechanism is a revision.",
-      "Incorrect. The procedure permits adding the serial number without waiting for recovery."
+      "Incorrect. The timing distinction matters: information received before finalization belongs on the original Complaint Report.",
+      "Incorrect. Both a newly obtained serial number and additional stolen property are listed revision categories; the extra property does not automatically require a new complaint.",
+      "Correct. This answer applies the post-finalization revision categories while preserving the rule for information known before finalization.",
+      "Incorrect. Later additional property information does not make the original complaint improper or automatically require voiding."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-09 step 1(i)."
+    "reviewNote": "Rewritten against current published PG 207-09, effective 11/29/23, R.O. 54. Verified step 1(g)-(i) and note on information received before original report finalization."
   },
   {
     "id": "pg207-10-049",
@@ -15505,99 +15505,99 @@
   },
   {
     "id": "extra-pg-207-09-046",
-    "source": "PG 207-09 · effective 11/29/23 · R.O. 54 · step 1(e)",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Complaint revisions",
-    "difficulty": "Hard",
-    "prompt": "Officer Green learns that a suspect was arrested in connection with a finalized complaint. The arrest changes the case-clearance information but does not add or remove an offense, victim, or offender. Which documentation is required?",
+    "source": "PG 207-09 · effective 11/29/23 · R.O. 54",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=96",
+    "topic": "Case-clearance revisions and ECMS documentation",
+    "difficulty": "Expert",
+    "prompt": "A finalized robbery complaint remains open. During follow-up, Officer Malik Thompson makes several canvass attempts, interviews a possible witness, and later arrests a suspect. The investigation notes and canvass results are not themselves a change to the original offense, victim, offender, or property information. Which documentation approach correctly distinguishes the two types of follow-up information?",
     "choices": [
-      "No report change is permitted because the underlying offense classification remains the same.",
-      "Prepare a new Complaint Report and void the finalized report whenever an arrest occurs after finalization.",
-      "Prepare an Omniform Complaint Revision because case clearance is one of the listed reasons for a revision.",
-      "Record the arrest only in the Activity Log because the complaint was already finalized."
+      "Enter case progress and interview/canvass results in ECMS; prepare an Omniform Complaint Revision for the arrest because case clearance is a listed revision category.",
+      "Prepare an Omniform Complaint Revision for every canvass and interview, but record the arrest only in ECMS.",
+      "Enter all follow-up information only in the Activity Log because the Complaint Report has already been finalized.",
+      "Prepare a new Complaint Report for the arrest and leave the original complaint open until the detective squad closes it."
     ],
-    "correct": 2,
-    "explanation": "PG 207-09 lists case clearance, including an initial arrest, among the reasons for preparing an Omniform Complaint Revision after the original report has been finalized.",
+    "correct": 0,
+    "explanation": "PG 207-09 separates routine investigative progress from information that changes the finalized complaint record. Step 2 directs members to document other types of information, such as case progress, interview results, and canvass results, in ECMS. Step 1(e) lists case clearance, including an initial arrest, as a reason to prepare an Omniform Complaint Revision.",
     "why": [
-      "Incorrect. A change in case-clearance status is independently listed as a revision category.",
-      "Incorrect. An arrest does not automatically require voiding and replacing the original complaint.",
-      "Correct. Case clearance is an express revision category.",
-      "Incorrect. The Activity Log does not substitute for the prescribed complaint revision."
+      "Correct. The answer separates ECMS documentation of investigative progress from the formal complaint revision for case clearance.",
+      "Incorrect. The procedure does not require a Complaint Revision for every interview or canvass; those progress details are documented in ECMS.",
+      "Incorrect. The Activity Log is not a substitute for the specific ECMS and Complaint Revision requirements.",
+      "Incorrect. An arrest clearance is documented through a Complaint Revision; it does not automatically require a second original Complaint Report."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-09 step 1(e)."
+    "reviewNote": "Rewritten against current published PG 207-09, effective 11/29/23, R.O. 54. Verified steps 1(e), 2 and 3."
   },
   {
     "id": "extra-pg-207-09-047",
-    "source": "PG 207-09 · effective 11/29/23 · R.O. 54 · note",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Complaint revisions",
-    "difficulty": "Hard",
-    "prompt": "Officer Davis initially records a vehicle as stolen after the owner reports that it disappeared. Two days later, the desk officer receives reliable information from a tow company confirming that the vehicle had been legally towed before the report was made. Which classification distinction applies?",
+    "source": "PG 207-09 · effective 11/29/23 · R.O. 54",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=96",
+    "topic": "Voided vs. unfounded complaint classification",
+    "difficulty": "Expert",
+    "prompt": "A complainant reports that a vehicle was stolen. The complaint is properly recorded based on the facts known at the time. Later, a tow company confirms that the vehicle had been legally towed before the complaint was made. A supervisor proposes voiding the complaint because no theft occurred. Which distinction controls under PG 207-09?",
     "choices": [
-      "The complaint is voided because the report should never have been prepared, regardless of what the officer knew at the time.",
-      "The complaint may be classified as unfounded because it was properly reported based on the information then available, but later information establishes that no theft occurred.",
-      "The complaint must remain active because the vehicle was not physically recovered by NYPD personnel.",
-      "The complaint is automatically cleared by arrest because a third party located the vehicle."
+      "Void the complaint because any report later determined not to involve a crime is automatically treated as improperly prepared.",
+      "Classify the case as unfounded because the report should have been prepared when the allegation was made, but subsequent information establishes that no theft occurred; voiding is for a Complaint Report that should not have been prepared.",
+      "Keep the case active until NYPD physically recovers the vehicle; neither unfounded nor voided is appropriate based on a tow company's information.",
+      "Classify the complaint as an exceptional clearance because the vehicle's location has been established."
     ],
     "correct": 1,
-    "explanation": "PG 207-09 distinguishes a voided complaint, where the Complaint Report should not have been prepared, from an unfounded case, where the report should have been prepared but later information supports an unfounded determination. The procedure gives a legally towed stolen-vehicle report as an example of unfounded.",
+    "explanation": "The PG 207-09 note distinguishes a voided complaint from an unfounded case. A voided complaint is one in which the Complaint Report should not have been prepared. An unfounded case is one in which the report should have been prepared, but subsequent information leads to the determination that the case should be classified as unfounded. The procedure specifically gives a vehicle reported stolen and later confirmed by a tow company to have been legally towed as an unfounded example.",
     "why": [
-      "Incorrect. The example in PG 207-09 is specifically an unfounded case, not a voided complaint.",
-      "Correct. The original report was appropriate based on the information available; subsequent information changes the disposition.",
-      "Incorrect. The procedure's example does not require NYPD to physically recover the vehicle.",
-      "Incorrect. A legal tow is not an arrest clearance."
+      "Incorrect. The fact that later information disproves the allegation does not mean the original report was improper when made.",
+      "Correct. The facts track the procedure's express example of an unfounded case.",
+      "Incorrect. The procedure's example turns on the legal tow information, not physical recovery by NYPD.",
+      "Incorrect. Establishing that a vehicle was legally towed is not an arrest or exceptional clearance."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-09 note distinguishing voided and unfounded cases."
+    "reviewNote": "Rewritten against current published PG 207-09, effective 11/29/23, R.O. 54. Verified note distinguishing voided from unfounded cases and its legally towed vehicle example."
   },
   {
     "id": "extra-pg-207-09-048",
-    "source": "PG 207-09 · effective 11/29/23 · R.O. 54 · step 1(h)-(i)",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Complaint revisions",
-    "difficulty": "Hard",
-    "prompt": "A finalized complaint lists two stolen watches. During a follow-up, the complainant provides information that a third watch was also stolen in the same incident, but it had not been reported initially. The complainant also provides a serial number for one of the watches already listed. How should the new information be handled?",
+    "source": "PG 207-09 · effective 11/29/23 · R.O. 54",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=96",
+    "topic": "Property value reconciliation and avoiding duplicate UCR reporting",
+    "difficulty": "Expert",
+    "prompt": "After a finalized larceny complaint, the assigned officer prepares an Omniform Complaint Revision adding newly reported stolen property and recording property recovered during follow-up. The original Complaint Report already contains a stolen-value total, and an earlier revision added another item's value. Before completing the new revision, what must the preparing member do?",
     "choices": [
-      "Prepare a single Omniform Complaint Revision to add the previously unreported stolen property and the newly obtained serial number.",
-      "Prepare a separate original Complaint Report for the third watch, but record the serial number only in the Activity Log.",
-      "Void the original complaint and prepare a replacement report listing all three watches.",
-      "Make no revision because property information can be amended only after an item is recovered."
+      "Repeat the full value of all property from the original report and prior revision in the new revision so the latest document contains a complete inventory.",
+      "Enter only the newly reported and recovered property values in the appropriate Value Stolen and Value Recovered columns, examine the original report and prior revisions, and ensure previously reported values are not counted again.",
+      "Enter the replacement total only in the Details section; the Property Summary Section is not used on revisions.",
+      "Use the estimated replacement cost for every item and leave previously reported values unchanged without reviewing earlier reports."
     ],
-    "correct": 0,
-    "explanation": "PG 207-09 lists additional stolen property not previously reported and serial numbers obtained for property previously reported as grounds for an Omniform Complaint Revision after finalization.",
+    "correct": 1,
+    "explanation": "PG 207-09's note requires proper consolidation of property values in the Value Stolen and Value Recovered columns of the Property Summary Section. The person preparing the revision must examine the original Complaint Report and prior Omniform Complaint Revisions to ensure property values are not reported more than once. Only additional information concerning property values is to be recorded.",
     "why": [
-      "Correct. Both categories of new property information are specifically listed for a Complaint Revision.",
-      "Incorrect. The new property is additional information concerning the finalized complaint; the serial number is also revision material.",
-      "Incorrect. The new information does not make the original report improper or require voiding it.",
-      "Incorrect. The procedure does not require recovery before adding a serial number or additional stolen property."
+      "Incorrect. Repeating previously reported values risks duplicate UCR reporting, which the procedure specifically directs members to avoid.",
+      "Correct. The member must reconcile prior reports and revisions, consolidate the appropriate values, and record only additional property-value information.",
+      "Incorrect. The procedure expressly identifies the Property Summary Section and its Value Stolen and Value Recovered columns.",
+      "Incorrect. The member must review prior reports and ensure proper consolidation; simply leaving prior figures untouched without review does not satisfy the instruction."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-09 step 1(h)-(i)."
+    "reviewNote": "Rewritten against current published PG 207-09, effective 11/29/23, R.O. 54. Verified note on UCR property-value consolidation and examination of prior reports/revisions."
   },
   {
     "id": "extra-pg-207-09-049",
-    "source": "PG 207-09 · effective 11/29/23 · R.O. 54 · page 2 note",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Complaint revisions",
-    "difficulty": "Hard",
-    "prompt": "An officer discovers that a finalized complaint was recorded in the wrong command. The original command is preparing to void the complaint and transfer it to the command with jurisdiction. Before the Omniform Complaint Revision and voiding process is finalized, what must the original command do?",
+    "source": "PG 207-09 · effective 11/29/23 · R.O. 54",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=96",
+    "topic": "Jurisdictional transfer and command sign-off",
+    "difficulty": "Expert",
+    "prompt": "A finalized complaint is determined to have occurred in another NYPD command. The originating command prepares the Omniform Complaint Revision and the new Complaint Report is generated under the command of jurisdiction. The originating command is ready to finalize the revision and void the original report. What must happen first, and what information must be included?",
     "choices": [
-      "Contact the command of jurisdiction so that it can finalize/sign off on the new Complaint Report generated by the transfer.",
-      "Obtain the complainant's written consent to transfer the complaint number to another precinct.",
-      "Have the original desk officer finalize the new report and notify the command of jurisdiction afterward.",
-      "Ask the detective squad to approve the transfer because complaint jurisdiction cannot be corrected by a command."
+      "The originating command may finalize and void immediately, then notify the receiving command of the new serial number by the end of the tour.",
+      "The command of jurisdiction must be contacted so it can finalize/sign off on the new Complaint Report; the new complaint report number must be entered in the Details section of the Omniform Complaint Revision before the voided report is finalized.",
+      "The receiving command must approve the voiding in writing, but the new complaint number is entered only in the original Complaint Report's narrative.",
+      "The originating command must transfer the original serial number to the new command; a new complaint report number is prohibited after finalization."
     ],
-    "correct": 0,
-    "explanation": "PG 207-09 requires the voiding command to contact the command of jurisdiction for finalization/sign-off of the new Complaint Report generated when a finalized complaint is voided and transferred due to jurisdiction.",
+    "correct": 1,
+    "explanation": "The page 2 note to PG 207-09 sets out a specific sequence for a finalized complaint voided and transferred to another command due to jurisdiction. Before finalizing the revision and voiding the original report, the voiding command must contact the command of jurisdiction for finalization/sign-off of the new Complaint Report. The new complaint report number must be documented in the Details section of the Omniform Complaint Revision before the voided report is finalized.",
     "why": [
-      "Correct. The command of jurisdiction must finalize/sign off on the new report before the transfer process is completed.",
-      "Incorrect. The procedure does not make complainant consent the prerequisite for jurisdictional transfer.",
-      "Incorrect. The required sign-off is from the command of jurisdiction, not merely post-finalization notice.",
-      "Incorrect. The procedure assigns this coordination to the commands, not detective squad approval."
+      "Incorrect. The note requires coordination and sign-off by the command of jurisdiction before the voiding process is finalized.",
+      "Correct. This answer states both the required command contact/sign-off and the required location and timing for documenting the new complaint number.",
+      "Incorrect. The new complaint number belongs in the Details section of the Omniform Complaint Revision, and the specified requirement is command sign-off, not a generic written approval.",
+      "Incorrect. The note contemplates a new Complaint Report generated by the command of jurisdiction; the original serial number is not transferred."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-09 page 2 note."
+    "reviewNote": "Rewritten against current published PG 207-09, effective 11/29/23, R.O. 54. Verified page 2 note on command-of-jurisdiction sign-off and new complaint number in revision Details before finalization."
   },
   {
     "id": "extra-pg-207-23-050",
