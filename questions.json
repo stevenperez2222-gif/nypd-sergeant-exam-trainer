@@ -9186,252 +9186,252 @@
   },
   {
     "id": "pg20212-01",
-    "source": "PG 202-12 · effective 10/24/25 · R.O. 107 · p.1 step 1",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=14",
-    "topic": "Auxiliary police coordination",
-    "difficulty": "Medium",
-    "prompt": "Officer Sofia Ramirez is the command auxiliary police coordinator. When possible, when should she schedule her tours?",
+    "source": "PG 202-12 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=19",
+    "topic": "Auxiliary coordinator tour alignment and uniform duty",
+    "difficulty": "Expert",
+    "prompt": "Officer Sofia Ramirez is appointed command auxiliary police coordinator. Auxiliary members conduct their patrols primarily during evening hours, but Ramirez is scheduled only for the day tour. The commanding officer asks what scheduling adjustment is contemplated by PG 202-12. Which response is correct?",
     "choices": [
-      "At the same time as the precinct property clerk.",
-      "To coincide with the tours of auxiliary police personnel.",
-      "Only during the third platoon.",
-      "Only when the commanding officer is off duty."
+      "Remain on the day tour because the coordinator may not work the same tour as auxiliary personnel.",
+      "Perform duty in civilian clothes during the hours auxiliary personnel are deployed.",
+      "When possible, perform tours that coincide with the tours of auxiliary police personnel and perform duty in uniform.",
+      "Work only when the commanding officer is off duty."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-12, p.1 step 1: “Perform tours of duty that coincide with the tours of auxiliary police personnel, when possible.” The correct answer follows this assigned responsibility.",
+    "correct": 2,
+    "explanation": "PG 202-12, steps 1-2, directs the command auxiliary police coordinator, when possible, to perform tours that coincide with the tours of auxiliary police personnel and to perform duty in uniform. The procedure does not mandate one particular platoon, but it prioritizes overlap when possible.",
     "why": [
-      "Incorrect. PG 202-12, p.1 step 1: “Perform tours of duty that coincide with the tours of auxiliary police personnel, when possible.” This choice does not match the procedure: “At the same time as the precinct property clerk.”.",
-      "Correct. PG 202-12, p.1 step 1: “Perform tours of duty that coincide with the tours of auxiliary police personnel, when possible.”",
-      "Incorrect. PG 202-12, p.1 step 1: “Perform tours of duty that coincide with the tours of auxiliary police personnel, when possible.” This choice does not match the procedure: “Only during the third platoon.”.",
-      "Incorrect. PG 202-12, p.1 step 1: “Perform tours of duty that coincide with the tours of auxiliary police personnel, when possible.” This choice does not match the procedure: “Only when the commanding officer is off duty.”."
+      "Incorrect. The procedure specifically favors coinciding tours when possible; it does not prohibit overlap.",
+      "Incorrect. Step 2 directs the coordinator to perform duty in uniform.",
+      "Correct. It combines the scheduling preference with the separate uniform requirement.",
+      "Incorrect. The coordinator's tour is tied to auxiliary personnel's tours when possible, not the commanding officer's availability."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.107.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 1, steps 1-2.",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20212-02",
-    "source": "PG 202-12 · effective 10/24/25 · R.O. 107 · p.1 step 3",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=14",
-    "topic": "Auxiliary police coordination",
-    "difficulty": "Medium",
-    "prompt": "Sgt. Noah Patel is assisting the commanding officer with problem-solving objectives. Which personnel should the auxiliary police coordinator maintain liaison with?",
+    "source": "PG 202-12 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=19",
+    "topic": "Liaison coordination for command problem-solving objectives",
+    "difficulty": "Expert",
+    "prompt": "The commanding officer and special operations lieutenant are developing a plan to address recurring quality-of-life conditions and youth-related concerns. The auxiliary coordinator proposes maintaining contact only with patrol supervisors. Which liaison network does PG 202-12 identify?",
     "choices": [
-      "Only patrol officers assigned to the desk.",
-      "Only the precinct detective squad.",
       "Quality of life team officers, crime prevention officer, community affairs officer, and youth coordination officer.",
-      "Only the Highway District."
+      "Only the precinct detective squad and desk officer.",
+      "Only the borough auxiliary police coordinator and Auxiliary Police Section.",
+      "Only patrol supervisors assigned to the affected sectors."
     ],
-    "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-12, p.1 step 3: “Assist commanding officer and special operations lieutenant in the command’s problem solving objectives by coordinating and maintaining a liaison with quality of life team officers, crime prevention officer, community affairs officer, and youth coordination officer.” The correct answer follows this assigned responsibility.",
+    "correct": 0,
+    "explanation": "PG 202-12, step 3, requires the coordinator to assist the commanding officer and special operations lieutenant with command problem-solving objectives by coordinating and maintaining liaison with quality-of-life team officers, the crime prevention officer, community affairs officer, and youth coordination officer. The liaison network is broader than patrol supervisors.",
     "why": [
-      "Incorrect. PG 202-12, p.1 step 3: “Assist commanding officer and special operations lieutenant in the command’s problem solving objectives by coordinating and maintaining a liaison with quality of life team officers, crime prevention officer, community affairs officer, and youth coordination officer.” This choice does not match the procedure: “Only patrol officers assigned to the desk.”.",
-      "Incorrect. PG 202-12, p.1 step 3: “Assist commanding officer and special operations lieutenant in the command’s problem solving objectives by coordinating and maintaining a liaison with quality of life team officers, crime prevention officer, community affairs officer, and youth coordination officer.” This choice does not match the procedure: “Only the precinct detective squad.”.",
-      "Correct. PG 202-12, p.1 step 3: “Assist commanding officer and special operations lieutenant in the command’s problem solving objectives by coordinating and maintaining a liaison with quality of life team officers, crime prevention officer, community affairs officer, and youth coordination officer.”",
-      "Incorrect. PG 202-12, p.1 step 3: “Assist commanding officer and special operations lieutenant in the command’s problem solving objectives by coordinating and maintaining a liaison with quality of life team officers, crime prevention officer, community affairs officer, and youth coordination officer.” This choice does not match the procedure: “Only the Highway District.”."
+      "Correct. It identifies all four liaison partners expressly named in step 3.",
+      "Incorrect. The detective squad and desk officer are not the four units/officers identified for this problem-solving liaison.",
+      "Incorrect. The borough coordinator and Auxiliary Police Section have other program responsibilities; they do not replace the command-level liaison network in step 3.",
+      "Incorrect. Patrol supervisors are not the complete list; step 3 specifically names quality-of-life, crime prevention, community affairs, and youth coordination personnel."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.107.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 1, step 3.",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20212-03",
-    "source": "PG 202-12 · effective 10/24/25 · R.O. 107 · p.1 steps 6–7",
+    "source": "PG 202-12 · effective 10/24/25 · R.O. 107",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=19",
-    "topic": "Command auxiliary police coordinator",
-    "difficulty": "Medium",
-    "prompt": "Officer Leah Grant is processing an Auxiliary Police Program application. Which responsibility is assigned to the command auxiliary police coordinator?",
+    "topic": "Auxiliary Police Program applicant processing and verification",
+    "difficulty": "Expert",
+    "prompt": "Officer Leah Grant is processing an Auxiliary Police Program applicant. The applicant has provided an application and verbal statements about residence, employment, and immigration status. Which combination of actions is assigned to the command auxiliary police coordinator?",
     "choices": [
-      "Interview, enroll, investigate, and fingerprint applicants, and verify submitted information.",
-      "Issue driver licenses to applicants.",
-      "Approve police officer appointments.",
-      "Conduct criminal court arraignments."
+      "Accept the verbal statements and forward the application without further investigation.",
+      "Approve the applicant's appointment as a uniformed police officer.",
+      "Verify only the applicant's current address and leave all other information to the Training Unit.",
+      "Interview, enroll, investigate, and fingerprint applicants; examine and verify all submitted information, including residence, employment, and citizenship/status documentation."
     ],
-    "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-12, p.1 steps 6–7: “Interview, enroll, investigate, and fingerprint auxiliary police applicants. Examine and verify all information submitted, including proof of residence, employment, citizenship, etc.” The correct answer follows this assigned responsibility.",
+    "correct": 3,
+    "explanation": "PG 202-12, steps 6-7, assigns the coordinator to interview, enroll, investigate, and fingerprint applicants and to examine and verify all submitted information, including proof of residence, employment, and citizenship. Step 7(a) separately requires written documentation of permanent-resident status or a valid USCIS-issued visa when applicable.",
     "why": [
-      "Correct. PG 202-12, p.1 steps 6–7: “Interview, enroll, investigate, and fingerprint auxiliary police applicants. Examine and verify all information submitted, including proof of residence, employment, citizenship, etc.”",
-      "Incorrect. PG 202-12, p.1 steps 6–7: “Interview, enroll, investigate, and fingerprint auxiliary police applicants. Examine and verify all information submitted, including proof of residence, employment, citizenship, etc.” This choice does not match the procedure: “Issue driver licenses to applicants.”.",
-      "Incorrect. PG 202-12, p.1 steps 6–7: “Interview, enroll, investigate, and fingerprint auxiliary police applicants. Examine and verify all information submitted, including proof of residence, employment, citizenship, etc.” This choice does not match the procedure: “Approve police officer appointments.”.",
-      "Incorrect. PG 202-12, p.1 steps 6–7: “Interview, enroll, investigate, and fingerprint auxiliary police applicants. Examine and verify all information submitted, including proof of residence, employment, citizenship, etc.” This choice does not match the procedure: “Conduct criminal court arraignments.”."
+      "Incorrect. The procedure requires investigation and verification of submitted information; verbal statements alone are insufficient.",
+      "Incorrect. The coordinator processes Auxiliary Police Program applicants, not appointments as uniformed police officers.",
+      "Incorrect. Step 7 requires verification of all submitted information, not merely an address, and the duty is not transferred to the Training Unit.",
+      "Correct. It combines the applicant-processing functions with the broader verification duty."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.107.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 1, steps 6-7.",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20212-04",
-    "source": "PG 202-12 · effective 10/24/25 · R.O. 107 · p.1 step 7(a)",
+    "source": "PG 202-12 · effective 10/24/25 · R.O. 107",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=19",
-    "topic": "Command auxiliary police coordinator",
-    "difficulty": "Medium",
-    "prompt": "What documentation must be verified for an Auxiliary Police Program applicant’s immigration/residency status?",
+    "topic": "Foreign-national applicant: written immigration-status verification",
+    "difficulty": "Expert",
+    "prompt": "An Auxiliary Police Program applicant is a foreign national. The applicant has permanent-resident status but provides only a verbal explanation and a photocopy of a non-USCIS document. The coordinator proposes accepting the application because foreign nationals are eligible. What must the coordinator verify?",
     "choices": [
-      "A New York City driver license only.",
-      "A verbal statement from the applicant alone.",
-      "Written documentation that the applicant is a permanent resident or possesses a valid USCIS-issued visa.",
-      "A letter from a neighborhood association."
+      "A New York City driver license and a letter from a neighborhood association.",
+      "Written documentation that the applicant is a permanent resident or possesses a valid visa issued by U.S. Citizenship and Immigration Services.",
+      "A verbal statement from the applicant, provided the commanding officer approves.",
+      "A passport from any country, regardless of immigration status."
     ],
-    "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-12, p.1 step 7(a): “Verify by written documentation that on-file applicant is a permanent resident or possesses a valid visa issued by U.S. Citizenship and Immigration Services.” The correct answer follows this assigned responsibility.",
+    "correct": 1,
+    "explanation": "PG 202-12, step 7(a), requires written documentation that the applicant on file is a permanent resident or possesses a valid visa issued by USCIS. The note confirms that foreign nationals with permanent-resident status or a valid visa qualify for the program; eligibility does not eliminate the written-verification requirement.",
     "why": [
-      "Incorrect. PG 202-12, p.1 step 7(a): “Verify by written documentation that on-file applicant is a permanent resident or possesses a valid visa issued by U.S. Citizenship and Immigration Services.” This choice does not match the procedure: “A New York City driver license only.”.",
-      "Incorrect. PG 202-12, p.1 step 7(a): “Verify by written documentation that on-file applicant is a permanent resident or possesses a valid visa issued by U.S. Citizenship and Immigration Services.” This choice does not match the procedure: “A verbal statement from the applicant alone.”.",
-      "Correct. PG 202-12, p.1 step 7(a): “Verify by written documentation that on-file applicant is a permanent resident or possesses a valid visa issued by U.S. Citizenship and Immigration Services.”",
-      "Incorrect. PG 202-12, p.1 step 7(a): “Verify by written documentation that on-file applicant is a permanent resident or possesses a valid visa issued by U.S. Citizenship and Immigration Services.” This choice does not match the procedure: “A letter from a neighborhood association.”."
+      "Incorrect. A driver license and neighborhood letter do not establish the specific permanent-resident or USCIS-issued visa status required by step 7(a).",
+      "Correct. It states the exact written proof required and preserves the USCIS-valid-visa alternative.",
+      "Incorrect. Verbal statements and CO approval do not replace the written documentation requirement.",
+      "Incorrect. A passport alone does not establish permanent-resident status or a valid USCIS-issued visa."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.107.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 1, step 7(a) and note.",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20212-05",
-    "source": "PG 202-12 · effective 10/24/25 · R.O. 107 · p.1 step 9",
+    "source": "PG 202-12 · effective 10/24/25 · R.O. 107",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=19",
-    "topic": "Command auxiliary police coordinator",
-    "difficulty": "Medium",
-    "prompt": "The special operations lieutenant is considering an auxiliary member for Quality of Life enforcement. Which member may be recommended?",
+    "topic": "Quality-of-Life enforcement recommendation: training and voluntary participation",
+    "difficulty": "Expert",
+    "prompt": "The special operations lieutenant requests auxiliary members to assist with a planned Quality-of-Life enforcement initiative. The coordinator identifies one experienced auxiliary member who has not completed the relevant training and another who is trained but has not volunteered. Who may be recommended under PG 202-12?",
     "choices": [
-      "Any auxiliary member, regardless of training or interest.",
-      "A suitable auxiliary member who has been trained in and volunteered to participate.",
-      "Only a member selected by the property clerk.",
-      "Only an auxiliary member who has never attended training."
+      "Both members because the special operations lieutenant requested additional personnel.",
+      "The trained member even without volunteering, because training alone is sufficient.",
+      "Neither member unless the member is both trained in and has volunteered to participate in the Quality-of-Life enforcement activity.",
+      "The experienced member even without training, because length of service is sufficient."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-12, p.1 step 9: “Identify and recommend to the special operations lieutenant suitable auxiliary police who have been trained in, and have volunteered to participate in, “Quality of Life” enforcement.” The correct answer follows this assigned responsibility.",
+    "correct": 2,
+    "explanation": "PG 202-12, step 9, directs the coordinator to identify and recommend suitable auxiliary police who have been trained in and have volunteered to participate in Quality-of-Life enforcement. Both conditions are required; experience alone or training without volunteering does not satisfy the stated criteria.",
     "why": [
-      "Incorrect. PG 202-12, p.1 step 9: “Identify and recommend to the special operations lieutenant suitable auxiliary police who have been trained in, and have volunteered to participate in, “Quality of Life” enforcement.” This choice does not match the procedure: “Any auxiliary member, regardless of training or interest.”.",
-      "Correct. PG 202-12, p.1 step 9: “Identify and recommend to the special operations lieutenant suitable auxiliary police who have been trained in, and have volunteered to participate in, “Quality of Life” enforcement.”",
-      "Incorrect. PG 202-12, p.1 step 9: “Identify and recommend to the special operations lieutenant suitable auxiliary police who have been trained in, and have volunteered to participate in, “Quality of Life” enforcement.” This choice does not match the procedure: “Only a member selected by the property clerk.”.",
-      "Incorrect. PG 202-12, p.1 step 9: “Identify and recommend to the special operations lieutenant suitable auxiliary police who have been trained in, and have volunteered to participate in, “Quality of Life” enforcement.” This choice does not match the procedure: “Only an auxiliary member who has never attended training.”."
+      "Incorrect. The lieutenant's request does not waive the two qualifications specified in step 9.",
+      "Incorrect. Training alone is insufficient because the procedure also requires the auxiliary member to have volunteered.",
+      "Correct. It applies both prerequisites: relevant training and voluntary participation.",
+      "Incorrect. Experience or suitability alone does not replace the required training and voluntary participation."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.107.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 1, step 9.",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20212-06",
-    "source": "PG 202-12 · effective 10/24/25 · R.O. 107 · p.1 step 11",
+    "source": "PG 202-12 · effective 10/24/25 · R.O. 107",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=19",
-    "topic": "Command auxiliary police coordinator",
-    "difficulty": "Medium",
-    "prompt": "Officer Marcus Bell submits a request for recognition of an auxiliary police member. Through whom must the request be submitted?",
+    "topic": "Recognition and promotion requests: routing through borough coordinator",
+    "difficulty": "Hard",
+    "prompt": "The coordinator prepares a recognition award and promotion request for an auxiliary member. The coordinator sends it directly to the Auxiliary Police Section, bypassing the borough auxiliary police coordinator. What routing does PG 202-12 require?",
     "choices": [
-      "Through the borough auxiliary police coordinator concerned to the Auxiliary Police Section.",
-      "Directly to the district attorney.",
-      "Through the precinct property clerk.",
-      "Only to the desk officer."
+      "Submit the request to the Auxiliary Police Section through the borough auxiliary police coordinator concerned.",
+      "Submit the request directly to the precinct commanding officer only.",
+      "Submit the request through the Property Clerk Division.",
+      "Submit the request directly to the district attorney."
     ],
     "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-12, p.1 step 11: “Submit requests for recognition awards and promotion to the Auxiliary Police Section through borough auxiliary police coordinator concerned.” The correct answer follows this assigned responsibility.",
+    "explanation": "PG 202-12, step 11, requires requests for recognition awards and promotion to be submitted to the Auxiliary Police Section through the borough auxiliary police coordinator concerned. Direct submission that bypasses the borough coordinator omits the prescribed routing.",
     "why": [
-      "Correct. PG 202-12, p.1 step 11: “Submit requests for recognition awards and promotion to the Auxiliary Police Section through borough auxiliary police coordinator concerned.”",
-      "Incorrect. PG 202-12, p.1 step 11: “Submit requests for recognition awards and promotion to the Auxiliary Police Section through borough auxiliary police coordinator concerned.” This choice does not match the procedure: “Directly to the district attorney.”.",
-      "Incorrect. PG 202-12, p.1 step 11: “Submit requests for recognition awards and promotion to the Auxiliary Police Section through borough auxiliary police coordinator concerned.” This choice does not match the procedure: “Through the precinct property clerk.”.",
-      "Incorrect. PG 202-12, p.1 step 11: “Submit requests for recognition awards and promotion to the Auxiliary Police Section through borough auxiliary police coordinator concerned.” This choice does not match the procedure: “Only to the desk officer.”."
+      "Correct. It identifies the final recipient and the required intermediate borough coordinator.",
+      "Incorrect. The procedure specifies the Auxiliary Police Section as the destination and the borough coordinator as the required routing channel.",
+      "Incorrect. The Property Clerk Division has no role in routing auxiliary recognition or promotion requests.",
+      "Incorrect. The District Attorney is not part of the Auxiliary Police Program awards/promotion routing."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.107.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 1, step 11.",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20212-07",
-    "source": "PG 202-12 · effective 10/24/25 · R.O. 107 · p.2 step 15(a)",
+    "source": "PG 202-12 · effective 10/24/25 · R.O. 107",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=20",
-    "topic": "Command auxiliary police coordinator",
-    "difficulty": "Medium",
-    "prompt": "Sgt. Daniel Kim is developing emergency plans for auxiliary police personnel. What must the command auxiliary police coordinator ensure?",
+    "topic": "Emergency mobilization plans: development, testing, and instruction",
+    "difficulty": "Expert",
+    "prompt": "The commanding officer and special operations lieutenant develop an emergency mobilization plan for auxiliary personnel. The coordinator distributes a copy only to supervisors and does not test the plan with the command. What additional steps are required?",
     "choices": [
-      "Auxiliary police mobilization plans are developed and tested by the command and personnel are instructed on the plans.",
-      "Plans are prepared only after an emergency occurs.",
-      "Only supervisors receive information about the plans.",
-      "The plans are kept exclusively by the borough traffic safety coordinator."
+      "File the plan with the borough auxiliary coordinator and wait until an emergency to brief members.",
+      "Instruct only the supervisors who will command the response.",
+      "Conduct a test only after the first actual mobilization.",
+      "Ensure the command develops and tests the auxiliary police mobilization plans and instructs all auxiliary police personnel on the provisions of the plans."
     ],
-    "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-12, p.2 step 15(a): “Ensure that auxiliary police mobilization plans are developed and tested by the command and all auxiliary police personnel are instructed on the provisions of the plans.” The correct answer follows this assigned responsibility.",
+    "correct": 3,
+    "explanation": "PG 202-12, step 15(a), requires the coordinator to ensure auxiliary police mobilization plans are developed and tested by the command and that all auxiliary police personnel are instructed on the provisions. Distribution to supervisors alone does not satisfy the all-personnel instruction requirement, and testing is not deferred until an actual emergency.",
     "why": [
-      "Correct. PG 202-12, p.2 step 15(a): “Ensure that auxiliary police mobilization plans are developed and tested by the command and all auxiliary police personnel are instructed on the provisions of the plans.”",
-      "Incorrect. PG 202-12, p.2 step 15(a): “Ensure that auxiliary police mobilization plans are developed and tested by the command and all auxiliary police personnel are instructed on the provisions of the plans.” This choice does not match the procedure: “Plans are prepared only after an emergency occurs.”.",
-      "Incorrect. PG 202-12, p.2 step 15(a): “Ensure that auxiliary police mobilization plans are developed and tested by the command and all auxiliary police personnel are instructed on the provisions of the plans.” This choice does not match the procedure: “Only supervisors receive information about the plans.”.",
-      "Incorrect. PG 202-12, p.2 step 15(a): “Ensure that auxiliary police mobilization plans are developed and tested by the command and all auxiliary police personnel are instructed on the provisions of the plans.” This choice does not match the procedure: “The plans are kept exclusively by the borough traffic safety coordinator.”."
+      "Incorrect. The procedure requires development and testing before an emergency and instruction of all auxiliary personnel.",
+      "Incorrect. The procedure expressly covers all auxiliary police personnel, not only supervisors.",
+      "Incorrect. The plans must be developed and tested in advance; the procedure does not wait for an actual mobilization.",
+      "Correct. It includes all three components: command development, testing, and instruction of all auxiliary personnel."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.107.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 2, step 15(a).",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20212-08",
-    "source": "PG 202-12 · effective 10/24/25 · R.O. 107 · p.2 step 17(a)",
+    "source": "PG 202-12 · effective 10/24/25 · R.O. 107",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=20",
-    "topic": "Command auxiliary police coordinator",
-    "difficulty": "Medium",
-    "prompt": "During an inspection of auxiliary police radios and bullet resistant vests, what must be recorded in the Auxiliary Police Unit Command Vest/Radio Log?",
+    "topic": "Auxiliary radio/vest inventory: serial numbers and accountability",
+    "difficulty": "Expert",
+    "prompt": "During the coordinator's inspection, one portable radio is missing and one bullet-resistant vest has no visible inventory entry. The coordinator records only the number of items present. What documentation does PG 202-12 require?",
     "choices": [
-      "Only the number of summonses issued.",
-      "Only the date of the next training class.",
-      "Serial numbers of the radios and vests assigned to the command and whether all property is present and accounted for.",
-      "Only the names of auxiliary police members on patrol."
+      "Record only the number of radios and vests; serial numbers are maintained by each auxiliary officer.",
+      "List the serial numbers of portable radios and bullet-resistant vests assigned to the command in the Auxiliary Police Unit Command Vest/Radio Log and indicate whether all property is present and accounted for.",
+      "Enter the missing item only in the Command Log and omit the Vest/Radio Log.",
+      "Record the names of auxiliary members using the equipment, without recording serial numbers or whether all property is accounted for."
     ],
-    "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-12, p.2 step 17(a): “Document inspection by listing serial numbers of portable radios and bullet resistant vests assigned to the command for auxiliary police use in the Auxiliary Police Unit Command Vest/Radio Log and indicate if all property is present and accounted for.” The correct answer follows this assigned responsibility.",
+    "correct": 1,
+    "explanation": "PG 202-12, step 17(a), requires the coordinator to document the inspection by listing serial numbers of portable radios and bullet-resistant vests assigned to the command in the Auxiliary Police Unit Command Vest/Radio Log and indicating whether all property is present and accounted for. A simple count does not provide the required item-level accountability.",
     "why": [
-      "Incorrect. PG 202-12, p.2 step 17(a): “Document inspection by listing serial numbers of portable radios and bullet resistant vests assigned to the command for auxiliary police use in the Auxiliary Police Unit Command Vest/Radio Log and indicate if all property is present and accounted for.” This choice does not match the procedure: “Only the number of summonses issued.”.",
-      "Incorrect. PG 202-12, p.2 step 17(a): “Document inspection by listing serial numbers of portable radios and bullet resistant vests assigned to the command for auxiliary police use in the Auxiliary Police Unit Command Vest/Radio Log and indicate if all property is present and accounted for.” This choice does not match the procedure: “Only the date of the next training class.”.",
-      "Correct. PG 202-12, p.2 step 17(a): “Document inspection by listing serial numbers of portable radios and bullet resistant vests assigned to the command for auxiliary police use in the Auxiliary Police Unit Command Vest/Radio Log and indicate if all property is present and accounted for.”",
-      "Incorrect. PG 202-12, p.2 step 17(a): “Document inspection by listing serial numbers of portable radios and bullet resistant vests assigned to the command for auxiliary police use in the Auxiliary Police Unit Command Vest/Radio Log and indicate if all property is present and accounted for.” This choice does not match the procedure: “Only the names of auxiliary police members on patrol.”."
+      "Incorrect. The procedure specifically requires serial numbers; a count alone cannot identify missing or unaccounted-for equipment.",
+      "Correct. It includes both serial-number identification and the present/accounted-for status in the designated log.",
+      "Incorrect. A Command Log entry does not replace the required Auxiliary Police Unit Command Vest/Radio Log.",
+      "Incorrect. Member names alone do not provide the serial-number and property-accountability information required by step 17(a)."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.107.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 2, step 17(a).",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20212-09",
-    "source": "PG 202-12 · effective 10/24/25 · R.O. 107 · p.2 step 17(b)",
+    "source": "PG 202-12 · effective 10/24/25 · R.O. 107",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=20",
-    "topic": "Command auxiliary police coordinator",
-    "difficulty": "Medium",
-    "prompt": "Where must auxiliary police bullet resistant vests be stored when not in use?",
+    "topic": "Secure storage of auxiliary bullet-resistant vests",
+    "difficulty": "Expert",
+    "prompt": "An auxiliary police member asks to take an assigned bullet-resistant vest home between deployments. The coordinator agrees because the member will return it before the next tour. What storage rule applies under PG 202-12?",
     "choices": [
-      "In a separate secure locker; an individual auxiliary police officer must not store the vest personally.",
-      "In each auxiliary officer’s personal locker at home.",
-      "At the precinct desk without security.",
-      "In an unlocked vehicle trunk."
+      "Permit the member to store the vest at home if it is returned before the next tour.",
+      "Store vests in an unlocked vehicle trunk at the command.",
+      "Store all auxiliary bullet-resistant vests in a separate secure locker when not in use; an individual auxiliary member must not secure or store the vest personally.",
+      "Allow the member to keep the vest in a personal locker at the command."
     ],
-    "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-12, p.2 step 17(b): “Ensure all bullet resistant vests are stored in a separate secure locker when not in use. Ensure bullet resistant vest is not secured or stored by an individual auxiliary police officer when not in use.” The correct answer follows this assigned responsibility.",
+    "correct": 2,
+    "explanation": "PG 202-12, step 17(b), requires all bullet-resistant vests to be stored in a separate secure locker when not in use and specifically prohibits an individual auxiliary police officer from securing or storing a vest personally. Returning it before the next tour does not create an exception.",
     "why": [
-      "Correct. PG 202-12, p.2 step 17(b): “Ensure all bullet resistant vests are stored in a separate secure locker when not in use. Ensure bullet resistant vest is not secured or stored by an individual auxiliary police officer when not in use.”",
-      "Incorrect. PG 202-12, p.2 step 17(b): “Ensure all bullet resistant vests are stored in a separate secure locker when not in use. Ensure bullet resistant vest is not secured or stored by an individual auxiliary police officer when not in use.” This choice does not match the procedure: “In each auxiliary officer’s personal locker at home.”.",
-      "Incorrect. PG 202-12, p.2 step 17(b): “Ensure all bullet resistant vests are stored in a separate secure locker when not in use. Ensure bullet resistant vest is not secured or stored by an individual auxiliary police officer when not in use.” This choice does not match the procedure: “At the precinct desk without security.”.",
-      "Incorrect. PG 202-12, p.2 step 17(b): “Ensure all bullet resistant vests are stored in a separate secure locker when not in use. Ensure bullet resistant vest is not secured or stored by an individual auxiliary police officer when not in use.” This choice does not match the procedure: “In an unlocked vehicle trunk.”."
+      "Incorrect. The procedure does not permit personal storage at home, even if the vest is returned before the next tour.",
+      "Incorrect. An unlocked vehicle trunk is not the required separate secure locker.",
+      "Correct. It states the secure-locker requirement and the prohibition on personal storage by an auxiliary member.",
+      "Incorrect. A personal locker is not the designated separate secure storage arrangement required by step 17(b)."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.107.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 2, step 17(b).",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20212-10",
-    "source": "PG 202-12 · effective 10/24/25 · R.O. 107 · p.2 step 19",
+    "source": "PG 202-12 · effective 10/24/25 · R.O. 107",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=20",
-    "topic": "Command auxiliary police coordinator",
-    "difficulty": "Medium",
-    "prompt": "What must the command auxiliary police coordinator do regarding auxiliary personnel assignments?",
+    "topic": "Auxiliary assignment rotation and program engagement",
+    "difficulty": "Expert",
+    "prompt": "The same auxiliary members have remained on identical assignments for an extended period. The coordinator argues that rotation is unnecessary because the members prefer their current posts. Which direction does PG 202-12 give?",
     "choices": [
       "Rotate assignments of auxiliary personnel.",
-      "Allow members to select assignments without coordination.",
-      "Keep every auxiliary member on the same assignment indefinitely.",
-      "Assign all auxiliary personnel to one vehicle."
+      "Allow each auxiliary member to select and retain one assignment indefinitely.",
+      "Assign every auxiliary member to the same vehicle to simplify supervision.",
+      "Rotate assignments only after a formal complaint is received."
     ],
     "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-12, p.2 step 19: “Rotate assignments of auxiliary personnel.” The correct answer follows this assigned responsibility.",
+    "explanation": "PG 202-12, step 19, directs the command auxiliary police coordinator to rotate assignments of auxiliary personnel. The procedure does not condition rotation on a complaint or make it optional based solely on individual preference.",
     "why": [
-      "Correct. PG 202-12, p.2 step 19: “Rotate assignments of auxiliary personnel.”",
-      "Incorrect. PG 202-12, p.2 step 19: “Rotate assignments of auxiliary personnel.” This choice does not match the procedure: “Allow members to select assignments without coordination.”.",
-      "Incorrect. PG 202-12, p.2 step 19: “Rotate assignments of auxiliary personnel.” This choice does not match the procedure: “Keep every auxiliary member on the same assignment indefinitely.”.",
-      "Incorrect. PG 202-12, p.2 step 19: “Rotate assignments of auxiliary personnel.” This choice does not match the procedure: “Assign all auxiliary personnel to one vehicle.”."
+      "Correct. It states the coordinator's express assignment-rotation duty.",
+      "Incorrect. The procedure requires rotation; it does not authorize indefinite assignments based only on member preference.",
+      "Incorrect. Assigning all auxiliary personnel to one vehicle is not the rotation requirement in step 19.",
+      "Incorrect. The duty is an ongoing program responsibility and is not triggered only by a complaint."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.107.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 2, step 19.",
     "rationaleStyle": "official-PG-wording"
   },
   {
