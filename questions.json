@@ -15879,10 +15879,10 @@
     "correct": 0,
     "explanation": "PG 213-20 cross-references PG 212-123 and limits activation to an action listed in that procedure's step 4.",
     "why": [
-      "Correct. PG 213-20 cross-references PG 212-123 and limits activation to an action listed in that procedure's step 4.",
-      "Incorrect. BWC must be activated continuously from arrival. is not the rule in PG 213-20; the procedure requires Do not activate BWC at a demonstration unless engaged in an action listed in step 4 of PG 212-123..",
-      "Incorrect. BWC activation is prohibited in every circumstance at demonstrations. is not the rule in PG 213-20; the procedure requires Do not activate BWC at a demonstration unless engaged in an action listed in step 4 of PG 212-123..",
-      "Incorrect. Only the incident commander may activate BWC. is not the rule in PG 213-20; the procedure requires Do not activate BWC at a demonstration unless engaged in an action listed in step 4 of PG 212-123.."
+      "Correct. PG 213-20 cross-references PG 212-123, step 4; BWC activation at a demonstration is limited to a member engaged in one of the actions listed there.",
+      "Incorrect. Continuous recording from arrival is broader than the cross-referenced rule and would disregard the specified activation limits.",
+      "Incorrect. The procedure does not impose an absolute ban; it permits activation when the member is engaged in an action listed in PG 212-123, step 4.",
+      "Incorrect. The rule is based on the member's activity under PG 212-123, step 4, not on whether the member is the incident commander."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 213-20; effective revision checked."
@@ -15903,10 +15903,10 @@
     "correct": 1,
     "explanation": "PG 213-20 directs notification of the Operations Unit when a scheduled activity is reported outside the planning section's operating hours.",
     "why": [
-      "Incorrect. The Property Clerk's Office. is not the rule in PG 213-20; the procedure requires The Operations Unit..",
-      "Correct. PG 213-20 directs notification of the Operations Unit when a scheduled activity is reported outside the planning section's operating hours.",
-      "Incorrect. The Medical Division Sick Desk. is not the rule in PG 213-20; the procedure requires The Operations Unit..",
-      "Incorrect. The Command Discipline Review Panel. is not the rule in PG 213-20; the procedure requires The Operations Unit.."
+      "Incorrect. The Property Clerk's Office is not the designated after-hours contact for a scheduled First Amendment activity.",
+      "Correct. When the Citywide Event Planning and Coordination Section is unavailable outside its operating hours, PG 213-20 directs notification to the Operations Unit.",
+      "Incorrect. The Medical Division Sick Desk handles medical/sick reporting, not after-hours event-planning notifications.",
+      "Incorrect. The Command Discipline Review Panel handles a separate disciplinary process and is not the after-hours event contact."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 213-20; effective revision checked."
@@ -15927,10 +15927,10 @@
     "correct": 2,
     "explanation": "PG 213-20 requires direct command transfer, full debrief, and radio documentation through Communications Division.",
     "why": [
-      "Incorrect. A transfer only by text message. is not the rule in PG 213-20; the procedure requires A direct transfer with a full debrief, including conditions and deployment decisions, documented by radio transmission through Communications Division..",
-      "Incorrect. No debrief if the same borough commander remains on duty. is not the rule in PG 213-20; the procedure requires A direct transfer with a full debrief, including conditions and deployment decisions, documented by radio transmission through Communications Division..",
-      "Correct. PG 213-20 requires direct command transfer, full debrief, and radio documentation through Communications Division.",
-      "Incorrect. The original incident commander retains command until the activity ends. is not the rule in PG 213-20; the procedure requires A direct transfer with a full debrief, including conditions and deployment decisions, documented by radio transmission through Communications Division.."
+      "Incorrect. A text message alone does not provide the direct transfer, substantive briefing, or required radio documentation.",
+      "Correct. The procedure requires a direct transfer, a full debrief covering conditions and deployment decisions, and documentation by radio transmission through Communications Division.",
+      "Incorrect. A change in borough does not eliminate the transfer/debrief requirements when incident command changes; continuity of the borough commander's duty is not a substitute.",
+      "Incorrect. The outgoing commander does not retain command until the event ends when command is being transferred to an incoming incident commander."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 213-20; effective revision checked."
@@ -15951,10 +15951,10 @@
     "correct": 3,
     "explanation": "PG 213-20 identifies protection of human life as the primary duty of every member.",
     "why": [
-      "Incorrect. Prevent all photography by attendees. is not the rule in PG 213-20; the procedure requires Protect human life..",
-      "Incorrect. Ensure the event ends before its scheduled time. is not the rule in PG 213-20; the procedure requires Protect human life..",
-      "Incorrect. Arrest every person who refuses an order to disperse. is not the rule in PG 213-20; the procedure requires Protect human life..",
-      "Correct. PG 213-20 identifies protection of human life as the primary duty of every member."
+      "Incorrect. The procedure does not impose a blanket ban on attendee photography; members must remain neutral and respect lawful expression.",
+      "Incorrect. Ending the event early is not the primary duty identified in PG 213-20.",
+      "Incorrect. The procedure does not require automatic arrest of every person who refuses an order; enforcement must follow applicable law and procedure.",
+      "Correct. PG 213-20 expressly identifies protection of human life as the primary duty of every member of the service."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 213-20; effective revision checked."
@@ -15975,10 +15975,10 @@
     "correct": 0,
     "explanation": "PG 213-20 limits assignment of Community Affairs members to patrol or enforcement functions to exceptional circumstances.",
     "why": [
-      "Correct. PG 213-20 limits assignment of Community Affairs members to patrol or enforcement functions to exceptional circumstances.",
-      "Incorrect. Whenever the incident commander requests more personnel, without exception. is not the rule in PG 213-20; the procedure requires Only in exceptional circumstances..",
-      "Incorrect. Only after the activity is declared unlawful. is not the rule in PG 213-20; the procedure requires Only in exceptional circumstances..",
-      "Incorrect. Whenever the command is short staffed. is not the rule in PG 213-20; the procedure requires Only in exceptional circumstances.."
+      "Incorrect. The incident commander's request alone does not override the restriction on assigning Community Affairs personnel to patrol or enforcement functions.",
+      "Correct. PG 213-20 permits such an assignment only in exceptional circumstances during a First Amendment activity.",
+      "Incorrect. The procedure's exception is based on exceptional circumstances, not solely on whether the activity has been declared unlawful.",
+      "Incorrect. A routine staffing shortage does not automatically constitute the exceptional circumstance required by the procedure."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 213-20; effective revision checked."
