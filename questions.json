@@ -269,219 +269,219 @@
   },
   {
     "id": "pg21211-01",
-    "source": "PG 212-11, Investigative Encounters · effective 06/26/2025 · R.O. 53 · official NYPD Patrol Guide Part 2",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Investigative encounters",
-    "difficulty": "Easy",
-    "prompt": "Officer Luis Ramirez sees a person repeatedly checking the doors of several closed businesses but has no facts indicating a crime. He wants to ask a few non-accusatory questions to understand the person's activity. What basis does PG 212-11 require for a Level 1 approach?",
+    "source": "PG 212-11 · effective 06/26/25 · R.O. 53",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=116",
+    "topic": "Level 1 threshold and permitted scope",
+    "difficulty": "Expert",
+    "prompt": "Officer Luis Ramirez sees a person repeatedly testing the handles of several closed businesses. The officer has an objective, articulable reason to ask about the conduct, but no founded suspicion of criminality. The person is not detained. Which plan stays within a Level 1 request for information under current PG 212-11?",
     "choices": [
-      "An objective credible reason, which need not indicate criminality.",
-      "Individualized reasonable suspicion that the person committed a felony or Penal Law misdemeanor.",
-      "Probable cause to believe the person committed an offense.",
-      "Founded suspicion that criminal activity is afoot."
+      "Approach and ask pointed questions about the person's involvement in burglaries because an objective credible reason permits accusatory questioning.",
+      "Ask for consent to search the person's bag but do not physically detain the person unless consent is refused.",
+      "Approach for the objective credible reason, identify himself verbally and display his shield if practicable, ask general non-threatening questions related to the approach, and avoid accusatory questions or a request to search.",
+      "Require the person to provide name, address, and destination because the officer has a legitimate reason to investigate."
     ],
-    "correct": 0,
-    "explanation": "PG 212-11 defines a Level 1 request for information as requiring an objective credible reason to approach. The reason must be more than a hunch or whim, but it need not be based on an indication of criminality (page 2, definition; step 2).",
+    "correct": 2,
+    "explanation": "A Level 1 encounter requires an objective credible reason, which must be more than a hunch but need not indicate criminality. The officer may ask general, non-threatening questions related to the reason for the approach. The member must not detain, use or threaten force, request consent to search, or ask pointed and accusatory questions. The person may refuse to answer and leave.",
     "why": [
-      "Correct. This is the Level 1 threshold; the purpose is to gather information, not to focus on the person as a potential suspect.",
-      "Incorrect. Individualized reasonable suspicion of a felony or Penal Law misdemeanor is required for a Level 3 Terry stop, which permits detention.",
-      "Incorrect. Probable cause is a higher standard associated with arrest; it is not required for a Level 1 inquiry.",
-      "Incorrect. Founded suspicion of criminality is the Level 2 threshold for pointed or accusatory questions, not the Level 1 request for information."
+      "Incorrect. Pointed and accusatory questions require the founded suspicion supporting a Level 2 inquiry; an objective credible reason alone is insufficient.",
+      "Incorrect. Requesting consent to search is prohibited during a Level 1 encounter, even if the officer does not detain the person.",
+      "Correct. It matches the Level 1 threshold, identification requirement, limited questioning scope, and express prohibitions.",
+      "Incorrect. The officer may seek related information, but the person is not compelled to answer; the officer cannot turn a Level 1 encounter into a detention."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against current official PG 212-11, effective 06/26/25, R.O.53. Rewritten to test DeBour encounter-level distinctions, scope of authority, sequence, and sergeant-level recognition of lawful escalation."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 212-11, effective 06/26/25, R.O.53, definitions and steps 1-8."
   },
   {
     "id": "pg21211-02",
-    "source": "PG 212-11, Investigative Encounters · effective 06/26/2025 · R.O. 53 · official NYPD Patrol Guide Part 2",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Investigative encounters",
-    "difficulty": "Easy",
-    "prompt": "During a Level 1 request for information, Officer Aisha Thompson wants to ask the person about the reason for the approach. Which questioning is permitted by PG 212-11?",
+    "source": "PG 212-11 · effective 06/26/25 · R.O. 53",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=116",
+    "topic": "Level 1 refusal, flight, and escalation",
+    "difficulty": "Expert",
+    "prompt": "During a Level 1 encounter, Officer Aisha Thompson asks general questions related to an objective credible reason. The person refuses to answer, walks away, then gives a materially false answer after voluntarily stopping a short distance away. Which assessment best reflects PG 212-11?",
     "choices": [
-      "General, non-threatening questions related to the objective reason for approaching.",
-      "Pointed questions accusing the person of committing the reported crime.",
-      "Questions about unrelated criminal activity to determine whether the person has a record.",
-      "Accusatory questions, provided the officer first displays a shield."
+      "The initial refusal and walking away do not escalate the encounter; the false or inconsistent information may escalate it, but the officer must assess whether the new facts actually support a higher encounter level.",
+      "The refusal and walking away automatically establish founded suspicion, while the false answer automatically establishes probable cause.",
+      "The person’s conduct cannot affect the encounter level because a Level 1 request for information is always voluntary.",
+      "The officer may immediately detain the person because any false answer during Level 1 creates reasonable suspicion."
     ],
     "correct": 0,
-    "explanation": "PG 212-11, step 5, permits general, non-threatening questions related to the reason for the Level 1 approach and prohibits pointed and accusatory questions. Displaying a shield does not change the permissible scope of questioning.",
+    "explanation": "The Level 1 rules expressly distinguish refusal or departure—which does not escalate the encounter—from false or inconsistent information, which may escalate an encounter. The word 'may' matters: the officer must evaluate the new information and determine whether it satisfies the distinct threshold for Level 2 or Level 3. Neither founded suspicion nor reasonable suspicion is automatic.",
     "why": [
-      "Correct. The questions must remain general, non-threatening, and related to the reason for the approach.",
-      "Incorrect. Pointed and accusatory questioning is permitted at Level 2 when founded suspicion of criminality exists, not at Level 1.",
-      "Incorrect. The procedure limits Level 1 questions to the reason for the approach; unrelated investigative questioning may exceed the scope of Level 1.",
-      "Incorrect. Identification requirements do not authorize accusatory questions. The level of encounter and its factual basis determine the permissible scope."
+      "Correct. It preserves the procedure's distinction and avoids treating escalation as automatic to a particular level.",
+      "Incorrect. Refusal and walking away do not escalate Level 1, and false information does not automatically establish probable cause.",
+      "Incorrect. The procedure specifically states that false or inconsistent information at any level may escalate the encounter.",
+      "Incorrect. False information may be relevant to escalation, but it does not automatically create individualized reasonable suspicion authorizing detention."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against current official PG 212-11, effective 06/26/25, R.O.53. Rewritten to test DeBour encounter-level distinctions, scope of authority, sequence, and sergeant-level recognition of lawful escalation."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 212-11, effective 06/26/25, R.O.53, Level 1 definition and step 6; Level 3 definition."
   },
   {
     "id": "pg21211-03",
-    "source": "PG 212-11, Investigative Encounters · effective 06/26/2025 · R.O. 53 · official NYPD Patrol Guide Part 2",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Investigative encounters",
-    "difficulty": "Medium",
-    "prompt": "During a Level 1 encounter, a person refuses to answer Officer Daniel Brooks and walks away. No other facts have developed. What is the effect of that conduct under PG 212-11?",
+    "source": "PG 212-11 · effective 06/26/25 · R.O. 53",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=116",
+    "topic": "Level 1 protective measures versus prohibited search",
+    "difficulty": "Expert",
+    "prompt": "Officer Daniel Brooks conducts a Level 1 inquiry based on an objective credible reason. The individual repeatedly keeps one hand inside a pocket, and the officer reasonably perceives a safety concern, but has no reasonable suspicion that the person is armed and dangerous. Which action is consistent with PG 212-11?",
     "choices": [
-      "It establishes reasonable suspicion if the officer had an objective credible reason to approach.",
-      "It permits a frisk because refusal creates an officer-safety concern.",
-      "It does not, by itself, escalate the encounter; the person may refuse to answer and leave.",
-      "It automatically raises the encounter to Level 2 because the person declined to cooperate."
+      "Conduct a frisk because any safety concern during an investigative encounter permits a pat-down.",
+      "Use an appropriate protective measure short of a frisk, if justified by the perceived safety risk; do not request consent to search or conduct a frisk without the separate armed-and-dangerous basis.",
+      "Ask the individual to consent to a pocket search because consent is voluntary at every encounter level.",
+      "Detain the individual until the person removes the hand, because a Level 1 approach permits temporary detention for officer safety."
     ],
-    "correct": 2,
-    "explanation": "PG 212-11's Level 1 definition and step 6 state that the person may refuse to answer and is free to leave; refusal or walking/running away does not escalate the encounter. Additional facts—not mere noncooperation—would be needed to justify a higher level.",
+    "correct": 1,
+    "explanation": "PG 212-11 recognizes limited protective measures short of a frisk when the officer reasonably perceives a safety risk, including in rare Level 1 encounters. A frisk requires reasonable suspicion that the person is armed and dangerous. Level 1 also prohibits detention, force or threatened force, and requests for consent to search. The protective-measures authority does not erase those limits.",
     "why": [
-      "Incorrect. An objective credible reason authorizes the approach, not a detention. It does not become reasonable suspicion merely because the person declines to answer.",
-      "Incorrect. A frisk requires reasonable suspicion that the person is armed and dangerous. Refusal alone does not supply that basis.",
-      "Correct. The procedure expressly protects the person's ability to refuse and leave without escalating the encounter.",
-      "Incorrect. Level 2 requires founded suspicion of criminality; refusal to answer or walking away during Level 1 does not create that threshold."
+      "Incorrect. A frisk requires reasonable suspicion that the person is armed and dangerous; a generalized safety concern is not enough.",
+      "Correct. It distinguishes protective measures short of a frisk from the separate legal threshold for a frisk and preserves the Level 1 restrictions.",
+      "Incorrect. The procedure prohibits requesting consent to search at Level 1.",
+      "Incorrect. Level 1 does not authorize detention. A protective measure must remain within the procedure's limited scope and cannot be used to create a stop without reasonable suspicion."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against current official PG 212-11, effective 06/26/25, R.O.53. Rewritten to test DeBour encounter-level distinctions, scope of authority, sequence, and sergeant-level recognition of lawful escalation."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 212-11, effective 06/26/25, R.O.53, definitions of protective measures and Level 1; steps 4 and 9."
   },
   {
     "id": "pg21211-04",
-    "source": "PG 212-11, Investigative Encounters · effective 06/26/2025 · R.O. 53 · official NYPD Patrol Guide Part 2",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Investigative encounters",
-    "difficulty": "Medium",
-    "prompt": "Officer Sofia Martinez is conducting a Level 1 request for information. Which action is expressly prohibited at this encounter level?",
+    "source": "PG 212-11 · effective 06/26/25 · R.O. 53",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=116",
+    "topic": "Level 2 threshold and limits on detention",
+    "difficulty": "Expert",
+    "prompt": "Officer Sofia Martinez receives reliable hearsay information identifying a person and describing conduct that, together with observations at the scene, provides a present indication of criminality. The officer has founded suspicion but cannot articulate individualized reasonable suspicion of a felony or Penal Law misdemeanor. Which course is authorized?",
     "choices": [
-      "Providing an explanation for the encounter unless doing so would impair an investigation.",
-      "Asking general, non-threatening questions related to the reason for the approach.",
-      "Identifying herself verbally and displaying her shield conspicuously, if practicable.",
-      "Requesting the person's consent to search."
+      "Conduct a Level 3 stop because founded suspicion permits temporary detention while the officer develops reasonable suspicion.",
+      "Conduct a Level 2 encounter and prevent the person from leaving until the questions are answered, but do not use physical force.",
+      "Conduct a Level 1 encounter only, because pointed questions always require probable cause.",
+      "Conduct a Level 2 common-law-right-of-inquiry encounter, ask pointed or accusatory questions and, if appropriate, request voluntary consent to search; the person remains free to refuse and leave."
     ],
     "correct": 3,
-    "explanation": "PG 212-11, step 4, directs the member not to detain the person, use or threaten force, or request consent to search during a Level 1 encounter. Steps 3, 5, and 8 address identification, permitted questioning, and explanation of the encounter.",
+    "explanation": "A Level 2 encounter is supported by founded suspicion: a present indication of criminality based on observable conduct or reliable hearsay. It permits pointed or accusatory questions and a request for consent to search, but consent must be voluntary. The member may not detain or use/threaten force; the person remains free to refuse and leave. A Level 3 stop requires individualized reasonable suspicion.",
     "why": [
-      "Incorrect. Step 8 says the member should explain the encounter unless providing the information would impair a criminal investigation.",
-      "Incorrect. Step 5 expressly permits general, non-threatening questions related to the reason for the approach.",
-      "Incorrect. Step 3 directs the member to identify herself verbally and display her shield conspicuously, if practicable.",
-      "Correct. Step 4 specifically prohibits requesting consent to search at Level 1. Consent searches may be requested during Level 2 or Level 3 subject to the procedure's safeguards."
+      "Incorrect. Founded suspicion is below the individualized reasonable suspicion required for a Level 3 stop and does not authorize detention.",
+      "Incorrect. Preventing the person from leaving would turn the encounter into a stop without the required Level 3 basis.",
+      "Incorrect. Level 2 exists precisely to permit pointed questions on founded suspicion; probable cause is not required for that inquiry.",
+      "Correct. It accurately states the Level 2 threshold, permitted questioning and voluntary-consent option, and the continuing freedom to leave."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against current official PG 212-11, effective 06/26/25, R.O.53. Rewritten to test DeBour encounter-level distinctions, scope of authority, sequence, and sergeant-level recognition of lawful escalation."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 212-11, effective 06/26/25, R.O.53, Level 2 definition and steps 10-15."
   },
   {
     "id": "pg21211-05",
-    "source": "PG 212-11, Investigative Encounters · effective 06/26/2025 · R.O. 53 · official NYPD Patrol Guide Part 2",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Investigative encounters",
-    "difficulty": "Medium",
-    "prompt": "Officer Marcus Hill receives reliable information, corroborated by observable conduct, indicating that a person may be involved in a theft. He has not developed individualized reasonable suspicion for a stop. What level of encounter may be supported, and on what basis?",
+    "source": "PG 212-11 · effective 06/26/25 · R.O. 53",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=116",
+    "topic": "Level 2 flight versus refusal to answer",
+    "difficulty": "Expert",
+    "prompt": "During a Level 2 common-law-right-of-inquiry encounter, Officer Marcus Hill asks pointed questions based on founded suspicion. The individual first refuses to answer and walks away. Later, after the officer renews the inquiry from a lawful position, the individual suddenly runs. Which statement most accurately distinguishes the two reactions under PG 212-11?",
     "choices": [
-      "Level 3, based on a generalized suspicion shared by other officers.",
-      "Level 2, based on founded suspicion of criminality.",
-      "Level 1, based only on an objective credible reason.",
-      "Level 3, based on probable cause to arrest."
+      "Both refusal and walking away, and running, remain protected conduct at Level 2 and cannot affect the encounter.",
+      "Refusal to answer automatically escalates the encounter to Level 3, but running does not change the level.",
+      "Refusal to answer or walking away does not raise the level of suspicion; flight by running during Level 2 escalates the encounter to Level 3 and permits pursuit.",
+      "Running automatically establishes probable cause for arrest, while refusal permits a frisk."
     ],
-    "correct": 1,
-    "explanation": "PG 212-11 defines Level 2 as a common-law right of inquiry based on founded suspicion that criminal activity is afoot. Founded suspicion is lower than the individualized reasonable suspicion required for a Level 3 stop (page 2, definition).",
+    "correct": 2,
+    "explanation": "The Level 2 definition makes a specific distinction: the person may refuse to answer and walk away without raising suspicion, but flight by running during a Level 2 encounter escalates the encounter to Level 3 and permits pursuit. Escalation to Level 3 is not the same as probable cause to arrest; the officer must still comply with Level 3 requirements.",
     "why": [
-      "Incorrect. A Level 3 stop requires a particularized and objective basis to suspect this person of a felony or Penal Law misdemeanor, not generalized suspicion.",
-      "Correct. Observable conduct or reliable hearsay may provide the present indication of criminality required for founded suspicion and a Level 2 inquiry.",
-      "Incorrect. Level 1 requires an objective credible reason and permits only general, non-accusatory questions; the facts described support a higher inquiry level if founded suspicion exists.",
-      "Incorrect. Probable cause is not the threshold for a Level 3 stop; Level 3 requires individualized reasonable suspicion. Probable cause is the standard for arrest."
+      "Incorrect. The procedure distinguishes walking away from running during a Level 2 encounter; running escalates the encounter to Level 3.",
+      "Incorrect. Refusal and walking away do not raise suspicion; running is the conduct the procedure identifies as escalating Level 2 to Level 3.",
+      "Correct. It captures the exact distinction between refusal/walking and flight by running.",
+      "Incorrect. Running escalates the encounter to Level 3, not automatically to an arrest; it does not itself create probable cause or automatically authorize a frisk."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against current official PG 212-11, effective 06/26/25, R.O.53. Rewritten to test DeBour encounter-level distinctions, scope of authority, sequence, and sergeant-level recognition of lawful escalation."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 212-11, effective 06/26/25, R.O.53, Level 2 definition."
   },
   {
     "id": "pg21211-06",
-    "source": "PG 212-11, Investigative Encounters · effective 06/26/2025 · R.O. 53 · official NYPD Patrol Guide Part 2",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Investigative encounters",
-    "difficulty": "Medium",
-    "prompt": "Officer Nia Patel has a founded suspicion that criminal activity is afoot but does not have reasonable suspicion to detain the person. Which questioning is authorized during a Level 2 common-law-right-of-inquiry encounter?",
+    "source": "PG 212-11 · effective 06/26/25 · R.O. 53",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=116",
+    "topic": "Level 2 consent search documentation",
+    "difficulty": "Hard",
+    "prompt": "Officer Nia Patel has founded suspicion and conducts a Level 2 inquiry. The individual voluntarily agrees to a search. The officer is not conducting a security search, and no exigent or emergency exception described in the procedure applies. Which documentation rule governs the consent request?",
     "choices": [
-      "Pointed questions and detention for as long as the officer needs to investigate.",
-      "Pointed and accusatory questions, while the person remains free to refuse to answer and leave.",
-      "Only general, non-threatening questions; pointed questions remain prohibited.",
-      "Accusatory questions only after the officer obtains probable cause."
+      "Prepare the COMMON LAW RIGHT OF INQUIRY – CONSENT SEARCH REPORT in FORMS before the end of tour; a STOP REPORT is not prepared for a Level 2 encounter unless it escalates to a Level 3 Terry Stop.",
+      "Prepare a STOP REPORT for every Level 2 encounter, even if the person is not detained.",
+      "No report is required because the person consented voluntarily.",
+      "Prepare both a STOP REPORT and the consent-search report because any search request is treated as a Level 3 stop."
     ],
-    "correct": 1,
-    "explanation": "PG 212-11, steps 11-15, permits pointed and accusatory questions at Level 2 when founded suspicion exists. However, the member may not detain the person or use/threaten force; the person may refuse to answer and walk away.",
+    "correct": 0,
+    "explanation": "PG 212-11 distinguishes Level 2 consent searches from Level 3 stops. The consent-search report in FORMS is prepared for Level 2 requests to search and submitted before the end of tour, subject to the procedure's specified exceptions. A STOP REPORT is not prepared for Level 1 or Level 2 encounters unless the encounter escalates to a Level 3 Terry Stop.",
     "why": [
-      "Incorrect. Detention is a Level 3 authority requiring individualized reasonable suspicion; founded suspicion alone does not authorize a stop.",
-      "Correct. Step 14 permits pointed and accusatory questions, while step 13 prohibits detention or force and step 15 allows the person to refuse or walk away.",
-      "Incorrect. This describes the narrower Level 1 questioning rule. Level 2 permits pointed and accusatory questions.",
-      "Incorrect. Probable cause is not needed to ask Level 2 questions. Founded suspicion is the applicable threshold."
+      "Correct. It identifies the correct Level 2 form and the separate threshold for a STOP REPORT.",
+      "Incorrect. The STOP REPORT is not prepared for a Level 2 encounter unless it escalates to Level 3.",
+      "Incorrect. The procedure requires the Level 2 consent-search report when consent to search is requested, absent a listed exception.",
+      "Incorrect. A consent request at Level 2 does not convert the encounter into a Level 3 stop; the two reporting requirements are distinct."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against current official PG 212-11, effective 06/26/25, R.O.53. Rewritten to test DeBour encounter-level distinctions, scope of authority, sequence, and sergeant-level recognition of lawful escalation."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 212-11, effective 06/26/25, R.O.53, page 10, steps 46-47 and related note."
   },
   {
     "id": "pg21211-07",
-    "source": "PG 212-11, Investigative Encounters · effective 06/26/2025 · R.O. 53 · official NYPD Patrol Guide Part 2",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Investigative encounters",
-    "difficulty": "Hard",
-    "prompt": "During a Level 1 encounter, a person gives Officer Ethan Rivera information that is materially false and inconsistent with facts the officer has independently verified. What does PG 212-11 say about the effect of that information?",
+    "source": "PG 212-11 · effective 06/26/25 · R.O. 53",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=116",
+    "topic": "Level 3 stop threshold and independent frisk standard",
+    "difficulty": "Expert",
+    "prompt": "Officer Ethan Rivera develops individualized reasonable suspicion that a person committed a Penal Law misdemeanor and conducts a Level 3 stop. During the stop, the officer has no facts suggesting the person is armed and dangerous. The officer wants to frisk the person because the detention itself is lawful. Which direction is correct?",
     "choices": [
-      "It automatically authorizes a frisk, even without suspicion that the person is armed and dangerous.",
-      "It automatically establishes probable cause for an arrest.",
-      "It can never affect the encounter level because the person is free to leave.",
-      "It may escalate the encounter; the officer must assess whether the new facts support a higher level."
+      "The officer may frisk automatically because reasonable suspicion supporting a Level 3 stop also establishes that the person is armed and dangerous.",
+      "The Level 3 stop may be lawful, but a frisk requires separate reasonable suspicion that the person is armed and dangerous; the frisk is protective, not an evidence search.",
+      "The officer may frisk only if the person refuses to answer questions or declines to provide identification.",
+      "The officer may frisk to look for evidence related to the suspected misdemeanor, even without a weapon-related concern."
     ],
-    "correct": 3,
-    "explanation": "PG 212-11 states in the Level 1 definition and step 6 that although refusal to answer or walking/running away does not escalate the encounter, providing false or inconsistent information at any level may escalate it. The officer must evaluate the new facts against the legal threshold for the next level.",
+    "correct": 1,
+    "explanation": "PG 212-11 treats the stop and frisk as separate decisions. A Level 3 stop requires individualized reasonable suspicion that the person committed, is committing, or is about to commit a felony or Penal Law misdemeanor. A frisk requires reasonable suspicion that the person is armed and dangerous and is limited to a protective pat-down for weapons or dangerous instruments. A lawful stop alone does not automatically authorize a frisk.",
     "why": [
-      "Incorrect. A frisk requires reasonable suspicion that the person is armed and dangerous. False information alone does not automatically satisfy that separate requirement.",
-      "Incorrect. False or inconsistent information may change the encounter level, but it does not automatically establish probable cause or require arrest.",
-      "Incorrect. The procedure expressly states that false or inconsistent information at any level may escalate the encounter.",
-      "Correct. The procedure distinguishes protected refusal or departure from false or inconsistent information, which may escalate the encounter; escalation is not automatic to a particular level."
+      "Incorrect. The stop threshold and armed-and-dangerous frisk threshold are distinct; one does not automatically establish the other.",
+      "Correct. It preserves the independent frisk requirement and the limited protective purpose of a frisk.",
+      "Incorrect. Refusal to answer or provide identification does not itself establish that the person is armed and dangerous.",
+      "Incorrect. A frisk may not be conducted to discover evidence, proceeds, or instrumentalities of a crime."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against current official PG 212-11, effective 06/26/25, R.O.53. Rewritten to test DeBour encounter-level distinctions, scope of authority, sequence, and sergeant-level recognition of lawful escalation."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 212-11, effective 06/26/25, R.O.53, page 3 definition of Terry Stop and Frisk."
   },
   {
     "id": "pg21211-08",
-    "source": "PG 212-11, Investigative Encounters · effective 06/26/2025 · R.O. 53 · official NYPD Patrol Guide Part 2",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Investigative encounters",
-    "difficulty": "Medium",
-    "prompt": "Officer Olivia Grant begins a Level 1 encounter. Under PG 212-11, how must she identify herself?",
+    "source": "PG 212-11 · effective 06/26/25 · R.O. 53",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=116",
+    "topic": "Encounter-level identification requirements",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Morgan reviews two encounters. In the first, Officer Olivia Grant conducts a Level 1 request for information. In the second, Officer Jordan Ellis conducts a Level 2 common-law-right-of-inquiry encounter, absent exigent circumstances. Which identification comparison is correct?",
     "choices": [
-      "She may wait until the person asks whether she is a police officer.",
-      "She must provide rank, name, shield, and command, but need not display her shield.",
-      "She must provide a Right to Know Business Card before asking any question.",
-      "She must identify herself verbally as a police officer and display her shield conspicuously, if practicable."
+      "At Level 1, provide rank, name, shield, and command; at Level 2, verbal identification alone is sufficient.",
+      "At both levels, the officer must provide a Right to Know Business Card before asking any question, and shield display is optional.",
+      "At Level 1, no identification is required unless requested; at Level 2, only the officer's shield number must be provided.",
+      "At Level 1, verbal identification as a police officer and conspicuous shield display if practicable; at Level 2, provide rank, name, shield, and command and display the shield conspicuously."
     ],
     "correct": 3,
-    "explanation": "PG 212-11, step 3, directs a member conducting a Level 1 encounter to identify herself verbally as a police officer and display her shield in a conspicuous manner, if practicable. The rank/name/shield/command identification language is the Level 2 requirement in step 12.",
+    "explanation": "PG 212-11 assigns different identification steps to different encounter levels. Step 3 requires Level 1 verbal identification as a police officer and conspicuous shield display, if practicable. Step 12 requires Level 2 identification by rank, name, shield, and command, with conspicuous shield display absent exigent circumstances. These are not interchangeable.",
     "why": [
-      "Incorrect. The Level 1 procedure requires identification; it is not contingent on the person asking.",
-      "Incorrect. Providing rank, name, shield, and command is the Level 2 identification requirement. Level 1 uses the verbal identification and conspicuous shield display described in step 3.",
-      "Incorrect. A Right to Know Business Card is not a prerequisite to every Level 1 question. The Level 1 step 3 identification rule controls.",
-      "Correct. This is the precise Level 1 identification requirement in step 3."
+      "Incorrect. It reverses the requirements: rank, name, shield, and command are required at Level 2, not Level 1.",
+      "Incorrect. The procedure does not make a Right to Know Business Card a universal prerequisite to questioning at both levels.",
+      "Incorrect. Level 1 requires verbal identification and shield display if practicable; Level 2 requires rank, name, shield, and command absent exigent circumstances.",
+      "Correct. It accurately distinguishes the less detailed Level 1 identification from the more specific Level 2 requirement."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against current official PG 212-11, effective 06/26/25, R.O.53. Rewritten to test DeBour encounter-level distinctions, scope of authority, sequence, and sergeant-level recognition of lawful escalation."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 212-11, effective 06/26/25, R.O.53, steps 3 and 12."
   },
   {
     "id": "pg21211-09",
-    "source": "PG 212-11, Investigative Encounters · effective 06/26/2025 · R.O. 53 · official NYPD Patrol Guide Part 2",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Investigative encounters",
-    "difficulty": "Hard",
-    "prompt": "Officer Jordan Ellis develops individualized reasonable suspicion that a person has committed a Penal Law misdemeanor. He decides to detain the person briefly to conduct an expeditious investigation. Which encounter level and authority apply under PG 212-11?",
+    "source": "PG 212-11 · effective 06/26/25 · R.O. 53",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=116",
+    "topic": "Level 3 stop initiation, dispatcher notification and reporting",
+    "difficulty": "Expert",
+    "prompt": "Officer Jordan Ellis develops individualized reasonable suspicion that two people committed a Penal Law misdemeanor and detains both for an expeditious investigation. The officer is assigned a BWC. Which set of actions is required under PG 212-11 at the outset and for documentation?",
     "choices": [
-      "Level 3; individualized reasonable suspicion permits a stop and detention for an expeditious investigation, subject to the procedure's limits.",
-      "Level 4; reasonable suspicion alone authorizes an arrest.",
-      "Level 2; founded suspicion permits detention but not force.",
-      "Level 1; an objective credible reason permits detention while questions are asked."
+      "Activate the BWC only if force is used; notify the desk officer after the investigation; prepare one combined STOP REPORT for both people.",
+      "Notify the radio dispatcher only if additional units are needed; prepare a STOP REPORT only if an arrest results.",
+      "Activate the BWC if assigned; notify the radio dispatcher of the location, number of persons stopped, and whether additional units are needed; prepare a separate STOP REPORT for each person stopped and submit it before end of tour.",
+      "Prepare a consent-search report for each person, because a STOP REPORT is required only when a frisk occurs."
     ],
-    "correct": 0,
-    "explanation": "PG 212-11 defines a Level 3 Terry stop as requiring individualized reasonable suspicion that the person committed, is committing, or is about to commit a felony or Penal Law misdemeanor. Steps 22-36 govern the stop, including notification to the dispatcher, limited detention, and immediate release when the investigation is complete and probable cause to arrest does not exist.",
+    "correct": 2,
+    "explanation": "PG 212-11, steps 22-24, requires BWC activation if assigned, a Level 3 stop based on reasonable suspicion, and prompt radio-dispatcher notification including location, number of persons stopped, and whether additional units are needed. Step 47 requires a STOP REPORT for each person stopped, submitted before the end of tour. The report is not conditioned on an arrest or frisk.",
     "why": [
-      "Correct. The facts satisfy the stated Level 3 threshold, and the detention must remain limited to the expeditious investigation described in the procedure.",
-      "Incorrect. Level 4 is an arrest. Reasonable suspicion permits a Level 3 stop, not an arrest without probable cause.",
-      "Incorrect. Level 2 permits pointed questions and a voluntary consent request, but the person remains free to refuse and leave. Founded suspicion alone does not authorize detention.",
-      "Incorrect. Level 1 permits a consensual request for information; it does not authorize detention."
+      "Incorrect. BWC activation is not limited to force incidents under this step; dispatcher notification is required, and a separate report is required for each person.",
+      "Incorrect. Dispatcher notification is required for the stop, and the STOP REPORT is required for each person stopped even if no arrest results.",
+      "Correct. It combines the BWC, dispatcher-notification, and person-by-person STOP REPORT requirements with the correct timing.",
+      "Incorrect. The consent-search report is for Level 2 requests to search; a STOP REPORT is required for every Level 3 Terry Stop, not only when a frisk occurs."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against current official PG 212-11, effective 06/26/25, R.O.53. Rewritten to test DeBour encounter-level distinctions, scope of authority, sequence, and sergeant-level recognition of lawful escalation."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 212-11, effective 06/26/25, R.O.53, page 6, steps 22-28 and page 10, step 47."
   },
   {
     "id": "pg20803-01",
