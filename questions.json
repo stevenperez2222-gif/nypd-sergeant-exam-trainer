@@ -7459,27 +7459,27 @@
   },
   {
     "id": "pg20228-14",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 19(d)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=48",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "Before being relieved, you identify important or actionable information that the next platoon needs. What must you ensure?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "topic": "Important information handoff before relief",
+    "difficulty": "Expert",
+    "prompt": "Before being relieved, the desk officer identifies a developing condition that affects the next platoon's deployment and an actionable matter requiring another command member's attention. The desk officer records both in personal notes but does not tell anyone. What must occur under PG 202-18?",
     "choices": [
-      "Relay it to the outgoing platoon or appropriate command personnel, as required.",
-      "Wait for the next platoon to discover it independently.",
-      "Send it only to the operations coordinator, regardless of subject.",
-      "Keep it in personal notes for the next tour."
+      "Leave the notes at the desk; the incoming desk officer is responsible for discovering all conditions.",
+      "Notify only the communications dispatcher, regardless of the nature of the information.",
+      "Relay important or actionable information to the outgoing platoon or appropriate command personnel, as required.",
+      "Wait until the next tour confirms the information before communicating it."
     ],
-    "correct": 0,
-    "explanation": "202-18, 19(d), assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Relay it to the outgoing platoon or appropriate command personnel, as required.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 2,
+    "explanation": "PG 202-18, step 19(d), requires important or actionable information to be relayed to the outgoing platoon or appropriate command personnel, as required. The proper recipient depends on the information, but personal notes or passive availability do not replace the required handoff.",
     "why": [
-      "Correct. Step 19(d) requires important or actionable information to be relayed to the outgoing platoon or appropriate command personnel.",
-      "Incorrect. The information must be relayed, not left for the next tour to discover.",
-      "Incorrect. The appropriate recipient depends on the information; the step does not name only the operations coordinator.",
-      "Incorrect. Personal notes do not satisfy the required handoff."
+      "Incorrect. The procedure requires the information to be relayed; it does not leave discovery solely to the incoming desk officer.",
+      "Incorrect. Communications may not be the appropriate recipient for every matter; the procedure also identifies the outgoing platoon or appropriate command personnel.",
+      "Correct. It identifies the required relay and the flexible recipient based on the nature of the information.",
+      "Incorrect. Important or actionable information must be passed on when identified, not withheld until the next tour confirms it."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official PG 202-18; replaces Operations Coordinator memorization."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 19(d)."
   },
   {
     "id": "pg20228-15",
@@ -7555,51 +7555,51 @@
   },
   {
     "id": "pg20228-18",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 25",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=48",
-    "topic": "Community relations",
-    "difficulty": "Medium",
-    "prompt": "When must the desk officer sign the TELEPHONE DISPATCH LOG (PD112-143)?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "topic": "Telephone Dispatch Log certification timing",
+    "difficulty": "Expert",
+    "prompt": "A desk officer signs the TELEPHONE DISPATCH LOG (PD112-143) at the end of tour but misses the required mid-tour certification. The desk officer believes one signature is enough because the log is continuous. What does PG 202-18 require?",
     "choices": [
-      "At the beginning of the tour and after the second hour.",
-      "Once at the end of each calendar day.",
-      "Only when a telephone message is disputed.",
-      "After the fourth hour and at the end of the tour."
+      "Certify entries by signing the log after the fourth hour and again at the end of tour.",
+      "Sign only at the start of tour and whenever a complaint is received.",
+      "Sign after the fifth hour and only at the end of the first platoon.",
+      "Sign once at the end of each calendar day, regardless of the tour."
     ],
-    "correct": 3,
-    "explanation": "202-18, 25, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “After the fourth hour and at the end of the tour.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 0,
+    "explanation": "PG 202-18, step 25, requires the desk officer to certify entries in the Telephone Dispatch Log by signing after the fourth hour and at the end of tour. These are two separate certification points; an end-of-tour signature alone omits the mid-tour requirement.",
     "why": [
-      "Incorrect. The procedure specifies the fourth hour and end of tour.",
-      "Incorrect. The schedule is tour-based, not calendar-day based.",
-      "Incorrect. Signing is a routine certification, not complaint-triggered.",
-      "Correct. Step 25 requires certification by signing after the fourth hour and at tour end."
+      "Correct. It identifies both required signing points and the correct log.",
+      "Incorrect. The procedure does not require a start-of-tour signature or make certification complaint-triggered.",
+      "Incorrect. The specified interval is after the fourth hour, and the second signature is at the end of tour.",
+      "Incorrect. The requirement is tour-based and includes a fourth-hour certification, not only a calendar-day signature."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official PG 202-18; replaces Operations Coordinator memorization."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 25."
   },
   {
     "id": "pg20228-19",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 28",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=48",
-    "topic": "Tours and supervision",
-    "difficulty": "Easy",
-    "prompt": "With whom must the desk officer confer concerning observed trends or other matters of importance?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "topic": "Desk officer conference with command leadership",
+    "difficulty": "Hard",
+    "prompt": "The desk officer observes a recurring pattern of incidents and an operational issue affecting command resources. The desk officer plans to discuss the trend only with the patrol supervisor. Which conference does PG 202-18 specifically identify?",
     "choices": [
-      "The borough court section supervisor and property clerk.",
-      "The commanding officer, executive officer, and operations coordinator.",
-      "The patrol supervisor and communications dispatcher only.",
-      "The community affairs coordinator only."
+      "Confer only with the patrol supervisor and communications dispatcher.",
+      "Confer only with the commanding officer after a formal investigation is opened.",
+      "Confer with the borough court section supervisor and the arresting officer.",
+      "Confer with the commanding officer, executive officer, and operations coordinator concerning trends observed or other matters of importance."
     ],
-    "correct": 1,
-    "explanation": "202-18, 28, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “The commanding officer, executive officer, and operations coordinator.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 3,
+    "explanation": "PG 202-18, step 28, directs the desk officer to confer with the commanding officer, executive officer, and operations coordinator concerning observed trends or other matters of importance. The procedure identifies all three command-level participants; an informal discussion with only the patrol supervisor does not replace this conference.",
     "why": [
-      "Incorrect. These are not the required command-level conferees.",
-      "Correct. Step 28 identifies the CO, XO, and operations coordinator as the persons with whom the desk officer confers.",
-      "Incorrect. This omits the named command leadership and operations coordinator.",
-      "Incorrect. The required group includes the CO, XO, and operations coordinator."
+      "Incorrect. The patrol supervisor and dispatcher are not the three persons identified in step 28.",
+      "Incorrect. The procedure does not limit the conference to the commanding officer or require a formal investigation first.",
+      "Incorrect. The borough court section supervisor and arresting officer are not the command-level group specified in step 28.",
+      "Correct. It names all three command-level conferees and the subject matter of the discussion."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official PG 202-18; replaces Operations Coordinator memorization."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 28."
   },
   {
     "id": "pg20228-20",
@@ -11783,27 +11783,27 @@
   },
   {
     "id": "pg20227-12",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 27",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=46",
-    "topic": "Special operations lieutenant",
-    "difficulty": "Medium",
-    "prompt": "As desk officer, what is your responsibility for meals and reliefs of personnel assigned to duty in the command facility?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "topic": "Meals and reliefs for command-facility personnel",
+    "difficulty": "Expert",
+    "prompt": "The desk officer arranges meal relief for patrol officers but overlooks members assigned to duty inside the command facility. A member argues that meal and relief arrangements for command-facility personnel are handled exclusively by the operations coordinator. What does PG 202-18 assign to the desk officer?",
     "choices": [
-      "Arrange meals only for patrol supervisors working outside the command.",
-      "Arrange meals and reliefs for those personnel.",
+      "Arrange meals only for uniformed members assigned to patrol posts.",
+      "Arrange meals and reliefs for personnel assigned to duty in the command facility.",
       "Arrange reliefs only when an emergency occurs.",
-      "Delegate all meal arrangements to the operations coordinator."
+      "Delegate all command-facility meal arrangements to the operations coordinator."
     ],
     "correct": 1,
-    "explanation": "202-18, 27, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Arrange meals and reliefs for those personnel.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "explanation": "PG 202-18, step 27, assigns the desk officer responsibility for arranging meals and reliefs for personnel assigned to duty in the command facility. The step is not limited to patrol personnel or emergency situations and does not transfer the responsibility exclusively to the operations coordinator.",
     "why": [
-      "Incorrect. The step concerns personnel assigned to duty in the command facility.",
-      "Correct. Step 27 assigns the desk officer responsibility for arranging meals and reliefs for command-facility personnel.",
-      "Incorrect. Meal and relief arrangements are routine, not emergency-only.",
-      "Incorrect. The procedure assigns the task to the desk officer."
+      "Incorrect. The step concerns command-facility personnel, not only patrol-post assignments.",
+      "Correct. It states the desk officer's responsibility and the specific personnel group covered.",
+      "Incorrect. Meal and relief arrangements are routine responsibilities, not emergency-only tasks.",
+      "Incorrect. The procedure assigns this responsibility to the desk officer; it does not make the operations coordinator the exclusive arranger."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official NYPD PG 202-18; replaces Special Operations Lieutenant duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 27."
   },
   {
     "id": "pg20227-13",
@@ -11831,27 +11831,27 @@
   },
   {
     "id": "pg20227-14",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 30",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
-    "topic": "Special operations lieutenant",
-    "difficulty": "Medium",
-    "prompt": "A required command form or report is submitted during your tour. What is the desk officer’s responsibility under PG 202-18?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "topic": "Desk officer examination, signature, and forwarding of forms",
+    "difficulty": "Hard",
+    "prompt": "A required command form is submitted during the desk officer's tour. The desk officer forwards it immediately without examining it or signing it. Which responsibility has been omitted under PG 202-18?",
     "choices": [
-      "Retain all forms at the desk until the commanding officer returns.",
-      "Have the operations coordinator sign all forms in place of the desk officer.",
+      "Forward forms without review if the preparing member has signed them.",
+      "Retain every form at the desk until the commanding officer returns.",
       "Examine, sign, and forward forms and reports as required.",
-      "Forward every form without examining or signing it."
+      "Have the operations coordinator sign all forms in place of the desk officer."
     ],
     "correct": 2,
-    "explanation": "202-18, 30, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Examine, sign, and forward forms and reports as required.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "explanation": "PG 202-18, step 30, directs the desk officer to examine, sign, and forward forms and reports as required. Forwarding alone does not satisfy the step; the desk officer must perform the required examination and signature before forwarding.",
     "why": [
-      "Incorrect. The procedure requires forwarding as required, not automatic retention.",
-      "Incorrect. The procedure assigns the task to the desk officer.",
-      "Correct. Step 30 requires the desk officer to examine, sign, and forward forms and reports as required.",
-      "Incorrect. Examination and signature are expressly part of the responsibility."
+      "Incorrect. The preparing member's signature does not replace the desk officer's required examination and signature.",
+      "Incorrect. The procedure directs forwarding as required, not automatic retention pending the commanding officer's return.",
+      "Correct. It states all three components of the desk officer's responsibility.",
+      "Incorrect. Step 30 assigns the responsibility to the desk officer and does not transfer the signature to the operations coordinator."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official NYPD PG 202-18; replaces Special Operations Lieutenant duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 30."
   },
   {
     "id": "pg20227-15",
@@ -11927,27 +11927,27 @@
   },
   {
     "id": "pg20227-18",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 35(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=46",
-    "topic": "Special operations lieutenant",
-    "difficulty": "Medium",
-    "prompt": "A patrolwagon operator is assigned to a borough court section detail. When may the operator be assigned duties outside the stationhouse?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "topic": "Patrolwagon operator: borough court section approval and priority",
+    "difficulty": "Expert",
+    "prompt": "A qualified patrolwagon operator is assigned to the command. A precinct supervisor asks the operator to perform a duty outside the stationhouse, while the borough court section has also assigned the operator to a court-related task. What rule controls under PG 202-18?",
     "choices": [
-      "Whenever no prisoner is being transported, without further approval.",
-      "Only after the operations coordinator approves.",
-      "Only with prior approval of the borough court section concerned; its assignments have priority over precinct assignments.",
-      "Whenever the desk officer approves, without consulting the borough court section."
+      "Do not assign the operator duties outside the stationhouse without prior approval from the borough court section concerned; assignments from that section have priority over precinct assignments.",
+      "The precinct supervisor's direction takes priority because the operator is assigned to the command.",
+      "The operator may perform outside duties whenever the desk officer approves, even without borough court section approval.",
+      "Borough court section approval is required only when the operator is transporting a prisoner."
     ],
-    "correct": 2,
-    "explanation": "202-18, 35(a), assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Only with prior approval of the borough court section concerned; its assignments have priority over precinct assignments.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 0,
+    "explanation": "PG 202-18, step 35(a), prohibits assigning the patrolwagon operator duties outside the stationhouse without prior approval from the borough court section concerned. It also expressly gives borough court section assignments priority over precinct assignments. The desk officer or precinct supervisor cannot override that priority or substitute local approval.",
     "why": [
-      "Incorrect. The restriction is not waived when no prisoner is currently being transported.",
-      "Incorrect. The required approval is from the borough court section concerned.",
-      "Correct. Step 35(a) requires prior borough court section approval and gives its assignments priority.",
-      "Incorrect. Desk-officer approval alone is insufficient."
+      "Correct. It states both the prior-approval restriction and the priority rule.",
+      "Incorrect. The procedure gives borough court section assignments priority over precinct assignments.",
+      "Incorrect. The required approval is from the borough court section concerned, not merely the desk officer.",
+      "Incorrect. The restriction applies to duties outside the stationhouse generally, not only prisoner transport."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official NYPD PG 202-18."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 35(a)."
   },
   {
     "id": "pg20227-19",
@@ -11999,27 +11999,27 @@
   },
   {
     "id": "pg20227-21",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 42",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=46",
-    "topic": "Special operations lieutenant",
-    "difficulty": "Medium",
-    "prompt": "When performing desk officer duties with the first platoon, what must you examine and process?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=33",
+    "topic": "First-platoon review of prior 24-hour forms and summonses",
+    "difficulty": "Expert",
+    "prompt": "A desk officer is assigned to the first platoon. The desk officer reviews arrest forms prepared during the previous 24 hours but does not examine summonses issued during that period, believing summons processing is handled separately. What does PG 202-18 require?",
     "choices": [
-      "Only felony arrest reports from the previous tour.",
-      "All reports from the previous seven days, but not summonses.",
-      "Forms and reports, and summonses, prepared or issued during the previous twenty-four hours.",
-      "Only summonses issued during the current first platoon."
+      "Review only felony arrest reports from the previous tour.",
+      "Review forms and reports from the previous seven days but exclude summonses.",
+      "Examine summonses issued during the current first platoon only.",
+      "Examine and process both forms/reports prepared and summonses issued during the previous 24 hours."
     ],
-    "correct": 2,
-    "explanation": "202-18, 42, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Forms and reports, and summonses, prepared or issued during the previous twenty-four hours.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 3,
+    "explanation": "PG 202-18, step 42, directs the desk officer when performing duty with the first platoon to examine and process forms and reports prepared during the previous 24 hours and summonses issued during the previous 24 hours. The two categories are both included and use the same 24-hour lookback.",
     "why": [
-      "Incorrect. The requirement is not limited to felony arrests.",
-      "Incorrect. The time period is 24 hours and summonses are expressly included.",
-      "Correct. Step 42 requires the first-platoon desk officer to examine and process forms/reports and summonses from the previous 24 hours.",
-      "Incorrect. It covers the previous 24 hours, not only the current platoon."
+      "Incorrect. The procedure is not limited to felony arrest reports or the previous tour alone.",
+      "Incorrect. The specified period is 24 hours, and summonses are expressly included.",
+      "Incorrect. The procedure looks back at summonses issued during the previous 24 hours, not only those issued during the current platoon.",
+      "Correct. It includes both categories of documents and the previous-24-hour period."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official NYPD PG 202-18; replaces Special Operations Lieutenant duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 5, step 42(a)-(b)."
   },
   {
     "id": "pg20227-22",
@@ -12071,27 +12071,27 @@
   },
   {
     "id": "pg20227-24",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 37",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Special operations lieutenant",
-    "difficulty": "Medium",
-    "prompt": "What must the desk officer do with command receptionist program reports?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "topic": "Command receptionist program report forwarding",
+    "difficulty": "Hard",
+    "prompt": "The command receptionist program generates reports that are due for distribution. The desk officer plans to retain them at the desk until the next quarterly inspection. What does PG 202-18 require?",
     "choices": [
-      "Destroy duplicate reports after signing the time sheet.",
-      "Forward them as required.",
-      "Retain all reports at the desk until the next quarterly inspection.",
-      "Send them only to the operations coordinator, regardless of the reporting instructions."
+      "Retain all reports at the desk until the commanding officer personally requests them.",
+      "Forward command receptionist program reports as required.",
+      "Destroy duplicate reports after signing the Personnel Schedule and Time Sheet.",
+      "Send reports only to the operations coordinator, regardless of the reporting instructions."
     ],
     "correct": 1,
-    "explanation": "202-18, 37, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Forward them as required.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "explanation": "PG 202-18, step 37, directs the desk officer to forward command receptionist program reports as required. The step does not authorize indefinite retention or destruction, and the appropriate destination depends on the applicable reporting requirement.",
     "why": [
-      "Incorrect. The procedure does not direct destruction of reports.",
-      "Correct. Step 37 directs the desk officer to forward command receptionist program reports as required.",
-      "Incorrect. The procedure requires forwarding, not indefinite retention.",
-      "Incorrect. The recipient depends on the reporting requirement; the step does not limit forwarding to the operations coordinator."
+      "Incorrect. The procedure requires forwarding as required, not indefinite retention pending a personal request.",
+      "Correct. It states the desk officer's forwarding responsibility without inventing a fixed recipient or schedule.",
+      "Incorrect. The procedure does not direct destruction of duplicate reports.",
+      "Incorrect. The step does not limit all reports to the operations coordinator; they are forwarded as required."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official NYPD PG 202-18; replaces Special Operations Lieutenant duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 37."
   },
   {
     "id": "pg20206-17",
