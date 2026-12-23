@@ -13221,99 +13221,99 @@
   },
   {
     "id": "pg207-01-042",
-    "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · definitions",
+    "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · scope, continuous events",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Complaints",
-    "difficulty": "Medium",
-    "prompt": "A complainant alleges an unlawful act or improper omission and requests investigation to determine whether wrongdoing occurred. How does PG 207-01 characterize this allegation?",
+    "topic": "Complaint jurisdiction",
+    "difficulty": "Hard",
+    "prompt": "Officer Rivera takes a robbery complaint from a victim who says the same uninterrupted incident began in Precinct A, continued through Precinct B, and ended in Precinct C. No homicide or Rape 1st Degree occurred. The victim reports the incident in Precinct C. Where should the complaint ordinarily be recorded?",
     "choices": [
-      "A complaint.",
-      "A field interview only.",
-      "A closed case automatically.",
-      "A summons notification."
+      "In Precinct C, because that is where the victim reported it.",
+      "In Precinct A, because the initial offense in the continuous event occurred there.",
+      "In Precinct B, because it is the precinct where the incident crossed jurisdictions.",
+      "In whichever precinct has the first available detective to take the case."
     ],
-    "correct": 0,
-    "explanation": "PG 207-01 defines a complaint as an allegation of an unlawful or improper act or omission, or other condition necessitating investigation to determine whether an unlawful act or omission occurred.",
+    "correct": 1,
+    "explanation": "For a continuous event involving multiple precincts, PG 207-01 generally places the complaint in the precinct where the initial offense occurred. The special homicide and Rape 1st Degree exceptions do not apply here.",
     "why": [
-      "Correct. PG 207-01 defines a complaint as an allegation of an unlawful or improper act or omission, or other condition necessitating investigation to determine whether an unlawful act or omission occurred.",
-      "Incorrect. A field interview is not the definition of a complaint.",
-      "Incorrect. The allegation does not become closed merely because it is reported.",
-      "Incorrect. A summons notification is a different process."
+      "Incorrect. The reporting location is not the general jurisdictional rule for this continuous event.",
+      "Correct. The initial offense controls unless a listed exception, including homicide or Rape 1st Degree, changes the rule.",
+      "Incorrect. Crossing or passing through another precinct does not make that precinct the reporting location.",
+      "Incorrect. Detective availability does not determine complaint jurisdiction."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 207-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario drafted from the current published PG 207-01 scope provisions; tests ordinary continuous-event jurisdiction and its exceptions."
   },
   {
     "id": "pg207-01-043",
-    "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · definitions",
+    "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · transit incidents",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Complaints",
-    "difficulty": "Medium",
-    "prompt": "An officer arrests a person for an offense that had not previously been reported. What term does PG 207-01 use for this arrest?",
+    "topic": "Complaint jurisdiction",
+    "difficulty": "Hard",
+    "prompt": "Officer Chen is assigned to investigate an assault committed aboard a moving subway train. The train crosses borough boundaries before stopping. The first station at which it stops is in a precinct different from the location where the victim believes the assault began. For complaint-recording purposes, which location controls?",
     "choices": [
-      "Follow-up arrest.",
-      "Exceptional clearance.",
-      "Complaint revision.",
-      "Pick-up arrest."
+      "The station where the train first stops, regardless of precinct or borough boundaries.",
+      "The precinct where the victim boarded the train, even if the exact location is uncertain.",
+      "The precinct where the train was when the victim first contacted 911.",
+      "The precinct where the train ultimately terminates its route."
     ],
-    "correct": 3,
-    "explanation": "PG 207-01 defines a pick-up arrest as an arrest for an offense or juvenile delinquency not previously reported.",
+    "correct": 0,
+    "explanation": "PG 207-01 directs that a Transit Bureau complaint occurring on a moving train be recorded at the next (very first) station where the train stops, regardless of precinct or borough boundaries.",
     "why": [
-      "Incorrect. This is the exact defined term.",
-      "Incorrect. A follow-up arrest is not the term used in the definition.",
-      "Incorrect. Exceptional clearance is a case disposition.",
-      "Correct. PG 207-01 defines a pick-up arrest as an arrest for an offense or juvenile delinquency not previously reported."
+      "Correct. The first station where the train stops is the specified recording location.",
+      "Incorrect. The boarding location is not the controlling rule for a moving-train incident.",
+      "Incorrect. The 911 contact point does not replace the first-stop rule.",
+      "Incorrect. The final terminal is irrelevant if the train stops earlier."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 207-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario drafted from current published PG 207-01 transit jurisdiction provision."
   },
   {
     "id": "pg207-07-044",
-    "source": "PG 207-07 · effective 08/14/26 · R.O. 72 · definitions",
+    "source": "PG 207-07 · effective 08/14/26 · R.O. 72 · steps 7-8",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Complaints",
+    "topic": "Preliminary complaint investigation",
     "difficulty": "Hard",
-    "prompt": "A complaint has been investigated, results were obtained in part, and no further results can be obtained. How may the case be classified under PG 207-07?",
+    "prompt": "Officer Lewis investigates a burglary. The victim identifies a possible perpetrator, and officers learn that several similar burglaries occurred nearby during the previous month. The field investigation is otherwise complete. Which action best follows PG 207-07?",
     "choices": [
-      "Active case.",
-      "Unfounded case automatically.",
-      "Closed case.",
-      "Voided complaint."
+      "Close the complaint because the responding officer completed the field investigation; forward it only if an arrest is later made.",
+      "Refer the complaint to the detective squad because the perpetrator may be identified and similar crimes have occurred in the vicinity.",
+      "Keep the complaint active until the victim independently provides the suspect's full legal name.",
+      "Ask the desk officer to decide whether the case qualifies for referral, because an officer cannot refer a complaint after field investigation."
     ],
-    "correct": 2,
-    "explanation": "PG 207-07 includes a complaint with partial results and no further obtainable results within the definition of a closed case.",
+    "correct": 1,
+    "explanation": "PG 207-07 directs referral to the detective squad when further investigation is required, including when a perpetrator may be identified or similar crimes have been committed in the vicinity.",
     "why": [
-      "Incorrect. The procedure includes partial results when no further results can be obtained.",
-      "Incorrect. An active case has not exhausted investigation or been classified closed.",
-      "Correct. PG 207-07 includes a complaint with partial results and no further obtainable results within the definition of a closed case.",
-      "Incorrect. Partial results alone do not establish that the complaint was unfounded."
+      "Incorrect. Completion of the initial field work does not eliminate the listed referral grounds.",
+      "Correct. Both the possible identification of the perpetrator and similar nearby crimes are express referral considerations.",
+      "Incorrect. A full legal name is not required where the perpetrator may be identified.",
+      "Incorrect. The assigned member determines whether further investigation is needed and consults a supervisor or desk officer if in doubt."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 207-07; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario drafted from current published PG 207-07 step 8; emphasizes officer referral judgment."
   },
   {
     "id": "pg207-07-045",
-    "source": "PG 207-07 · effective 08/14/26 · R.O. 72 · definitions",
+    "source": "PG 207-07 · effective 08/14/26 · R.O. 72 · steps 7, 11-13",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Complaints",
-    "difficulty": "Medium",
-    "prompt": "A complaint report was properly prepared, but later investigation establishes that the reported event did not occur as alleged. Which classification concept is distinct from voiding under PG 207-07?",
+    "topic": "Preliminary complaint investigation",
+    "difficulty": "Hard",
+    "prompt": "Officer Ahmed completes a field investigation and is uncertain whether the complaint should be closed or referred. The desk officer reviews the worksheet and notices that the jurisdiction code may be incorrect and that a required referral has not been made. Which statement most accurately describes the required responsibilities?",
     "choices": [
-      "Duplicate complaint.",
-      "Unfounded case.",
-      "Pick-up arrest.",
-      "Unrecorded complaint."
+      "The officer must make the final decision without consultation, and the desk officer may not return the worksheet for correction.",
+      "The officer should consult the patrol supervisor or desk officer when in doubt; the desk officer must scrutinize the worksheet, including referrals and jurisdiction code.",
+      "The desk officer should finalize the report first and ask the assigned officer to correct it only if Data Integrity later identifies an error.",
+      "The officer should refer every complaint to detectives whenever there is any uncertainty, without consulting a supervisor."
     ],
     "correct": 1,
-    "explanation": "PG 207-07 distinguishes an unfounded case, where the report should have been prepared but later information supports an unfounded disposition, from a voided complaint that should not have been prepared.",
+    "explanation": "PG 207-07 directs the assigned member to consult the patrol supervisor or desk officer when in doubt about closing or referring. The desk officer must carefully examine the worksheet and verify required notifications/referrals and proper jurisdiction code.",
     "why": [
-      "Incorrect. An unfounded case is the proper distinction described.",
-      "Correct. PG 207-07 distinguishes an unfounded case, where the report should have been prepared but later information supports an unfounded disposition, from a voided complaint that should not have been prepared.",
-      "Incorrect. A duplicate complaint is a separate reporting issue.",
-      "Incorrect. A pick-up arrest is an arrest for an unreported offense."
+      "Incorrect. Consultation is expressly required when doubt exists, and the desk officer has a review role.",
+      "Correct. This answer accurately distinguishes the officer's consultation responsibility from the desk officer's worksheet review duties.",
+      "Incorrect. The desk officer reviews accuracy and completeness before entry/finalization, not after routine finalization.",
+      "Incorrect. The procedure calls for consultation when in doubt, not automatic referral of every uncertain complaint."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 207-07; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario drafted from current published PG 207-07 steps 7 and 12-17."
   },
   {
     "id": "pg207-06-046",
@@ -13341,147 +13341,147 @@
   },
   {
     "id": "pg207-09-047",
-    "source": "PG 207-09 · effective 11/29/23 · R.O. 54 · step 1",
+    "source": "PG 207-09 · effective 11/29/23 · R.O. 54 · step 1 and note",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Complaints",
+    "topic": "Complaint revisions",
     "difficulty": "Hard",
-    "prompt": "A finalized complaint report later requires adding a previously unreported stolen item. What report mechanism does PG 207-09 require?",
+    "prompt": "Officer Martinez obtains a new witness statement and learns the identity of a previously unknown offender while the original Complaint Report is still awaiting desk-officer finalization in OMNIFORM. A colleague starts an Omniform Complaint Revision. What should Martinez do?",
     "choices": [
-      "A new unrelated complaint report without reference to the original.",
-      "A handwritten activity log entry only.",
-      "A voiding of the original complaint in every case.",
-      "An Omniform Complaint Revision."
+      "Continue with the revision because any new information requires a separate revision once a worksheet has been submitted.",
+      "Enter the new information on the original Complaint Report because the report has not yet been finalized.",
+      "Prepare a second Complaint Report with a new serial number to preserve the original entry.",
+      "Wait until the original report is finalized, then submit the information as a handwritten supplement."
     ],
-    "correct": 3,
-    "explanation": "PG 207-09 identifies additional stolen property not previously reported as a reason to prepare an Omniform Complaint Revision after the original complaint is finalized.",
+    "correct": 1,
+    "explanation": "PG 207-09 states that arrests or other information received before the original Complaint Report is finalized are entered on the original Complaint Report. The revision procedure applies to additional information after finalization.",
     "why": [
-      "Incorrect. The procedure directs a revision tied to the finalized complaint.",
-      "Incorrect. The added property belongs in a revision to the existing complaint.",
-      "Incorrect. A log entry alone does not replace the prescribed revision.",
-      "Correct. PG 207-09 identifies additional stolen property not previously reported as a reason to prepare an Omniform Complaint Revision after the original complaint is finalized."
+      "Incorrect. Submission of the worksheet alone does not trigger the finalized-report revision process.",
+      "Correct. The original report remains the proper place for information received before finalization.",
+      "Incorrect. A second original report is not the prescribed way to add information to this same complaint.",
+      "Incorrect. The procedure directs the information to the original report before finalization."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 207-09; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario drafted from current published PG 207-09 step 1 precondition and note."
   },
   {
     "id": "pg207-09-048",
-    "source": "PG 207-09 · effective 11/29/23 · R.O. 54 · note",
+    "source": "PG 207-09 · effective 11/29/23 · R.O. 54 · step 1(g)-(i)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Complaints",
+    "topic": "Complaint revisions",
     "difficulty": "Hard",
-    "prompt": "A vehicle was reported stolen and a complaint report was properly prepared. Later, a tow company establishes that the vehicle had been legally towed. How does PG 207-09 distinguish this from a voided complaint?",
+    "prompt": "After a larceny Complaint Report has been finalized, the complainant provides a serial number for a laptop already listed as stolen. The property itself has not been recovered. Which action is authorized under PG 207-09?",
     "choices": [
-      "The complaint must be voided because any recovery means the report was improper.",
-      "The case is automatically cleared by arrest.",
-      "The case may be unfounded because the report should have been prepared, but later information changes the finding.",
-      "The original complaint must remain active regardless of the new information."
+      "Prepare an Omniform Complaint Revision to add the serial number for the previously reported property.",
+      "Prepare a new Complaint Report because the serial number creates a new property item.",
+      "Reopen the original worksheet and replace the finalized report without a revision.",
+      "Make an Activity Log entry and wait until the laptop is recovered before changing the complaint."
     ],
-    "correct": 2,
-    "explanation": "PG 207-09 explains that an unfounded case is one where the report should have been prepared but subsequent information leads to an unfounded determination; a voided case is one where the report should not have been prepared.",
+    "correct": 0,
+    "explanation": "PG 207-09 expressly includes serial numbers obtained for property previously reported as a category for an Omniform Complaint Revision after finalization.",
     "why": [
-      "Incorrect. This is the procedure's example of an unfounded case.",
-      "Incorrect. A legally towed vehicle does not mean the initial report was improper when made.",
-      "Correct. PG 207-09 explains that an unfounded case is one where the report should have been prepared but subsequent information leads to an unfounded determination; a voided case is one where the report should not have been prepared.",
-      "Incorrect. No arrest clearance is described."
+      "Correct. The serial number is additional information about property already reported and is specifically covered.",
+      "Incorrect. A serial number for the same previously reported property does not create a separate complaint.",
+      "Incorrect. The report has already been finalized; the prescribed mechanism is a revision.",
+      "Incorrect. The procedure permits adding the serial number without waiting for recovery."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 207-09; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario drafted from current published PG 207-09 step 1(i)."
   },
   {
     "id": "pg207-10-049",
-    "source": "PG 207-10 · effective 08/14/26 · R.O. 71 · steps 3-7",
+    "source": "PG 207-10 · effective 08/14/26 · R.O. 71 · steps 1-8",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Complaints",
+    "topic": "Bias motivated incidents",
     "difficulty": "Hard",
-    "prompt": "An officer responds to an incident with facts suggesting a possible bias motivation. What supervisory sequence does PG 207-10 require?",
+    "prompt": "Officer O'Neill responds to a vandalism complaint at a community center. The complainant reports that the offender made statements targeting the center's religious identity. The area is stable, but the facts suggest a possible bias motivation. What is the proper sequence?",
     "choices": [
-      "Notify the desk officer only and allow the responding officer to decide whether it is a bias incident.",
-      "Request a patrol supervisor; the patrol supervisor requests the commanding officer/duty captain to respond and notifies the desk officer.",
-      "Request the Hate Crimes Task Force directly without notifying a supervisor.",
-      "Have the desk officer make the final bias determination before a supervisor responds."
+      "The officer should determine that a confirmed bias incident occurred, notify the Hate Crimes Task Force directly, and then advise the patrol supervisor.",
+      "The officer should request a patrol supervisor; the supervisor assesses stabilization needs, requests the commanding officer/duty captain if the occurrence is a possible bias incident, and notifies the desk officer.",
+      "The officer should notify the desk officer, who makes the bias determination and decides whether a patrol supervisor is needed.",
+      "The officer should wait for the detective squad to classify the incident before requesting a patrol supervisor."
     ],
     "correct": 1,
-    "explanation": "PG 207-10 directs the responding member to request a patrol supervisor when bias is suspected; the patrol supervisor requests the commanding officer/duty captain to respond and notifies the desk officer.",
+    "explanation": "PG 207-10 requires the responding member to assess the possibility of bias and request a patrol supervisor if suspected. The patrol supervisor assesses additional resources, requests the CO/duty captain for a possible bias incident, and notifies the desk officer. The CO/duty captain decides whether it should be referred to the Hate Crimes Task Force.",
     "why": [
-      "Incorrect. The procedure calls for supervisor response and escalation.",
-      "Correct. PG 207-10 directs the responding member to request a patrol supervisor when bias is suspected; the patrol supervisor requests the commanding officer/duty captain to respond and notifies the desk officer.",
-      "Incorrect. The responding officer does not bypass the required supervisory steps.",
-      "Incorrect. The patrol supervisor and command/duty captain response are part of the procedure."
+      "Incorrect. The responding officer does not make the final bias determination or bypass the required supervisory sequence.",
+      "Correct. This follows the prescribed member, patrol supervisor, and CO/duty captain sequence.",
+      "Incorrect. The desk officer is notified by the patrol supervisor; the desk officer is not assigned the initial determination.",
+      "Incorrect. The patrol supervisor response is required when bias is suspected; it is not deferred until detective review."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 207-10; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario drafted from current published PG 207-10 steps 1-8."
   },
   {
     "id": "pg207-10-050",
-    "source": "PG 207-10 · effective 08/14/26 · R.O. 71 · step 8",
+    "source": "PG 207-10 · effective 08/14/26 · R.O. 71 · note, steps 7-9",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Complaints",
-    "difficulty": "Medium",
-    "prompt": "What must the patrol supervisor ensure is included when directing preparation of the complaint report worksheet for a possible bias incident?",
+    "topic": "Bias motivated incidents",
+    "difficulty": "Hard",
+    "prompt": "Officer Kim responds to an assault in which the victim alleges that a city council member was targeted because of the victim's disability. The patrol supervisor has responded and the occurrence may be bias-related. Before the commanding officer/duty captain classifies the occurrence as a possible bias incident, what additional consultation is required by PG 207-10?",
     "choices": [
-      "Whether the occurrence was determined to be a possible bias incident.",
-      "Only the complainant's preferred classification.",
-      "A statement that the Hate Crimes Task Force has already assumed the investigation.",
-      "The final case disposition, even though the investigation has not concluded."
+      "Consult the local precinct detective squad and obtain its written approval.",
+      "Consult the Civilian Complaint Review Board because a public official is involved.",
+      "Confer with the Intelligence Division.",
+      "Refer the matter directly to the District Attorney's Office for a bias determination."
     ],
-    "correct": 0,
-    "explanation": "PG 207-10 directs the patrol supervisor to ensure the worksheet includes whether the occurrence was determined to be a possible bias incident.",
+    "correct": 2,
+    "explanation": "PG 207-10 specifically states that when considering incidents involving public officials, the commanding officer/duty captain must confer with the Intelligence Division prior to classifying the occurrence as a possible bias incident.",
     "why": [
-      "Correct. PG 207-10 directs the patrol supervisor to ensure the worksheet includes whether the occurrence was determined to be a possible bias incident.",
-      "Incorrect. The procedure requires recording the possible-bias determination, not the complainant's preferred label.",
-      "Incorrect. Referral does not mean the task force has already assumed control.",
-      "Incorrect. A final disposition is not required at this preliminary stage."
+      "Incorrect. Detective squad involvement does not replace the specifically required consultation.",
+      "Incorrect. The procedure identifies the Intelligence Division, not CCRB, for this consultation.",
+      "Correct. The Intelligence Division consultation must occur before the classification decision involving a public official.",
+      "Incorrect. The District Attorney's Office is not assigned this preliminary classification consultation."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 207-10; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario drafted from current published PG 207-10 page 2 note."
   },
   {
     "id": "pg207-10-051",
-    "source": "PG 207-10 · effective 08/14/26 · R.O. 71 · steps 26-28",
+    "source": "PG 207-10 · effective 08/14/26 · R.O. 71 · steps 8-11",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Complaints",
+    "topic": "Bias motivated incidents",
     "difficulty": "Hard",
-    "prompt": "Following a possible bias incident, within what period must the commanding officer of the command concerned forward the comprehensive follow-up report on Typed Letterhead?",
+    "prompt": "After a possible bias incident is identified, the patrol supervisor directs that the Complaint Report Worksheet be prepared. The offense includes Criminal Mischief 4th Degree and the commanding officer/duty captain has determined it is a possible bias incident. Which additional action is specifically required of the uniformed member?",
     "choices": [
-      "Within 24 hours of the incident.",
-      "Within five business days after the investigation is closed.",
-      "Within thirty calendar days of the incident.",
-      "Within ten days of the incident."
+      "Take digital photographs using a Department-issued smartphone, upload them through the OMNIFORM Complaints menu, and electronically attach them to the Complaint Report.",
+      "Wait for Evidence Collection Team personnel to take all photographs; the responding member must not photograph the scene.",
+      "Forward photographs directly to the Hate Crimes Task Force and omit them from OMNIFORM until the investigation is completed.",
+      "Prepare an Unusual Occurrence Report instead of the Complaint Report Worksheet."
     ],
-    "correct": 3,
-    "explanation": "PG 207-10 requires the command concerned's comprehensive follow-up report on Typed Letterhead within ten days of the incident.",
+    "correct": 0,
+    "explanation": "PG 207-10 requires the uniformed member to take digital photographs on a Department-issued smartphone for specified offenses, including Criminal Mischief 3rd or 4th Degree, when determined to be a possible bias incident, and upload them via the OMNIFORM Complaints menu.",
     "why": [
-      "Incorrect. The procedure sets a ten-day deadline.",
-      "Incorrect. Twenty-four hours is not the stated deadline for this report.",
-      "Incorrect. The deadline runs from the incident, not solely from closure.",
-      "Correct. PG 207-10 requires the command concerned's comprehensive follow-up report on Typed Letterhead within ten days of the incident."
+      "Correct. Criminal Mischief 4th Degree is listed, and the procedure specifies Department-issued smartphone photographs attached through OMNIFORM.",
+      "Incorrect. ECT processing does not eliminate the member's separate photography requirement.",
+      "Incorrect. The procedure directs uploading and attaching the photographs to the Complaint Report.",
+      "Incorrect. The Complaint Report Worksheet is still prepared; an Unusual Occurrence Report is an additional later command responsibility."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 207-10; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario drafted from current published PG 207-10 steps 8-11."
   },
   {
     "id": "pg207-23-052",
-    "source": "PG 207-23 · effective 11/21/25 · R.O. 121 · definitions",
+    "source": "PG 207-23 · effective 11/21/25 · R.O. 121 · scope, procedure steps 1-6",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Complaints",
-    "difficulty": "Medium",
-    "prompt": "Which person falls within PG 207-23's listed definition of a missing person?",
+    "topic": "Missing persons",
+    "difficulty": "Hard",
+    "prompt": "Officer Robinson responds to a report that a 72-year-old resident with dementia left home and has not returned. The family says the person has been missing for only 25 minutes and asks whether officers must wait before accepting the report. What should the officer do?",
     "choices": [
-      "Any adult who is late returning from work, regardless of circumstances.",
-      "Any person who leaves a public event without telling a friend.",
-      "A person aged 65 or older who is missing from a New York residence.",
-      "Any person who refuses to disclose their destination."
+      "Explain that a report cannot be accepted until the person has been missing for at least 24 hours, but conduct a welfare check in the meantime.",
+      "Accept the report without a minimum waiting period, obtain the available background information, immediately search the building and immediate area, and request a patrol supervisor.",
+      "Refer the family directly to the Missing Persons Squad because the person is over 65 and has dementia.",
+      "Accept the report only after a supervisor confirms that the person meets the definition and a search warrant is obtained."
     ],
-    "correct": 2,
-    "explanation": "PG 207-23 includes a person 65 years of age or older who is missing from a New York residence in its definition.",
+    "correct": 1,
+    "explanation": "PG 207-23 states there are no minimum time limits before accepting a missing-person report. It directs the responding member to obtain background information, conduct an immediate search of the building/structure and immediate area, and request a patrol supervisor.",
     "why": [
-      "Incorrect. Age 65 or older is an expressly listed category.",
-      "Incorrect. Lateness alone is not one of the listed criteria.",
-      "Correct. PG 207-23 includes a person 65 years of age or older who is missing from a New York residence in its definition.",
-      "Incorrect. Leaving an event without notifying a friend does not automatically meet the definition."
+      "Incorrect. The procedure expressly rejects minimum waiting periods.",
+      "Correct. The described circumstances meet the listed missing-person criteria, and the officer must begin the initial investigative steps promptly.",
+      "Incorrect. The procedure says complainants will not be referred directly to the Missing Persons Squad.",
+      "Incorrect. Supervisor response is required, but prior approval and a search warrant are not prerequisites to accepting the report."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 207-23; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario drafted from current published PG 207-23 definition, scope, and steps 1-6."
   },
   {
     "id": "pg209-07-053",
@@ -15408,72 +15408,72 @@
     "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · step 6",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Complaint reporting",
-    "difficulty": "Medium",
-    "prompt": "Officer Garcia receives a report of lost property. Which reporting requirement applies?",
+    "difficulty": "Hard",
+    "prompt": "Officer Patel is preparing a complaint worksheet for an incident involving a robbery, an assault, and several related larcenies committed during one continuous occurrence. The initial review identifies more than ten offenses. Which approach is consistent with PG 207-01?",
     "choices": [
-      "A complaint of lost property is recorded on a Complaint Report.",
-      "Lost property is never recorded unless an arrest is made.",
-      "Only the desk officer's Activity Log is required in every case.",
-      "A parking summons is used instead."
+      "Record every offense on the complaint report, even if the total exceeds ten, and leave prioritization to the desk officer.",
+      "Record only the offense that prompted the initial 911 call; related offenses require separate complaints.",
+      "Record up to ten offenses, applying the applicable seriousness hierarchy when determining which offenses are listed.",
+      "Record the ten offenses in chronological order, regardless of their relative seriousness."
     ],
-    "correct": 0,
-    "explanation": "PG 207-01 includes complaints of lost property among matters recorded on Complaint Reports.",
+    "correct": 2,
+    "explanation": "PG 207-01 provides that up to ten offenses may be recorded within one incident; when more than ten occur, only the ten most serious are recorded. The Seven Major Felony Rule hierarchy governs the listed major offenses.",
     "why": [
-      "Correct. PG 207-01 includes complaints of lost property among matters recorded on Complaint Reports.",
-      "Incorrect. Lost property is never recorded unless an arrest is made. is not the rule in PG 207-01; the procedure requires A complaint of lost property is recorded on a Complaint Report..",
-      "Incorrect. Only the desk officer's Activity Log is required in every case. is not the rule in PG 207-01; the procedure requires A complaint of lost property is recorded on a Complaint Report..",
-      "Incorrect. A parking summons is used instead. is not the rule in PG 207-01; the procedure requires A complaint of lost property is recorded on a Complaint Report.."
+      "Incorrect. The procedure limits the number recorded to ten when more than ten offenses occurred.",
+      "Incorrect. Related offenses within the same incident are not automatically split into separate complaints.",
+      "Correct. The ten most serious offenses are recorded, using the applicable hierarchy.",
+      "Incorrect. Chronology does not replace the seriousness hierarchy."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 207-01; effective revision checked."
+    "reviewNote": "Scenario drafted from current published PG 207-01 definitions and additional-data provisions."
   },
   {
     "id": "extra-pg-207-01-042",
-    "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · step 8",
+    "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · steps 6-8",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Complaint reporting",
     "difficulty": "Hard",
-    "prompt": "Officer Williams finds a dangerous weapon under circumstances requiring investigation. Which recording rule applies?",
+    "prompt": "Officer Brooks responds to a report that a handgun was found inside a building. The weapon was not recovered from an arrested person, and the circumstances require an investigation. A member suggests that no complaint should be prepared unless the weapon is later connected to another crime. What is the proper reporting approach?",
     "choices": [
-      "A Complaint Report is prohibited unless the weapon is recovered from an arrestee.",
-      "The weapon complaint must be recorded on a Complaint Report.",
-      "Only a property invoice is prepared; no complaint is recorded.",
-      "The matter is recorded only if the weapon is later used in a crime."
+      "Record the matter on a Complaint Report because PG 207-01 includes dangerous weapons found under circumstances requiring investigation.",
+      "Wait until the weapon is linked to a separate offense; until then, document it only in the Activity Log.",
+      "Prepare a property invoice but no Complaint Report because there is no identified offender.",
+      "Prepare a Complaint Report only if the weapon is found outside a building."
     ],
-    "correct": 1,
-    "explanation": "PG 207-01 includes dangerous weapons possessed by a person or found under circumstances requiring investigation.",
+    "correct": 0,
+    "explanation": "PG 207-01 includes pistols, revolvers, and other dangerous weapons possessed by a person or found under circumstances requiring investigation among matters recorded on Complaint Reports.",
     "why": [
-      "Incorrect. A Complaint Report is prohibited unless the weapon is recovered from an arrestee. is not the rule in PG 207-01; the procedure requires The weapon complaint must be recorded on a Complaint Report..",
-      "Correct. PG 207-01 includes dangerous weapons possessed by a person or found under circumstances requiring investigation.",
-      "Incorrect. Only a property invoice is prepared; no complaint is recorded. is not the rule in PG 207-01; the procedure requires The weapon complaint must be recorded on a Complaint Report..",
-      "Incorrect. The matter is recorded only if the weapon is later used in a crime. is not the rule in PG 207-01; the procedure requires The weapon complaint must be recorded on a Complaint Report.."
+      "Correct. The reporting requirement is triggered by the circumstances requiring investigation, not only by a later arrest or link to another crime.",
+      "Incorrect. The procedure does not require waiting for a separate crime to be established.",
+      "Incorrect. A property invoice does not replace the required complaint recording.",
+      "Incorrect. The procedure is not limited to weapons found outside buildings."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 207-01; effective revision checked."
+    "reviewNote": "Scenario drafted from current published PG 207-01 step 8."
   },
   {
     "id": "extra-pg-207-01-043",
     "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · step 14",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Missing-person complaint reporting",
+    "topic": "Complaint reporting",
     "difficulty": "Hard",
-    "prompt": "A missing-person complaint is recorded. Which two documents must use the same complaint number?",
+    "prompt": "Officer Johnson takes a missing-person complaint and completes the required initial documentation. The desk officer asks whether the Missing/Unidentified Person Report should receive a separate complaint number because it is a different form. What should the officer explain?",
     "choices": [
-      "A Property Clerk Invoice Worksheet and a Parking Summons.",
-      "A Complaint Revision and an Aided Report in every case.",
-      "A Complaint Report Worksheet and a Missing/Unidentified Person Report (PD336-151).",
-      "A Command Discipline Log and a Witness Statement."
+      "The two reports must have separate numbers because one is a supplemental report.",
+      "Only the Missing/Unidentified Person Report receives a complaint number; the worksheet is retained locally.",
+      "The Complaint Report Worksheet and Missing/Unidentified Person Report (PD336-151) are prepared using the same complaint number.",
+      "The missing-person report is assigned a number by the Missing Persons Squad after its investigation."
     ],
     "correct": 2,
-    "explanation": "PG 207-01 directs that both specified reports use the same complaint number.",
+    "explanation": "PG 207-01 expressly requires a Complaint Report Worksheet and a Missing/Unidentified Person Report (PD336-151) using the same complaint number.",
     "why": [
-      "Incorrect. A Property Clerk Invoice Worksheet and a Parking Summons. is not the rule in PG 207-01; the procedure requires A Complaint Report Worksheet and a Missing/Unidentified Person Report (PD336-151)..",
-      "Incorrect. A Complaint Revision and an Aided Report in every case. is not the rule in PG 207-01; the procedure requires A Complaint Report Worksheet and a Missing/Unidentified Person Report (PD336-151)..",
-      "Correct. PG 207-01 directs that both specified reports use the same complaint number.",
-      "Incorrect. A Command Discipline Log and a Witness Statement. is not the rule in PG 207-01; the procedure requires A Complaint Report Worksheet and a Missing/Unidentified Person Report (PD336-151).."
+      "Incorrect. The procedure requires the same complaint number, not separate numbers.",
+      "Incorrect. Both specified documents are part of the reporting requirement.",
+      "Correct. Both forms use the same complaint number.",
+      "Incorrect. The complaint number is not deferred to the Missing Persons Squad."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 207-01; effective revision checked."
+    "reviewNote": "Scenario drafted from current published PG 207-01 step 14."
   },
   {
     "id": "extra-pg-207-01-044",
@@ -15529,23 +15529,23 @@
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Complaint revisions",
     "difficulty": "Hard",
-    "prompt": "A finalized complaint is updated after a case clearance is obtained. Which report mechanism is used?",
+    "prompt": "Officer Green learns that a suspect was arrested in connection with a finalized complaint. The arrest changes the case-clearance information but does not add or remove an offense, victim, or offender. Which documentation is required?",
     "choices": [
-      "A new parking summons.",
-      "An Omniform Complaint Revision.",
-      "A Command Discipline Election Report.",
-      "A new Aided Report in place of the original complaint."
+      "No report change is permitted because the underlying offense classification remains the same.",
+      "Prepare a new Complaint Report and void the finalized report whenever an arrest occurs after finalization.",
+      "Prepare an Omniform Complaint Revision because case clearance is one of the listed reasons for a revision.",
+      "Record the arrest only in the Activity Log because the complaint was already finalized."
     ],
-    "correct": 1,
-    "explanation": "PG 207-09 permits a Complaint Revision for case-clearance information after finalization.",
+    "correct": 2,
+    "explanation": "PG 207-09 lists case clearance, including an initial arrest, among the reasons for preparing an Omniform Complaint Revision after the original report has been finalized.",
     "why": [
-      "Incorrect. A new parking summons. is not the rule in PG 207-09; the procedure requires An Omniform Complaint Revision..",
-      "Correct. PG 207-09 permits a Complaint Revision for case-clearance information after finalization.",
-      "Incorrect. A Command Discipline Election Report. is not the rule in PG 207-09; the procedure requires An Omniform Complaint Revision..",
-      "Incorrect. A new Aided Report in place of the original complaint. is not the rule in PG 207-09; the procedure requires An Omniform Complaint Revision.."
+      "Incorrect. A change in case-clearance status is independently listed as a revision category.",
+      "Incorrect. An arrest does not automatically require voiding and replacing the original complaint.",
+      "Correct. Case clearance is an express revision category.",
+      "Incorrect. The Activity Log does not substitute for the prescribed complaint revision."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 207-09; effective revision checked."
+    "reviewNote": "Scenario drafted from current published PG 207-09 step 1(e)."
   },
   {
     "id": "extra-pg-207-09-047",
@@ -15553,23 +15553,23 @@
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Complaint revisions",
     "difficulty": "Hard",
-    "prompt": "Officer Miller receives additional information before the original Complaint Report is finalized. Where should it be entered?",
+    "prompt": "Officer Davis initially records a vehicle as stolen after the owner reports that it disappeared. Two days later, the desk officer receives reliable information from a tow company confirming that the vehicle had been legally towed before the report was made. Which classification distinction applies?",
     "choices": [
-      "On a Complaint Revision even though the original is not finalized.",
-      "Only in personal notes.",
-      "On the original Complaint Report.",
-      "On a new complaint with a different serial number in every case."
+      "The complaint is voided because the report should never have been prepared, regardless of what the officer knew at the time.",
+      "The complaint may be classified as unfounded because it was properly reported based on the information then available, but later information establishes that no theft occurred.",
+      "The complaint must remain active because the vehicle was not physically recovered by NYPD personnel.",
+      "The complaint is automatically cleared by arrest because a third party located the vehicle."
     ],
-    "correct": 2,
-    "explanation": "PG 207-09 directs information received before finalization to be entered on the original Complaint Report.",
+    "correct": 1,
+    "explanation": "PG 207-09 distinguishes a voided complaint, where the Complaint Report should not have been prepared, from an unfounded case, where the report should have been prepared but later information supports an unfounded determination. The procedure gives a legally towed stolen-vehicle report as an example of unfounded.",
     "why": [
-      "Incorrect. On a Complaint Revision even though the original is not finalized. is not the rule in PG 207-09; the procedure requires On the original Complaint Report..",
-      "Incorrect. Only in personal notes. is not the rule in PG 207-09; the procedure requires On the original Complaint Report..",
-      "Correct. PG 207-09 directs information received before finalization to be entered on the original Complaint Report.",
-      "Incorrect. On a new complaint with a different serial number in every case. is not the rule in PG 207-09; the procedure requires On the original Complaint Report.."
+      "Incorrect. The example in PG 207-09 is specifically an unfounded case, not a voided complaint.",
+      "Correct. The original report was appropriate based on the information available; subsequent information changes the disposition.",
+      "Incorrect. The procedure's example does not require NYPD to physically recover the vehicle.",
+      "Incorrect. A legal tow is not an arrest clearance."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 207-09; effective revision checked."
+    "reviewNote": "Scenario drafted from current published PG 207-09 note distinguishing voided and unfounded cases."
   },
   {
     "id": "extra-pg-207-09-048",
@@ -15597,51 +15597,51 @@
   },
   {
     "id": "extra-pg-207-09-049",
-    "source": "PG 207-09 · effective 11/29/23 · R.O. 54 · note",
+    "source": "PG 207-09 · effective 11/29/23 · R.O. 54 · page 2 note",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Complaint revisions",
     "difficulty": "Hard",
-    "prompt": "A command is voiding a finalized complaint and transferring the matter to the command with jurisdiction. What must occur before finalization?",
+    "prompt": "An officer discovers that a finalized complaint was recorded in the wrong command. The original command is preparing to void the complaint and transfer it to the command with jurisdiction. Before the Omniform Complaint Revision and voiding process is finalized, what must the original command do?",
     "choices": [
-      "The voiding command must contact the command of jurisdiction for sign-off of the new Complaint Report generated.",
-      "The original command may finalize the new report without notifying the command of jurisdiction.",
-      "The matter must be referred to the Command Discipline Review Panel.",
-      "The complainant must prepare the replacement report."
+      "Contact the command of jurisdiction so that it can finalize/sign off on the new Complaint Report generated by the transfer.",
+      "Obtain the complainant's written consent to transfer the complaint number to another precinct.",
+      "Have the original desk officer finalize the new report and notify the command of jurisdiction afterward.",
+      "Ask the detective squad to approve the transfer because complaint jurisdiction cannot be corrected by a command."
     ],
     "correct": 0,
-    "explanation": "PG 207-09 requires the command of jurisdiction to finalize/sign off on the new report when the matter is transferred.",
+    "explanation": "PG 207-09 requires the voiding command to contact the command of jurisdiction for finalization/sign-off of the new Complaint Report generated when a finalized complaint is voided and transferred due to jurisdiction.",
     "why": [
-      "Correct. PG 207-09 requires the command of jurisdiction to finalize/sign off on the new report when the matter is transferred.",
-      "Incorrect. The original command may finalize the new report without notifying the command of jurisdiction. is not the rule in PG 207-09; the procedure requires The voiding command must contact the command of jurisdiction for sign-off of the new Complaint Report generated..",
-      "Incorrect. The matter must be referred to the Command Discipline Review Panel. is not the rule in PG 207-09; the procedure requires The voiding command must contact the command of jurisdiction for sign-off of the new Complaint Report generated..",
-      "Incorrect. The complainant must prepare the replacement report. is not the rule in PG 207-09; the procedure requires The voiding command must contact the command of jurisdiction for sign-off of the new Complaint Report generated.."
+      "Correct. The command of jurisdiction must finalize/sign off on the new report before the transfer process is completed.",
+      "Incorrect. The procedure does not make complainant consent the prerequisite for jurisdictional transfer.",
+      "Incorrect. The required sign-off is from the command of jurisdiction, not merely post-finalization notice.",
+      "Incorrect. The procedure assigns this coordination to the commands, not detective squad approval."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 207-09; effective revision checked."
+    "reviewNote": "Scenario drafted from current published PG 207-09 page 2 note."
   },
   {
     "id": "extra-pg-207-23-050",
-    "source": "PG 207-23 · effective 11/21/25 · R.O. 121 · scope",
+    "source": "PG 207-23 · effective 11/21/25 · R.O. 121 · scope, procedure",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Missing persons",
     "difficulty": "Hard",
-    "prompt": "A family reports a 16-year-old missing only 20 minutes ago. The caller asks the desk officer to wait 24 hours. What does PG 207-23 provide?",
+    "prompt": "Officer Flores is assigned to a missing-person complaint. During the initial investigation, the missing person is located and evidence establishes that the person was the victim of a crime. What must the investigating member do regarding the missing-person complaint and the newly discovered crime?",
     "choices": [
-      "A 24-hour waiting period is mandatory.",
-      "There are no minimum time limits before accepting a missing-person report.",
-      "A report may be accepted only after two consecutive tours.",
-      "A report is accepted only after missing-person squad approval."
+      "Close the missing-person case in the Activity Log only and continue using the original complaint number for the crime.",
+      "Notify only the Missing Persons Squad and allow that unit to prepare all subsequent reports.",
+      "Notify the desk officer, command of residence, command of occurrence if different, and Missing Persons Squad; prepare an Omniform Complaint Revision to close the missing-person case and a new Complaint Report with a new complaint number for the crime.",
+      "Void the missing-person complaint because the person has been located, then take no further reporting action unless an arrest is made."
     ],
-    "correct": 1,
-    "explanation": "PG 207-23 expressly states there are no minimum time limits before accepting a missing-person report.",
+    "correct": 2,
+    "explanation": "PG 207-23 directs notification to the desk officer, command of residence, command of occurrence if different, and Missing Persons Squad when the located person is found to be a crime victim. The member prepares a Complaint Revision to close the missing-person case and a separate new Complaint Report with a new complaint number for the crime.",
     "why": [
-      "Incorrect. A 24-hour waiting period is mandatory. is not the rule in PG 207-23; the procedure requires There are no minimum time limits before accepting a missing-person report..",
-      "Correct. PG 207-23 expressly states there are no minimum time limits before accepting a missing-person report.",
-      "Incorrect. A report may be accepted only after two consecutive tours. is not the rule in PG 207-23; the procedure requires There are no minimum time limits before accepting a missing-person report..",
-      "Incorrect. A report is accepted only after missing-person squad approval. is not the rule in PG 207-23; the procedure requires There are no minimum time limits before accepting a missing-person report.."
+      "Incorrect. The procedure requires formal complaint revision and a new report for the crime.",
+      "Incorrect. The investigating member has specific reporting and notification duties.",
+      "Correct. This answer includes the required notifications and separates the missing-person closure from the new crime complaint.",
+      "Incorrect. Locating the person does not eliminate the need to document the crime or close the missing-person case by revision."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 207-23; effective revision checked."
+    "reviewNote": "Scenario drafted from current published PG 207-23 scope provision."
   },
   {
     "id": "extra-pg-209-07-051",
