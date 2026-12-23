@@ -10740,100 +10740,100 @@
     "id": "pg20214-01",
     "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 step 1",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Telephone switchboard operator",
-    "difficulty": "Medium",
-    "prompt": "Telephone switchboard operator Jordan Miles answers an incoming call. Which greeting is required?",
+    "topic": "Telephone identification and required greeting",
+    "difficulty": "Hard",
+    "prompt": "A caller reaches the command and the switchboard operator answers, “Good afternoon,  precinct desk. This is Officer Jordan Miles. What can I do for you?” The operator has identified the command and surname, but has not stated a rank or title or used the prescribed closing phrase. Which assessment is most accurate?",
     "choices": [
-      "State only the command name.",
-      "State the operator’s first name and ask the caller to hold.",
-      "Courteously state the command, rank or title, surname, and “May I help you?”",
-      "Transfer the call without identifying the command."
+      "The greeting is complete because the command and surname are sufficient.",
+      "The operator must promptly and courteously state the command, rank or title, surname, and “May I help you?”",
+      "The operator must state the command, first and last name, and ask the caller to identify themselves before proceeding.",
+      "The operator may omit the rank or title whenever the caller has reached the correct command."
     ],
-    "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-14, p.1 step 1: “Answer telephone promptly, stating in courteous manner, command, rank or title, surname, and “May I help you?”” The correct answer follows this specific direction.",
+    "correct": 1,
+    "explanation": "PG 202-14, step 1, requires the operator to answer promptly and courteously, stating four elements: the command, rank or title, surname, and “May I help you?” Identifying only the command and surname does not complete the prescribed greeting.",
     "why": [
-      "Incorrect. PG 202-14, p.1 step 1: “Answer telephone promptly, stating in courteous manner, command, rank or title, surname, and “May I help you?”” This option is inconsistent with the procedure: “State only the command name.”.",
-      "Incorrect. PG 202-14, p.1 step 1: “Answer telephone promptly, stating in courteous manner, command, rank or title, surname, and “May I help you?”” This option is inconsistent with the procedure: “State the operator’s first name and ask the caller to hold.”.",
-      "Correct. PG 202-14, p.1 step 1: “Answer telephone promptly, stating in courteous manner, command, rank or title, surname, and “May I help you?””",
-      "Incorrect. PG 202-14, p.1 step 1: “Answer telephone promptly, stating in courteous manner, command, rank or title, surname, and “May I help you?”” This option is inconsistent with the procedure: “Transfer the call without identifying the command.”."
+      "Incorrect. The required greeting includes the rank or title and the phrase “May I help you?” in addition to the command and surname.",
+      "Correct. It includes all four elements expressly required by step 1.",
+      "Incorrect. The procedure does not require stating a first name or asking the caller to identify themselves as part of the prescribed greeting.",
+      "Incorrect. Step 1 does not create an exception based on whether the caller reached the correct command."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide text.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, step 1.",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20214-02",
-    "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 step 3",
+    "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 steps 2–4",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Telephone switchboard operator",
-    "difficulty": "Medium",
-    "prompt": "A caller provides information about an important condition requiring command attention. What must the telephone switchboard operator do?",
+    "topic": "Service requests, important conditions and roll-call coordination",
+    "difficulty": "Hard",
+    "prompt": "A switchboard operator receives (1) a request for police service, (2) information about a condition requiring prompt command attention, and (3) notice that roll-call assignments may have changed. Which response best follows PG 202-14?",
     "choices": [
-      "Forward it only to the community affairs officer.",
-      "Record it only in the operator’s personal notes.",
-      "Bring the matter to the attention of the desk officer.",
-      "Keep the information until the end of the tour."
+      "Process the service request, bring the important condition to the desk officer’s attention, and confer with the desk officer to ascertain roll-call assignment changes.",
+      "Refer the service request to the desk officer without processing it, notify the patrol supervisor about the condition, and independently revise roll call.",
+      "Process the request and record the condition for the next tour; changes to roll call are confirmed with the commanding officer only.",
+      "Process the request, notify the desk officer only if an arrest results, and update the roll-call assignments based on the caller’s information."
     ],
-    "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-14, p.1 step 3: “Bring to the attention of desk officer matters of importance or other conditions requiring attention.” The correct answer follows this specific direction.",
+    "correct": 0,
+    "explanation": "PG 202-14 assigns three distinct duties: process requests for service (step 2); bring important matters or conditions requiring attention to the desk officer (step 3); and confer with the desk officer to ascertain changes in roll-call assignments (step 4). The operator does not independently determine or revise roll-call assignments under this procedure.",
     "why": [
-      "Incorrect. PG 202-14, p.1 step 3: “Bring to the attention of desk officer matters of importance or other conditions requiring attention.” This option is inconsistent with the procedure: “Forward it only to the community affairs officer.”.",
-      "Incorrect. PG 202-14, p.1 step 3: “Bring to the attention of desk officer matters of importance or other conditions requiring attention.” This option is inconsistent with the procedure: “Record it only in the operator’s personal notes.”.",
-      "Correct. PG 202-14, p.1 step 3: “Bring to the attention of desk officer matters of importance or other conditions requiring attention.”",
-      "Incorrect. PG 202-14, p.1 step 3: “Bring to the attention of desk officer matters of importance or other conditions requiring attention.” This option is inconsistent with the procedure: “Keep the information until the end of the tour.”."
+      "Correct. It preserves each duty and the desk officer's role in confirming roll-call changes.",
+      "Incorrect. The operator is directed to process service requests and bring important conditions to the desk officer; this procedure does not authorize independent roll-call revisions.",
+      "Incorrect. Important conditions are brought to the desk officer's attention, not deferred to the next tour; roll-call changes are discussed with the desk officer.",
+      "Incorrect. Step 3 is not limited to matters resulting in arrest, and step 4 calls for conferring with the desk officer rather than independently changing assignments."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide text.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, steps 2–4.",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20214-03",
-    "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 step 5",
+    "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 step 5(a)–(d)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Telephone switchboard operator",
-    "difficulty": "Medium",
-    "prompt": "Which records must the telephone switchboard operator maintain under PG 202-14?",
+    "topic": "Required switchboard records",
+    "difficulty": "Hard",
+    "prompt": "During a supervisory review, Sgt. Elena Ruiz finds that the switchboard operator maintains the Telephone Dispatch Log, Highway Condition Record and Outgoing Toll Calls record, but cannot produce the CPR System Roll Call printout. The operator argues that the other three records satisfy the procedure. Which conclusion is correct?",
     "choices": [
-      "Only the Command Log and Prisoner Roster.",
-      "Only the property inventory and vehicle assignment sheet.",
-      "CPR System Roll Call printout, Telephone Dispatch Log, Highway Condition Record, and Outgoing Toll Calls.",
-      "Only the court appearance calendar."
+      "The operator is compliant because the CPR System Roll Call is maintained by the desk officer only.",
+      "The operator must maintain the CPR System Roll Call printout in addition to the other three listed records.",
+      "The operator must maintain a duplicate paper copy of the old Roll Call form instead of the CPR System Roll Call printout.",
+      "The operator must maintain the CPR printout only when a member fails to signal."
     ],
-    "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-14, p.1 step 5: “Maintain: printout of Centralized Personnel Resource (CPR) System Roll Call; TELEPHONE DISPATCH LOG (PD112-143); HIGHWAY CONDITION RECORD (PD311-151) and make related notifications; and OUTGOING TOLL CALLS (PD112-142).” The correct answer follows this specific direction.",
+    "correct": 1,
+    "explanation": "PG 202-14, step 5, lists four records the operator must maintain: the CPR System Roll Call printout, Telephone Dispatch Log (PD112-143), Highway Condition Record (PD311-151) with related notifications, and Outgoing Toll Calls (PD112-142). Maintaining only three does not satisfy the complete list.",
     "why": [
-      "Incorrect. PG 202-14, p.1 step 5: “Maintain: printout of Centralized Personnel Resource (CPR) System Roll Call; TELEPHONE DISPATCH LOG (PD112-143); HIGHWAY CONDITION RECORD (PD311-151) and make related notifications; and OUTGOING TOLL CALLS (PD112-142).” This option is inconsistent with the procedure: “Only the Command Log and Prisoner Roster.”.",
-      "Incorrect. PG 202-14, p.1 step 5: “Maintain: printout of Centralized Personnel Resource (CPR) System Roll Call; TELEPHONE DISPATCH LOG (PD112-143); HIGHWAY CONDITION RECORD (PD311-151) and make related notifications; and OUTGOING TOLL CALLS (PD112-142).” This option is inconsistent with the procedure: “Only the property inventory and vehicle assignment sheet.”.",
-      "Correct. PG 202-14, p.1 step 5: “Maintain: printout of Centralized Personnel Resource (CPR) System Roll Call; TELEPHONE DISPATCH LOG (PD112-143); HIGHWAY CONDITION RECORD (PD311-151) and make related notifications; and OUTGOING TOLL CALLS (PD112-142).”",
-      "Incorrect. PG 202-14, p.1 step 5: “Maintain: printout of Centralized Personnel Resource (CPR) System Roll Call; TELEPHONE DISPATCH LOG (PD112-143); HIGHWAY CONDITION RECORD (PD311-151) and make related notifications; and OUTGOING TOLL CALLS (PD112-142).” This option is inconsistent with the procedure: “Only the court appearance calendar.”."
+      "Incorrect. The CPR System Roll Call printout is expressly included in the operator's step 5 maintenance duties.",
+      "Correct. The missing CPR System Roll Call printout is the fourth required record, alongside the three already maintained.",
+      "Incorrect. The current procedure identifies the CPR System Roll Call printout, not the former duplicate paper Roll Call copy.",
+      "Incorrect. Step 5 does not condition maintenance of the CPR printout on a member's failure to signal."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide text.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, step 5(a)–(d).",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20214-04",
-    "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 step 8",
+    "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 steps 6–8 and note",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Telephone switchboard operator",
-    "difficulty": "Medium",
-    "prompt": "What must the telephone switchboard operator do regarding visitors entering the command?",
+    "topic": "Signal compliance, visitor interviews and staffing preference",
+    "difficulty": "Hard",
+    "prompt": "A command is deciding how to handle switchboard coverage. A member who is required to signal has not done so within a reasonable time; visitors are entering the command; and a civilian operator is available. Which statement correctly applies PG 202-14?",
     "choices": [
-      "Conduct a search of every visitor’s vehicle.",
-      "Allow visitors to enter without any interaction.",
-      "Interview visitors entering the command.",
-      "Refer every visitor directly to the property clerk."
+      "The operator must notify the desk officer about the missed signal, interview visitors entering the command, and assign a civilian operator when feasible.",
+      "The operator must notify the commanding officer after exactly 15 minutes, search all visitors, and use a civilian operator in every circumstance.",
+      "The operator must notify the patrol supervisor about the missed signal, interview visitors only when directed, and use a civilian operator only if no uniformed member is available.",
+      "The operator may wait until the end of the tour to report the missed signal, while the desk officer interviews visitors and assigns the civilian operator."
     ],
-    "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-14, p.1 step 8: “Interview visitors entering command.” The correct answer follows this specific direction.",
+    "correct": 0,
+    "explanation": "Step 6 requires notifying the desk officer when a member required to signal fails to comply within a reasonable time; it does not establish a fixed number of minutes. Step 8 requires interviewing visitors entering the command. The note states that a civilian member will be assigned as switchboard operator when feasible.",
     "why": [
-      "Incorrect. PG 202-14, p.1 step 8: “Interview visitors entering command.” This option is inconsistent with the procedure: “Conduct a search of every visitor’s vehicle.”.",
-      "Incorrect. PG 202-14, p.1 step 8: “Interview visitors entering command.” This option is inconsistent with the procedure: “Allow visitors to enter without any interaction.”.",
-      "Correct. PG 202-14, p.1 step 8: “Interview visitors entering command.”",
-      "Incorrect. PG 202-14, p.1 step 8: “Interview visitors entering command.” This option is inconsistent with the procedure: “Refer every visitor directly to the property clerk.”."
+      "Correct. It accurately identifies the notification recipient, visitor-interview duty, and qualified civilian-staffing preference.",
+      "Incorrect. The procedure specifies a reasonable time, not an exact 15-minute deadline; it requires interviewing visitors, not searching all visitors; and civilian assignment is when feasible, not absolute.",
+      "Incorrect. The required notification is to the desk officer, and the visitor interview duty is not stated as conditional on a separate direction.",
+      "Incorrect. The operator must notify the desk officer within the procedure's reasonable-time standard; visitor interviews are assigned to the switchboard operator."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide text.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, steps 6–8 and staffing note.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -18886,5 +18886,197 @@
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Compared with the NYPD-hosted current public Patrol Guide Part 1, PG 202-03, paragraphs 1(a) and note, 6, 9–10."
+  },
+  {
+    "id": "pg20214-05",
+    "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 step 4",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=22",
+    "topic": "Roll-call assignment changes and authority",
+    "difficulty": "Hard",
+    "prompt": "Officer Marcus Lee tells the telephone switchboard operator that two members have exchanged assignments and asks the operator to update the roll-call information immediately. The desk officer is temporarily occupied. What is the operator's proper course under PG 202-14?",
+    "choices": [
+      "Make the change based on the members' representation and notify the desk officer afterward.",
+      "Refuse to process any other telephone calls until the desk officer personally enters the change.",
+      "Confer with the desk officer to ascertain changes in roll-call assignments rather than independently treating the members' request as authorization to revise them.",
+      "Refer the matter to the commanding officer because only the CO may discuss roll-call assignments."
+    ],
+    "correct": 2,
+    "explanation": "Step 4 directs the switchboard operator to confer with the desk officer to ascertain any changes in roll-call assignments. The procedure assigns a coordination role; it does not authorize the operator to independently approve or create assignment changes based solely on a member's request.",
+    "why": [
+      "Incorrect. The procedure calls for conferring with the desk officer; it does not make a member's request sufficient authority for the operator to change roll call.",
+      "Incorrect. Nothing in step 4 suspends the operator's other switchboard duties while the desk officer is occupied.",
+      "Correct. It follows the specified desk-officer coordination and avoids giving the operator independent assignment authority.",
+      "Incorrect. Step 4 identifies the desk officer as the person with whom the operator confers; it does not require routing the matter to the CO."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, step 4."
+  },
+  {
+    "id": "pg20214-06",
+    "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 step 5(b)–(d)",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=22",
+    "topic": "Distinguishing switchboard record types",
+    "difficulty": "Hard",
+    "prompt": "Which assignment correctly matches each record to the switchboard operator's maintenance responsibility under PG 202-14?",
+    "choices": [
+      "Telephone Dispatch Log—PD112-143; Highway Condition Record—PD311-151 with related notifications; Outgoing Toll Calls—PD112-142.",
+      "Telephone Dispatch Log—PD112-142; Highway Condition Record—PD112-143; Outgoing Toll Calls—PD311-151.",
+      "Telephone Dispatch Log—PD311-151; Highway Condition Record—PD112-142; Outgoing Toll Calls—PD112-143.",
+      "Telephone Dispatch Log—PD112-143; Highway Condition Record—PD112-142; Outgoing Toll Calls—PD311-151."
+    ],
+    "correct": 0,
+    "explanation": "Step 5(b) identifies the Telephone Dispatch Log as PD112-143; step 5(c) identifies the Highway Condition Record as PD311-151 and requires related notifications; step 5(d) identifies Outgoing Toll Calls as PD112-142. The form numbers are distinct and should not be transposed.",
+    "why": [
+      "Correct. Each record is paired with the form number specified in step 5(b)–(d), including the related-notification requirement for the Highway Condition Record.",
+      "Incorrect. It transposes all three form identifiers; PD112-142 is Outgoing Toll Calls, not the Telephone Dispatch Log.",
+      "Incorrect. It assigns the Highway Condition Record form number to the Telephone Dispatch Log and misidentifies the other two forms.",
+      "Incorrect. The Telephone Dispatch Log is correct, but PD311-151 belongs to the Highway Condition Record and PD112-142 belongs to Outgoing Toll Calls."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, step 5(b)–(d)."
+  },
+  {
+    "id": "pg20214-07",
+    "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 step 6",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=22",
+    "topic": "Failure to signal and reasonable-time notification",
+    "difficulty": "Hard",
+    "prompt": "A member assigned to signal the command does not comply. The switchboard operator has no specific time interval in the procedure and is unsure whether the member's delay has become unreasonable. Which action is expressly required once the member has failed to signal within a reasonable time?",
+    "choices": [
+      "Notify the desk officer.",
+      "Notify the commanding officer and Patrol Borough command simultaneously.",
+      "Enter the failure in the Outgoing Toll Calls record and wait until the member returns.",
+      "Dispatch another patrol unit to locate the member before making any notification."
+    ],
+    "correct": 0,
+    "explanation": "PG 202-14, step 6, requires the telephone switchboard operator to notify the desk officer when a member required to signal fails to comply within a reasonable time. The procedure does not set a fixed minute threshold or substitute a different recipient.",
+    "why": [
+      "Correct. The desk officer is the specified notification recipient once the reasonable-time condition is met.",
+      "Incorrect. Step 6 specifies the desk officer, not simultaneous notification to the CO and Patrol Borough command.",
+      "Incorrect. The procedure does not direct the operator to use the Outgoing Toll Calls record or defer notification until the member returns.",
+      "Incorrect. Step 6 requires notifying the desk officer; it does not make a separate dispatch/search action a prerequisite."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, step 6."
+  },
+  {
+    "id": "pg20214-08",
+    "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 steps 2–3",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=22",
+    "topic": "Processing service requests and escalation",
+    "difficulty": "Hard",
+    "prompt": "A caller requests police service and, during the same call, reports a separate condition that may require command attention. The operator records the service request but decides not to mention the separate condition because the call has already been processed. Which assessment is correct?",
+    "choices": [
+      "The operator has completed the procedure because processing a request for service replaces any separate notification.",
+      "The operator must bring the separate important matter or condition requiring attention to the desk officer, in addition to processing the request for service.",
+      "The operator must notify only the patrol supervisor because the desk officer handles service requests, not conditions.",
+      "The operator should wait until the end of the tour and include both matters in the Telephone Dispatch Log."
+    ],
+    "correct": 1,
+    "explanation": "Steps 2 and 3 impose separate duties: process requests for service, and bring matters of importance or other conditions requiring attention to the desk officer. Completing the first duty does not discharge the second.",
+    "why": [
+      "Incorrect. The procedure lists service-request processing and desk-officer notification as distinct duties.",
+      "Correct. It recognizes that the service request must be processed and the separate important condition must be brought to the desk officer's attention.",
+      "Incorrect. Step 3 expressly identifies the desk officer as the notification recipient.",
+      "Incorrect. Step 3 requires bringing the matter to the desk officer's attention; it does not authorize deferral until the end of the tour."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, steps 2–3."
+  },
+  {
+    "id": "pg20214-09",
+    "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 step 5(a)–(d)",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=22",
+    "topic": "Complete recordkeeping inventory",
+    "difficulty": "Expert",
+    "prompt": "Which of the following statements concerning records maintained by the telephone switchboard operator are CORRECT? I. Maintain a printout of the CPR System Roll Call. II. Maintain the Telephone Dispatch Log (PD112-143). III. Maintain the Highway Condition Record (PD311-151) and make related notifications. IV. Maintain the Outgoing Toll Calls record (PD112-142).",
+    "choices": [
+      "I and II only.",
+      "I, II, and III only.",
+      "II, III, and IV only.",
+      "I, II, III, and IV."
+    ],
+    "correct": 3,
+    "explanation": "All four statements reproduce the separate recordkeeping responsibilities in PG 202-14, step 5(a)–(d). The Highway Condition Record carries an additional requirement: make related notifications.",
+    "why": [
+      "Incorrect. Statements III and IV are also required by step 5(c) and (d).",
+      "Incorrect. Statement IV is also required: the Outgoing Toll Calls record is PD112-142.",
+      "Incorrect. Statement I is also required: maintain a CPR System Roll Call printout.",
+      "Correct. Each of the four listed records and the related Highway Condition Record notifications is included in step 5."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, step 5(a)–(d)."
+  },
+  {
+    "id": "pg20214-10",
+    "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 steps 1–8 and note",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=22",
+    "topic": "Integrated switchboard duties",
+    "difficulty": "Expert",
+    "prompt": "Which member of service is responsible for promptly answering command telephone calls with the prescribed identification, processing requests for service, bringing important conditions to the desk officer, maintaining the listed switchboard records, notifying the desk officer of a member's failure to signal within a reasonable time, maintaining the Frequent Telephone Inquiries copy, and interviewing visitors entering the command?",
+    "choices": [
+      "Desk officer.",
+      "Telephone switchboard operator.",
+      "Patrol supervisor.",
+      "Command clerk."
+    ],
+    "correct": 1,
+    "explanation": "PG 202-14 assigns the listed responsibilities to the telephone switchboard operator across steps 1–8. The procedure's note also states that a civilian member of the service will be assigned to this role when feasible.",
+    "why": [
+      "Incorrect. The desk officer receives specified notifications and coordinates roll-call changes, but the listed duties are assigned to the switchboard operator.",
+      "Correct. The entire responsibility set is assigned to the telephone switchboard operator in PG 202-14.",
+      "Incorrect. The patrol supervisor is not identified as the member responsible for this set of switchboard duties.",
+      "Incorrect. The command clerk is not assigned these telephone, recordkeeping, signal-notification, and visitor-interview responsibilities by PG 202-14."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, steps 1–8 and note."
+  },
+  {
+    "id": "pg20214-11",
+    "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 steps 3–4, 6, 8",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=22",
+    "topic": "Desk officer notification and coordination",
+    "difficulty": "Expert",
+    "prompt": "A switchboard operator encounters four separate matters: a caller reports an important condition; roll-call assignments may have changed; a member required to signal has not complied within a reasonable time; and visitors are entering the command. Which allocation of duties is correct?",
+    "choices": [
+      "Bring the important condition to the desk officer; confer with the desk officer about roll-call changes; notify the desk officer of the missed signal; and interview visitors.",
+      "Bring the important condition to the patrol supervisor; independently change roll call; notify the commanding officer of the missed signal; and refer visitors to the desk officer without interviewing them.",
+      "Record the important condition for the next tour; ask the commanding officer to approve roll-call changes; notify the dispatcher of the missed signal; and interview visitors only when requested.",
+      "Bring the condition to the desk officer; ask the patrol supervisor to change roll call; wait until the member returns before reporting the missed signal; and have the command clerk interview visitors."
+    ],
+    "correct": 0,
+    "explanation": "PG 202-14 steps 3, 4, 6, and 8 assign these actions: important conditions go to the desk officer; roll-call changes are ascertained in consultation with the desk officer; missed required signals within a reasonable time are reported to the desk officer; and the operator interviews visitors entering the command.",
+    "why": [
+      "Correct. It correctly matches each of the four circumstances to the duty and recipient specified in the procedure.",
+      "Incorrect. It substitutes the patrol supervisor and CO for the desk officer, gives the operator independent roll-call authority, and omits the operator's visitor interview duty.",
+      "Incorrect. It improperly delays the important condition, routes the signal failure to the dispatcher, and makes the visitor interview conditional.",
+      "Incorrect. It assigns roll-call changes to the wrong person, delays the signal notification, and transfers the visitor interview duty to the command clerk."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, steps 3–4, 6, and 8."
+  },
+  {
+    "id": "pg20214-12",
+    "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 note",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=22",
+    "topic": "Civilian switchboard staffing qualification",
+    "difficulty": "Hard",
+    "prompt": "A command has a civilian member available to perform telephone switchboard duties. A supervisor states that PG 202-14 requires a civilian operator without exception, regardless of feasibility or command circumstances. Which interpretation is correct?",
+    "choices": [
+      "The procedure establishes an absolute requirement that only a civilian may serve as operator.",
+      "The procedure states that a civilian member will be assigned as operator when feasible; it does not phrase the staffing note as an unconditional rule without regard to feasibility.",
+      "The procedure requires a uniformed member to serve as operator whenever a civilian is available.",
+      "The procedure leaves the staffing decision entirely to the telephone operator and contains no civilian staffing preference."
+    ],
+    "correct": 1,
+    "explanation": "The note following PG 202-14 states: “A civilian member of the service will be assigned as the telephone switchboard operator, when feasible.” The qualification “when feasible” is part of the rule and should not be omitted or converted into an absolute requirement.",
+    "why": [
+      "Incorrect. The procedure expressly qualifies the civilian assignment with “when feasible.”",
+      "Correct. It preserves the exact qualification in the staffing note without turning it into an unconditional requirement.",
+      "Incorrect. This reverses the stated preference for a civilian operator when feasible.",
+      "Incorrect. The procedure does contain a civilian staffing note, and the decision is not assigned to the operator."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, staffing note."
   }
 ]
