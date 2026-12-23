@@ -149,51 +149,51 @@
   },
   {
     "id": "pg20228-01",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 3",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "Before assuming desk officer duties, which areas must you inspect?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=29",
+    "topic": "Pre-assumption inspection of arrest-processing and detention areas",
+    "difficulty": "Expert",
+    "prompt": "A Sergeant is about to assume desk officer duties. The cellblock is empty and the arrest-processing area appears orderly. A member suggests inspecting only areas where prisoners are currently lodged. What does PG 202-18 require before the Sergeant assumes desk duties?",
     "choices": [
-      "All arrest processing areas and prisoner detention areas within the command.",
-      "Only the property locker and command library.",
-      "Only the muster room and front desk.",
-      "Only detention areas if a prisoner is lodged."
+      "Inspect only occupied cells and the front desk.",
+      "Inspect the property locker and vehicle garage; arrest-processing areas are checked by the arrest processing officer.",
+      "Inspect all arrest-processing areas and prisoner-detention areas within the command, regardless of whether a prisoner is currently lodged.",
+      "Assume desk duties first and inspect only if a prisoner is brought in."
     ],
-    "correct": 0,
-    "explanation": "PG 202-18, step 3, requires the desk officer, before assuming desk duties, to inspect all arrest-processing areas and prisoner-detention areas within the command. The inspection is not limited to areas where a prisoner is currently lodged.",
+    "correct": 2,
+    "explanation": "PG 202-18, step 3, requires the desk officer to inspect all arrest-processing areas and prisoner-detention areas within the command before assuming desk officer duties. The inspection is not limited to occupied cells or areas with an active prisoner.",
     "why": [
-      "Correct. Step 3 requires inspection of all arrest processing and prisoner detention areas before assuming desk duties.",
-      "Incorrect. Property and library inspections are separate.",
-      "Incorrect. The required inspection covers all specified areas.",
-      "Incorrect. The inspection is required before assuming duties."
+      "Incorrect. The procedure says all specified areas, not only occupied cells or the front desk.",
+      "Incorrect. Property and vehicle inspections are separate duties; they do not replace the required arrest-processing and detention-area inspection.",
+      "Correct. It identifies both categories of areas and the requirement that inspection occur before assumption of desk duties.",
+      "Incorrect. The inspection is a pre-assumption requirement and is not triggered only by a new prisoner."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official PG 202-18; replaces lieutenant-role memorization."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 1, step 3."
   },
   {
     "id": "pg20228-02",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 4",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Hard",
-    "prompt": "You assume desk duties, then leave the desk area during the tour. What Command Log entries are required?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=29",
+    "topic": "Command Log accountability when assuming and leaving the desk",
+    "difficulty": "Expert",
+    "prompt": "A desk officer signs the Command Log when assuming the desk, then leaves the desk area to handle a matter elsewhere in the stationhouse. The desk officer returns without signing out, reasoning that the command building was never exited. What does PG 202-18 require?",
     "choices": [
-      "Have the operations coordinator make the entries.",
-      "Make one entry only at the end of tour.",
-      "Sign name and time when assuming duties and sign out whenever leaving the desk area for any reason.",
-      "Log departures only if leaving the command building."
+      "Sign the member's name and time in the Command Log when assuming desk duties and sign out whenever leaving the desk area for any reason.",
+      "Sign out only when leaving the stationhouse building, not when leaving the desk area.",
+      "Make a single Command Log entry at the end of tour listing all periods away from the desk.",
+      "Have the Operations Coordinator record the departure and return."
     ],
-    "correct": 2,
-    "explanation": "PG 202-18, step 4(a)–(b), requires the desk officer to sign the Command Log when assuming desk duties and to sign out whenever leaving the desk area, regardless of the reason. The requirement is not limited to leaving the command building.",
+    "correct": 0,
+    "explanation": "PG 202-18, step 4(a)-(b), requires the desk officer to sign name and time in the Command Log when assuming desk duties and to sign out when leaving the desk area for any reason. The trigger is departure from the desk area, not departure from the stationhouse building.",
     "why": [
-      "Incorrect. The desk officer is responsible for the entries.",
-      "Incorrect. Entries are required at assumption and each departure.",
-      "Correct. Step 4(a)–(b) requires sign-in and sign-out whenever leaving the desk area.",
-      "Incorrect. The rule applies when leaving the desk area, even if remaining in the building."
+      "Correct. It states both the assumption and departure entries and the correct trigger for sign-out.",
+      "Incorrect. The procedure says leaving the desk area, even if the member remains inside the stationhouse.",
+      "Incorrect. The entries are required at the time of assumption and departure, not reconstructed only at tour end.",
+      "Incorrect. The desk officer is responsible for making the entries; the Operations Coordinator does not substitute for that duty."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official PG 202-18; replaces lieutenant-role memorization."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 1, step 4(a)-(b)."
   },
   {
     "id": "pg21320-01",
@@ -5031,27 +5031,27 @@
   },
   {
     "id": "pgx067-1",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 14(b)(1)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner detention",
-    "difficulty": "Medium",
-    "prompt": "Prisoners are currently lodged in the cellblock. What must you ensure as desk officer when directly supervising the police attendant?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=30",
+    "topic": "Police attendant cellblock coverage while prisoners are lodged",
+    "difficulty": "Expert",
+    "prompt": "Prisoners are lodged in the command cellblock. The desk officer assigns the police attendant to deliver paperwork to another floor, reasoning that the attendant can return between prisoner checks. What restriction must the desk officer enforce under PG 202-18?",
     "choices": [
-      "The police attendant leaves the cellblock to assist with arrest processing whenever requested.",
-      "The police attendant may leave the cellblock if the desk officer can see the cellblock from the desk.",
-      "The police attendant is assigned to patrol posts between prisoner checks.",
-      "The police attendant is not assigned any duty that would require leaving the cellblock while prisoners are lodged there."
+      "Permit the attendant to leave whenever another member can occasionally look into the cellblock.",
+      "Assign the attendant to outside duties if the desk officer remains at the front desk.",
+      "Allow the attendant to leave for short assignments as long as the Command Log records the departure.",
+      "Do not assign the police attendant duties that would require leaving the cellblock while prisoners are lodged there."
     ],
     "correct": 3,
-    "explanation": "PG 202-18 step 14(b)(1) expressly prohibits assigning the police attendant duties requiring them to leave the cellblock while prisoners are lodged there.",
+    "explanation": "PG 202-18, step 14(b)(1), requires the desk officer to ensure the police attendant is not assigned duties that would require leaving the cellblock while prisoners are lodged there. The restriction is not waived by short duration, occasional checks, or a Command Log entry.",
     "why": [
-      "Incorrect. The attendant’s direct-supervision duty is to remain available in the cellblock while prisoners are lodged.",
-      "Incorrect. Visual proximity does not create an exception to the express restriction.",
-      "Incorrect. Patrol-post assignments would require leaving the cellblock and are inconsistent with the rule.",
-      "Correct. PG 202-18 step 14(b)(1) expressly prohibits assigning the police attendant duties requiring them to leave the cellblock while prisoners are lodged there."
+      "Incorrect. Occasional observation by another member does not create an exception to the assignment restriction.",
+      "Incorrect. The desk officer's presence elsewhere does not authorize assigning the attendant duties that require leaving the cellblock.",
+      "Incorrect. A Command Log entry documents an event but does not authorize an assignment prohibited by step 14(b)(1).",
+      "Correct. It states the express restriction and the condition that activates it: prisoners are lodged in the cellblock."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Reframed as desk-officer Sergeant supervision of the police attendant; verified against current official NYPD PG 202-18."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 2, step 14(b)(1)."
   },
   {
     "id": "pgx067-2",
@@ -6211,99 +6211,99 @@
   },
   {
     "id": "pgx090-1",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · page 2, steps 9(a), 12",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer command oversight",
-    "difficulty": "Hard",
-    "prompt": "A desk officer learns after roll call that a sector unit was reassigned and an additional unit added. What must the Sergeant do?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=30",
+    "topic": "Communications update when command resources change",
+    "difficulty": "Expert",
+    "prompt": "After roll call, the desk officer provides Communications with the complete CPR resource rundown. Later, a sector unit is reassigned and an additional unit is added. The desk officer updates CPR System Roll Call but does not notify the communications dispatcher. What does PG 202-18 require?",
     "choices": [
-      "Notify only the Operations Coordinator.",
       "Wait until tour end and provide one revised rundown.",
-      "Require officers to update CPR themselves without notifying Communications.",
-      "Notify the communications dispatcher of resource changes throughout the tour as they occur."
+      "Notify the communications dispatcher of resource changes throughout the tour as they occur; updating CPR System Roll Call alone does not replace the dispatcher notification.",
+      "Notify only the Operations Coordinator because Communications received the initial rundown.",
+      "Require each reassigned officer to notify Communications personally."
     ],
-    "correct": 3,
-    "explanation": "PG 202-18, step 9(a), requires the desk officer to notify the communications dispatcher of resource changes as they occur.",
+    "correct": 1,
+    "explanation": "PG 202-18, step 9(a), requires the desk officer to notify the communications dispatcher throughout the tour of changes to command resources as they occur, including reassignment or additional resources. The initial rundown and CPR updates do not replace this ongoing notification.",
     "why": [
-      "Incorrect. The dispatcher must be kept informed; notifying only the Operations Coordinator is insufficient.",
-      "Incorrect. Updates are not deferred until tour end.",
-      "Incorrect. The desk officer has the notification responsibility.",
-      "Correct. Step 9(a) requires updates to Communications as changes occur."
+      "Incorrect. Updates must be made as changes occur, not deferred to tour end.",
+      "Correct. It states the ongoing notification duty and distinguishes it from updating the source roster.",
+      "Incorrect. The specified recipient is the communications dispatcher, not only the Operations Coordinator.",
+      "Incorrect. The procedure assigns the notification responsibility to the desk officer."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced officer-only paperwork knowledge with Sergeant/Desk Officer oversight duties; verified against current PG 202-18."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 1, step 9(a)."
   },
   {
     "id": "pgx090-2",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · page 2, steps 9(a), 12",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer command oversight",
-    "difficulty": "Hard",
-    "prompt": "The desk officer reviews ICAD history and sees a dispatched job closed with one of the specified domestic-incident radio code dispositions. What must the Sergeant ensure?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=30",
+    "topic": "ICAD disposition review and Domestic Incident Report verification",
+    "difficulty": "Expert",
+    "prompt": "A desk officer finds an ICAD job with a 10-92J disposition but cannot locate a New York State Domestic Incident Report. The desk officer says the report is unnecessary because no arrest was made. What must the Sergeant ensure under PG 202-18?",
     "choices": [
-      "A Command Log entry replaces the required report.",
-      "A Complaint Report is prepared only if an arrest occurred.",
-      "A New York State Domestic Incident Report has been prepared for the assignment.",
-      "The job is automatically reopened and referred to detectives."
+      "Accept the ICAD disposition as the completed Domestic Incident Report.",
+      "Require a report only if an arrest resulted from the job.",
+      "Ensure a New York State Domestic Incident Report has been prepared for the assignment because 10-92J is one of the listed dispositions; the requirement is not limited to arrests.",
+      "Refer the job to the detective squad and defer the report check until the next tour."
     ],
     "correct": 2,
-    "explanation": "PG 202-18, step 12, requires the desk officer to ensure a New York State Domestic Incident Report has been prepared for assignments with the specified radio code dispositions.",
+    "explanation": "PG 202-18, step 12, requires the desk officer to ensure a New York State Domestic Incident Report has been prepared for all assignments with one of the enumerated radio-code dispositions, including 10-92J. The requirement is tied to the listed disposition, not whether an arrest was made.",
     "why": [
-      "Incorrect. A Command Log entry does not replace the required report.",
-      "Incorrect. The requirement is tied to listed dispositions, not solely arrests.",
-      "Correct. This is the report-compliance check required by step 12.",
-      "Incorrect. The step requires verification of the Domestic Incident Report, not automatic reopening."
+      "Incorrect. The ICAD code is the trigger for verifying the report; it is not the report itself.",
+      "Incorrect. The procedure does not condition the report on an arrest.",
+      "Correct. It applies the specified 10-92J trigger and the report requirement regardless of arrest outcome.",
+      "Incorrect. The desk officer's verification duty is ongoing and is not deferred to the next tour."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced officer-only paperwork knowledge with Sergeant/Desk Officer oversight duties; verified against current PG 202-18."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 2, step 12."
   },
   {
     "id": "pgx091-1",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · page 2, step 12",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer ICAD review",
-    "difficulty": "Hard",
-    "prompt": "A desk officer is assigned to review ICAD history for specified domestic-incident radio code dispositions. How frequently must the Sergeant conduct this review?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=30",
+    "topic": "Frequency of ICAD history review",
+    "difficulty": "Expert",
+    "prompt": "A desk officer reviews ICAD history at the start of tour and finds no missing Domestic Incident Reports. The desk officer then stops checking ICAD for the remainder of the tour. What does PG 202-18 require?",
     "choices": [
-      "Only once at the beginning of the tour.",
-      "Frequently throughout the tour.",
-      "At the end of each calendar week.",
-      "Only after a supervisor reports a missing report."
+      "Review ICAD history frequently throughout the tour and ensure reports are prepared for assignments with the listed dispositions.",
+      "Review ICAD only once at the start of tour unless a patrol supervisor requests another review.",
+      "Review ICAD at the end of each calendar week.",
+      "Review ICAD only after a complaint is made about an omitted report."
     ],
-    "correct": 1,
-    "explanation": "PG 202-18, step 12, directs the desk officer to review ICAD history frequently throughout the tour.",
+    "correct": 0,
+    "explanation": "PG 202-18, step 12, directs the desk officer to review ICAD history frequently throughout the tour. The purpose is to ensure a New York State Domestic Incident Report has been prepared for assignments with the specified radio-code dispositions. A single start-of-tour review does not satisfy the ongoing frequency requirement.",
     "why": [
-      "Incorrect. One start-of-tour review does not satisfy the ongoing requirement.",
-      "Correct. The procedure expressly says frequently throughout the tour.",
-      "Incorrect. Weekly review is not the required frequency.",
-      "Incorrect. The review is proactive, not triggered only by a complaint."
+      "Correct. It states the frequency and the report-verification purpose of the review.",
+      "Incorrect. The procedure requires frequent review throughout the tour, not only on request.",
+      "Incorrect. Weekly review is not the stated frequency.",
+      "Incorrect. The review is proactive and is not triggered only by a complaint."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced officer-only paperwork knowledge with Sergeant/Desk Officer oversight duties; verified against current PG 202-18."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 2, step 12."
   },
   {
     "id": "pgx091-2",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · page 2, step 12",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer ICAD review",
-    "difficulty": "Hard",
-    "prompt": "A desk officer discovers a specified domestic-incident radio disposition in ICAD history but cannot locate the required New York State Domestic Incident Report. What must the Sergeant ensure?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=30",
+    "topic": "Domestic Incident Report verification for enumerated ICAD dispositions",
+    "difficulty": "Expert",
+    "prompt": "The desk officer reviews ICAD and finds a dispatched job with a 10-93F disposition. The job is closed, and no Domestic Incident Report is attached. Which action does PG 202-18 require?",
     "choices": [
-      "The ICAD entry is deleted once the job is closed.",
-      "The radio disposition is accepted as a substitute for the report.",
-      "The matter is deferred to the next tour because only the arresting officer is responsible.",
-      "The required report is prepared for the assignment."
+      "Treat the closed ICAD job as sufficient documentation and take no further action.",
+      "Require a report only if the job also has a 10-90 disposition.",
+      "Refer the job to the Operations Coordinator because the desk officer's role ends after the ICAD review.",
+      "Ensure a New York State Domestic Incident Report has been prepared for the assignment; 10-93F is among the enumerated dispositions."
     ],
     "correct": 3,
-    "explanation": "PG 202-18, step 12, places responsibility on the desk officer to ensure the required report has been prepared for specified dispositions.",
+    "explanation": "PG 202-18, step 12, includes 10-93F among the radio-code dispositions for which the desk officer must ensure a New York State Domestic Incident Report has been prepared. Closing the ICAD job does not replace the required report, and the requirement is not limited to 10-90 dispositions.",
     "why": [
-      "Incorrect. Deleting the ICAD entry is not the prescribed action.",
-      "Incorrect. A radio disposition is not a substitute for the required report.",
-      "Incorrect. The desk officer’s verification duty is not deferred to the next tour.",
-      "Correct. The desk officer must ensure the report exists; the ICAD disposition does not replace it."
+      "Incorrect. A closed ICAD job does not replace the Domestic Incident Report.",
+      "Incorrect. The listed codes include 10-93F and other dispositions; the trigger is not limited to 10-90 codes.",
+      "Incorrect. The desk officer has the report-verification responsibility under step 12.",
+      "Correct. It identifies 10-93F as a trigger and states the required report check."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced officer-only paperwork knowledge with Sergeant/Desk Officer oversight duties; verified against current PG 202-18."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 2, step 12."
   },
   {
     "id": "pgx092-1",
