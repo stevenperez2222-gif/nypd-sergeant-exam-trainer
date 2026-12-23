@@ -4767,27 +4767,27 @@
   },
   {
     "id": "pgx061-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · step 20 and Additional Data, leg restraints",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
-    "difficulty": "Hard",
-    "prompt": "A prisoner refuses fingerprinting, but the desk officer determines extenuating circumstances preclude leg restraints. What must the desk officer do?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
+    "topic": "Leg-restraint exception and Command Log documentation",
+    "difficulty": "Expert",
+    "prompt": "A prisoner refused fingerprinting and is being removed for transport. The desk officer determines that documented extenuating circumstances preclude using leg restraints. An escorting officer says a notation in the transport dispatch is sufficient. What must the desk officer do under PG 210-01?",
     "choices": [
-      "Have the arresting officer document the reason only in a personal memo book.",
-      "Make a Command Log entry detailing the reason leg restraints were not used.",
-      "Use leg restraints anyway; no exception is permitted.",
-      "Obtain approval from the operations coordinator and make no log entry."
+      "Omit all restraints because the procedure permits an undocumented exception whenever the desk officer has concerns.",
+      "Obtain written approval from the Operations Coordinator and enter the reason only on the Arrest Report - Supplement.",
+      "Make a Command Log entry detailing why leg restraints were not used; the exception does not eliminate the separate rear-handcuffing requirements.",
+      "Have the arresting officer make a personal memo-book entry; no Command Log entry is required."
     ],
-    "correct": 1,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: When the prisoner is determined to be a potential escape risk, refused fingerprinting, or is being transported to a hospital for medical treatment. See page 3, para. 20.",
+    "correct": 2,
+    "explanation": "PG 210-01's Additional Data under Use of Leg Restraints permits the desk officer to determine that extenuating circumstances preclude leg restraints for a prisoner who refused fingerprinting or is being transported to a hospital. When that exception is used, a Command Log entry must detail the reason. The same section states that leg restraints do not replace rear handcuffing; the exception is not permission to transport the prisoner without the other required restraints.",
     "why": [
-      "Incorrect. A personal memo book does not replace the required Command Log entry by the desk officer.",
-      "Correct. Additional Data permits the desk officer to determine that extenuating circumstances preclude restraints, but requires a Command Log entry detailing the reason.",
-      "Incorrect. The procedure recognizes an extenuating-circumstances exception with required documentation.",
-      "Incorrect. The specified documentation is a Command Log entry; Operations Coordinator approval is not the stated requirement."
+      "Incorrect. The exception is not undocumented and does not authorize omitting all restraints.",
+      "Incorrect. The specified record is a Command Log entry; the procedure does not substitute Operations Coordinator approval or the Arrest Report - Supplement.",
+      "Correct. It identifies the required Command Log record and preserves the independent rear-handcuffing rule.",
+      "Incorrect. The procedure assigns the documentation to the Command Log, not solely to a personal memo book."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer decision scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, Additional Data, Use of Leg Restraints, page 5."
   },
   {
     "id": "pgx062-1",
@@ -4815,27 +4815,27 @@
   },
   {
     "id": "pgx062-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · step 19",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
-    "difficulty": "Medium",
-    "prompt": "Before prisoners are removed from the precinct for transport, what must the desk officer/borough court section supervisor do?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
+    "topic": "Desk officer supervision of prisoner removal",
+    "difficulty": "Hard",
+    "prompt": "A desk officer has assigned escorts and confirmed the transport dispatch. As the prisoners are being removed from the precinct, the desk officer remains behind the desk because the escorting officers are present. Which supervisory requirement is being overlooked?",
     "choices": [
-      "Rely on the escorting officer’s report after arrival.",
-      "Closely supervise the removal of all prisoners from the precinct.",
-      "Supervise only prisoners designated high-risk.",
-      "Observe only when more than two prisoners are transported."
+      "The desk officer must closely supervise the removal of all prisoners from the precinct, not only high-risk prisoners or transports involving multiple prisoners.",
+      "The desk officer must supervise removal only when transport chains are unavailable.",
+      "The desk officer's supervision ends once escort officers are assigned and the dispatch is prepared.",
+      "The desk officer must personally escort every prisoner from the cellblock to the patrolwagon."
     ],
-    "correct": 1,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Transport chains or handcuffs. See page 3, para. 21(a).",
+    "correct": 0,
+    "explanation": "PG 210-01, step 19, requires the desk officer or borough court section supervisor to closely supervise the removal of all prisoners from the precinct. This is a separate duty from assigning escorts and preparing the transport dispatch. It applies to all prisoner removals, not only high-risk cases or transports without chains.",
     "why": [
-      "Incorrect. Supervision occurs during removal, not only after arrival.",
-      "Correct. Step 19 requires close supervision of the removal of all prisoners.",
-      "Incorrect. The requirement applies to all prisoners.",
-      "Incorrect. The requirement is not limited by prisoner count."
+      "Correct. It states the broad removal-supervision duty and distinguishes it from the earlier assignment and dispatch steps.",
+      "Incorrect. Step 19 is not conditioned on the availability of transport chains.",
+      "Incorrect. Escort assignment and dispatch preparation do not replace close supervision during removal.",
+      "Incorrect. The procedure requires close supervision, not that the desk officer personally serve as an escort for every prisoner."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer supervisory scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, step 19."
   },
   {
     "id": "pgx063-1",
@@ -4863,27 +4863,27 @@
   },
   {
     "id": "pgx063-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · step 21",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
-    "difficulty": "Medium",
-    "prompt": "Before prisoners leave the cellblock, what must the desk officer ensure regarding transport chains?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
+    "topic": "Transport chains, handcuff alternatives, and double-lock verification",
+    "difficulty": "Expert",
+    "prompt": "A command is preparing to transport three prisoners together. Transport chains are available. The desk officer suggests using rear handcuffs because the trip is short, and says double-locking is unnecessary if a supervisor is present. Which direction is correct under PG 210-01?",
     "choices": [
-      "Only the arresting officer may check chains after the patrolwagon departs.",
-      "The escorting officer may use handcuffs for any number of prisoners if a supervisor is present.",
-      "Transport chains are optional for more than two prisoners if the trip is short.",
-      "The attendant places prisoners on chains before departure; when chains are used, they are double-locked, and more than two prisoners require transport chains."
+      "Rear handcuffs may be used for any number of prisoners if the trip is short and a supervisor is present.",
+      "Transport chains are required only for more than nine prisoners; double-locking is optional for fewer than five.",
+      "The escorting officer may decide after departure whether chains are necessary.",
+      "For more than two prisoners, transport chains must be used; when chains are used, ensure they are in double-lock mode before departure."
     ],
     "correct": 3,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Transport chains must be used. See page 3, para. 21(a).",
+    "explanation": "PG 210-01, step 21(a)-(b), permits escorting officers to use transport chains or handcuffs when escorting one or two prisoners; more than two prisoners requires transport chains. When chains are used, the desk officer or borough court section supervisor must ensure they are in double-lock mode. Trip length and supervisor presence do not create exceptions.",
     "why": [
-      "Incorrect. The desk officer must ensure security steps before removal, not after departure.",
-      "Incorrect. Supervisor presence does not remove the chain requirement for more than two prisoners.",
-      "Incorrect. Trip length does not create an exception.",
-      "Correct. Step 21 requires the desk officer to ensure the attendant places prisoners on chains before leaving; it also specifies double-locking and chains for more than two prisoners."
+      "Incorrect. The procedure does not create a short-trip or supervisor-presence exception to the chain requirement.",
+      "Incorrect. The more-than-nine threshold in step 17 concerns additional escort staffing when chains are used, not whether chains must be used; double-locking is required whenever chains are utilized.",
+      "Incorrect. The requirement is checked before departure; it is not left for a post-departure decision.",
+      "Correct. It applies the more-than-two threshold and the separate double-lock requirement."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer supervisory scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, steps 21(a)-(b)."
   },
   {
     "id": "pgx064-1",
@@ -4911,27 +4911,27 @@
   },
   {
     "id": "pgx064-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · step 22",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
-    "difficulty": "Medium",
-    "prompt": "As prisoners are being removed from the cellblock, what must you personally do as desk officer?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
+    "topic": "Personal verification of prisoner restraints during removal",
+    "difficulty": "Expert",
+    "prompt": "As prisoners are removed from the cellblock, the attendant reports that all restraints have been secured. The desk officer plans to rely on that verbal assurance and remain at the desk. What does PG 210-01 require the desk officer or borough court section supervisor to do?",
     "choices": [
-      "Observe only after the patrolwagon is loaded.",
-      "Check only prisoners designated high-risk.",
-      "Step from behind the desk and check that every prisoner is secured to transport chains or rear-handcuffed, as appropriate.",
-      "Rely on the police attendant’s verbal confirmation from the cellblock."
+      "Accept the attendant's verbal confirmation unless a prisoner is designated high risk.",
+      "Step from behind the desk and personally check that all prisoners are secured to transport chains or rear-handcuffed, as appropriate, while they are being removed.",
+      "Check only the first and last prisoners in the group.",
+      "Review the transport dispatch after the patrolwagon departs and correct any omissions later."
     ],
-    "correct": 2,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: That the transport chains are in double-lock mode. See page 3, para. 21(b).",
+    "correct": 1,
+    "explanation": "PG 210-01, step 22, expressly requires the desk officer or borough court section supervisor to step from behind the desk and personally check that all prisoners are secured to transport chains or rear-handcuffed, as appropriate, when they are being removed. A verbal assurance or later paperwork review does not satisfy this personal check.",
     "why": [
-      "Incorrect. The check occurs while prisoners are being removed, before loading is complete.",
-      "Incorrect. The check applies to all prisoners being removed.",
-      "Correct. Step 22 requires the desk officer to step from behind the desk and personally check that all prisoners are secured appropriately.",
-      "Incorrect. Personal verification is expressly required."
+      "Incorrect. The check applies to all prisoners being removed, not only high-risk prisoners, and cannot be replaced by verbal confirmation.",
+      "Correct. It states the required personal verification, timing, and restraint alternatives.",
+      "Incorrect. The procedure requires a check of all prisoners, not a sample.",
+      "Incorrect. The check must occur during removal, before departure, not after the patrolwagon leaves."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer supervisory scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, step 22."
   },
   {
     "id": "pgx065-1",
@@ -4959,27 +4959,27 @@
   },
   {
     "id": "pgx065-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · step 23",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
+    "topic": "Available command personnel assisting prisoner loading",
     "difficulty": "Hard",
-    "prompt": "Several prisoners are ready to be loaded onto a patrolwagon. What must the desk officer do to ensure the loading process is properly supported?",
+    "prompt": "Several prisoners are ready for removal. The attendant and escorting officers are managing the loading process, and other command personnel are available. The desk officer believes those additional members should remain at their posts because the attendant and escorts have primary responsibility. What does PG 210-01 direct?",
     "choices": [
-      "Wait until the patrolwagon arrives at the detention facility before assigning help.",
-      "Leave loading entirely to the escorting officer, regardless of available command personnel.",
-      "Assign the operations coordinator to load prisoners.",
-      "Utilize available command personnel to assist the attendant and escorting officers with loading prisoners onto the patrolwagon."
+      "Assign available command personnel only if a prisoner resists or attempts escape.",
+      "Have the operations coordinator take over the loading process while the attendant remains at the desk.",
+      "Utilize available command personnel to assist the attendant and escorting officers with loading prisoners onto the patrolwagon.",
+      "Do not use additional personnel because the escorting officers must load all prisoners without assistance."
     ],
-    "correct": 3,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: That all prisoners are secured to transport chains or rear handcuffed, as appropriate. See page 3, para. 22.",
+    "correct": 2,
+    "explanation": "PG 210-01, step 23, directs the desk officer or borough court section supervisor to utilize available command personnel to assist the attendant and escorting officers in loading prisoners onto the patrolwagon. The step is not limited to incidents involving resistance or escape attempts.",
     "why": [
-      "Incorrect. Assistance is required during loading at the command, not after arrival.",
-      "Incorrect. The step specifically calls for available command personnel to assist.",
-      "Incorrect. The assistance is from available command personnel, not a designated operations coordinator task.",
-      "Correct. Step 23 directs the desk officer to use available command personnel to assist the attendant and escorts with loading."
+      "Incorrect. The step is not triggered only by resistance or escape behavior; it directs use of available personnel for loading.",
+      "Incorrect. The procedure calls for assistance to the attendant and escorting officers, not a transfer of the process to the operations coordinator.",
+      "Correct. It states the required use of available command personnel and identifies the members they assist.",
+      "Incorrect. The procedure expressly contemplates available command personnel assisting with loading."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer supervisory scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, step 23."
   },
   {
     "id": "pgx066-1",
@@ -5007,27 +5007,27 @@
   },
   {
     "id": "pgx066-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · step 24",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner transport",
-    "difficulty": "Medium",
-    "prompt": "During prisoner removal, what must the desk officer ensure about the positioning and alertness of other members?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
+    "topic": "Member positioning and escape prevention during prisoner removal",
+    "difficulty": "Hard",
+    "prompt": "During a planned prisoner removal, the desk officer has assigned escorts, verified restraints, and arranged loading assistance. A Sergeant notices that available members are not alert or properly positioned to prevent an escape during the movement. Which supervisory direction is required?",
     "choices": [
-      "Members are alert and properly positioned to prevent escape.",
-      "Members are positioned outside the stationhouse after the patrolwagon departs.",
-      "Only members assigned to the first platoon need to be positioned.",
-      "Only the escorting officer remains alert; other members may leave the area."
+      "Ensure members are alert and properly positioned to prevent escape during the prisoner-removal operation.",
+      "Address member positioning only after the prisoners have been loaded onto the patrolwagon.",
+      "Require only the escorting officer to remain alert; other members may leave the area.",
+      "Document the concern in the Command Log but do not change personnel positioning."
     ],
     "correct": 0,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Ride in the transporting vehicle and keep prisoners under constant surveillance. See page 4, para. 27.",
+    "explanation": "PG 210-01, step 24, requires the desk officer or borough court section supervisor to ensure members are alert and properly positioned to prevent escape. This complements the close supervision, restraint verification, and loading-assistance steps; a Command Log entry alone does not replace the required operational positioning.",
     "why": [
-      "Correct. Step 24 requires the desk officer to ensure members are alert and properly positioned to prevent escape.",
-      "Incorrect. Positioning is required during removal to prevent escape, not after departure.",
-      "Incorrect. The requirement is not limited to a particular platoon.",
-      "Incorrect. The requirement applies to members involved in the operation, not only the escort."
+      "Correct. It states the required alertness and positioning duty during the removal process.",
+      "Incorrect. The requirement applies during removal, not only after loading is complete.",
+      "Incorrect. The step addresses members involved in the operation, not only the escorting officer.",
+      "Incorrect. Documentation does not substitute for ensuring members are properly positioned to prevent escape."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer supervisory scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, step 24."
   },
   {
     "id": "pgx067-1",
