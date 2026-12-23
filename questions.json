@@ -18118,5 +18118,197 @@
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-08, effective 10/24/25, Additional Data."
+  },
+  {
+    "id": "pg20218-25",
+    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 6(c)–(d), 20",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Direct notifications and property accountability",
+    "difficulty": "Expert",
+    "prompt": "Sergeant Morales is performing desk officer duties. During the opening property inspection, she finds three PROPERTY CLERK INVOICES stored for more than 30 days. Later, an unusual arrest occurs that requires the Commanding Officer’s personal attention. Which notification plan complies with PG 202-18?",
+    "choices": [
+      "Notify the Commanding Officer about the overdue invoices and the unusual arrest; no Operations Coordinator notification is required.",
+      "Make the separate Command Log entry for the overdue invoices, notify the Operations Coordinator of their number and expedite final storage; separately notify the Commanding Officer of the unusual arrest.",
+      "Notify the Operations Coordinator about both matters because that officer coordinates command operations.",
+      "Enter both matters in the Command Log and wait for the next tour to decide whether notification is necessary."
+    ],
+    "correct": 1,
+    "explanation": "The procedure assigns different recipients for these distinct issues. Step 6(c)–(d) requires a separate Command Log entry, notice to the Operations Coordinator of the number of invoices stored over 30 days, and expedited delivery to final storage. Step 20 independently requires the desk officer to notify the CO of an unusual arrest or other important matter requiring personal attention.",
+    "why": [
+      "Incorrect. The overdue-invoice notification is specifically directed to the Operations Coordinator, not substituted with CO notification.",
+      "Correct. It preserves both separate requirements and does not treat one notification as a substitute for the other.",
+      "Incorrect. Step 20 expressly identifies the CO for unusual arrests and important matters requiring personal attention.",
+      "Incorrect. Both requirements call for action during the desk officer’s tour; merely logging and deferring notification does not comply."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Cross-checked current official PG 202-18, effective 06/02/26, R.O.48. Tests distinct recipients and separate triggers in steps 6(c)–(d) and 20."
+  },
+  {
+    "id": "pg20218-26",
+    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 8–10",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Tour accountability and resource reporting",
+    "difficulty": "Hard",
+    "prompt": "At the start of the tour, the desk officer discovers that Officer Chen is unaccounted for. After roll call, the desk officer provides the dispatcher with the command’s CPR System Roll Call resource rundown. During the tour, two units are reassigned and another unit is added. Which course of action is required?",
+    "choices": [
+      "Immediately investigate the missing member, provide the complete rundown after roll call, and notify the dispatcher of resource changes as they occur; if the member remains unaccounted for after two hours, comply with AG 324-17.",
+      "Wait two hours before beginning any inquiry, then report only the final staffing total to the dispatcher.",
+      "Notify the CO of the missing member and send one updated rundown at the end of the tour; no further dispatcher updates are needed.",
+      "Have the patrol supervisor investigate the missing member and notify the dispatcher only if a unit becomes unavailable."
+    ],
+    "correct": 0,
+    "explanation": "Three separate desk-officer responsibilities are implicated: an immediate investigation when a member is unaccounted for at tour start (step 10), the complete post-roll-call resource rundown (step 9), and dispatcher notification of resource changes throughout the tour (step 9(a)). AG 324-17 applies if the member remains unaccounted for after two hours.",
+    "why": [
+      "Correct. It follows the immediate-investigation trigger, the post-roll-call rundown requirement, and the ongoing update requirement, while applying the two-hour AWOL direction at the proper point.",
+      "Incorrect. The two-hour period is not a waiting period before investigating; the investigation is immediate.",
+      "Incorrect. An end-of-tour update does not replace notifying the dispatcher as changes occur, and the missing-member inquiry cannot be deferred.",
+      "Incorrect. Step 10 places the immediate investigation on the desk officer; dispatcher updates are not limited to unavailable units."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Cross-checked current official PG 202-18, effective 06/02/26, R.O.48, steps 9, 9(a), and 10(a)."
+  },
+  {
+    "id": "pg20218-27",
+    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 12, 14(e)(1)",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Domestic incident review and prisoner oversight",
+    "difficulty": "Expert",
+    "prompt": "During a desk officer tour, Sgt. Alvarez reviews ICAD history and identifies a dispatched job closed with a listed 10-90J1 disposition. At the same time, several prisoners are being processed. Which combination correctly states the Sergeant’s separate review and supervisory responsibilities?",
+    "choices": [
+      "Ensure a New York State Domestic Incident Report was prepared for the specified disposition, and periodically inspect the arrest processing area to ascertain the number of prisoners on hand and how long they have been in the command.",
+      "Ensure a Domestic Incident Report only if the complainant returns to the command, and inspect the arrest area only when the number of prisoners exceeds five.",
+      "Prepare the Domestic Incident Report personally and determine only whether each prisoner has been fingerprinted.",
+      "Refer the ICAD disposition to the Operations Coordinator and rely on the arrest processing officer to track prisoner count and time."
+    ],
+    "correct": 0,
+    "explanation": "Step 12 requires frequent review of ICAD history and ensuring a New York State Domestic Incident Report was prepared for the listed dispositions, including 10-90J1. Step 14(e)(1) separately requires the desk officer, in conjunction with the Operations Coordinator, to periodically inspect the arrest processing area and ascertain both the prisoner count and length of time in the command.",
+    "why": [
+      "Correct. It captures the required report check and both components of prisoner oversight without confusing one responsibility with the other.",
+      "Incorrect. Step 12 does not make the report requirement contingent on a later return, and step 14(e)(1) contains no five-prisoner threshold.",
+      "Incorrect. The procedure requires ensuring the report was prepared, not automatically preparing it personally; prisoner monitoring includes count and time in command.",
+      "Incorrect. The ICAD review and Domestic Incident Report check are desk-officer responsibilities, and prisoner monitoring is not delegated away from the desk officer."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Cross-checked current official PG 202-18, effective 06/02/26, R.O.48, steps 12 and 14(e)(1)."
+  },
+  {
+    "id": "pg20218-28",
+    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 16(a), 17(a)–(b)",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Command facility inspections",
+    "difficulty": "Hard",
+    "prompt": "During the required command-facility visit, Sgt. Brooks notices a gap in a locker-room partition that permits someone outside the room to see inside. The Sergeant also finds an obstructed ADA-accessible path and an illegally parked Department vehicle blocking a pedestrian ramp. Which response best follows PG 202-18?",
+    "choices": [
+      "Document all three conditions at the end of the tour; immediate action is required only for the vehicle.",
+      "Personally check restroom and locker-room privacy defects and take immediate corrective action when circumstances dictate; ensure the accessible path is clear, address the parking violation, and document the inspection and corrective action in the Command Log.",
+      "Refer the privacy defect to the building manager and record only the vehicle violation in the Command Log.",
+      "Correct the ADA obstruction but leave the privacy defect for the next tour because step 16 requires only a visual inspection."
+    ],
+    "correct": 1,
+    "explanation": "Step 16(a) specifically requires the desk officer personally to check restrooms and locker rooms for structural defects permitting outside visual access and take immediate corrective action when circumstances dictate. Step 17 requires inspection of parking facilities and surrounding streets/sidewalks for illegal parking and accessible routes, ensuring public-access paths are clear and documenting the inspection and any corrective action in the Command Log.",
+    "why": [
+      "Incorrect. The privacy defect may require immediate corrective action; the procedure does not permit routinely deferring all findings until tour end.",
+      "Correct. It distinguishes the personal privacy inspection and its corrective-action trigger from the broader parking/accessibility inspection and documentation duties.",
+      "Incorrect. The procedure assigns the inspection to the desk officer and does not limit Command Log documentation to vehicle violations.",
+      "Incorrect. Step 16(a) requires immediate corrective action when circumstances dictate, not merely recording the condition for the next tour."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Cross-checked current official PG 202-18, effective 06/02/26, R.O.48, steps 16(a) and 17(a)–(b)."
+  },
+  {
+    "id": "pg20218-29",
+    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 19(a)–(d), 20",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Command communications and direct CO notification",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Rivera checks the command email at the start of the tour but becomes occupied and does not check it again during the fourth hour. A FINEST message later arrives containing actionable information for the outgoing platoon. The Sergeant also learns of an unusual occurrence requiring the CO’s personal attention. Which statement is correct?",
+    "choices": [
+      "The initial email check satisfies step 19; the actionable message can be left for the next tour, but the CO must be notified.",
+      "The email must be checked immediately at tour start and again during the fourth hour, important/actionable information must be relayed to the outgoing platoon or appropriate command personnel, and the CO must be notified of the unusual occurrence.",
+      "The fourth-hour email check is optional if FINEST messages are monitored, and only the Operations Coordinator needs to be told about the unusual occurrence.",
+      "The desk officer must forward the message to the dispatcher, but direct CO notification is unnecessary if the occurrence is entered in the Command Log."
+    ],
+    "correct": 1,
+    "explanation": "Step 19(a) requires command-email checks immediately at tour start and again during the fourth hour, with the checks recorded in the Command Log. Steps 19(b)–(d) require monitoring FINEST messages and relaying important/actionable information to the outgoing platoon or appropriate command personnel. Step 20 separately requires direct notification to the CO of unusual occurrences and matters requiring personal attention.",
+    "why": [
+      "Incorrect. It omits the required fourth-hour email check and the duty to relay actionable information.",
+      "Correct. It identifies all three distinct duties and recognizes that a Command Log entry or other notification does not replace direct CO notification under step 20.",
+      "Incorrect. The fourth-hour check is mandatory; step 20 names the CO for the described occurrence.",
+      "Incorrect. A dispatcher notification or Command Log entry does not replace the specific direct notification to the CO."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Cross-checked current official PG 202-18, effective 06/02/26, R.O.48, steps 19(a)–(d) and 20."
+  },
+  {
+    "id": "pg20218-30",
+    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 14(b)(1), 14(e)(1)",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Cellblock and arrest-processing supervision",
+    "difficulty": "Expert",
+    "prompt": "A command has prisoners lodged in its cellblock while the arrest processing area is busy. The police attendant asks to leave the cellblock briefly to assist with paperwork, and the arrest processing officer reports that the queue is growing. What must the desk officer do?",
+    "choices": [
+      "Permit the attendant to leave if another uniformed officer is somewhere in the stationhouse, and inspect the arrest area only after the queue clears.",
+      "Ensure the police attendant is not assigned duties requiring departure from the cellblock while prisoners are lodged there, and periodically inspect the arrest processing area to ascertain prisoner count and time in the command.",
+      "Reassign the attendant to arrest processing and have the Operations Coordinator independently monitor the cellblock.",
+      "Allow the attendant to leave after notifying the dispatcher, because the desk officer’s responsibility is limited to prisoner count."
+    ],
+    "correct": 1,
+    "explanation": "Step 14(b)(1) prohibits assigning the police attendant duties that require leaving the cellblock while prisoners are lodged there. Separately, step 14(e)(1) requires the desk officer, in conjunction with the Operations Coordinator, to periodically inspect the arrest processing area and ascertain the number of prisoners on hand and how long they have been in the command.",
+    "why": [
+      "Incorrect. The procedure does not create an exception based on another officer being elsewhere in the stationhouse, and the inspection cannot be postponed until the queue clears.",
+      "Correct. It applies the cellblock staffing restriction and the desk officer’s separate periodic arrest-processing oversight.",
+      "Incorrect. Reassigning the attendant to duties requiring departure from the cellblock violates step 14(b)(1), and the desk officer retains the inspection responsibility.",
+      "Incorrect. Dispatcher notification does not create an exception to the cellblock restriction, and the desk officer’s monitoring duty includes both count and time in command."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Cross-checked current official PG 202-18, effective 06/02/26, R.O.48, steps 14(b)(1) and 14(e)(1)."
+  },
+  {
+    "id": "pg20218-31",
+    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 24–25, 43",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Logs and end-of-tour turnover",
+    "difficulty": "Hard",
+    "prompt": "During the tour, several MOS enter the command while assigned to patrol, and the Telephone Dispatch Log is maintained. At relief, the desk officer must also brief the incoming desk officer about unresolved conditions. Which recordkeeping combination is required?",
+    "choices": [
+      "Enter the identity of all MOS entering the command in the Interrupted Patrol Log; sign the Telephone Dispatch Log after the fourth hour and at tour end; and make the required final Command Log entry before relief, including specified open matters.",
+      "Record only MOS who enter the command for more than 15 minutes, sign the Telephone Dispatch Log once at tour end, and give the incoming desk officer an oral briefing instead of a final entry.",
+      "Enter all MOS in the Command Log only, sign the Telephone Dispatch Log at the start and end of tour, and include only arrests in the final entry.",
+      "Use the Interrupted Patrol Log for members entering the command, but sign the Telephone Dispatch Log only after the fourth hour; the final Command Log entry may be made by the relieving desk officer."
+    ],
+    "correct": 0,
+    "explanation": "Step 24 requires the identity of all MOS entering the command for any reason to be entered in the Interrupted Patrol Log. Step 25 requires the desk officer to certify the Telephone Dispatch Log by signing after the fourth hour and at the end of tour. Step 43 requires a Command Log entry before being relieved, including the listed categories of important outstanding information.",
+    "why": [
+      "Correct. It preserves the separate purpose and timing of all three records and places the final Command Log entry before relief.",
+      "Incorrect. Step 24 contains no 15-minute threshold; step 25 requires two signatures, and the final entry is mandatory.",
+      "Incorrect. It substitutes the Command Log for the Interrupted Patrol Log, gives incorrect Telephone Dispatch Log timing, and improperly narrows the final entry.",
+      "Incorrect. The end-of-tour signature is also required, and step 43 places the final Command Log entry on the desk officer before relief."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Cross-checked current official PG 202-18, effective 06/02/26, R.O.48, steps 24, 25 and 43."
+  },
+  {
+    "id": "pg20218-32",
+    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 38–39; Additional Data",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Deployment restrictions and supervisory coverage",
+    "difficulty": "Expert",
+    "prompt": "A specialized unit’s supervisor is assigned directly and totally to supervise the unit. The desk officer is considering deploying the unit while the only patrol supervisor on duty is scheduled for a meal. Which action complies with PG 202-18?",
+    "choices": [
+      "Deploy the specialized unit and allow the patrol supervisor to take the scheduled meal because step 38 is satisfied.",
+      "Do not deploy the specialized unit unless a specialized unit supervisor is assigned directly and totally to supervise it; separately schedule supervising officers’ meals so a supervisor is on patrol at all times, and recognize that meal relief for the desk officer is not considered an emergency.",
+      "Deploy the unit only if the desk officer personally accompanies it, and suspend all supervisor meals for the tour.",
+      "Have the Operations Coordinator approve the deployment and schedule all supervisors’ meals simultaneously."
+    ],
+    "correct": 1,
+    "explanation": "Step 38 sets a specific condition for deploying specialized unit personnel: a specialized unit supervisor must be assigned directly and totally to supervise them. Step 39 separately requires meals for supervising officers to be scheduled so a supervisor is on patrol at all times. The Additional Data also states that when more than one patrol supervisor is working on patrol, one will relieve the desk officer for meal, and meal relief is not considered an emergency.",
+    "why": [
+      "Incorrect. Meeting step 38 does not eliminate the independent requirement to maintain a supervisor on patrol at all times during supervisory meals.",
+      "Correct. It treats specialized-unit supervision, patrol supervisory coverage, and desk-officer meal relief as separate requirements.",
+      "Incorrect. The procedure does not require the desk officer to accompany the unit or prohibit all supervisor meals.",
+      "Incorrect. Operations Coordinator approval is not a substitute for the direct-and-total specialized supervisor requirement, and simultaneous supervisor meals would undermine continuous patrol supervision."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Cross-checked current official PG 202-18, effective 06/02/26, R.O.48, steps 38–39 and Additional Data."
   }
 ]
