@@ -15039,10 +15039,10 @@
     "correct": 1,
     "explanation": "AG 330-03 provides that if the assigned investigating supervisor is unavailable, a supervisory uniformed member within the precinct of occurrence performs the tasks.",
     "why": [
-      "Incorrect. Any civilian employee of the command. is not the rule in AG 330-03; the procedure requires A supervisory uniformed member within the precinct of occurrence..",
-      "Correct. AG 330-03 provides that if the assigned investigating supervisor is unavailable, a supervisory uniformed member within the precinct of occurrence performs the tasks.",
-      "Incorrect. Only a member of the injured officer's squad, regardless of rank. is not the rule in AG 330-03; the procedure requires A supervisory uniformed member within the precinct of occurrence..",
-      "Incorrect. The injured officer's union delegate. is not the rule in AG 330-03; the procedure requires A supervisory uniformed member within the precinct of occurrence.."
+      "Incorrect. A civilian employee is not the substitute specified when the assigned investigating supervisor is unavailable; the procedure requires a supervisory uniformed member within the precinct of occurrence.",
+      "Correct. AG 330-03 identifies a supervisory uniformed member within the precinct of occurrence as the substitute when the assigned investigating supervisor is unavailable.",
+      "Incorrect. The procedure requires a supervisory uniformed member within the precinct of occurrence; it does not limit the substitute to the injured member's squad or waive the rank requirement.",
+      "Incorrect. A union delegate does not assume the assigned supervisor's investigative duties under this provision."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 330-03; effective revision checked."
@@ -15063,10 +15063,10 @@
     "correct": 2,
     "explanation": "AG 330-03 uses PD429-065 for a non-Department witness and the reporting-system statement for a Department-member witness.",
     "why": [
-      "Incorrect. A Command Discipline Election Report. is not the rule in AG 330-03; the procedure requires WITNESS STATEMENT - INJURY TO MEMBER OF THE DEPARTMENT (PD429-065)..",
-      "Incorrect. A Property Clerk Invoice Worksheet. is not the rule in AG 330-03; the procedure requires WITNESS STATEMENT - INJURY TO MEMBER OF THE DEPARTMENT (PD429-065)..",
-      "Correct. AG 330-03 uses PD429-065 for a non-Department witness and the reporting-system statement for a Department-member witness.",
-      "Incorrect. A Notice of Parking Violation. is not the rule in AG 330-03; the procedure requires WITNESS STATEMENT - INJURY TO MEMBER OF THE DEPARTMENT (PD429-065).."
+      "Incorrect. A Command Discipline Election Report is used for a separate disciplinary process, not witness documentation for a line-of-duty injury.",
+      "Incorrect. A Property Clerk Invoice Worksheet documents property, not a civilian witness's observations of a member's injury.",
+      "Correct. For a non-Department witness, AG 330-03 identifies WITNESS STATEMENT - INJURY TO MEMBER OF THE DEPARTMENT (PD429-065); a Department-member witness uses the reporting-system statement.",
+      "Incorrect. A parking summons is unrelated to documenting a witness's observations in a line-of-duty injury investigation."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 330-03; effective revision checked."
@@ -15087,9 +15087,9 @@
     "correct": 3,
     "explanation": "AG 330-03 directs use of the Line of Duty Injury Reporting System witness statement when the witness is a member of the service.",
     "why": [
-      "Incorrect. PD429-065 in every case. is not the rule in AG 330-03; the procedure requires A witness statement through the Line of Duty Injury Reporting System..",
-      "Incorrect. A handwritten statement only in the command log. is not the rule in AG 330-03; the procedure requires A witness statement through the Line of Duty Injury Reporting System..",
-      "Incorrect. No witness statement is required for a Department witness. is not the rule in AG 330-03; the procedure requires A witness statement through the Line of Duty Injury Reporting System..",
+      "Incorrect. PD429-065 is used for a non-Department witness; the procedure distinguishes a Department-member witness.",
+      "Incorrect. A handwritten Command Log statement is not the designated witness-statement method for a Department member.",
+      "Incorrect. The procedure does require a witness statement for a Department-member witness, using the Line of Duty Injury Reporting System.",
       "Correct. AG 330-03 directs use of the Line of Duty Injury Reporting System witness statement when the witness is a member of the service."
     ],
     "reviewStatus": "source-reviewed",
@@ -15111,10 +15111,10 @@
     "correct": 0,
     "explanation": "AG 330-03 directs preparation of an MV-104P when a vehicle collision is involved.",
     "why": [
-      "Correct. AG 330-03 directs preparation of an MV-104P when a vehicle collision is involved.",
-      "Incorrect. MV-104 only, regardless of Department involvement. is not the rule in AG 330-03; the procedure requires Police Crash Report (MV-104P)..",
-      "Incorrect. A Notice of Temporary Removal of Child. is not the rule in AG 330-03; the procedure requires Police Crash Report (MV-104P)..",
-      "Incorrect. A Complaint Revision in every case. is not the rule in AG 330-03; the procedure requires Police Crash Report (MV-104P).."
+      "Correct. AG 330-03 requires a Police Crash Report (MV-104P) when the line-of-duty injury involves a vehicle collision.",
+      "Incorrect. MV-104 alone is not the report identified by AG 330-03 for a Department line-of-duty injury collision; the specified report is MV-104P.",
+      "Incorrect. A Notice of Temporary Removal of Child addresses a separate child-protection procedure and has no role in documenting a vehicle collision injury.",
+      "Incorrect. A Complaint Revision is not the vehicle-collision report required by this procedure."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 330-03; effective revision checked."
@@ -15135,10 +15135,10 @@
     "correct": 1,
     "explanation": "AG 330-03 cross-references PG 221-06 when force is used and a uniformed member sustains an injury.",
     "why": [
-      "Incorrect. PG 209-07, Parking Summonses. is not the rule in AG 330-03; the procedure requires PG 221-06, Member of the Service Subjected to Force While Performing Lawful Duty..",
-      "Correct. AG 330-03 cross-references PG 221-06 when force is used and a uniformed member sustains an injury.",
-      "Incorrect. AG 324-01, Vacation Policy. is not the rule in AG 330-03; the procedure requires PG 221-06, Member of the Service Subjected to Force While Performing Lawful Duty..",
-      "Incorrect. PG 218-01, Invoicing Property. is not the rule in AG 330-03; the procedure requires PG 221-06, Member of the Service Subjected to Force While Performing Lawful Duty.."
+      "Incorrect. PG 209-07 concerns parking summonses and does not address a member injured through the use of force.",
+      "Correct. AG 330-03 cross-references PG 221-06 for incidents in which force is used and a uniformed member sustains an injury.",
+      "Incorrect. AG 324-01 concerns vacation policy and is unrelated to force-related line-of-duty injuries.",
+      "Incorrect. PG 218-01 concerns invoicing property and does not govern the force-related injury procedure."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 330-03; effective revision checked."
