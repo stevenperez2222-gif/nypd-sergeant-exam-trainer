@@ -6307,195 +6307,195 @@
   },
   {
     "id": "pgx092-1",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 3, desk officer step 5(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer arrest supervision",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
+    "topic": "Desk officer inquiry into force used during arrest",
     "difficulty": "Hard",
-    "prompt": "A prisoner is brought into the command after an arrest. Which subject must the desk officer question the arresting officer about, if applicable?",
+    "prompt": "A prisoner arrives at the command. The arresting officer completes the arrest paperwork but does not volunteer whether force was used. What must the desk officer do under PG 208-03?",
     "choices": [
-      "Whether the prisoner retained private counsel.",
-      "Whether the prisoner intends to post bail.",
-      "Whether the prisoner was fingerprinted in another state.",
-      "Use of force."
+      "Assume no force was used unless the prisoner files a complaint.",
+      "Ask the prisoner only; the arresting officer need not be questioned.",
+      "Question the arresting officer regarding use of force, if applicable.",
+      "Defer any inquiry until the commanding officer reviews the arrest."
     ],
-    "correct": 3,
-    "explanation": "PG 208-03, desk officer step 5(a), directs the desk officer to question the arresting officer regarding use of force, if applicable.",
+    "correct": 2,
+    "explanation": "PG 208-03, desk officer step 5(a), directs the desk officer to question the arresting officer regarding use of force, if applicable. The requirement is an affirmative supervisory inquiry; it is not limited to cases where the prisoner complains or where the officer volunteers the information.",
     "why": [
-      "Incorrect. Retaining counsel is not the inquiry specified in this step.",
-      "Incorrect. Bail intentions are not the subject identified in step 5(a).",
-      "Incorrect. Prior fingerprinting is not the subject identified in step 5(a).",
-      "Correct. Step 5(a) expressly identifies use of force as a required inquiry when applicable."
+      "Incorrect. The procedure does not permit assuming no force was used merely because the prisoner has not complained.",
+      "Incorrect. Step 5(a) specifically identifies the arresting officer as the person to be questioned.",
+      "Correct. It states the desk officer's specific inquiry and preserves the 'if applicable' condition.",
+      "Incorrect. The desk officer's inquiry is a current arrest-processing duty, not a task deferred to the commanding officer."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced arresting-officer paperwork items with current Sergeant/Desk Officer supervisory duties; verified against current PG 208-03."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 3, desk officer step 5(a)."
   },
   {
     "id": "pgx092-2",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 3, desk officer step 5(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer arrest supervision",
-    "difficulty": "Hard",
-    "prompt": "An arresting officer reports that force was used during an arrest. What must the desk officer do under PG 208-03?",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
+    "topic": "Force inquiry: desk officer responsibility",
+    "difficulty": "Expert",
+    "prompt": "An arresting officer reports that a prisoner was physically restrained during the arrest but says no force report was prepared. The desk officer intends to accept the arresting officer's paperwork without further inquiry. Which action is required by PG 208-03?",
     "choices": [
-      "Question the arresting officer regarding the use of force.",
-      "Refer all questions to the precinct detective squad.",
-      "Rely solely on the arresting officer’s written narrative without inquiry.",
-      "Wait until arraignment before asking about force."
+      "Question the arresting officer regarding use of force, if applicable; the desk officer's inquiry is required independently of whether a separate force report has already been prepared.",
+      "Question the prisoner only if the prisoner alleges excessive force.",
+      "Notify the commanding officer and stop processing until a written force report is submitted.",
+      "Make a Command Log entry stating no force was used without asking the arresting officer."
     ],
     "correct": 0,
-    "explanation": "PG 208-03, desk officer step 5(a), requires the desk officer to question the arresting officer regarding use of force, if applicable.",
+    "explanation": "PG 208-03, step 5(a), assigns the desk officer the duty to question the arresting officer regarding use of force, if applicable. The step does not condition the inquiry on a prisoner complaint or on whether a separate force report has already been prepared.",
     "why": [
-      "Correct. The desk officer must make the specified inquiry when force is applicable.",
-      "Incorrect. The detective squad does not replace the desk officer’s required inquiry.",
-      "Incorrect. The procedure directs the desk officer to question the arresting officer, not rely solely on the narrative.",
-      "Incorrect. The inquiry is part of the stationhouse arrest review, not deferred until arraignment."
+      "Correct. It identifies the required source of the information and makes clear that the inquiry is not replaced by a separate report or lack of complaint.",
+      "Incorrect. The step directs questioning of the arresting officer, not only the prisoner after a complaint.",
+      "Incorrect. The procedure does not create the stated automatic processing hold or written-report prerequisite.",
+      "Incorrect. The desk officer must question the arresting officer; a conclusory log entry is not a substitute."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced arresting-officer paperwork items with current Sergeant/Desk Officer supervisory duties; verified against current PG 208-03."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 3, desk officer step 5(a)."
   },
   {
     "id": "pgx093-1",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 3, desk officer steps 6–6(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer prisoner welfare",
-    "difficulty": "Hard",
-    "prompt": "A prisoner enters the command after arrest. Which observation and documentation responsibility does PG 208-03 assign to the desk officer?",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
+    "topic": "Prisoner condition observation and Command Log",
+    "difficulty": "Expert",
+    "prompt": "Several prisoners enter the command during one tour. The desk officer observes each prisoner but records only the names and arrest numbers in the Command Log. Which additional entry is required under PG 208-03?",
     "choices": [
-      "Wait for a medical provider before making any Command Log entry.",
-      "Record only visible injuries if the prisoner requests medical attention.",
-      "Observe the prisoner’s physical and mental condition and include the results in the Command Log.",
-      "Have the arresting officer document the condition only in the arrest worksheet."
+      "Record condition only when a prisoner has visible injuries or requests medical attention.",
+      "Record only the condition of prisoners designated high risk for escape.",
+      "Enter the condition in the Prisoner Roster instead of the Command Log.",
+      "Include the results of observing the physical and mental condition of all prisoners entering the command in the Command Log."
     ],
-    "correct": 2,
-    "explanation": "PG 208-03, desk officer step 6, requires observation of the physical and mental condition of all prisoners entering the command and documentation of the results in the Command Log.",
+    "correct": 3,
+    "explanation": "PG 208-03, step 6, requires the desk officer to observe the physical and mental condition of all prisoners entering the command and include the results in the Command Log. The requirement applies to all prisoners, not only those who appear injured, request treatment, or are designated high risk.",
     "why": [
-      "Incorrect. The desk officer must observe and record the results upon entry; medical assessment does not replace that duty.",
-      "Incorrect. The duty applies to all prisoners, not only visible injuries or requests for care.",
-      "Correct. Step 6 requires observation of all prisoners and a Command Log entry documenting the results.",
-      "Incorrect. The procedure specifically requires the desk officer to document the observations in the Command Log."
+      "Incorrect. The observation and log entry apply to all prisoners, not only those with visible injuries or requests for care.",
+      "Incorrect. The procedure does not limit the duty to high-risk prisoners.",
+      "Incorrect. Step 6 specifically identifies the Command Log, not the Prisoner Roster, as the record.",
+      "Correct. It identifies both the scope—all prisoners entering the command—and the required Command Log record."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced arresting-officer paperwork items with current Sergeant/Desk Officer supervisory duties; verified against current PG 208-03."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 3, desk officer step 6."
   },
   {
     "id": "pgx093-2",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 3, desk officer steps 6–6(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer prisoner welfare",
-    "difficulty": "Hard",
-    "prompt": "A prisoner arrives at the stationhouse appearing emotionally disturbed but has no obvious physical injury. What must the desk officer ensure?",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
+    "topic": "Medical/psychiatric attention for ill, injured, or emotionally disturbed prisoners",
+    "difficulty": "Expert",
+    "prompt": "A prisoner enters the command with no visible injury but appears emotionally disturbed and disoriented. The desk officer records the prisoner's condition but plans to wait for the prisoner to request assistance. What must the desk officer ensure under PG 208-03?",
     "choices": [
-      "The prisoner obtains appropriate medical or psychiatric attention.",
-      "The desk officer documents the condition but takes no further action absent visible injury.",
-      "The arresting officer waits until arraignment to notify medical personnel.",
-      "The prisoner is processed normally unless they expressly request treatment."
+      "Wait for a written request from the prisoner before arranging medical or psychiatric attention.",
+      "Ensure that a prisoner who appears ill, injured, or emotionally disturbed obtains appropriate medical or psychiatric attention, in accordance with PG 210-04.",
+      "Notify the commanding officer only; medical/psychiatric attention is optional if no physical injury is visible.",
+      "Arrange medical attention only if the prisoner is designated high risk for escape."
     ],
-    "correct": 0,
-    "explanation": "PG 208-03, step 6(a), requires the desk officer to ensure prisoners who appear ill, injured, or emotionally disturbed obtain appropriate medical/psychiatric attention.",
+    "correct": 1,
+    "explanation": "PG 208-03, step 6(a), requires the desk officer to ensure that prisoners who appear ill, injured, or emotionally disturbed obtain appropriate medical/psychiatric attention, with reference to PG 210-04. The duty is based on the observed condition and is not limited to visible physical injuries or a prisoner request.",
     "why": [
-      "Correct. Emotional disturbance is expressly included and requires appropriate medical/psychiatric attention.",
-      "Incorrect. Documentation alone is insufficient when the prisoner appears emotionally disturbed.",
-      "Incorrect. The procedure requires appropriate attention at the stationhouse, not delay until arraignment.",
-      "Incorrect. Treatment is not conditioned on an express request from the prisoner."
+      "Incorrect. The procedure does not require a written request; the member must act on the observed condition.",
+      "Correct. It includes emotional disturbance as a trigger and identifies the related procedure for medical/psychiatric treatment.",
+      "Incorrect. The procedure directs appropriate medical/psychiatric attention and does not make it optional when no physical injury is visible.",
+      "Incorrect. Escape-risk designation is unrelated to the medical/psychiatric attention requirement."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced arresting-officer paperwork items with current Sergeant/Desk Officer supervisory duties; verified against current PG 208-03."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 3, desk officer step 6(a)."
   },
   {
     "id": "pgx094-1",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 3, desk officer step 7(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer arrest notifications",
-    "difficulty": "Hard",
-    "prompt": "A uniformed member of the service makes an arrest while off duty and brings the prisoner to the stationhouse. What notification must the desk officer make?",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
+    "topic": "Off-duty MOS arrest: command notification and verification",
+    "difficulty": "Expert",
+    "prompt": "An off-duty uniformed member effects an arrest and brings the prisoner to the stationhouse. The desk officer accepts the prisoner but does not notify the commanding officer or duty captain because the arresting member is an NYPD MOS. What is required under PG 208-03?",
     "choices": [
-      "Notify the Operations Coordinator after the prisoner is arraigned.",
-      "Notify only the precinct detective squad commander.",
-      "Notify the commanding officer or duty captain to verify the arrest.",
-      "No notification is required if the off-duty member has a shield and identification."
+      "Notify the Operations Coordinator only; no command-level verification is required for an NYPD member.",
+      "Notify the precinct detective commander after the prisoner is arraigned.",
+      "Notify the commanding officer/duty captain to verify the arrest; the commanding officer/duty captain must respond to the stationhouse and verify the arrest.",
+      "Make a Command Log entry and allow the off-duty member to verify the arrest personally."
     ],
     "correct": 2,
-    "explanation": "PG 208-03, desk officer step 7, requires notification of the commanding officer/duty captain to verify an arrest effected by an off-duty uniformed member.",
+    "explanation": "PG 208-03, desk officer step 7, requires notification of the commanding officer/duty captain to verify an arrest effected by an off-duty uniformed member. Step 8 then directs the commanding officer/duty captain to respond to the stationhouse and verify the arrest. The desk officer's log entry alone does not replace this sequence.",
     "why": [
-      "Incorrect. Notification is required for verification and is not deferred until arraignment.",
-      "Incorrect. The detective squad commander is not the notification recipient specified in step 7.",
-      "Correct. The procedure specifically identifies the CO/duty captain and the purpose of verifying the arrest.",
-      "Incorrect. The member’s identification does not eliminate the required supervisory notification."
+      "Incorrect. The procedure identifies the commanding officer/duty captain, not only the Operations Coordinator.",
+      "Incorrect. The verification occurs at the stationhouse during processing, not after arraignment.",
+      "Correct. It states the desk officer's notification and the commanding officer/duty captain's required response and verification.",
+      "Incorrect. The procedure assigns verification to the commanding officer/duty captain, not the off-duty arresting member."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced arresting-officer paperwork content with Sergeant-facing notification duties; verified against current PG 208-03, effective 06/17/26, R.O.58."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 3, desk officer steps 7-8."
   },
   {
     "id": "pgx094-2",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 3, desk officer step 7(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer arrest notifications",
-    "difficulty": "Hard",
-    "prompt": "An off-duty uniformed member brings an arrestee to the command. The desk officer is deciding whether to notify a supervisor. Which statement is correct?",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
+    "topic": "Arrest by another police agency versus off-duty NYPD MOS",
+    "difficulty": "Expert",
+    "prompt": "The desk officer receives two separate arrests: one effected by an off-duty NYPD uniformed member and another effected by a member of a different police agency. Which notification sequence correctly applies PG 208-03?",
     "choices": [
-      "The desk officer must notify the commanding officer or duty captain so the arrest can be verified.",
-      "The desk officer waits for the arresting member’s supervisor to request verification.",
-      "The desk officer must notify the borough commander instead of the CO or duty captain.",
-      "The desk officer may omit notification if the arresting member is assigned to the same precinct."
+      "For the off-duty NYPD MOS arrest, notify the commanding officer/duty captain to verify; for the other-agency arrest, notify that agency.",
+      "For both arrests, notify only the commanding officer/duty captain; no notification to the other agency is required.",
+      "For the off-duty NYPD MOS arrest, notify the precinct detective squad; for the other-agency arrest, notify the Operations Coordinator.",
+      "For the other-agency arrest, notify the commanding officer/duty captain to verify; for the off-duty NYPD MOS arrest, notify the other agency."
     ],
     "correct": 0,
-    "explanation": "PG 208-03, desk officer step 7, makes notification to the CO/duty captain mandatory when an arrest is effected by an off-duty uniformed member.",
+    "explanation": "PG 208-03, step 7, distinguishes two situations. When an arrest is effected by an off-duty uniformed member of the service, the desk officer notifies the commanding officer/duty captain to verify the arrest. When an arrest is effected by a member of another police agency, that agency is notified. These are separate triggers and recipients.",
     "why": [
-      "Correct. The desk officer must initiate the notification for supervisory verification.",
-      "Incorrect. The notification is the desk officer’s affirmative duty and is not dependent on a request.",
-      "Incorrect. The specified notification is to the CO or duty captain, not instead to the borough commander.",
-      "Incorrect. The procedure does not create an exception for an off-duty member assigned to the same command."
+      "Correct. It preserves the distinct notification recipient for each arresting-member category.",
+      "Incorrect. The procedure specifically directs notification to the other police agency when its member effects the arrest.",
+      "Incorrect. Neither recipient listed here matches the two notifications specified in step 7.",
+      "Incorrect. It reverses the required recipients for the two different arresting-member categories."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced arresting-officer paperwork content with Sergeant-facing notification duties; verified against current PG 208-03, effective 06/17/26, R.O.58."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 3, desk officer step 7(a)."
   },
   {
     "id": "pgx095-1",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 3, desk officer steps 6(b)–(c)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer prisoner medical notifications",
-    "difficulty": "Hard",
-    "prompt": "A prisoner is transported to a hospital for medical treatment. What must the desk officer direct the arresting officer to do?",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
+    "topic": "Hospital transport: HHC police or hospital security notification",
+    "difficulty": "Expert",
+    "prompt": "A prisoner is brought to a hospital for medical treatment. The hospital has no HHC police assigned. The desk officer directs the arresting officer to notify the precinct desk officer only. What notification does PG 208-03 require?",
     "choices": [
-      "Notify only the precinct detective squad after returning to the command.",
-      "Notify HHC police, or hospital security personnel if no HHC police are assigned to the hospital.",
-      "Make a Command Log entry instead of notifying hospital security.",
-      "Notify the District Attorney’s Office before the prisoner is admitted."
+      "Notify HHC police even when none are assigned; hospital security may not be contacted.",
+      "Notify the District Attorney's Office and the borough court section only.",
+      "Notify hospital security only if the prisoner is admitted overnight.",
+      "Notify hospital security personnel because no HHC police are assigned; the desk officer must direct the arresting officer to make this notification whenever a prisoner is brought to the facility for medical treatment."
     ],
-    "correct": 1,
-    "explanation": "PG 208-03, desk officer step 6(b), directs the arresting officer to notify HHC police, or hospital security personnel if no HHC police are assigned, whenever a prisoner is brought to the facility for medical treatment.",
+    "correct": 3,
+    "explanation": "PG 208-03, step 6(b), directs the desk officer to have the arresting officer notify HHC police whenever a prisoner is brought to a facility for medical treatment, or hospital security personnel if no HHC police are assigned to that hospital. The notification is not limited to overnight admissions.",
     "why": [
-      "Incorrect. The required notification is to HHC police or hospital security at the treatment facility.",
-      "Correct. This is the notification the desk officer must direct for a prisoner brought to a hospital.",
-      "Incorrect. A Command Log entry does not replace the required hospital notification.",
-      "Incorrect. The District Attorney’s Office is not the recipient specified in step 6(b)."
+      "Incorrect. The procedure expressly provides hospital security as the alternative when HHC police are not assigned.",
+      "Incorrect. These are not the recipients specified for this hospital notification.",
+      "Incorrect. The requirement applies whenever the prisoner is brought to the facility for medical treatment, not only overnight admission.",
+      "Correct. It applies the fallback recipient when HHC police are not assigned and the trigger of bringing a prisoner to the hospital for medical treatment."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced arresting-officer paperwork content with Sergeant-facing notification/supervision duties; verified against current PG 208-03."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 3, desk officer step 6(b)."
   },
   {
     "id": "pgx095-2",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 3, desk officer steps 6(b)–(c)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer prisoner medical notifications",
-    "difficulty": "Hard",
-    "prompt": "A prisoner escapes from custody while being treated at a hospital. Which action must the desk officer direct under PG 208-03?",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
+    "topic": "Hospital escape: immediate notification to HHC police or security",
+    "difficulty": "Expert",
+    "prompt": "A prisoner escapes from custody while at a hospital. No HHC police are assigned to the facility. The arresting officer plans to notify hospital security after returning to the command. What must the desk officer direct under PG 208-03?",
     "choices": [
-      "Notify only the commanding officer at the end of the tour.",
-      "Immediately notify HHC police, or hospital security personnel if no HHC police are assigned.",
-      "Wait until the prisoner’s escape is confirmed by the hospital’s security director.",
-      "Have the arresting officer enter the escape in the arrest worksheet without notifying hospital personnel."
+      "Notify hospital security at the end of tour, after the desk officer completes the Command Log.",
+      "Immediately notify hospital security personnel because no HHC police are assigned; the procedure requires immediate notification when a prisoner escapes from custody at the hospital.",
+      "Notify only the precinct desk officer because the escape occurred outside the stationhouse.",
+      "Notify the District Attorney's Office first and wait for instructions before contacting hospital security."
     ],
     "correct": 1,
-    "explanation": "PG 208-03, desk officer step 6(c), directs the arresting officer to immediately notify HHC police, or hospital security personnel if no HHC police are assigned, if a prisoner escapes from custody at the hospital.",
+    "explanation": "PG 208-03, step 6(c), directs the arresting officer to notify HHC police, or hospital security personnel if no HHC police are assigned, immediately if a prisoner escapes from custody at the hospital. The word 'immediately' is explicit; a delayed end-of-tour notification is not compliant.",
     "why": [
-      "Incorrect. End-of-tour notification to the CO does not satisfy the immediate hospital notification.",
-      "Correct. Step 6(c) expressly requires immediate notification to HHC police or hospital security.",
-      "Incorrect. The notification is immediate and is not delayed pending a separate confirmation.",
-      "Incorrect. An arrest worksheet entry does not replace the immediate notification."
+      "Incorrect. The procedure requires immediate notification, not a delay until end of tour.",
+      "Correct. It identifies the correct fallback recipient and the required immediate timing.",
+      "Incorrect. The step identifies HHC police or hospital security at the hospital as the notification recipient.",
+      "Incorrect. The procedure does not require waiting for prosecutor instructions before notifying the hospital's designated security recipient."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced arresting-officer paperwork content with Sergeant-facing notification/supervision duties; verified against current PG 208-03."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 3, desk officer step 6(c)."
   },
   {
     "id": "pgx096-1",
@@ -6547,51 +6547,51 @@
   },
   {
     "id": "pgx097-1",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 3, desk officer step 10",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer prisoner search supervision",
-    "difficulty": "Hard",
-    "prompt": "During stationhouse arrest processing, what must the desk officer direct the arresting officer to do regarding the prisoner search?",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
+    "topic": "Stationhouse prisoner search: desk officer presence and PG 208-05",
+    "difficulty": "Expert",
+    "prompt": "A prisoner was field-searched after arrest and is now being processed at the stationhouse. The desk officer tells the arresting officer to complete the paperwork but does not direct another search. What must the desk officer require under PG 208-03?",
     "choices": [
-      "Have the police attendant conduct the search without the desk officer present.",
-      "Complete the search only after the prisoner has been photographed and fingerprinted.",
-      "Conduct a thorough search of the prisoner in the desk officer’s presence.",
-      "Rely on the field search and omit a stationhouse search."
+      "Rely on the earlier field search because a second search is unnecessary once the prisoner is handcuffed.",
+      "Have the police attendant conduct the search outside the desk officer's presence.",
+      "Direct the arresting officer to conduct a thorough search of the prisoner in the desk officer's presence, in accordance with PG 208-05.",
+      "Direct the arresting officer to search the prisoner only if property is missing."
     ],
     "correct": 2,
-    "explanation": "PG 208-03, desk officer step 10, directs the desk officer to have the arresting officer conduct a thorough search of the prisoner in the desk officer’s presence.",
+    "explanation": "PG 208-03, step 10 and 10(a), requires the desk officer to direct the arresting officer to conduct a thorough search of the prisoner in the desk officer's presence. All searches must be conducted in accordance with PG 208-05. The earlier field search does not eliminate this separate stationhouse search.",
     "why": [
-      "Incorrect. The procedure directs the arresting officer to perform the search in the desk officer’s presence.",
-      "Incorrect. The procedure does not defer the search until after biometric processing.",
-      "Correct. Step 10 expressly requires the thorough search to occur in the desk officer’s presence.",
-      "Incorrect. The stationhouse thorough search is required in addition to the initial field search."
+      "Incorrect. The procedure requires a thorough stationhouse search in addition to the immediate field search.",
+      "Incorrect. Step 10 assigns the search to the arresting officer and requires it to occur in the desk officer's presence.",
+      "Correct. It identifies the responsible searching member, the desk officer's presence, and the cross-reference to PG 208-05.",
+      "Incorrect. The search is a required processing step and is not conditioned on missing property."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced arresting-officer biometric processing tasks with Sergeant/Desk Officer search oversight; verified against current PG 208-03, effective 06/17/26, R.O.58."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 3, desk officer steps 10 and 10(a)."
   },
   {
     "id": "pgx097-2",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 3, desk officer step 10",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer prisoner search supervision",
-    "difficulty": "Hard",
-    "prompt": "A prisoner has already been field-searched after arrest and is now being processed at the stationhouse. What is the desk officer’s responsibility under PG 208-03?",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
+    "topic": "Stationhouse search versus immediate field search",
+    "difficulty": "Expert",
+    "prompt": "An arresting officer documents that the prisoner and adjacent vicinity were searched immediately after arrest. At the command, the officer argues that the desk officer does not need to witness another search. Which statement correctly applies PG 208-03?",
     "choices": [
-      "Have the prisoner conduct a self-search while the desk officer observes remotely.",
-      "Accept the field search as sufficient and waive the stationhouse search.",
-      "Defer the search to the central booking facility in every case.",
-      "Direct a thorough search by the arresting officer in the desk officer’s presence."
+      "The field search and the stationhouse search are separate requirements; the desk officer must direct a thorough search by the arresting officer in the desk officer's presence, following PG 208-05.",
+      "The field search replaces the stationhouse search unless the prisoner requests medical attention.",
+      "The desk officer may accept the Activity Log entry as proof that no additional search is needed.",
+      "A second search is required only when the prisoner is being strip-searched."
     ],
-    "correct": 3,
-    "explanation": "PG 208-03, desk officer step 10, requires the desk officer to direct the arresting officer to make a thorough search of the prisoner in the desk officer’s presence.",
+    "correct": 0,
+    "explanation": "PG 208-03, step 1, requires an immediate field search/frisk and adjacent-vicinity search after arrest and handcuffing. Step 10 separately requires the desk officer to direct a thorough search of the prisoner in the desk officer's presence, with searches conducted under PG 208-05. Completion of step 1 does not waive step 10.",
     "why": [
-      "Incorrect. The arresting officer, not the prisoner, must conduct the search.",
-      "Incorrect. The stationhouse search is not waived because a field search occurred.",
-      "Incorrect. The step requires the search at the command during processing, not automatic deferral.",
-      "Correct. The stationhouse search in the desk officer’s presence is expressly required."
+      "Correct. It distinguishes the two stages and identifies the desk officer's role in the stationhouse search.",
+      "Incorrect. The procedure does not make the stationhouse search conditional on a medical request; it is a separate processing requirement.",
+      "Incorrect. An Activity Log entry does not replace the physical search required by step 10.",
+      "Incorrect. Step 10 applies to the thorough stationhouse search generally; it is not limited to strip searches."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced arresting-officer biometric processing tasks with Sergeant/Desk Officer search oversight; verified against current PG 208-03, effective 06/17/26, R.O.58."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 3, steps 1 and 10."
   },
   {
     "id": "pgx098-1",
@@ -6643,51 +6643,51 @@
   },
   {
     "id": "pgx099-1",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 3, desk officer step 10(b)(1)–(2)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer strip-search documentation",
-    "difficulty": "Hard",
-    "prompt": "A strip search has been authorized during stationhouse processing. Which information must the desk officer ensure is entered in the Command Log?",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
+    "topic": "Strip search: Command Log details and negative-result documentation",
+    "difficulty": "Expert",
+    "prompt": "A strip search is authorized during stationhouse processing. The desk officer enters the basis for the search and the prisoner's name in the Command Log but omits the authorizing supervisor, searching member, and the result because nothing was found. What must be added under PG 208-03?",
     "choices": [
-      "The arresting officer’s narrative without identifying the authorizing supervisor or searching member.",
-      "The basis for the search; authorizing supervisor’s rank, name and command; searching member’s rank, name and command; prisoner’s name; and search results, including negative results.",
-      "Only the authorizing supervisor’s tax number and whether contraband was recovered.",
-      "Only the prisoner’s name and the time the search began."
+      "Only the basis and prisoner's name are required if the search is negative.",
+      "Record the searching member's name in the Activity Log; no additional Command Log details are required.",
+      "Document the result only on the Property Clerk Invoice if property is recovered.",
+      "The Command Log must include the basis; rank, name, and command of the authorizing supervisor; rank, name, and command of the searching member; prisoner's name; and results, including negative results."
     ],
-    "correct": 1,
-    "explanation": "PG 208-03, desk officer step 10(b)(1), specifies the Command Log details required for an authorized strip search, including the basis, both supervisors/members’ identifying information, prisoner identity, and results including negative results.",
+    "correct": 3,
+    "explanation": "PG 208-03, step 10(b)(1), requires a Command Log entry for an authorized strip search that includes the basis, the rank/name/command of the authorizing supervisor, the rank/name/command of the member performing the search, the prisoner's name, and the results, including negative results. A search yielding no property still requires the complete entry.",
     "why": [
-      "Incorrect. The procedure requires a specific Command Log entry, not merely the arresting officer’s narrative.",
-      "Correct. It includes each required category of information specified in step 10(b)(1).",
-      "Incorrect. The entry must identify both the authorizing supervisor and searching member and include the basis and results.",
-      "Incorrect. The entry requires substantially more than the prisoner’s name and start time."
+      "Incorrect. The procedure expressly requires the supervisor and searching member's identifying information and the search results, including negative results.",
+      "Incorrect. The specified Command Log entry cannot be replaced by an Activity Log entry.",
+      "Incorrect. The Command Log documentation is required regardless of whether property is recovered; the Property Clerk Invoice is not the specified record.",
+      "Correct. It lists each required Command Log element and recognizes that negative results must also be recorded."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced biometric-processing tasks with Sergeant-facing strip-search documentation oversight; verified against current PG 208-03, effective 06/17/26, R.O.58."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 3, desk officer step 10(b)(1)."
   },
   {
     "id": "pgx099-2",
-    "source": "PG 208-03 · effective 06/17/26 · R.O.58 · page 3, desk officer step 10(b)(1)–(2)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer strip-search documentation",
-    "difficulty": "Hard",
-    "prompt": "After an authorized strip search, what must the supervisor authorizing the search ensure is documented in the arrest worksheet or supplement?",
+    "source": "PG 208-03 · effective 06/17/26 · R.O. 58",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
+    "topic": "Strip search: cross-reference in arrest worksheet or supplement",
+    "difficulty": "Expert",
+    "prompt": "After authorizing a strip search, the supervisor ensures that the required Command Log entry is complete. The supervisor does not record the command and Command Log page number in the arrest paperwork, reasoning that the Command Log is the official record. What additional documentation is required by PG 208-03?",
     "choices": [
-      "The command and Command Log page number of the entry in the narrative section.",
-      "Only the prisoner’s signature acknowledging the search.",
-      "The searching member’s tour and assigned sector, without a Command Log reference.",
-      "A copy of the search authorization attached to the property invoice only."
+      "No additional entry is required once the Command Log entry is complete.",
+      "The authorizing supervisor must ensure the command and Command Log page number are documented in the Narrative section of the ON-LINE BOOKING SYSTEM ARREST WORKSHEET or the ARREST REPORT - SUPPLEMENT.",
+      "The arresting officer must place the Command Log page number only on the Prisoner Transport Dispatch.",
+      "The supervisor must attach the entire Command Log to the Property Clerk Invoice."
     ],
-    "correct": 0,
-    "explanation": "PG 208-03, desk officer step 10(b)(2), requires the authorizing supervisor to ensure the command and Command Log page number are documented in the narrative section of the specified arrest worksheet or arrest report supplement.",
+    "correct": 1,
+    "explanation": "PG 208-03, step 10(b)(2), requires the supervisor authorizing the strip search to ensure the command and Command Log page number are documented in the Narrative section of the ON-LINE BOOKING SYSTEM ARREST WORKSHEET or the ARREST REPORT - SUPPLEMENT. This is an additional cross-reference requirement; the Command Log entry alone is not enough.",
     "why": [
-      "Correct. The command and Command Log page number must be recorded in the narrative section.",
-      "Incorrect. A prisoner signature is not the documentation requirement stated in step 10(b)(2).",
-      "Incorrect. The procedure requires a Command Log reference, not merely tour and sector information.",
-      "Incorrect. The reference belongs in the narrative section of the arrest worksheet or supplement, not only on a property invoice."
+      "Incorrect. Step 10(b)(2) expressly requires the additional entry in the arrest worksheet or supplement.",
+      "Correct. It identifies the responsible supervisor, the command and page-number details, the Narrative caption, and the two permitted forms.",
+      "Incorrect. The procedure identifies the Narrative section of the arrest worksheet or Arrest Report - Supplement, not the transport dispatch.",
+      "Incorrect. The procedure requires a reference to the Command Log page, not attachment of the entire log to a property invoice."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced biometric-processing tasks with Sergeant-facing strip-search documentation oversight; verified against current PG 208-03, effective 06/17/26, R.O.58."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 3, desk officer step 10(b)(2)."
   },
   {
     "id": "pgx100-1",
