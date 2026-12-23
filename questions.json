@@ -4071,27 +4071,27 @@
   },
   {
     "id": "pgx047-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 2, para. 8",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner access",
-    "difficulty": "Medium",
-    "prompt": "Which persons may be permitted to interview a prisoner on official business when properly identified?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
+    "topic": "Authorized prisoner interviews: official status and identification",
+    "difficulty": "Expert",
+    "prompt": "A properly identified federal law enforcement officer arrives at a precinct on official business and requests to interview a prisoner. The desk officer says only attorneys and district attorneys may interview prisoners without a court order. Which response is consistent with PG 210-01?",
     "choices": [
-      "Require a court order for every federal interview.",
-      "Permit the interview if the federal officer is properly identified and on official business.",
-      "Limit interviews to attorneys and prosecutors.",
-      "Require separate CO approval for every listed official."
+      "Deny the interview unless the officer first obtains a judicial order.",
+      "Permit the interview only if the prisoner is a federal defendant.",
+      "Permit the interview because properly identified federal law enforcement officers on official business are included among the persons authorized to interview prisoners.",
+      "Require separate written approval from the commanding officer for every federal law enforcement interview."
     ],
-    "correct": 1,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Specified officials such as Department supervisors, detectives, prosecutors, medical examiner representatives, legal representatives, qualifying City officials, federal officers, clergy at the prisoner’s request, DOCCS officers, and foreign consular/embassy officers. See page 2, para. 8.",
+    "correct": 2,
+    "explanation": "PG 210-01, step 8, directs the desk officer/borough court section supervisor to permit properly identified persons on official business from specified categories to interview prisoners. The list includes Department supervisors, detectives, district attorneys or representatives, Chief Medical Examiner representatives, legal representatives, qualifying City officials, federal law enforcement officers, clergy upon the prisoner's request, DOCCS officers serving parole violation papers, and foreign consulate/embassy officers. The step does not impose a general court-order requirement on the listed federal officers.",
     "why": [
-      "Incorrect. The procedure lists this category without a court-order prerequisite.",
-      "Correct. Step 8 expressly includes properly identified federal law enforcement officers on official business.",
-      "Incorrect. The authorized list is broader and includes federal officers.",
-      "Incorrect. No separate CO approval is required by this step."
+      "Incorrect. The procedure includes specified officials who may interview prisoners on official business without adding a blanket judicial-order prerequisite.",
+      "Incorrect. The procedure does not condition the federal officer's access on the prisoner's federal case status.",
+      "Correct. Federal law enforcement officers on official business are expressly included, provided they are properly identified.",
+      "Incorrect. The step identifies the qualifying official and identification requirement; it does not add a separate written CO approval requirement."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer scenario; verified against official NYPD PG 210-01, page 2, steps 8–9, effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 8(a)-(j)."
   },
   {
     "id": "pgx047-2",
@@ -4119,27 +4119,27 @@
   },
   {
     "id": "pgx048-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 2, para. 8(e)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Attorney access",
-    "difficulty": "Hard",
-    "prompt": "Where must a prisoner’s legal representative conduct an interview in a precinct, district, or PSA?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
+    "topic": "Legal representative interview locations",
+    "difficulty": "Expert",
+    "prompt": "A prisoner's attorney requests an interview at a precinct. The attorney argues that because counsel is an authorized interviewer, the attorney may choose a private room in the cellblock. Which location rule applies under PG 210-01?",
     "choices": [
-      "Allow counsel to select any stationhouse location.",
-      "Conduct the interview in the cellblock.",
-      "Require the attorney interview to take place in the muster room.",
-      "Use the public waiting area."
+      "In a precinct, district, or PSA, the legal representative's interview is conducted in the muster room only; at a borough court section, the interview is in the location designated by its supervisor.",
+      "The attorney may select any private room as long as the interview is monitored by a police attendant.",
+      "All attorney interviews must occur in the borough court section, regardless of where the prisoner is detained.",
+      "The interview must occur in the cellblock unless the prisoner has been arraigned."
     ],
-    "correct": 2,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: In the muster room only. See page 2, para. 8(e).",
+    "correct": 0,
+    "explanation": "PG 210-01, step 8(e), permits a prisoner's legal representative to interview the prisoner but specifies the location. In a precinct, district, or PSA, the interview is conducted in the muster room only. In a borough court section, the interview is permitted in the location designated by the borough court section supervisor. Authorization to interview does not permit counsel to choose an otherwise unauthorized location.",
     "why": [
-      "Incorrect. The location is prescribed, not selected freely by counsel.",
-      "Incorrect. The procedure does not authorize a cellblock interview.",
-      "Correct. Step 8(e) specifies the muster room only for legal representative interviews in a precinct, district, or PSA.",
-      "Incorrect. The specified location is the muster room."
+      "Correct. It states both location rules and distinguishes precinct/district/PSA interviews from borough court section interviews.",
+      "Incorrect. The procedure does not permit counsel to select any private room; it prescribes the location.",
+      "Incorrect. The procedure permits interviews at the command where the prisoner is held, subject to the specified location rule.",
+      "Incorrect. The procedure identifies the muster room only for precinct/district/PSA interviews and does not direct cellblock interviews."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer scenario; verified against official NYPD PG 210-01, page 2, steps 8–9, effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 8(e)."
   },
   {
     "id": "pgx048-2",
@@ -4167,27 +4167,27 @@
   },
   {
     "id": "pgx049-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 2, para. 9",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Attorney interview records",
-    "difficulty": "Medium",
-    "prompt": "What information must be entered on the Arrest Report - Supplement when an attorney interviews a prisoner?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
+    "topic": "Attorney interview: complete Arrest Report Supplement details",
+    "difficulty": "Expert",
+    "prompt": "An attorney interviews a prisoner at the precinct. The desk officer records the attorney's name and telephone number but omits the person who retained the attorney, whether the prisoner was actually interviewed, and the attorney's departure time. What must be corrected under PG 210-01?",
     "choices": [
-      "Record only the attorney’s name and bar number.",
-      "Record attorney contact details, the retaining person’s name and address, whether an interview occurred, and arrival/departure times on the Arrest Report - Supplement.",
-      "Record details only in the Command Log.",
-      "Record only the time the attorney arrived."
+      "Record only the attorney's name and bar number in the Command Log; the other information is confidential.",
+      "Record the attorney's contact information on the Prisoner Roster and the interview result in the escort dispatch.",
+      "Record the retaining person's name only if the attorney requests payment from the prisoner.",
+      "Complete the Details section of the ARREST REPORT - SUPPLEMENT with the attorney's name, address, and telephone number; the name and address of the person who retained the attorney; whether the prisoner was interviewed; and arrival and departure times."
     ],
-    "correct": 1,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Attorney’s name, address, telephone number; name and address of the person who retained the attorney; whether the prisoner was interviewed; and arrival/departure times. See page 2, para. 9.",
+    "correct": 3,
+    "explanation": "PG 210-01, step 9, requires the listed attorney-interview information to be entered under Details on the ARREST REPORT - SUPPLEMENT (PD244-157). The required information includes attorney contact details, the name and address of the person who retained the attorney, whether the prisoner was interviewed, and the time the attorney arrived and departed. Recording only attorney contact information is incomplete.",
     "why": [
-      "Incorrect. This omits several required details, including the retaining person and departure time.",
-      "Correct. Step 9 requires all four categories under Details on the Arrest Report - Supplement.",
-      "Incorrect. The specified record is the Arrest Report - Supplement, not solely the Command Log.",
-      "Incorrect. Arrival time alone is incomplete."
+      "Incorrect. The procedure specifies the Arrest Report - Supplement and requires the additional information; it does not create the stated confidentiality exception.",
+      "Incorrect. The procedure names the Arrest Report - Supplement, not the Prisoner Roster or transport dispatch, as the record.",
+      "Incorrect. The retaining person's name and address are required; the procedure does not condition that entry on a payment request.",
+      "Correct. It includes all required categories and identifies the exact form and caption."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer scenario; verified against official NYPD PG 210-01, page 2, steps 8–9, effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 9(a)-(d)."
   },
   {
     "id": "pgx049-2",
@@ -4239,27 +4239,27 @@
   },
   {
     "id": "pgx050-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · step 10(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner visits",
-    "difficulty": "Hard",
-    "prompt": "A parent/legal guardian requests a limited visit for a prisoner aged 18–21 at a location other than the precinct of arrest. Whom must you consult?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
+    "topic": "Parent or guardian visit consultation at a different command",
+    "difficulty": "Expert",
+    "prompt": "A parent requests a visit with a 19-year-old prisoner at a command other than the precinct of arrest. The prisoner has been detained more than four hours, is not eligible for a summons, and the visit will not interfere with police business. The visiting command desk officer plans to consult only the local patrol supervisor. Whom does PG 210-01 identify for consultation in this circumstance?",
     "choices": [
-      "The operations coordinator.",
-      "Only the desk officer at the visit location.",
-      "The patrol borough duty captain in every case.",
-      "The desk officer of the precinct of arrest."
+      "Only the desk officer at the location of the visit.",
+      "The desk officer of the precinct of arrest; the visit must also occur in the presence of the desk officer or borough court section supervisor.",
+      "The operations coordinator of the precinct of arrest.",
+      "The borough court section supervisor, regardless of whether the visit is at a borough court section."
     ],
-    "correct": 3,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Fifteen minutes. See page 2, para. 10.",
+    "correct": 1,
+    "explanation": "PG 210-01, step 10(a)-(b), requires consultation with the detective squad commander, arresting officer, or, if the visit is at a location other than the precinct of arrest, the desk officer of the precinct of arrest. The visit must also take place in the presence of the desk officer or borough court section supervisor. The scenario's local patrol-supervisor consultation does not replace the named consultation.",
     "why": [
-      "Incorrect. The operations coordinator is not the designated contact.",
-      "Incorrect. The specified contact is the precinct-of-arrest desk officer.",
-      "Incorrect. A duty-captain consultation is not required in every case.",
-      "Correct. Step 10(a) specifically requires consultation with the desk officer of the precinct of arrest when the visit is at another location."
+      "Incorrect. For a visit at another location, the procedure specifically names the desk officer of the precinct of arrest as a consultation option.",
+      "Correct. It applies the special consultation rule for a visit outside the precinct of arrest and includes the separate presence requirement.",
+      "Incorrect. The Operations Coordinator is not identified as the required consultation point.",
+      "Incorrect. The presence requirement names the desk officer or borough court section supervisor, but the consultation point in this scenario is the desk officer of the precinct of arrest."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer supervisory or notification scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 10(a)-(b)."
   },
   {
     "id": "pgx051-1",
@@ -4335,27 +4335,27 @@
   },
   {
     "id": "pgx052-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · step 11(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner visits",
-    "difficulty": "Medium",
-    "prompt": "An attorney interviews a prisoner at a location other than the precinct of arrest or borough court section. What must occur?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
+    "topic": "Attorney interview at another command: notification and report routing",
+    "difficulty": "Expert",
+    "prompt": "An attorney interviews a prisoner at a command other than the precinct of arrest or borough court section. The visiting command completes its local paperwork but does not notify the precinct of arrest. What additional step does PG 210-01 require?",
     "choices": [
-      "Telephone the visit details to the desk officer of the precinct of arrest, who ensures all pertinent details are entered under “Details” on the Arrest Report - Supplement.",
-      "Have the desk officer at the interview location record only the attorney’s name in the Command Log.",
-      "Have the attorney telephone the operations coordinator and make the entry personally.",
-      "No additional notification or entry is required if the attorney is properly identified."
+      "Send the attorney to the borough court section to make a new prisoner roster entry.",
+      "Have the attorney email the Operations Coordinator, who will update the Arrest Report - Supplement.",
+      "Telephone the facts relating to the visit to the desk officer of the precinct of arrest; that desk officer ensures all pertinent details are entered under Details on the ARREST REPORT - SUPPLEMENT.",
+      "No further action is necessary once the attorney is properly identified and the interview is complete."
     ],
-    "correct": 0,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: The visitor’s name, address, and relationship to the prisoner on the Arrest Report - Supplement. See page 2, para. 11.",
+    "correct": 2,
+    "explanation": "PG 210-01, step 11(a), addresses a visit occurring at a location other than the precinct of arrest or borough court section. The facts relating to the visit are telephoned to the desk officer of the precinct of arrest, who ensures all pertinent details are entered under Details on the ARREST REPORT - SUPPLEMENT. The visiting command's local paperwork does not replace this routing step.",
     "why": [
-      "Correct. Step 11(a) requires telephone notification to the desk officer of the precinct of arrest and completion of the Arrest Report - Supplement details.",
-      "Incorrect. A Command Log entry with only a name is insufficient.",
-      "Incorrect. The specified recipient and record are the precinct-of-arrest desk officer and Arrest Report - Supplement.",
-      "Incorrect. Notification and documentation are required even when the attorney is properly identified."
+      "Incorrect. The procedure requires notification to the precinct of arrest desk officer and completion of the Arrest Report - Supplement; it does not require a new Prisoner Roster entry.",
+      "Incorrect. The procedure identifies the desk officer of the precinct of arrest, not the Operations Coordinator or an attorney email.",
+      "Correct. It identifies the required telephone notification, recipient, and follow-up record entry.",
+      "Incorrect. Proper identification and interview completion do not eliminate the additional notification and report-routing requirement."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer notification scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 11(a)."
   },
   {
     "id": "pgx053-1",
