@@ -6115,8 +6115,8 @@
   },
   {
     "id": "pgx088-1",
-    "source": "PG 208-15 · effective 10/27/25 · R.O.112 · step 1",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "source": "PG 208-15 · effective 10/27/25 · R.O. 112 · step 1",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=224",
     "topic": "Stationhouse processing",
     "difficulty": "Easy",
     "prompt": "Stationhouse arrest processing is ready to begin for an adult prisoner. What location should you direct the arresting officer to use?",
@@ -6127,20 +6127,20 @@
       "The muster room."
     ],
     "correct": 2,
-    "explanation": "The controlling rule in PG 208-15, Arrest Report Preparation at Stationhouse is: Direct the arresting officer to the arrest processing area, or a location specifically designated as suitable for juvenile interrogation, as appropriate. See page 1, para. 1–2.",
+    "explanation": "PG 208-15, step 1, directs the desk officer to send the arresting officer to the arrest processing area, or to a stationhouse location specifically designated as suitable for juvenile interrogation, as appropriate. A generic office or detention area is not an interchangeable substitute.",
     "why": [
-      "Incorrect. A public waiting area is not an authorized processing location.",
-      "Incorrect. The cellblock is not the designated arrest processing area.",
-      "Correct. PG 208-15 step 1 directs the arresting officer to the arrest processing area for stationhouse processing.",
-      "Incorrect. The muster room is designated for certain attorney interviews under PG 210-01, not general arrest processing."
+      "Incorrect. The public waiting area is not the designated processing location and does not satisfy the juvenile-interrogation exception.",
+      "Incorrect. The cellblock is a detention area, not the arrest processing area identified in step 1.",
+      "Correct. It states the normal processing location and the specifically designated juvenile-interrogation alternative.",
+      "Incorrect. The muster room for attorney interviews is not the general arrest-processing or designated juvenile-interrogation location."
     ],
-    "reviewStatus": "wording-reviewed",
+    "reviewStatus": "source-reviewed",
     "reviewNote": "Reframed as desk-officer/Sergeant direction of stationhouse processing location; verified against official current PG 208-15."
   },
   {
     "id": "pgx088-2",
-    "source": "PG 208-15 · effective 10/27/25 · R.O.112 · step 1",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "source": "PG 208-15 · effective 10/27/25 · R.O. 112 · step 1",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=224",
     "topic": "Stationhouse processing",
     "difficulty": "Easy",
     "prompt": "Stationhouse arrest processing involves a juvenile who requires interrogation. Where should you direct the arresting officer?",
@@ -6151,20 +6151,20 @@
       "To the cellblock so the interview can be conducted near the desk officer."
     ],
     "correct": 0,
-    "explanation": "The controlling rule in PG 208-15, Arrest Report Preparation at Stationhouse is: Direct the arresting officer to the arrest processing area, or a location specifically designated as suitable for juvenile interrogation, as appropriate. See page 1, para. 1–2.",
+    "explanation": "Step 1 permits a location specifically designated as suitable for juvenile interrogation when appropriate. It does not permit any available room simply because it is private or close to the desk.",
     "why": [
-      "Correct. Step 1 permits the arrest processing area or a location specifically designated as suitable for juvenile interrogation, as appropriate.",
-      "Incorrect. The location must be specifically designated as suitable for juvenile interrogation.",
-      "Incorrect. The muster room is for legal representative interviews, not juvenile interrogation.",
-      "Incorrect. The cellblock is not a designated juvenile-interrogation location."
+      "Correct. It states the normal arrest-processing area and the designated juvenile-interrogation alternative.",
+      "Incorrect. The location must be specifically designated as suitable for juvenile interrogation; privacy or availability alone is insufficient.",
+      "Incorrect. The muster room for attorney interviews is not the juvenile-interrogation location identified by step 1.",
+      "Incorrect. The cellblock is not the designated juvenile-interrogation location and is not the arrest processing area."
     ],
-    "reviewStatus": "wording-reviewed",
+    "reviewStatus": "source-reviewed",
     "reviewNote": "Reframed as desk-officer/Sergeant direction of stationhouse processing location; verified against official current PG 208-15."
   },
   {
     "id": "pgx089-1",
-    "source": "PG 208-15 · effective 10/27/25 · R.O.112 · step 2",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "source": "PG 208-15 · effective 10/27/25 · R.O. 112 · step 2",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=224",
     "topic": "Stationhouse processing",
     "difficulty": "Easy",
     "prompt": "As desk officer, an arrest is ready for stationhouse processing and an arrest processing officer is available. What direction must you give?",
@@ -6175,20 +6175,20 @@
       "Direct the arrest processing officer to assist the arresting officer."
     ],
     "correct": 3,
-    "explanation": "The controlling rule in PG 208-15, Arrest Report Preparation at Stationhouse is: Direct the arrest processing officer to assist the arresting officer. See page 1, para. 2.",
+    "explanation": "PG 208-15, step 2, directs the desk officer to direct the arrest processing officer, if available, to assist the arresting officer. The assistance is assigned when processing is ready to begin, not after the arrest number has been generated.",
     "why": [
-      "Incorrect. The borough court section supervisor is not the designated in-command processing assistant.",
-      "Incorrect. The operations coordinator is not assigned to complete arrest processing tasks.",
-      "Incorrect. The procedure directs use of the arrest processing officer when available.",
-      "Correct. Step 2 directs the desk officer to have the available arrest processing officer assist the arresting officer."
+      "Incorrect. The borough court section supervisor is not the in-command processing assistant identified in step 2.",
+      "Incorrect. The Operations Coordinator is not assigned to complete arrest-processing tasks under this step.",
+      "Incorrect. The procedure directs the arrest processing officer to assist when available; it does not require the arresting officer to work alone.",
+      "Correct. It states the desk officer's specific direction and preserves the availability condition."
     ],
-    "reviewStatus": "wording-reviewed",
+    "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant/desk-officer scenario; verified against official NYPD PG 208-15, effective 10/27/25, R.O.112."
   },
   {
     "id": "pgx089-2",
-    "source": "PG 208-15 · effective 10/27/25 · R.O.112 · pages 1–2 · Desk Officer steps 2, 7–8",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "source": "PG 208-15 · effective 10/27/25 · R.O. 112 · desk officer steps 2, 7–8",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=225",
     "topic": "Desk officer arrest-processing supervision",
     "difficulty": "Hard",
     "prompt": "A prisoner is ready for stationhouse arrest processing and an arrest processing officer is available. What must the desk officer do?",
@@ -6199,14 +6199,14 @@
       "Transfer responsibility for the arrest to the arrest processing officer."
     ],
     "correct": 1,
-    "explanation": "PG 208-15, desk officer step 2, directs the desk officer to direct the arrest processing officer, if available, to assist the arresting officer.",
+    "explanation": "Desk officer step 2 assigns the available arrest processing officer to assist the arresting officer. Steps 7–8 separately require the desk officer to review the Arrest Worksheet, verify contact details, sign and return it, and ensure the DA BWC Checklist is completed as appropriate.",
     "why": [
-      "Incorrect. The procedure directs assistance with processing, not unrelated patrol duty.",
+      "Incorrect. Step 2 assigns the arrest processing officer to assist with processing, not unrelated patrol duty.",
       "Correct. This is the express desk officer direction in step 2.",
-      "Incorrect. Assistance is assigned when the processing begins, not deferred until after number generation.",
-      "Incorrect. The arrest processing officer assists; the officer does not replace the arresting officer."
+      "Incorrect. Assistance is assigned when stationhouse processing is ready to begin, not deferred until after number generation.",
+      "Incorrect. The arrest processing officer assists; the arresting officer remains responsible for the arrest."
     ],
-    "reviewStatus": "wording-reviewed",
+    "reviewStatus": "source-reviewed",
     "reviewNote": "Confirmed desk-officer supervisory responsibility against current PG 208-15, effective 10/27/25, R.O.112."
   },
   {
@@ -6499,8 +6499,8 @@
   },
   {
     "id": "pgx096-1",
-    "source": "PG 208-15 · effective 10/27/25 · R.O.112 · step 7",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "source": "PG 208-15 · effective 10/27/25 · R.O. 112 · step 9 and multiple-incident note",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=225",
     "topic": "Desk officer review",
     "difficulty": "Medium",
     "prompt": "The arresting officer submits the ON LINE BOOKING SYSTEM ARREST WORKSHEET. What must you do as desk officer before returning it?",
@@ -6511,20 +6511,20 @@
       "Check only the arrest number and send it directly to the borough court section."
     ],
     "correct": 0,
-    "explanation": "The controlling rule in PG 208-15, Arrest Report Preparation at Stationhouse is: Review it for completeness and accuracy, sign it, and return it to the arresting officer. See page 2, para. 7.",
+    "explanation": "PG 208-15 directs members to comply with PG 208-74 when a person in custody is wanted for multiple incidents. The note also explains that additional arrest numbers are often unnecessary for additional charges from the same incident; if the arresting officer believes another number is warranted for the same incident, prior conferral with the Borough Court Section supervisor concerned is required.",
     "why": [
-      "Correct. Step 7 requires review for completeness and accuracy, contact-detail verification, signature, and return.",
-      "Incorrect. The arresting officer prepares the worksheet; the desk officer reviews and returns it.",
-      "Incorrect. Operations Coordinator approval is not the prescribed step.",
-      "Incorrect. The review is broader than the arrest number and the worksheet is returned to the arresting officer."
+      "Correct. It combines the multiple-incident cross-reference with the required prior conferral before generating an additional number for the same incident.",
+      "Incorrect. The procedure requires prior conferral in the same-incident circumstance; after-the-fact notification is not enough.",
+      "Incorrect. The specified consultation is with the Borough Court Section supervisor concerned, not an informal number assignment by the desk officer.",
+      "Incorrect. PG 208-74 governs processing persons wanted for multiple incidents; separate incidents are not automatically combined under one number."
     ],
-    "reviewStatus": "wording-reviewed",
+    "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant/desk-officer scenario; verified against official NYPD PG 208-15, effective 10/27/25, R.O.112."
   },
   {
     "id": "pgx096-2",
-    "source": "PG 208-15 · effective 10/27/25 · R.O.112 · pages 1–2 · Desk Officer steps 2, 7–8",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "source": "PG 208-15 · effective 10/27/25 · R.O. 112 · desk officer step 16",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=226",
     "topic": "Desk officer arrest-processing supervision",
     "difficulty": "Hard",
     "prompt": "The arresting officer submits the completed On Line Booking System Arrest Worksheet. What is the desk officer required to do?",
@@ -6535,14 +6535,14 @@
       "Review it for completeness and accuracy, sign it, and return it to the arresting officer."
     ],
     "correct": 3,
-    "explanation": "PG 208-15, desk officer step 7, requires review for completeness and accuracy, signature, and return to the arresting officer; step 7(a) also requires ensuring prisoner contact information is accurately documented.",
+    "explanation": "Desk officer step 16 requires the desk officer to ensure the arresting officer notified the Borough Court Section supervisor concerned of all arrest numbers associated with the individual(s) in custody, if additional arrest numbers are generated. The desk officer has a verification duty; a Command Log entry alone does not satisfy it.",
     "why": [
-      "Incorrect. The desk officer must review and sign before it is returned.",
-      "Incorrect. The worksheet is a required arrest-processing document and is not destroyed after number generation.",
-      "Incorrect. The required action is the desk officer’s review and signature, not a prisoner signature in place of review.",
-      "Correct. Step 7 specifies review, signature, and return; step 7(a) adds verification of contact information."
+      "Correct. It states the desk officer's verification responsibility, the specified recipient, and the requirement to cover all associated numbers.",
+      "Incorrect. The procedure identifies the Borough Court Section supervisor, not the Operations Coordinator, and requires all associated numbers.",
+      "Incorrect. The notification is part of processing and is not deferred until the prisoner reaches court.",
+      "Incorrect. A Command Log entry does not replace ensuring that the Borough Court Section supervisor was notified."
     ],
-    "reviewStatus": "wording-reviewed",
+    "reviewStatus": "source-reviewed",
     "reviewNote": "Confirmed desk-officer supervisory responsibility against current PG 208-15, effective 10/27/25, R.O.112."
   },
   {
@@ -6595,8 +6595,8 @@
   },
   {
     "id": "pgx098-1",
-    "source": "PG 208-15 · effective 10/27/25 · R.O.112 · step 16",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "source": "PG 208-15 · effective 10/27/25 · R.O. 112 · desk officer step 17",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=226",
     "topic": "Arrest numbering",
     "difficulty": "Hard",
     "prompt": "An individual in custody has multiple arrest numbers generated during processing. What must you ensure as desk officer?",
@@ -6607,20 +6607,20 @@
       "Record the additional numbers only in the Command Log."
     ],
     "correct": 0,
-    "explanation": "The controlling rule in PG 208-15, Arrest Report Preparation at Stationhouse is: The borough court section supervisor concerned. See page 2, para. 9(a).",
+    "explanation": "Desk officer step 17 requires notification to the Borough Court Section supervisor concerned when generation of the arrest number is delayed beyond two hours from the time of arrest. The trigger is the elapsed time from arrest, and the desk officer is assigned to make the notification.",
     "why": [
-      "Correct. Step 16 requires the desk officer to ensure the arresting officer notified the borough court section supervisor of all associated arrest numbers.",
-      "Incorrect. The specified recipient is the borough court section supervisor, and all associated numbers must be conveyed.",
-      "Incorrect. The notification is required during processing, not deferred until court arrival.",
-      "Incorrect. A Command Log entry does not replace the required notification."
+      "Incorrect. The procedure does not defer notification until tour end or identify the CO as the sole recipient.",
+      "Incorrect. The threshold is beyond two hours, not four, and the specified recipient is the Borough Court Section supervisor.",
+      "Incorrect. Communications is not the recipient identified in step 17.",
+      "Correct. It states the exact threshold, recipient, and responsible role."
     ],
-    "reviewStatus": "wording-reviewed",
+    "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant/desk-officer notification scenario; verified against official NYPD PG 208-15, effective 10/27/25, R.O.112."
   },
   {
     "id": "pgx098-2",
-    "source": "PG 208-15 · effective 10/27/25 · R.O.112 · step 17",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "source": "PG 208-15 · effective 10/27/25 · R.O. 112 · desk officer step 17",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=226",
     "topic": "Arrest numbering",
     "difficulty": "Hard",
     "prompt": "Arrest-number generation is delayed beyond two hours from the time of arrest. What notification must you make as desk officer?",
@@ -6631,14 +6631,14 @@
       "Notify the borough court section supervisor concerned."
     ],
     "correct": 3,
-    "explanation": "The controlling rule in PG 208-15, Arrest Report Preparation at Stationhouse is: The borough court section supervisor concerned. See page 2, para. 9(a).",
+    "explanation": "Step 17 sets the notification trigger at a delay beyond two hours from the time of arrest and identifies the Borough Court Section supervisor concerned as the recipient. At 90 minutes, the stated threshold has not yet been crossed.",
     "why": [
-      "Incorrect. Notification is not deferred until tour end and the specified recipient is not only the CO.",
-      "Incorrect. The threshold is beyond two hours and the specified recipient is the borough court section supervisor.",
-      "Incorrect. Communications is not the recipient named in step 17.",
-      "Correct. Step 17 requires notification to the borough court section supervisor when generation is delayed beyond two hours from arrest."
+      "Correct. It identifies both the precise 'beyond two hours' threshold and the designated recipient.",
+      "Incorrect. The procedure does not set a one-hour notification threshold.",
+      "Incorrect. The procedure specifies beyond two hours, not three hours.",
+      "Incorrect. The recipient is the Borough Court Section supervisor concerned, not the communications dispatcher."
     ],
-    "reviewStatus": "wording-reviewed",
+    "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant/desk-officer notification scenario; verified against official NYPD PG 208-15, effective 10/27/25, R.O.112."
   },
   {
