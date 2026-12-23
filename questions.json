@@ -2414,178 +2414,178 @@
   },
   {
     "id": "pgx013-2",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 12",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Crime prevention",
-    "difficulty": "Easy",
-    "prompt": "A supervisor asks what officers must give attention to as part of post duties. What is the specified subject?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Switchboard-dispatched assignment: service updates",
+    "difficulty": "Expert",
+    "prompt": "Officer Sofia Alvarez is dispatched by the telephone switchboard operator to an assignment. While handling it, the officer renders additional police service and updates the officer's Activity Log, but never tells the switchboard operator what services were rendered. What does PG 202-01 require?",
     "choices": [
-      "Only traffic violations.",
-      "Crime hazards.",
-      "Only hazards reported by the public.",
-      "Only hazards inside the stationhouse."
+      "Report only to the desk officer at the end of tour because the Activity Log is complete.",
+      "Notify the patrol supervisor only if an arrest is made.",
+      "Keep the telephone switchboard operator informed of police services rendered on the assignment dispatched by that operator.",
+      "Report the services to the complainant rather than Department personnel."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 12: “Give attention to crime hazards.” The correct choice reflects this requirement.",
+    "correct": 2,
+    "explanation": "PG 202-01, paragraph 13, requires an officer dispatched by the telephone switchboard operator to keep that operator informed of police services rendered. The Activity Log is a separate recordkeeping obligation and does not replace the required dispatch update.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 12: “Give attention to crime hazards.” This choice does not match the quoted PG requirement: “Only traffic violations.”.",
-      "Correct. PG 202-01, paragraph 12: “Give attention to crime hazards.”",
-      "Incorrect. PG 202-01, paragraph 12: “Give attention to crime hazards.” This choice does not match the quoted PG requirement: “Only hazards reported by the public.”.",
-      "Incorrect. PG 202-01, paragraph 12: “Give attention to crime hazards.” This choice does not match the quoted PG requirement: “Only hazards inside the stationhouse.”."
+      "Incorrect. The Activity Log does not replace the paragraph 13 update, and the procedure does not defer it until the end of tour.",
+      "Incorrect. The update is required for police services rendered, not only when an arrest occurs.",
+      "Correct. It identifies the operator who dispatched the assignment as the person who must be kept informed of the services rendered.",
+      "Incorrect. The procedure requires a Department communications update, not only a report to the complainant."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 13."
   },
   {
     "id": "pgx014-1",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 13",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Communications",
-    "difficulty": "Medium",
-    "prompt": "When dispatched by the telephone switchboard operator, whom must the officer keep informed of police services rendered?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Cross-command police service: receiving command's desk officer",
+    "difficulty": "Expert",
+    "prompt": "Officer Daniel Brooks is assigned to one precinct but assists another command with a police matter. After completing the service, he reports only to the desk officer of his home command. Which additional report does PG 202-01 require?",
     "choices": [
-      "The telephone switchboard operator.",
-      "The complainant, rather than Department personnel.",
-      "Only the desk officer of the command of assignment.",
-      "Only the patrol supervisor."
+      "Report the police services rendered to the desk officer of the command where the service was rendered.",
+      "Report only to the patrol supervisor of the home command.",
+      "Report to the borough court section supervisor.",
+      "Report to the telephone switchboard operator of the home command only."
     ],
     "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 13: “When dispatched to an assignment by the telephone switchboard operator, keep the telephone switchboard operator informed of police services rendered.” The correct choice reflects this requirement.",
+    "explanation": "PG 202-01, paragraph 14, requires an officer to report police services rendered in another command to the desk officer of that command. Reporting only to the home command does not satisfy the specific cross-command reporting requirement.",
     "why": [
-      "Correct. PG 202-01, paragraph 13: “When dispatched to an assignment by the telephone switchboard operator, keep the telephone switchboard operator informed of police services rendered.”",
-      "Incorrect. PG 202-01, paragraph 13: “When dispatched to an assignment by the telephone switchboard operator, keep the telephone switchboard operator informed of police services rendered.” This choice does not match the quoted PG requirement: “The complainant, rather than Department personnel.”.",
-      "Incorrect. PG 202-01, paragraph 13: “When dispatched to an assignment by the telephone switchboard operator, keep the telephone switchboard operator informed of police services rendered.” This choice does not match the quoted PG requirement: “Only the desk officer of the command of assignment.”.",
-      "Incorrect. PG 202-01, paragraph 13: “When dispatched to an assignment by the telephone switchboard operator, keep the telephone switchboard operator informed of police services rendered.” This choice does not match the quoted PG requirement: “Only the patrol supervisor.”."
+      "Correct. It identifies the desk officer of the command where the service occurred, not the officer's home command.",
+      "Incorrect. The procedure names the other command's desk officer, not only the home patrol supervisor.",
+      "Incorrect. The borough court section supervisor is not the recipient identified in paragraph 14.",
+      "Incorrect. The home-command switchboard operator is not the designated recipient for cross-command service reporting."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 14."
   },
   {
     "id": "pgx014-2",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 13",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Communications",
-    "difficulty": "Medium",
-    "prompt": "An officer receives an assignment through the telephone switchboard operator. To whom must the officer report the services performed?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Cross-command reporting when officer assists another precinct",
+    "difficulty": "Hard",
+    "prompt": "An officer from Precinct A renders police service in Precinct B while responding to a supervisor's direction. The officer's own desk officer already knows the officer was sent to Precinct B. Which additional action is required by PG 202-01?",
     "choices": [
-      "Only the patrol supervisor.",
-      "The telephone switchboard operator.",
-      "Only the desk officer of the command of assignment.",
-      "The complainant, rather than Department personnel."
+      "Notify only the precinct CO of Precinct A.",
+      "Notify the telephone switchboard operator of Precinct A and no one in Precinct B.",
+      "Make a Command Log entry in Precinct A and consider the matter closed.",
+      "Notify the desk officer of Precinct B of the police services rendered there."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 13: “When dispatched to an assignment by the telephone switchboard operator, keep the telephone switchboard operator informed of police services rendered.” The correct choice reflects this requirement.",
+    "correct": 3,
+    "explanation": "PG 202-01, paragraph 14, requires reporting police services rendered in another command to the desk officer of that command. The home command's awareness that the officer was sent there does not replace the receiving command's desk-officer report.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 13: “When dispatched to an assignment by the telephone switchboard operator, keep the telephone switchboard operator informed of police services rendered.” This choice does not match the quoted PG requirement: “Only the patrol supervisor.”.",
-      "Correct. PG 202-01, paragraph 13: “When dispatched to an assignment by the telephone switchboard operator, keep the telephone switchboard operator informed of police services rendered.”",
-      "Incorrect. PG 202-01, paragraph 13: “When dispatched to an assignment by the telephone switchboard operator, keep the telephone switchboard operator informed of police services rendered.” This choice does not match the quoted PG requirement: “Only the desk officer of the command of assignment.”.",
-      "Incorrect. PG 202-01, paragraph 13: “When dispatched to an assignment by the telephone switchboard operator, keep the telephone switchboard operator informed of police services rendered.” This choice does not match the quoted PG requirement: “The complainant, rather than Department personnel.”."
+      "Incorrect. The procedure specifically names the desk officer of the command where service was rendered, not only the home CO.",
+      "Incorrect. The home-command switchboard operator is not the recipient specified in paragraph 14.",
+      "Incorrect. A Command Log entry in the home command does not replace reporting the service to the other command's desk officer.",
+      "Correct. It identifies the receiving command's desk officer as the required recipient."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 14."
   },
   {
     "id": "pgx015-1",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 14",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Inter-command duties",
-    "difficulty": "Medium",
-    "prompt": "After rendering police services in another command, to whom must an officer report?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Detention beyond scheduled tour: desk officer notification",
+    "difficulty": "Expert",
+    "prompt": "Officer Aisha Grant is detained at court and learns that the proceeding will prevent her from returning to the command by the scheduled end of tour. She plans to wait until court releases her and then explain the delay. What does PG 202-01 require?",
     "choices": [
-      "The desk officer of that command.",
-      "The borough court section supervisor.",
-      "The desk officer of the officer’s home command only.",
-      "The telephone switchboard operator of the home command."
+      "Notify only the patrol supervisor by personal text after court releases her.",
+      "Call the desk officer when detained at court or elsewhere and unable to return to the command by the scheduled end of tour.",
+      "Submit a written report to the borough commander before leaving court.",
+      "Wait until the next tour and explain the delay at roll call."
     ],
-    "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 14: “Report police services rendered in another command to desk officer of that command.” The correct choice reflects this requirement.",
+    "correct": 1,
+    "explanation": "PG 202-01, paragraph 15, directs the officer to call the desk officer when detained at court or elsewhere and unable to return to the command at the scheduled end of tour. The notification is made when the inability to return is known, not after release or at the next roll call.",
     "why": [
-      "Correct. PG 202-01, paragraph 14: “Report police services rendered in another command to desk officer of that command.”",
-      "Incorrect. PG 202-01, paragraph 14: “Report police services rendered in another command to desk officer of that command.” This choice does not match the quoted PG requirement: “The borough court section supervisor.”.",
-      "Incorrect. PG 202-01, paragraph 14: “Report police services rendered in another command to desk officer of that command.” This choice does not match the quoted PG requirement: “The desk officer of the officer’s home command only.”.",
-      "Incorrect. PG 202-01, paragraph 14: “Report police services rendered in another command to desk officer of that command.” This choice does not match the quoted PG requirement: “The telephone switchboard operator of the home command.”."
+      "Incorrect. A personal text to the patrol supervisor after release does not satisfy the required call to the desk officer.",
+      "Correct. It states the required recipient and the trigger for the call: detention that prevents return by scheduled tour end.",
+      "Incorrect. The procedure specifies a call to the desk officer, not a prior written report to the borough commander.",
+      "Incorrect. The procedure requires notification when the delay is known, not after the next tour begins."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 15."
   },
   {
     "id": "pgx015-2",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 14",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Inter-command duties",
-    "difficulty": "Medium",
-    "prompt": "An officer assists in a neighboring command and completes police service there. Which desk officer must be notified?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Tour-end accountability for court or other detention",
+    "difficulty": "Expert",
+    "prompt": "A member is detained at another location during the tour and cannot return to the command by the scheduled end of tour. The member has already informed the patrol supervisor but has not contacted the desk officer. What does PG 202-01 still require?",
     "choices": [
-      "The desk officer of the officer’s home command only.",
-      "The borough court section supervisor.",
-      "The desk officer of that command.",
-      "The telephone switchboard operator of the home command."
+      "No further notification is required because the patrol supervisor was informed.",
+      "Submit a written report to the borough commander after the next tour begins.",
+      "Call the desk officer; notifying the patrol supervisor alone does not replace the specific paragraph 15 requirement.",
+      "Notify the telephone switchboard operator only if the detention lasts more than two hours."
     ],
     "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 14: “Report police services rendered in another command to desk officer of that command.” The correct choice reflects this requirement.",
+    "explanation": "PG 202-01, paragraph 15, specifically requires the member to call the desk officer when detained at court or elsewhere and unable to return to the command by the scheduled end of tour. A separate notification to the patrol supervisor does not replace the named desk-officer call.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 14: “Report police services rendered in another command to desk officer of that command.” This choice does not match the quoted PG requirement: “The desk officer of the officer’s home command only.”.",
-      "Incorrect. PG 202-01, paragraph 14: “Report police services rendered in another command to desk officer of that command.” This choice does not match the quoted PG requirement: “The borough court section supervisor.”.",
-      "Correct. PG 202-01, paragraph 14: “Report police services rendered in another command to desk officer of that command.”",
-      "Incorrect. PG 202-01, paragraph 14: “Report police services rendered in another command to desk officer of that command.” This choice does not match the quoted PG requirement: “The telephone switchboard operator of the home command.”."
+      "Incorrect. The procedure specifically names the desk officer; the patrol supervisor is not a substitute recipient under paragraph 15.",
+      "Incorrect. The procedure requires a call at the time the inability to return is known, not a written report after the next tour begins.",
+      "Correct. It preserves the exact required recipient and explains why the earlier supervisor notification is insufficient.",
+      "Incorrect. Paragraph 15 contains no two-hour threshold and does not identify the switchboard operator as the recipient."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 15."
   },
   {
     "id": "pgx016-1",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 15",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Tour administration",
-    "difficulty": "Medium",
-    "prompt": "What must an officer do if detained at court or elsewhere and unable to return to command by the scheduled end of tour?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Digital Activity Log: ongoing maintenance",
+    "difficulty": "Expert",
+    "prompt": "A member maintains a paper notebook throughout the tour and plans to transcribe only major incidents into the digital Activity Log at the end of the week. What does PG 202-01 require?",
     "choices": [
-      "Wait until the next tour to explain the delay.",
-      "Call the desk officer.",
-      "Submit a written report to the borough commander.",
-      "Notify only the patrol supervisor by personal text."
+      "Maintain a digital Activity Log; the paper notebook and delayed weekly transcription do not replace the required digital log.",
+      "Maintain only a paper notebook unless the desk officer specifically requests a digital entry.",
+      "Create a digital Activity Log only when an arrest or summons is issued.",
+      "Maintain the digital Activity Log only during the first platoon."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 15: “Call the desk officer when detained at court or elsewhere and unable to return to command at scheduled end of tour.” The correct choice reflects this requirement.",
+    "correct": 0,
+    "explanation": "PG 202-01, paragraph 16, requires the member to maintain a digital Activity Log. The procedure does not create an exception for paper notebooks, limit the log to arrests or summonses, or restrict the duty to a particular platoon.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 15: “Call the desk officer when detained at court or elsewhere and unable to return to command at scheduled end of tour.” This choice does not match the quoted PG requirement: “Wait until the next tour to explain the delay.”.",
-      "Correct. PG 202-01, paragraph 15: “Call the desk officer when detained at court or elsewhere and unable to return to command at scheduled end of tour.”",
-      "Incorrect. PG 202-01, paragraph 15: “Call the desk officer when detained at court or elsewhere and unable to return to command at scheduled end of tour.” This choice does not match the quoted PG requirement: “Submit a written report to the borough commander.”.",
-      "Incorrect. PG 202-01, paragraph 15: “Call the desk officer when detained at court or elsewhere and unable to return to command at scheduled end of tour.” This choice does not match the quoted PG requirement: “Notify only the patrol supervisor by personal text.”."
+      "Correct. It states the digital-log requirement and rejects the proposed delayed, selective transcription.",
+      "Incorrect. The procedure requires a digital Activity Log; it does not make the format optional at the desk officer's discretion.",
+      "Incorrect. The requirement is not limited to arrests or summonses; it is an ongoing recordkeeping duty.",
+      "Incorrect. The paragraph does not limit digital Activity Log maintenance to the first platoon."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 16."
   },
   {
     "id": "pgx016-2",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 15",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Tour administration",
-    "difficulty": "Medium",
-    "prompt": "An officer is delayed at court and cannot return to the command by the scheduled end of tour. What is required?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Activity Log: preservation of completed PD112-145",
+    "difficulty": "Expert",
+    "prompt": "A competent authority requests a member's completed ACTIVITY LOG (PD112-145). The member says the digital Activity Log was maintained and therefore completed logs do not need to be preserved or produced. What is the correct response?",
     "choices": [
-      "Notify only the patrol supervisor by personal text.",
-      "Submit a written report to the borough commander.",
-      "Call the desk officer.",
-      "Wait until the next tour to explain the delay."
+      "The member is correct; digital maintenance eliminates the preservation and production requirement.",
+      "Preserve completed logs only when the commanding officer personally makes a written request.",
+      "Transfer the completed logs to the desk officer, who assumes all future preservation responsibility.",
+      "Maintain the digital Activity Log and separately preserve completed ACTIVITY LOGS (PD112-145), producing them as required by competent authority."
     ],
-    "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 15: “Call the desk officer when detained at court or elsewhere and unable to return to command at scheduled end of tour.” The correct choice reflects this requirement.",
+    "correct": 3,
+    "explanation": "PG 202-01, paragraphs 16-17, establish two separate duties: maintain a digital Activity Log and preserve completed ACTIVITY LOGS (PD112-145), producing them as required by competent authority. Digital maintenance does not eliminate the separate preservation/production obligation.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 15: “Call the desk officer when detained at court or elsewhere and unable to return to command at scheduled end of tour.” This choice does not match the quoted PG requirement: “Notify only the patrol supervisor by personal text.”.",
-      "Incorrect. PG 202-01, paragraph 15: “Call the desk officer when detained at court or elsewhere and unable to return to command at scheduled end of tour.” This choice does not match the quoted PG requirement: “Submit a written report to the borough commander.”.",
-      "Correct. PG 202-01, paragraph 15: “Call the desk officer when detained at court or elsewhere and unable to return to command at scheduled end of tour.”",
-      "Incorrect. PG 202-01, paragraph 15: “Call the desk officer when detained at court or elsewhere and unable to return to command at scheduled end of tour.” This choice does not match the quoted PG requirement: “Wait until the next tour to explain the delay.”."
+      "Incorrect. Paragraph 17 adds a separate preservation and production requirement; it is not absorbed by paragraph 16.",
+      "Incorrect. The procedure uses the broader term competent authority and does not require a personal written CO request.",
+      "Incorrect. The procedure assigns preservation and production responsibility to the member; it does not automatically transfer it to the desk officer.",
+      "Correct. It identifies both independent obligations and the competent-authority production trigger."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraphs 16-17."
   },
   {
     "id": "pgx017-1",
@@ -2614,78 +2614,78 @@
   },
   {
     "id": "pgx017-2",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 16–17",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Records",
-    "difficulty": "Easy",
-    "prompt": "A supervisor requests an officer’s completed Activity Log. What recordkeeping obligation applies?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Completed Activity Log preservation and production",
+    "difficulty": "Expert",
+    "prompt": "A member completes a digital Activity Log and later receives a request from a competent authority for the completed ACTIVITY LOG (PD112-145). The member says the log can be deleted because the data is already visible in the current digital system. What must the member do?",
     "choices": [
-      "A Command Log maintained by the desk officer.",
-      "A digital Activity Log, including preservation of completed Activity Logs (PD112-145) for production as required by competent authority.",
-      "Only a paper memo book, which may be discarded after each tour.",
-      "A daily report that is retained only until the next roll call."
+      "Delete the completed log once the current digital system displays the information.",
+      "Preserve the completed ACTIVITY LOG (PD112-145) and produce it as required by competent authority, in addition to maintaining the digital Activity Log.",
+      "Preserve the log only if the request comes from the commanding officer in writing.",
+      "Provide an oral summary to the desk officer instead of producing the completed log."
     ],
     "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 16: “Maintain digital Activity Log.” The correct choice reflects this requirement.",
+    "explanation": "PG 202-01, paragraph 17, requires preservation of completed ACTIVITY LOGS (PD112-145) and production as required by competent authority. The current digital system does not eliminate the completed-log preservation obligation, and the procedure does not limit requests to written CO requests.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 16: “Maintain digital Activity Log.” This choice does not match the quoted PG requirement: “A Command Log maintained by the desk officer.”.",
-      "Correct. PG 202-01, paragraph 16: “Maintain digital Activity Log.”",
-      "Incorrect. PG 202-01, paragraph 16: “Maintain digital Activity Log.” This choice does not match the quoted PG requirement: “Only a paper memo book, which may be discarded after each tour.”.",
-      "Incorrect. PG 202-01, paragraph 16: “Maintain digital Activity Log.” This choice does not match the quoted PG requirement: “A daily report that is retained only until the next roll call.”."
+      "Incorrect. The procedure expressly requires completed logs to be preserved; system visibility is not permission to delete them.",
+      "Correct. It states the separate preservation and production requirement and retains the digital-maintenance obligation from paragraph 16.",
+      "Incorrect. Competent authority is broader than a written request from the commanding officer.",
+      "Incorrect. An oral summary does not replace production of the completed Activity Log when required."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraphs 16-17."
   },
   {
     "id": "pgx018-1",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 18",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Meal periods",
-    "difficulty": "Medium",
-    "prompt": "When may an officer leave the post or sector for a meal, and when must the officer return?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Meal-period timing and post coverage",
+    "difficulty": "Expert",
+    "prompt": "An officer's meal period is scheduled to begin at 1900 hours. At 1850, the officer leaves the post to travel to the meal location and plans to return at 2000, including travel time. Which direction does PG 202-01 require?",
     "choices": [
-      "Not until the meal actually commences, and the officer must be back on post when the meal is over; travel time is not authorized.",
-      "Fifteen minutes before the meal and fifteen minutes after it ends.",
-      "At any time after notifying a partner, with travel time included.",
-      "Only after the desk officer personally relieves the officer."
+      "Leave up to fifteen minutes before the meal and return fifteen minutes after it ends.",
+      "Leave when the officer's partner confirms coverage and include travel time in the meal period.",
+      "Do not leave the post/sector until the meal actually commences; return to the post when the meal ends because travel time is not authorized.",
+      "Leave only after the desk officer personally relieves the officer, but travel time is still permitted."
     ],
-    "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 18: “Do not leave post/sector until meal actually commences and be back on post when meal is over. (Travel time is not authorized).” The correct choice reflects this requirement.",
+    "correct": 2,
+    "explanation": "PG 202-01, paragraph 18, prohibits leaving the post/sector until the meal actually commences and requires the officer to be back on post when the meal is over. The paragraph expressly states that travel time is not authorized. The officer therefore cannot leave early to travel to the meal location.",
     "why": [
-      "Correct. PG 202-01, paragraph 18: “Do not leave post/sector until meal actually commences and be back on post when meal is over. (Travel time is not authorized).”",
-      "Incorrect. PG 202-01, paragraph 18: “Do not leave post/sector until meal actually commences and be back on post when meal is over. (Travel time is not authorized).” This choice does not match the quoted PG requirement: “Fifteen minutes before the meal and fifteen minutes after it ends.”.",
-      "Incorrect. PG 202-01, paragraph 18: “Do not leave post/sector until meal actually commences and be back on post when meal is over. (Travel time is not authorized).” This choice does not match the quoted PG requirement: “At any time after notifying a partner, with travel time included.”.",
-      "Incorrect. PG 202-01, paragraph 18: “Do not leave post/sector until meal actually commences and be back on post when meal is over. (Travel time is not authorized).” This choice does not match the quoted PG requirement: “Only after the desk officer personally relieves the officer.”."
+      "Incorrect. The procedure does not authorize a pre-meal or post-meal travel allowance.",
+      "Incorrect. Partner coverage does not change the specified meal-period timing, and travel time is not authorized.",
+      "Correct. It applies the actual-meal-start rule, the return-at-meal-end requirement, and the prohibition on travel time.",
+      "Incorrect. The paragraph does not create a personal-relief prerequisite and expressly disallows travel time."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 18."
   },
   {
     "id": "pgx018-2",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 18",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Meal periods",
-    "difficulty": "Medium",
-    "prompt": "An officer wants to leave the post early to travel to a meal location. What does paragraph 18 permit?",
+    "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
+    "topic": "Meal-period completion: return to post without travel allowance",
+    "difficulty": "Expert",
+    "prompt": "An officer's authorized meal period ends at 2030 hours. The officer remains at the meal location until 2040 to allow for travel back to the post, arguing that the travel allowance is customary. What does PG 202-01 require?",
     "choices": [
-      "At any time after notifying a partner, with travel time included.",
-      "Only after the desk officer personally relieves the officer.",
-      "Fifteen minutes before the meal and fifteen minutes after it ends.",
-      "Not until the meal actually commences, and the officer must be back on post when the meal is over; travel time is not authorized."
+      "Be back on the post/sector when the meal is over; travel time is not authorized.",
+      "Return within fifteen minutes after the meal ends.",
+      "Return when the next officer arrives to relieve the post.",
+      "Remain off post until the desk officer confirms that the meal period has been recorded."
     ],
-    "correct": 3,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 18: “Do not leave post/sector until meal actually commences and be back on post when meal is over. (Travel time is not authorized).” The correct choice reflects this requirement.",
+    "correct": 0,
+    "explanation": "PG 202-01, paragraph 18, requires the officer to be back on post when the meal is over and expressly states that travel time is not authorized. The procedure does not provide an additional travel allowance or make return contingent on relief or desk-officer confirmation.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 18: “Do not leave post/sector until meal actually commences and be back on post when meal is over. (Travel time is not authorized).” This choice does not match the quoted PG requirement: “At any time after notifying a partner, with travel time included.”.",
-      "Incorrect. PG 202-01, paragraph 18: “Do not leave post/sector until meal actually commences and be back on post when meal is over. (Travel time is not authorized).” This choice does not match the quoted PG requirement: “Only after the desk officer personally relieves the officer.”.",
-      "Incorrect. PG 202-01, paragraph 18: “Do not leave post/sector until meal actually commences and be back on post when meal is over. (Travel time is not authorized).” This choice does not match the quoted PG requirement: “Fifteen minutes before the meal and fifteen minutes after it ends.”.",
-      "Correct. PG 202-01, paragraph 18: “Do not leave post/sector until meal actually commences and be back on post when meal is over. (Travel time is not authorized).”"
+      "Correct. It states the precise return deadline and the express no-travel-time rule.",
+      "Incorrect. The paragraph does not provide a fifteen-minute grace period after the meal.",
+      "Incorrect. The procedure does not make return dependent on arrival of a relieving officer.",
+      "Incorrect. The officer must return when the meal ends; a log entry or desk-officer confirmation does not extend the meal period."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 18."
   },
   {
     "id": "pgx019-1",
