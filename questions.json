@@ -1789,253 +1789,253 @@
   },
   {
     "id": "pgx001-1",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 1",
+    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · para. 1",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Easy",
-    "prompt": "How is a police officer to perform duty with respect to uniform?",
+    "topic": "Uniform and assignment authority",
+    "difficulty": "Hard",
+    "prompt": "At roll call, Officer Maya Chen is assigned to perform duty in uniform. Later, a competent authority directs her to perform a specific duty in a different attire. A second officer argues that the roll-call direction cannot be changed during the tour. Which statement correctly applies PG 202-01?",
     "choices": [
-      "In any attire selected by the officer.",
-      "In civilian attire unless the desk officer directs otherwise.",
-      "In uniform only when assigned to a fixed post.",
-      "In uniform as indicated on roll call or as directed by competent authority."
+      "The roll-call instruction controls for the entire tour unless the commanding officer personally changes it.",
+      "The officer must follow the uniform indicated on roll call or as directed by competent authority; the procedure does not make the roll-call instruction immutable.",
+      "The officer may choose civilian attire whenever the assignment changes.",
+      "Only the desk officer may authorize a change from the roll-call uniform."
     ],
-    "correct": 3,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 1: “Perform duty in uniform as indicated on roll call or as directed by competent authority.” The correct choice reflects this requirement.",
+    "correct": 1,
+    "explanation": "Paragraph 1 contains two alternatives: perform duty in uniform as indicated on roll call, or as directed by competent authority. The operative instruction is not limited to the roll-call decision, and the paragraph does not reserve every direction to the commanding officer or desk officer.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 1: “Perform duty in uniform as indicated on roll call or as directed by competent authority.” This choice does not match the quoted PG requirement: “In any attire selected by the officer.”.",
-      "Incorrect. PG 202-01, paragraph 1: “Perform duty in uniform as indicated on roll call or as directed by competent authority.” This choice does not match the quoted PG requirement: “In civilian attire unless the desk officer directs otherwise.”.",
-      "Incorrect. PG 202-01, paragraph 1: “Perform duty in uniform as indicated on roll call or as directed by competent authority.” This choice does not match the quoted PG requirement: “In uniform only when assigned to a fixed post.”.",
-      "Correct. PG 202-01, paragraph 1: “Perform duty in uniform as indicated on roll call or as directed by competent authority.”"
+      "Incorrect. The paragraph expressly includes direction by competent authority, so the roll-call instruction is not the only possible direction.",
+      "Correct. This preserves both parts of paragraph 1 without adding a limitation on when competent authority may direct the member.",
+      "Incorrect. The procedure does not grant the officer discretion to select attire based on a changed assignment.",
+      "Incorrect. Paragraph 1 refers to competent authority; it does not make the desk officer the exclusive authorizing official."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, para. 1."
   },
   {
     "id": "pgx001-2",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 1",
+    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · para. 1",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Easy",
-    "prompt": "A supervisor asks what governs an officer’s uniform for the tour. Which rule applies?",
+    "topic": "Uniform and assignment authority",
+    "difficulty": "Hard",
+    "prompt": "Officer Daniel Brooks receives one uniform direction during roll call and a later, different uniform direction from a competent authority. He follows the later direction. Which conclusion is most accurate under PG 202-01?",
     "choices": [
-      "In uniform as indicated on roll call or as directed by competent authority.",
-      "In civilian attire unless the desk officer directs otherwise.",
-      "In uniform only when assigned to a fixed post.",
-      "In any attire selected by the officer."
+      "He violated the procedure because only the original roll-call uniform direction is binding.",
+      "He complied only if the later direction came from the commanding officer.",
+      "He complied only if the desk officer entered the change in the Command Log.",
+      "The procedure recognizes both the uniform indicated on roll call and a direction from competent authority."
     ],
-    "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 1: “Perform duty in uniform as indicated on roll call or as directed by competent authority.” The correct choice reflects this requirement.",
+    "correct": 3,
+    "explanation": "PG 202-01, paragraph 1, directs members to perform duty in uniform as indicated on roll call or as directed by competent authority. The word 'or' is important: the procedure recognizes either applicable source of direction.",
     "why": [
-      "Correct. PG 202-01, paragraph 1: “Perform duty in uniform as indicated on roll call or as directed by competent authority.”",
-      "Incorrect. PG 202-01, paragraph 1: “Perform duty in uniform as indicated on roll call or as directed by competent authority.” This choice does not match the quoted PG requirement: “In civilian attire unless the desk officer directs otherwise.”.",
-      "Incorrect. PG 202-01, paragraph 1: “Perform duty in uniform as indicated on roll call or as directed by competent authority.” This choice does not match the quoted PG requirement: “In uniform only when assigned to a fixed post.”.",
-      "Incorrect. PG 202-01, paragraph 1: “Perform duty in uniform as indicated on roll call or as directed by competent authority.” This choice does not match the quoted PG requirement: “In any attire selected by the officer.”."
+      "Incorrect. The paragraph does not say that the roll-call direction is irrevocable.",
+      "Incorrect. It says competent authority, not exclusively the commanding officer.",
+      "Incorrect. Paragraph 1 does not condition compliance on a Command Log entry.",
+      "Correct. The choice accurately reflects the two sources of direction stated in paragraph 1."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, para. 1."
   },
   {
     "id": "pgx002-1",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 2",
+    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · paras. 2 and 2(a)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Communications",
-    "difficulty": "Easy",
-    "prompt": "What should an officer do if the assigned portable radio is defective?",
+    "topic": "Portable radio accountability",
+    "difficulty": "Hard",
+    "prompt": "Officer Aisha Thompson's assigned portable radio fails while she is on post. Another officer offers a spare radio, while the desk officer is available at the stationhouse. What does PG 202-01 specifically direct her to do?",
     "choices": [
-      "Obtain a portable radio from the desk officer.",
-      "Continue the tour without a radio.",
-      "Use a personal cellular phone as the replacement.",
-      "Borrow a radio from any member without notifying the desk."
+      "Obtain a portable radio from the desk officer because the assigned radio is defective, and continue monitoring the portable radio.",
+      "Use the other officer's radio without contacting the desk officer because any working radio satisfies the procedure.",
+      "Continue the tour without a radio and report the defect at the end of the tour.",
+      "Ask the patrol supervisor to issue a replacement; the desk officer has no role under this paragraph."
     ],
     "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 2: “Monitor portable radio. Obtain a portable radio from desk officer, if assigned radio is defective.” The correct choice reflects this requirement.",
+    "explanation": "Paragraph 2 requires the officer to monitor the portable radio. Paragraph 2(a) identifies the desk officer as the source of a replacement portable radio when the assigned radio is defective. The procedure does not substitute an informal loan from another member for that stated step.",
     "why": [
-      "Correct. PG 202-01, paragraph 2: “Monitor portable radio. Obtain a portable radio from desk officer, if assigned radio is defective.”",
-      "Incorrect. PG 202-01, paragraph 2: “Monitor portable radio. Obtain a portable radio from desk officer, if assigned radio is defective.” This choice does not match the quoted PG requirement: “Continue the tour without a radio.”.",
-      "Incorrect. PG 202-01, paragraph 2: “Monitor portable radio. Obtain a portable radio from desk officer, if assigned radio is defective.” This choice does not match the quoted PG requirement: “Use a personal cellular phone as the replacement.”.",
-      "Incorrect. PG 202-01, paragraph 2: “Monitor portable radio. Obtain a portable radio from desk officer, if assigned radio is defective.” This choice does not match the quoted PG requirement: “Borrow a radio from any member without notifying the desk.”."
+      "Correct. It applies both the continuing monitoring duty and the specific replacement-radio instruction.",
+      "Incorrect. The procedure expressly identifies the desk officer as the source of the replacement radio.",
+      "Incorrect. Continuing without a functioning assigned radio disregards the replacement instruction.",
+      "Incorrect. Paragraph 2(a) specifically directs the member to obtain the replacement from the desk officer."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, paras. 2 and 2(a)."
   },
   {
     "id": "pgx002-2",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 2",
+    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · paras. 2 and 2(a)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Communications",
-    "difficulty": "Easy",
-    "prompt": "An officer discovers the assigned portable radio is defective before leaving the stationhouse. What does the PG direct?",
+    "topic": "Portable radio accountability",
+    "difficulty": "Expert",
+    "prompt": "A supervisor asks Officer Ethan Rivera why he did not simply borrow a functioning portable radio from a nearby officer after his assigned radio became defective. Which answer is supported by PG 202-01?",
     "choices": [
-      "Continue the tour without a radio.",
-      "Obtain a portable radio from the desk officer.",
-      "Borrow a radio from any member without notifying the desk.",
-      "Use a personal cellular phone as the replacement."
+      "The PG requires the officer to wait for a replacement from Communications, regardless of whether the desk officer is available.",
+      "The PG permits the officer to continue without a radio if he remains within visual range of another MOS.",
+      "The PG directs the officer to obtain a portable radio from the desk officer when the assigned radio is defective; it does not state the informal-loan alternative.",
+      "The PG requires the patrol supervisor to reassign the officer before any replacement radio may be obtained."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 2: “Monitor portable radio. Obtain a portable radio from desk officer, if assigned radio is defective.” The correct choice reflects this requirement.",
+    "correct": 2,
+    "explanation": "Paragraph 2(a) is specific: if the assigned portable radio is defective, obtain a portable radio from the desk officer. The question tests the designated source of the replacement rather than the general need to maintain communications.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 2: “Monitor portable radio. Obtain a portable radio from desk officer, if assigned radio is defective.” This choice does not match the quoted PG requirement: “Continue the tour without a radio.”.",
-      "Correct. PG 202-01, paragraph 2: “Monitor portable radio. Obtain a portable radio from desk officer, if assigned radio is defective.”",
-      "Incorrect. PG 202-01, paragraph 2: “Monitor portable radio. Obtain a portable radio from desk officer, if assigned radio is defective.” This choice does not match the quoted PG requirement: “Borrow a radio from any member without notifying the desk.”.",
-      "Incorrect. PG 202-01, paragraph 2: “Monitor portable radio. Obtain a portable radio from desk officer, if assigned radio is defective.” This choice does not match the quoted PG requirement: “Use a personal cellular phone as the replacement.”."
+      "Incorrect. The paragraph identifies the desk officer, not Communications, as the source of the replacement radio.",
+      "Incorrect. The procedure does not create a visual-range exception permitting the member to continue without the required radio.",
+      "Correct. This is the precise direction in paragraph 2(a), without inventing another approval or replacement route.",
+      "Incorrect. The paragraph does not condition replacement on reassignment by the patrol supervisor."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, paras. 2 and 2(a)."
   },
   {
     "id": "pgx003-1",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 3",
+    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · paras. 3 and 3(a)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Post responsibilities",
-    "difficulty": "Easy",
-    "prompt": "Who directs the officer to the post, sector, or assignment?",
+    "topic": "Post assignment and conduct",
+    "difficulty": "Hard",
+    "prompt": "Officer Luis Ramirez is assigned to a fixed post. During a quiet period, he and two officers from a nearby post gather to talk about an unrelated personal matter. They argue that the post is quiet and all three are on duty in the same sector. Which statement is correct under PG 202-01?",
     "choices": [
-      "The officer selects the post based on workload.",
-      "The supervisor.",
-      "The telephone switchboard operator in every instance.",
-      "The desk officer only after roll call."
+      "The conversation is permitted whenever the post has no pending calls.",
+      "The conversation is permitted if at least one officer remains facing the street.",
+      "The officer may select when to leave the post if the sector is otherwise covered.",
+      "The officer must proceed to the post or assignment as directed by the supervisor and must not congregate or engage in unnecessary conversation absent police necessity."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” The correct choice reflects this requirement.",
+    "correct": 3,
+    "explanation": "Paragraph 3 requires proceeding to the post, sector, or assignment as directed by the supervisor. Paragraph 3(a) separately prohibits congregating or unnecessary conversation with other MOS while on post absent police necessity. A quiet post or shared sector is not stated as an exception.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” This choice does not match the quoted PG requirement: “The officer selects the post based on workload.”.",
-      "Correct. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.”",
-      "Incorrect. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” This choice does not match the quoted PG requirement: “The telephone switchboard operator in every instance.”.",
-      "Incorrect. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” This choice does not match the quoted PG requirement: “The desk officer only after roll call.”."
+      "Incorrect. The absence of pending calls does not create an exception to paragraph 3(a).",
+      "Incorrect. Maintaining a lookout does not convert unrelated, unnecessary conversation into police necessity.",
+      "Incorrect. The supervisor directs the assignment; the member does not choose when to leave based on perceived coverage.",
+      "Correct. It combines the assignment direction with the separate restriction on congregating and unnecessary conversation."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, paras. 3 and 3(a)."
   },
   {
     "id": "pgx003-2",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 3",
+    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · paras. 3 and 3(a)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Post responsibilities",
-    "difficulty": "Easy",
-    "prompt": "A newly assigned officer asks who determines the post or sector assignment. What is the prescribed answer?",
+    "topic": "Post assignment and conduct",
+    "difficulty": "Hard",
+    "prompt": "A supervisor directs Officer Nia Patel to a specific sector. While en route, she encounters another officer and begins an extended conversation that is not related to police work. Which fact would make the otherwise prohibited conversation permissible under PG 202-01?",
     "choices": [
-      "The telephone switchboard operator in every instance.",
-      "The officer selects the post based on workload.",
-      "The desk officer only after roll call.",
-      "The supervisor."
+      "The officers are assigned to the same sector.",
+      "Police necessity exists.",
+      "The conversation occurs during a period with no radio transmissions.",
+      "The conversation is brief enough not to delay a dispatched assignment."
     ],
-    "correct": 3,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” The correct choice reflects this requirement.",
+    "correct": 1,
+    "explanation": "Paragraph 3(a) prohibits congregating or engaging in unnecessary conversation with other MOS while on post absent police necessity. The operative exception is police necessity, not shared assignment, low call volume, or a subjective judgment that the conversation is brief.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” This choice does not match the quoted PG requirement: “The telephone switchboard operator in every instance.”.",
-      "Incorrect. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” This choice does not match the quoted PG requirement: “The officer selects the post based on workload.”.",
-      "Incorrect. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” This choice does not match the quoted PG requirement: “The desk officer only after roll call.”.",
-      "Correct. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.”"
+      "Incorrect. A shared sector is not identified as an exception to the prohibition.",
+      "Correct. Police necessity is the stated exception in paragraph 3(a).",
+      "Incorrect. A quiet radio does not establish police necessity.",
+      "Incorrect. The paragraph does not create a general brief-conversation exception."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, paras. 3 and 3(a)."
   },
   {
     "id": "pgx004-1",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 3(a)",
+    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · para. 4",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Post responsibilities",
-    "difficulty": "Medium",
-    "prompt": "When may officers congregate or engage in unnecessary conversation with other MOS while on post?",
+    "topic": "Meal and post relief directions",
+    "difficulty": "Hard",
+    "prompt": "Officer Sofia Martinez is assigned a meal location and post-relieving point that differ from her preferred locations. A patrol supervisor informally tells her to use the preferred location instead. Which authority does PG 202-01 identify as directing meal and post relieving points?",
     "choices": [
-      "Only during the final fifteen minutes of the tour.",
-      "Whenever both officers are assigned to the same sector.",
-      "Whenever the post is temporarily quiet.",
-      "When police necessity exists."
+      "The individual officer, based on convenience and sector coverage.",
+      "The telephone switchboard operator, based on dispatch volume.",
+      "The commanding officer.",
+      "The adjacent sector officer, provided that officer agrees to provide relief."
     ],
-    "correct": 3,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” The correct choice reflects this requirement.",
+    "correct": 2,
+    "explanation": "Paragraph 4 directs members to comply with meal and post relieving points as directed by the commanding officer. The question turns on the authority expressly named in the procedure, not on convenience or an informal agreement among officers.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” This choice does not match the quoted PG requirement: “Only during the final fifteen minutes of the tour.”.",
-      "Incorrect. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” This choice does not match the quoted PG requirement: “Whenever both officers are assigned to the same sector.”.",
-      "Incorrect. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” This choice does not match the quoted PG requirement: “Whenever the post is temporarily quiet.”.",
-      "Correct. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.”"
+      "Incorrect. The procedure does not give the individual officer discretion to select the relieving point.",
+      "Incorrect. The telephone switchboard operator is not identified in paragraph 4 as the official directing meal and post relieving points.",
+      "Correct. Paragraph 4 expressly identifies the commanding officer.",
+      "Incorrect. An adjacent sector officer is not identified as the authority who directs the meal and post relieving points."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, para. 4."
   },
   {
     "id": "pgx004-2",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 3(a)",
+    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · para. 4",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Post responsibilities",
-    "difficulty": "Medium",
-    "prompt": "Two officers meet on post and begin an unnecessary conversation. Under what condition would this be permitted?",
+    "topic": "Meal and post relief directions",
+    "difficulty": "Hard",
+    "prompt": "Two officers disagree about who establishes their meal and post relieving points. One says the patrol supervisor may set them independently; the other says the procedure assigns that direction to a specific command authority. Which answer is correct?",
     "choices": [
-      "Whenever both officers are assigned to the same sector.",
-      "When police necessity exists.",
-      "Only during the final fifteen minutes of the tour.",
-      "Whenever the post is temporarily quiet."
+      "The commanding officer directs the meal and post relieving points, and members must comply with those directions.",
+      "The desk officer establishes them unless the platoon commander objects.",
+      "The patrol supervisor establishes them based solely on real-time staffing.",
+      "Each officer selects the point and informs the telephone switchboard operator."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” The correct choice reflects this requirement.",
+    "correct": 0,
+    "explanation": "PG 202-01, paragraph 4, states that members comply with meal and post relieving points as directed by the commanding officer. The procedure's stated authority in this paragraph is the commanding officer.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” This choice does not match the quoted PG requirement: “Whenever both officers are assigned to the same sector.”.",
-      "Correct. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.”",
-      "Incorrect. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” This choice does not match the quoted PG requirement: “Only during the final fifteen minutes of the tour.”.",
-      "Incorrect. PG 202-01, paragraph 3: “Proceed to post, sector or assignment as directed by supervisor. Do not congregate, or engage in unnecessary conversation, with other members of the service while on post, absent police necessity.” This choice does not match the quoted PG requirement: “Whenever the post is temporarily quiet.”."
+      "Correct. It tracks the authority and compliance requirement stated in paragraph 4.",
+      "Incorrect. Paragraph 4 does not designate the desk officer as the default authority.",
+      "Incorrect. The paragraph does not state that the patrol supervisor independently establishes these points based on staffing.",
+      "Incorrect. The procedure does not permit each officer to choose a point."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, para. 4."
   },
   {
     "id": "pgx005-1",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 4",
+    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · para. 5",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Tour administration",
-    "difficulty": "Easy",
-    "prompt": "Who directs meal and post relieving points?",
+    "topic": "Stationhouse, PSA and Transit District accountability",
+    "difficulty": "Expert",
+    "prompt": "During the tour, Officer Olivia Grant enters a precinct stationhouse, later visits a PSA facility, and then enters a Transit District to obtain information. She does not perform police service in any of those commands. What does PG 202-01 require?",
     "choices": [
-      "The patrol supervisor acting alone in every case.",
-      "The officer assigned to the adjacent sector.",
-      "The commanding officer.",
-      "The telephone switchboard operator."
+      "A single notification to her assigned command at the end of the tour is sufficient because no police service was rendered elsewhere.",
+      "She must report to the desk officer when entering and leaving each covered stationhouse, PSA, or Transit District during the tour and indicate the reason for her presence.",
+      "She must report only when entering a command where she intends to remain longer than fifteen minutes.",
+      "She must notify the patrol supervisor before entering, but need not report to the desk officer when leaving."
     ],
-    "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 4: “Comply with meal and post relieving points as directed by commanding officer.” The correct choice reflects this requirement.",
+    "correct": 1,
+    "explanation": "Paragraph 5 applies when an officer enters or leaves a stationhouse, police service area, or Transit District during the tour. The member reports to the desk officer and indicates the reason for being there. The requirement is not limited to locations where the member renders police service or remains for a minimum period.",
     "why": [
-      "Incorrect. PG 202-01, paragraph 4: “Comply with meal and post relieving points as directed by commanding officer.” This choice does not match the quoted PG requirement: “The patrol supervisor acting alone in every case.”.",
-      "Incorrect. PG 202-01, paragraph 4: “Comply with meal and post relieving points as directed by commanding officer.” This choice does not match the quoted PG requirement: “The officer assigned to the adjacent sector.”.",
-      "Correct. PG 202-01, paragraph 4: “Comply with meal and post relieving points as directed by commanding officer.”",
-      "Incorrect. PG 202-01, paragraph 4: “Comply with meal and post relieving points as directed by commanding officer.” This choice does not match the quoted PG requirement: “The telephone switchboard operator.”."
+      "Incorrect. Paragraph 5 requires reporting at the covered location, not merely a later notification to the member's assigned command.",
+      "Correct. It captures both entry and exit, all three covered facility types, and the requirement to state the reason for presence.",
+      "Incorrect. The paragraph contains no fifteen-minute threshold.",
+      "Incorrect. The specified recipient is the desk officer, and both entering and leaving trigger the report."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, para. 5."
   },
   {
     "id": "pgx005-2",
-    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · page 1, para. 4",
+    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · para. 5",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Tour administration",
-    "difficulty": "Easy",
-    "prompt": "An officer asks where the designated meal and post relieving points are established. Which authority sets them?",
+    "topic": "Stationhouse, PSA and Transit District accountability",
+    "difficulty": "Expert",
+    "prompt": "Officer Marcus Hill enters a Transit District during his tour, reports to its desk officer and explains why he is there. After completing his visit, he leaves without reporting out. He argues that paragraph 5 required only the initial report because the desk officer already knew the purpose of his visit. Which assessment is correct?",
     "choices": [
-      "The commanding officer.",
-      "The telephone switchboard operator.",
-      "The officer assigned to the adjacent sector.",
-      "The patrol supervisor acting alone in every case."
+      "He complied because the reason for entry was reported and no police service was rendered.",
+      "He complied if his assigned precinct desk officer was later advised by telephone.",
+      "He did not complete the paragraph 5 requirement; the procedure calls for reporting to the desk officer when entering and when leaving the covered facility, indicating the reason for presence.",
+      "He was required to report out only if he had entered a PSA rather than a Transit District."
     ],
-    "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-01, paragraph 4: “Comply with meal and post relieving points as directed by commanding officer.” The correct choice reflects this requirement.",
+    "correct": 2,
+    "explanation": "Paragraph 5 expressly covers both entering and leaving a stationhouse, PSA, or Transit District during the tour. Reporting only on entry does not satisfy the separate exit requirement.",
     "why": [
-      "Correct. PG 202-01, paragraph 4: “Comply with meal and post relieving points as directed by commanding officer.”",
-      "Incorrect. PG 202-01, paragraph 4: “Comply with meal and post relieving points as directed by commanding officer.” This choice does not match the quoted PG requirement: “The telephone switchboard operator.”.",
-      "Incorrect. PG 202-01, paragraph 4: “Comply with meal and post relieving points as directed by commanding officer.” This choice does not match the quoted PG requirement: “The officer assigned to the adjacent sector.”.",
-      "Incorrect. PG 202-01, paragraph 4: “Comply with meal and post relieving points as directed by commanding officer.” This choice does not match the quoted PG requirement: “The patrol supervisor acting alone in every case.”."
+      "Incorrect. The procedure requires a report when leaving as well as entering.",
+      "Incorrect. The required reporting is to the desk officer of the covered facility; later notice to the home command does not replace it.",
+      "Correct. The officer omitted the required report when leaving the Transit District.",
+      "Incorrect. Transit Districts are expressly included in paragraph 5."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rationale uses operative wording checked against current official NYPD Patrol Guide text; confirm question stem and distractor quality in final editorial pass."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, para. 5."
   },
   {
     "id": "pgx006-1",
