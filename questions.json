@@ -8383,27 +8383,27 @@
   },
   {
     "id": "pg20206-02",
-    "source": "PG 202-21 · effective 11/16/22 · I.O.112 · step 2",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=10",
-    "topic": "Administrative quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "You are assigned as the training sergeant in a patrol precinct. How must you perform the assignment?",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=38",
+    "topic": "Training sergeant uniform and command-wide instructor responsibility",
+    "difficulty": "Expert",
+    "prompt": "A Sergeant assigned as training sergeant in a patrol precinct is told to handle routine administrative desk duties and provide training only to probationary officers. Which assignment direction is consistent with PG 202-21?",
     "choices": [
-      "In uniform, but training only probationary officers.",
-      "In civilian clothes, performing administrative duties assigned by the desk officer.",
-      "In business attire, reporting directly to the operations coordinator.",
-      "In uniform, as primary training instructor and coordinator for all uniformed and civilian members, unless otherwise authorized by the Command Level Training Section CO."
+      "Perform only administrative duties assigned by the desk officer and train probationary officers when time permits.",
+      "Perform duty in civilian clothes and coordinate training only for uniformed members.",
+      "Perform duty in uniform as the primary training instructor and coordinator for all uniformed and civilian members of the command, unless otherwise authorized by the Commanding Officer, Command Level Training Section.",
+      "Train only members of the platoon to which the training sergeant is assigned."
     ],
-    "correct": 3,
-    "explanation": "Step 2 makes the training sergeant primary instructor/coordinator for all uniformed and civilian members and requires uniform unless otherwise authorized.",
+    "correct": 2,
+    "explanation": "PG 202-21, step 2, requires the training sergeant to perform duty in uniform as the primary training instructor and coordinator for all uniformed and civilian members of the command, unless otherwise authorized by the Commanding Officer, Command Level Training Section. The role is command-wide and training-focused, not limited to probationary officers or one platoon.",
     "why": [
-      "Incorrect. The scope includes all uniformed and civilian members.",
-      "Incorrect. This is an instructional/coordinator assignment, not desk-officer administrative work.",
-      "Incorrect. The procedure specifies uniform and the Command Level Training Section chain.",
-      "Correct. Step 2 makes the training sergeant primary instructor/coordinator for all uniformed and civilian members and requires uniform unless otherwise authorized."
+      "Incorrect. The training sergeant's precinct assignment is limited to training-related duties as directed, not general desk-officer administrative work; the role is not restricted to probationary officers.",
+      "Incorrect. The procedure requires uniform unless otherwise authorized and includes both uniformed and civilian members.",
+      "Correct. It states the uniform requirement, primary instructor/coordinator role, full command scope, and the specified authorization exception.",
+      "Incorrect. The training sergeant's role covers all uniformed and civilian members of the command, not only one platoon."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Training Sergeant scenario verified against official current public PG 202-21; replaces Administrative Quality of Life Officer duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 1, steps 1-2."
   },
   {
     "id": "pg20206-03",
@@ -8431,27 +8431,27 @@
   },
   {
     "id": "pg20206-04",
-    "source": "PG 202-21 · effective 11/16/22 · I.O.112 · step 5",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=10",
-    "topic": "Administrative quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "A training sergeant assigned to a precinct is planning tours. Who directs the tours and what scheduling objective applies?",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=38",
+    "topic": "Training sergeant tour direction and exposure across command",
+    "difficulty": "Expert",
+    "prompt": "A training sergeant assigned to a precinct is scheduled only for the day tour because most members work that tour. The Command Level Training Section CO directs a revised schedule to expose the training sergeant to other platoons and members working outside normal hours. Which statement reflects PG 202-21?",
     "choices": [
-      "The desk officer sets tours based only on staffing.",
-      "The operations coordinator sets tours and training must occur only on regular tours.",
-      "The Command Level Training Section CO directs tours; tours should maximize exposure to all command members and may be adjusted for off-tour training.",
-      "The precinct CO independently sets tours without regard to the Command Level Training Section."
+      "The Command Level Training Section CO directs the tours; tours should maximize exposure to all command members and may be adjusted to train members outside their normal working tour.",
+      "The precinct CO alone sets tours, and the training sergeant may not work outside the normal tour.",
+      "The desk officer sets the training sergeant's tour based solely on staffing needs.",
+      "The training sergeant must remain on one tour to preserve continuity, regardless of member exposure."
     ],
-    "correct": 2,
-    "explanation": "Step 5 gives tour direction to the Command Level Training Section CO and requires exposure to all members, including off-tour adjustments.",
+    "correct": 0,
+    "explanation": "PG 202-21, step 5(a)-(c), assigns tour direction for precinct, Transit District, and PSA training sergeants to the Commanding Officer, Command Level Training Section. Tours should maximize exposure to all command members, may be adjusted when necessary to train members outside their normal working tour, and may be adjusted for Training Bureau training outside the command.",
     "why": [
-      "Incorrect. The desk officer is not the designated authority.",
-      "Incorrect. Training may be adjusted outside normal tours.",
-      "Correct. Step 5 gives tour direction to the Command Level Training Section CO and requires exposure to all members, including off-tour adjustments.",
-      "Incorrect. For precinct, transit, and PSA commands, the Command Level Training Section CO directs tours."
+      "Correct. It identifies the tour authority and all relevant scheduling objectives.",
+      "Incorrect. For precinct, Transit District, and PSA assignments, the Command Level Training Section CO directs tours; off-tour adjustments are permitted.",
+      "Incorrect. The desk officer is not the designated authority for the training sergeant's tour schedule.",
+      "Incorrect. The procedure specifically contemplates adjustments to maximize exposure and accommodate training outside normal tours."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Training Sergeant scenario verified against official current public PG 202-21; replaces Administrative Quality of Life Officer duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 1, step 5(a)-(c)."
   },
   {
     "id": "pg20208-01",
@@ -8844,195 +8844,195 @@
   },
   {
     "id": "pg20206-05",
-    "source": "PG 202-21 · effective 11/16/22 · I.O.112 · step 7(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=10",
-    "topic": "Administrative quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "The training sergeant cannot attend a Training Bureau seminar selected by the Training Committee. What must occur?",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=38",
+    "topic": "Alternate trainer when training sergeant cannot attend seminar",
+    "difficulty": "Hard",
+    "prompt": "The Training Committee selects a seminar for training sergeants. The assigned training sergeant cannot attend because of an unavoidable conflict. Who must arrange coverage under PG 202-21?",
     "choices": [
-      "The commanding officer assigns an appropriate alternate trainer.",
-      "The operations coordinator attends in place of the training sergeant.",
-      "The seminar is automatically cancelled.",
-      "A member selected by the desk officer attends without command approval."
+      "The operations coordinator automatically attends in place of the training sergeant.",
+      "The seminar is cancelled for the command.",
+      "The desk officer selects any available member without command approval.",
+      "The commanding officer assigns an appropriate alternate trainer."
     ],
-    "correct": 0,
-    "explanation": "Step 7(a) directs the CO to assign an appropriate alternate trainer if the training sergeant cannot attend.",
+    "correct": 3,
+    "explanation": "PG 202-21, step 7(a), directs the commanding officer to assign an appropriate alternate trainer if the training sergeant is unable to attend a training seminar or conference. The procedure does not automatically designate the Operations Coordinator or cancel the seminar.",
     "why": [
-      "Correct. Step 7(a) directs the CO to assign an appropriate alternate trainer if the training sergeant cannot attend.",
-      "Incorrect. The alternate is not automatically the operations coordinator.",
-      "Incorrect. The procedure provides for an alternate trainer.",
-      "Incorrect. The commanding officer assigns the alternate trainer."
+      "Incorrect. The procedure does not automatically make the Operations Coordinator the alternate.",
+      "Incorrect. The procedure provides for an alternate trainer rather than automatic cancellation.",
+      "Incorrect. The commanding officer, not the desk officer, assigns the appropriate alternate trainer.",
+      "Correct. Step 7(a) expressly assigns the alternate-trainer decision to the commanding officer."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Training Sergeant scenario verified against official current public PG 202-21; replaces Administrative Quality of Life Officer duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 1, step 7(a)."
   },
   {
     "id": "pg20206-06",
-    "source": "PG 202-21 · effective 11/16/22 · I.O.112 · step 9",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=10",
-    "topic": "Administrative quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "What information must a training sergeant remain current on to help the commanding officer identify training issues?",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=39",
+    "topic": "Command, borough, and citywide events as training-needs indicators",
+    "difficulty": "Expert",
+    "prompt": "A training sergeant reviews only incidents occurring within the assigned command and overlooks a borough-wide pattern and a Citywide event that may affect member performance. What does PG 202-21 require the training sergeant to remain current on?",
     "choices": [
-      "Occurrences and current events within the command, borough, and citywide.",
-      "Only incidents referred by the operations coordinator.",
-      "Only training bulletins issued during the previous month.",
-      "Only arrests made by the training sergeant personally."
+      "Only arrests made by members of the assigned command.",
+      "Occurrences and current events within the command, borough, and Citywide to help the commanding officer identify issues that may be resolved through training.",
+      "Only events formally referred by the Operations Coordinator.",
+      "Only Training Bureau notices issued during the previous month."
     ],
-    "correct": 0,
-    "explanation": "Step 9 requires awareness of occurrences and current events at command, borough, and citywide levels.",
+    "correct": 1,
+    "explanation": "PG 202-21, step 9, requires the training sergeant to keep abreast of occurrences and current events within the command, borough, and Citywide to assist the commanding officer in identifying issues that may be addressed through training. The scope is broader than command-only incidents or formal referrals.",
     "why": [
-      "Correct. Step 9 requires awareness of occurrences and current events at command, borough, and citywide levels.",
-      "Incorrect. The procedure does not limit awareness to referrals from the operations coordinator.",
-      "Incorrect. The duty is ongoing and not limited to one month of bulletins.",
-      "Incorrect. The duty is broader than the sergeant’s personal arrests."
+      "Incorrect. The procedure requires awareness of occurrences and current events, not only arrests by command members.",
+      "Correct. It includes all three geographic levels and the stated purpose of identifying training-responsive issues.",
+      "Incorrect. The duty is proactive and is not limited to Operations Coordinator referrals.",
+      "Incorrect. The procedure covers current events and occurrences, not only Training Bureau notices or one month's materials."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Training Sergeant scenario verified against official current public PG 202-21; replaces Administrative Quality of Life Officer duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 2, step 9."
   },
   {
     "id": "pg20206-07",
-    "source": "PG 202-21 · effective 11/16/22 · I.O.112 · step 11",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=10",
-    "topic": "Administrative quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "How must the training sergeant identify additional training topics and evaluate whether current training is meeting members’ needs?",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=39",
+    "topic": "Member surveys and feedback to identify training topics",
+    "difficulty": "Expert",
+    "prompt": "The training sergeant develops an annual training calendar based entirely on personal judgment and the commanding officer's preferences. No members are surveyed and no feedback is requested. Which action does PG 202-21 require?",
     "choices": [
-      "Frequently survey command members for topics and request feedback.",
-      "Rely only on the commanding officer’s annual evaluation.",
-      "Use only training topics selected by the operations coordinator.",
-      "Wait for formal complaints before identifying training needs."
+      "Rely exclusively on the commanding officer's annual evaluation.",
+      "Wait until a formal complaint identifies a training deficiency.",
+      "Frequently survey command members for training topics and request their feedback regarding training.",
+      "Use only topics selected by the Operations Coordinator."
     ],
-    "correct": 0,
-    "explanation": "Step 11 requires frequent member surveys and feedback regarding training.",
+    "correct": 2,
+    "explanation": "PG 202-21, step 11, requires the training sergeant to frequently survey members of the command for training topics and request feedback regarding training. This is an ongoing input mechanism and is not replaced by the commanding officer's preferences or by waiting for a formal complaint.",
     "why": [
-      "Correct. Step 11 requires frequent member surveys and feedback regarding training.",
-      "Incorrect. The procedure requires ongoing member feedback, not only an annual evaluation.",
-      "Incorrect. The operations coordinator does not replace direct member surveys.",
-      "Incorrect. Training needs are identified proactively, not only after complaints."
+      "Incorrect. The procedure requires direct member input in addition to command direction, not an exclusive annual evaluation.",
+      "Incorrect. Training needs are identified proactively through frequent surveys and feedback, not only after complaints.",
+      "Correct. It states the two member-engagement actions and the required frequency.",
+      "Incorrect. The Operations Coordinator does not replace the required member surveys and feedback."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Training Sergeant scenario verified against official current public PG 202-21; replaces Administrative Quality of Life Officer duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 2, step 11."
   },
   {
     "id": "pg20206-08",
-    "source": "PG 202-21 · effective 11/16/22 · I.O.112 · step 12",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=10",
-    "topic": "Administrative quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "A new Department order affects procedures in your command. What must the training sergeant do with relevant FINEST messages and directives?",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=39",
+    "topic": "Current Orders and directives: review and dissemination",
+    "difficulty": "Expert",
+    "prompt": "A new Interim Order affects a procedure used by command members. The training sergeant reads the order but does not tell members, assuming they will find it on FINEST. What does PG 202-21 require?",
     "choices": [
-      "Wait until the next annual training cycle to include the order.",
-      "Check FINEST and Department intranet/internet sources frequently, then relay relevant information through training, announcements, and roll-call instruction.",
-      "Tell members to rely on informal briefings rather than reviewing the order.",
-      "Forward the order only to the operations coordinator."
+      "Frequently check Department intranet/internet/FINEST for current Orders, memos, and messages, and relay relevant information through training, announcements, and roll-call instruction; direct members to appropriate websites for the materials.",
+      "Wait until the next scheduled annual training cycle before disseminating the order.",
+      "Forward the order only to the Operations Coordinator and leave dissemination to that officer.",
+      "Tell members to rely on informal briefings rather than directing them to the official material."
     ],
-    "correct": 1,
-    "explanation": "Step 12 requires frequent checks of current orders/messages and dissemination through training and announcements/roll call.",
+    "correct": 0,
+    "explanation": "PG 202-21, step 12(a), requires frequent checks of Department intranet, internet, and FINEST for current Orders, memos, messages, and related materials. Relevant information must be relayed through training, announcements, and roll-call instruction, and members should be directed to appropriate websites to view recent Orders/directives and pertinent videos or messages.",
     "why": [
-      "Incorrect. The information should be relayed promptly, not deferred to the annual cycle.",
-      "Correct. Step 12 requires frequent checks of current orders/messages and dissemination through training and announcements/roll call.",
-      "Incorrect. The procedure directs members to appropriate websites and formal training/announcements.",
-      "Incorrect. The training sergeant must disseminate relevant information to members, not only forward it to one command officer."
+      "Correct. It combines the ongoing review, dissemination methods, and direction to the official resources.",
+      "Incorrect. The procedure requires relevant information to be relayed through ongoing training and announcements, not deferred to an annual cycle.",
+      "Incorrect. The training sergeant has a direct dissemination responsibility to command members.",
+      "Incorrect. The procedure directs members to appropriate websites and requires formal training/announcement dissemination."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Training Sergeant scenario verified against official current public PG 202-21; replaces Administrative Quality of Life Officer duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 2, step 12(a)."
   },
   {
     "id": "pg20206-09",
-    "source": "PG 202-21 · effective 11/16/22 · I.O.112 · TACTICS note after step 14",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=11",
-    "topic": "Administrative quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "A training need is identified, but no suitable generic lesson plan appears on the Training Bureau intranet. What should the training sergeant do?",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=39",
+    "topic": "Training Bureau consultation when no matching generic course exists",
+    "difficulty": "Expert",
+    "prompt": "A training sergeant identifies a command-specific training deficiency and searches the Training Bureau intranet for a generic lesson plan. No course matches the identified need. The sergeant proposes selecting an unrelated TACTICS course to create a record. What should occur under PG 202-21?",
     "choices": [
-      "Ask the operations coordinator to approve a lesson plan.",
-      "Wait until the next borough training coordinator inspection.",
-      "Confer with the Training Bureau for guidance.",
-      "Create an unrelated generic course in TACTICS without consultation."
+      "Select the closest unrelated course in TACTICS and record the training under that course without consultation.",
+      "Wait until the Borough Training Coordinator conducts an inspection before seeking guidance.",
+      "Ask the Operations Coordinator to create a generic course in TACTICS.",
+      "Confer with the Training Bureau and/or check its intranet page to identify current topics and generic lesson plans; if no generic course coincides with the need, confer with the Training Bureau for guidance."
     ],
-    "correct": 2,
-    "explanation": "The note following step 14 directs the training sergeant to confer with the Training Bureau when no generic course matches the identified need.",
+    "correct": 3,
+    "explanation": "PG 202-21, step 13 and the note following step 14, direct the training sergeant to confer with the Training Bureau and/or check its intranet page for current topics and generic lesson plans. If no generic course coinciding with the identified training need can be located, the training sergeant must confer with the Training Bureau for guidance. An unrelated course should not be used simply to create a TACTICS record.",
     "why": [
-      "Incorrect. The operations coordinator is not the designated training resource.",
-      "Incorrect. The need for guidance is immediate and not deferred to an inspection.",
-      "Correct. The note following step 14 directs the training sergeant to confer with the Training Bureau when no generic course matches the identified need.",
-      "Incorrect. The procedure calls for Training Bureau guidance, not an unrelated course."
+      "Incorrect. The procedure calls for Training Bureau guidance rather than misclassifying training under an unrelated course.",
+      "Incorrect. The need for guidance is not deferred until a coordinator inspection.",
+      "Incorrect. The procedure identifies the Training Bureau as the resource for guidance, not the Operations Coordinator.",
+      "Correct. It follows the stated resource search and the required consultation when no matching generic course exists."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Training Sergeant scenario verified against official current public PG 202-21; replaces Administrative Quality of Life Officer duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 2, step 13 and note following step 14."
   },
   {
     "id": "pg20206-10",
-    "source": "PG 202-21 · effective 11/16/22 · I.O.112 · step 16",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=11",
-    "topic": "Administrative quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "The training sergeant will be on vacation and unable to conduct scheduled command training. What must be made available to command supervisors?",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=40",
+    "topic": "Training continuity during training sergeant absence",
+    "difficulty": "Expert",
+    "prompt": "The training sergeant will be out sick for several tours. Supervisors are expected to continue command-level training, but the Training Bureau lesson plans are stored in a location they cannot access. What does PG 202-21 require?",
     "choices": [
-      "Only the training sergeant’s personal notes, after return.",
-      "A list of TACTICS logins without lesson plans.",
-      "No materials; supervisors must cancel training.",
-      "Training Bureau lesson plans, accessible for supervisors to use while the training sergeant is unavailable."
+      "Cancel command-level training until the training sergeant returns.",
+      "Make Training Bureau lesson plans available and accessible to command supervisors so training can continue when the training sergeant is unavailable due to vacation, sick leave, or similar absence.",
+      "Provide supervisors only with TACTICS login instructions and no lesson plans.",
+      "Require each supervisor to create a new lesson plan without access to Training Bureau materials."
     ],
-    "correct": 3,
-    "explanation": "Step 16 requires Training Bureau lesson plans to be available and accessible to supervisors when the training sergeant is unavailable due to vacation, sick leave, etc.",
+    "correct": 1,
+    "explanation": "PG 202-21, step 16, requires the training sergeant to make Training Bureau lesson plans available and accessible to supervisors in the command for training when the training sergeant is unavailable due to vacation, sick leave, etc. The purpose is continuity of training during the absence.",
     "why": [
-      "Incorrect. The materials must be accessible during the absence, not only after return.",
-      "Incorrect. Access to TACTICS alone does not provide the required lesson plans.",
-      "Incorrect. The procedure provides supervisors with lesson plans to continue training.",
-      "Correct. Step 16 requires Training Bureau lesson plans to be available and accessible to supervisors when the training sergeant is unavailable due to vacation, sick leave, etc."
+      "Incorrect. The procedure is designed to allow training to continue during the training sergeant's absence.",
+      "Correct. It identifies the required materials, recipients, and the absence circumstances covered.",
+      "Incorrect. TACTICS access does not replace the requirement to make lesson plans available.",
+      "Incorrect. The procedure directs use of Training Bureau lesson plans rather than requiring supervisors to recreate materials without access."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Training Sergeant scenario verified against official current public PG 202-21; replaces Administrative Quality of Life Officer duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 3, step 16."
   },
   {
     "id": "pg20206-11",
-    "source": "PG 202-21 · effective 11/16/22 · I.O.112 · step 17(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=11",
-    "topic": "Administrative quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "Your command has digital media displays. How should the training sergeant use them?",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=40",
+    "topic": "Digital media displays and advance training notices",
+    "difficulty": "Hard",
+    "prompt": "A command has digital media displays. The training sergeant posts only completed training rosters after each session. Which additional use does PG 202-21 direct?",
     "choices": [
-      "Use them for entertainment when no training is scheduled.",
-      "Post only completed training rosters after each session.",
-      "Use them only for emergency notifications.",
-      "Post relevant training information and general messages, including advance notice of upcoming training topics."
+      "Use the displays only for emergency notifications.",
+      "Use the displays only when a training session is cancelled.",
+      "Post relevant training information and general messages, including advance notice of upcoming training topics to increase member interest.",
+      "Replace all digital messages with paper bulletins even though displays are available."
     ],
-    "correct": 3,
-    "explanation": "Step 17(a) directs use of digital displays for relevant training information/general messages and advance notice to increase interest.",
+    "correct": 2,
+    "explanation": "PG 202-21, step 17(a), directs the training sergeant to use command digital media displays to post relevant training information and general messages, and to provide advance notice of training topics to increase interest. Posting completed rosters alone does not fulfill this broader communication purpose.",
     "why": [
-      "Incorrect. The procedure specifies training information and general messages.",
-      "Incorrect. The displays are used to inform members in advance, not only post completed rosters.",
-      "Incorrect. Their use is broader than emergency notifications.",
-      "Correct. Step 17(a) directs use of digital displays for relevant training information/general messages and advance notice to increase interest."
+      "Incorrect. The procedure's use is broader than emergency notifications.",
+      "Incorrect. The displays are intended for ongoing relevant information, not only cancellations.",
+      "Correct. It includes the general-message function and the specific advance-notice purpose.",
+      "Incorrect. Paper bulletin boards are the alternative when digital media displays are unavailable."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Training Sergeant scenario verified against official current public PG 202-21; replaces Administrative Quality of Life Officer duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 3, step 17(a)-(c)."
   },
   {
     "id": "pg20206-12",
-    "source": "PG 202-21 · effective 11/16/22 · I.O.112 · step 17(b)–(c)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=11",
-    "topic": "Administrative quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "The command has no digital media displays. What must the training sergeant do regarding training information boards?",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=40",
+    "topic": "Training bulletin boards when digital displays are unavailable",
+    "difficulty": "Expert",
+    "prompt": "A command does not have digital media displays. The training sergeant maintains a personal training bulletin board but does not supervise other command bulletin boards or pin maps. What must the training sergeant do under PG 202-21?",
     "choices": [
-      "Maintain only the training sergeant’s personal bulletin board.",
-      "Prepare and maintain training bulletin boards and supervise maintenance of all command bulletin boards and pin maps.",
-      "Remove all pin maps because digital displays are unavailable.",
-      "Leave all bulletin boards to the property clerk."
+      "Prepare and maintain training bulletin boards when digital displays are unavailable and supervise maintenance of all command bulletin boards and pin maps.",
+      "Maintain only the training sergeant's personal board; other boards are the property clerk's responsibility.",
+      "Remove command pin maps because digital displays are unavailable.",
+      "Maintain bulletin boards only when the commanding officer requests a specific notice."
     ],
-    "correct": 1,
-    "explanation": "Step 17(b)–(c) requires bulletin boards when digital displays are unavailable and supervision of all command boards/pin maps.",
+    "correct": 0,
+    "explanation": "PG 202-21, step 17(b)-(c), requires the training sergeant to prepare and maintain training bulletin boards if no digital media displays are available and supervise maintenance of all command bulletin boards and pin maps. The duty is broader than maintaining a single personal board.",
     "why": [
-      "Incorrect. The duty extends to all command bulletin boards and pin maps.",
-      "Correct. Step 17(b)–(c) requires bulletin boards when digital displays are unavailable and supervision of all command boards/pin maps.",
-      "Incorrect. The procedure requires maintaining boards when digital displays are unavailable.",
-      "Incorrect. The training sergeant retains the stated oversight responsibility."
+      "Correct. It states both the fallback bulletin-board requirement and the command-wide maintenance oversight.",
+      "Incorrect. The procedure expressly extends to all command bulletin boards and pin maps.",
+      "Incorrect. The absence of digital displays triggers the bulletin-board alternative; it does not eliminate pin maps.",
+      "Incorrect. The procedure assigns an ongoing responsibility, not one activated only by a specific CO request."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Training Sergeant scenario verified against official current public PG 202-21; replaces Administrative Quality of Life Officer duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 3, step 17(b)-(c)."
   },
   {
     "id": "pg20210-01",
@@ -11663,75 +11663,75 @@
   },
   {
     "id": "pg20206-14",
-    "source": "PG 202-21 · effective 11/16/22 · I.O.112 · step 18(b)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Administrative quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "Which observation is expressly part of a training sergeant’s evaluation of training effectiveness?",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=40",
+    "topic": "Measuring training effectiveness through field and processing observations",
+    "difficulty": "Expert",
+    "prompt": "The training sergeant evaluates a recent training program by reviewing attendance and questioning members at roll call but does not observe members performing their duties. Which additional observation does PG 202-21 require as part of measuring training effectiveness?",
     "choices": [
-      "Observe only members who have received a civilian complaint.",
-      "Observe only members assigned to the training sergeant’s platoon.",
-      "Observe uniformed members in the field, during arrest processing, and while performing administrative tasks.",
-      "Observe members only during roll call."
+      "Observe only members who have received civilian complaints.",
+      "Observe only members assigned to the training sergeant's platoon.",
+      "Observe members only during roll call.",
+      "Observe uniformed members in the field, during arrest processing, and while conducting administrative tasks."
     ],
-    "correct": 2,
-    "explanation": "Step 18(b) identifies all three settings for observing member performance.",
+    "correct": 3,
+    "explanation": "PG 202-21, step 18(b), identifies observation of uniformed members in the field, during arrest processing, and while conducting administrative tasks as part of measuring training effectiveness. Attendance and questioning alone do not cover these required observation settings.",
     "why": [
-      "Incorrect. Observation is routine and not complaint-triggered.",
-      "Incorrect. The training sergeant evaluates members across the command, not only one platoon.",
-      "Correct. Step 18(b) identifies all three settings for observing member performance.",
-      "Incorrect. The evaluation extends beyond roll call."
+      "Incorrect. Observation is part of routine effectiveness measurement and is not limited to complaint cases.",
+      "Incorrect. The training sergeant evaluates performance across the command, not only one platoon.",
+      "Incorrect. The procedure identifies field, arrest-processing, and administrative settings beyond roll call.",
+      "Correct. It includes all three observation settings expressly identified in step 18(b)."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Training Sergeant scenario verified against official current public PG 202-21; replaces Administrative Quality of Life Officer duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 3, step 18(b)."
   },
   {
     "id": "pg20206-15",
-    "source": "PG 202-21 · effective 11/16/22 · I.O.112 · step 18(c)–(d)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Administrative quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "When measuring training effectiveness, which additional factors must the training sergeant consider?",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=40",
+    "topic": "Training effectiveness: member interactions and document review",
+    "difficulty": "Expert",
+    "prompt": "The training sergeant observes members in the field and during arrest processing but does not evaluate interactions with the public or review their reports. Which additional measures are expressly included in PG 202-21?",
     "choices": [
-      "Only complaints received by the desk officer.",
-      "Member interactions with the public and other involved persons, and review of forms and reports prepared by command members.",
-      "Only member punctuality and uniform appearance.",
-      "Only arrest totals and summons counts."
+      "Review only arrest totals and summons counts.",
+      "Observe member interactions with the general public and with prisoners, suspects, witnesses, victims, and other Department members, and review forms and reports prepared by command members.",
+      "Review only complaints made against members and disregard routine reports.",
+      "Observe only interactions with supervisors and review only training attendance records."
     ],
     "correct": 1,
-    "explanation": "Step 18(c)–(d) requires observing interactions with the public, prisoners, suspects, witnesses, victims, and Department members, and reviewing forms/reports.",
+    "explanation": "PG 202-21, step 18(c)-(d), requires the training sergeant to observe member interactions with the general public and with prisoners, suspects, witnesses, victims, and other Department members, and to review forms and reports prepared by command members. These measures complement field and arrest-processing observations.",
     "why": [
-      "Incorrect. Complaints are not the sole basis for evaluation; the procedure calls for broader observation and report review.",
-      "Correct. Step 18(c)–(d) requires observing interactions with the public, prisoners, suspects, witnesses, victims, and Department members, and reviewing forms/reports.",
-      "Incorrect. The step evaluates conduct and work quality, not only attendance or appearance.",
-      "Incorrect. Arrest and summons totals alone are not the listed measures."
+      "Incorrect. Arrest and summons totals are not the measures identified in step 18(c)-(d).",
+      "Correct. It includes the listed interaction groups and the separate review of members' forms and reports.",
+      "Incorrect. The procedure calls for broader interaction observation and review of forms/reports, not complaint-only review.",
+      "Incorrect. The specified interactions extend beyond supervisors, and report review is broader than training attendance."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Training Sergeant scenario verified against official current public PG 202-21; replaces Administrative Quality of Life Officer duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 3, step 18(c)-(d)."
   },
   {
     "id": "pg20206-16",
-    "source": "PG 202-21 · effective 11/16/22 · I.O.112 · step 19",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Administrative quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "What ongoing resource must the training sergeant maintain for command members?",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=40",
+    "topic": "Command library maintenance",
+    "difficulty": "Hard",
+    "prompt": "The training sergeant maintains digital training resources but has allowed the command library to become disorganized and unavailable to members. Which separate responsibility remains under PG 202-21?",
     "choices": [
-      "The command library.",
-      "The desk officer’s Telephone Record.",
-      "The operations coordinator’s personnel schedule.",
-      "The property clerk’s voucher archive."
+      "Transfer all library maintenance to the property clerk.",
+      "Maintain the library only during the first platoon.",
+      "Maintain the command library.",
+      "Maintain only the training sergeant's personal collection of lesson plans."
     ],
-    "correct": 0,
-    "explanation": "Step 19 requires the training sergeant to maintain the command library.",
+    "correct": 2,
+    "explanation": "PG 202-21, step 19, separately requires the training sergeant to maintain the command library. Maintaining digital training resources or lesson plans does not replace this command-library responsibility.",
     "why": [
-      "Correct. Step 19 requires the training sergeant to maintain the command library.",
-      "Incorrect. The Telephone Record is maintained by the desk officer.",
-      "Incorrect. The personnel schedule is not the training sergeant’s library responsibility.",
-      "Incorrect. The voucher archive is a property record, not the command library."
+      "Incorrect. The procedure assigns this duty to the training sergeant, not the property clerk.",
+      "Incorrect. Step 19 does not limit the duty to the first platoon.",
+      "Correct. Step 19 expressly assigns maintenance of the command library to the training sergeant.",
+      "Incorrect. The requirement concerns the command library, not only the training sergeant's personal materials."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Training Sergeant scenario verified against official current public PG 202-21, page 3; replaces Administrative Quality of Life Officer duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 3, step 19."
   },
   {
     "id": "pg20227-10",
