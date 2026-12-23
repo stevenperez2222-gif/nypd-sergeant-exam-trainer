@@ -16479,10 +16479,10 @@
     "correct": 1,
     "explanation": "PG 218-01 requires an Activity Log entry, desk-officer notification, and Property Clerk Invoice Worksheet.",
     "why": [
-      "Incorrect. Prepare only a handwritten memo for the commanding officer. is not the rule in PG 218-01; the procedure requires Enter circumstances and description in the digital Activity Log, notify the desk officer, and prepare a Property Clerk Invoice Worksheet..",
-      "Correct. PG 218-01 requires an Activity Log entry, desk-officer notification, and Property Clerk Invoice Worksheet.",
-      "Incorrect. Notify the complainant but make no Activity Log entry. is not the rule in PG 218-01; the procedure requires Enter circumstances and description in the digital Activity Log, notify the desk officer, and prepare a Property Clerk Invoice Worksheet..",
-      "Incorrect. Prepare a parking summons and retain property at the scene. is not the rule in PG 218-01; the procedure requires Enter circumstances and description in the digital Activity Log, notify the desk officer, and prepare a Property Clerk Invoice Worksheet.."
+      "Incorrect. A handwritten memo does not replace the digital Activity Log entry, desk-officer notification, and Property Clerk Invoice Worksheet required when taking property into custody.",
+      "Correct. PG 218-01 requires the member to document the circumstances and property description in the digital Activity Log, notify the desk officer, and prepare the Property Clerk Invoice Worksheet, subject to any special procedure.",
+      "Incorrect. Notifying a complainant alone omits the member's Activity Log entry, desk-officer notification, and invoice worksheet.",
+      "Incorrect. A parking summons is unrelated to property custody and does not satisfy the required documentation."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 218-01; effective revision checked."
@@ -16503,10 +16503,10 @@
     "correct": 2,
     "explanation": "PG 218-01 directs notification to the desk officer so authorized tow/rotation tow can be requested.",
     "why": [
-      "Incorrect. Leave the vehicle at the scene until the owner returns. is not the rule in PG 218-01; the procedure requires Inform the desk officer so an authorized tow or rotation tow may be requested, as appropriate..",
-      "Incorrect. Cancel the stolen-vehicle alarm immediately regardless of storage. is not the rule in PG 218-01; the procedure requires Inform the desk officer so an authorized tow or rotation tow may be requested, as appropriate..",
-      "Correct. PG 218-01 directs notification to the desk officer so authorized tow/rotation tow can be requested.",
-      "Incorrect. Prepare a parking summons instead of notifying the desk officer. is not the rule in PG 218-01; the procedure requires Inform the desk officer so an authorized tow or rotation tow may be requested, as appropriate.."
+      "Incorrect. Leaving an undrivable vehicle at the scene without arranging authorized removal fails to address the vehicle's custody and storage.",
+      "Incorrect. Alarm cancellation is governed by a separate timing rule; it does not replace notification to the desk officer to arrange authorized towing.",
+      "Correct. The desk officer must be informed so an authorized tow or rotation tow can be requested, as appropriate, for a vehicle that cannot be driven.",
+      "Incorrect. A parking summons does not arrange the authorized tow or document the custody of the vehicle."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 218-01; effective revision checked."
@@ -16527,10 +16527,10 @@
     "correct": 3,
     "explanation": "PG 218-01 limits cancellation to after owner possession or removal to the specified storage facility.",
     "why": [
-      "Incorrect. Immediately after the member locates the vehicle. is not the rule in PG 218-01; the procedure requires Only after the owner takes possession or the vehicle has been removed to the Property Clerk facility or rotation tow storage facility..",
-      "Incorrect. As soon as the desk officer is notified, even if the vehicle remains at scene. is not the rule in PG 218-01; the procedure requires Only after the owner takes possession or the vehicle has been removed to the Property Clerk facility or rotation tow storage facility..",
-      "Incorrect. Only after the vehicle is sold at auction. is not the rule in PG 218-01; the procedure requires Only after the owner takes possession or the vehicle has been removed to the Property Clerk facility or rotation tow storage facility..",
-      "Correct. PG 218-01 limits cancellation to after owner possession or removal to the specified storage facility."
+      "Incorrect. Locating the vehicle does not permit immediate cancellation; the vehicle must first be returned to the owner or removed to the specified storage facility.",
+      "Incorrect. Desk-officer notification alone is not the trigger for alarm cancellation while the vehicle remains at the scene.",
+      "Incorrect. The procedure does not require waiting for an auction; cancellation is permitted after owner possession or removal to the specified storage facility.",
+      "Correct. PG 218-01 permits cancellation only after the owner takes possession or the vehicle has been removed to the Property Clerk facility or rotation tow storage facility."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 218-01; effective revision checked."
@@ -16551,10 +16551,10 @@
     "correct": 0,
     "explanation": "PG 218-01 directs notification of the Stolen Property Inquiry Unit to cancel or transmit an alarm as necessary.",
     "why": [
-      "Correct. PG 218-01 directs notification of the Stolen Property Inquiry Unit to cancel or transmit an alarm as necessary.",
-      "Incorrect. Uniform Exams & Promotions Unit. is not the rule in PG 218-01; the procedure requires Stolen Property Inquiry Unit..",
-      "Incorrect. Citywide Event Planning and Coordination Section. is not the rule in PG 218-01; the procedure requires Stolen Property Inquiry Unit..",
-      "Incorrect. Probationary Monitoring Unit. is not the rule in PG 218-01; the procedure requires Stolen Property Inquiry Unit.."
+      "Correct. The Stolen Property Inquiry Unit is the unit identified for notification to cancel or transmit an alarm as necessary.",
+      "Incorrect. Uniform Exams & Promotions Unit handles examination and promotion matters, not stolen-property alarms.",
+      "Incorrect. Citywide Event Planning and Coordination Section handles event coordination, not stolen-property alarm processing.",
+      "Incorrect. Probationary Monitoring Unit handles probationary monitoring, not stolen-property alarm processing."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 218-01; effective revision checked."
@@ -16575,10 +16575,10 @@
     "correct": 1,
     "explanation": "PG 218-01 directs delivery of the property and completed worksheet to the desk officer of the command of record.",
     "why": [
-      "Incorrect. Directly to the District Attorney without notifying the command. is not the rule in PG 218-01; the procedure requires To the desk officer of the command of record..",
-      "Correct. PG 218-01 directs delivery of the property and completed worksheet to the desk officer of the command of record.",
-      "Incorrect. To the member's personal command regardless of command of record. is not the rule in PG 218-01; the procedure requires To the desk officer of the command of record..",
-      "Incorrect. To the Command Discipline Review Panel. is not the rule in PG 218-01; the procedure requires To the desk officer of the command of record.."
+      "Incorrect. The property and completed worksheet must be delivered through the command of record; direct delivery to the District Attorney bypasses the required desk-officer handoff.",
+      "Correct. PG 218-01 directs delivery of the property and completed Property Clerk Invoice Worksheet to the desk officer of the command of record.",
+      "Incorrect. The member's personal command is not automatically the command of record; the procedure identifies the command of record as the delivery point.",
+      "Incorrect. The Command Discipline Review Panel has no role in property custody or invoice delivery."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 218-01; effective revision checked."
