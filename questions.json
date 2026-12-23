@@ -7123,27 +7123,27 @@
   },
   {
     "id": "pg20228-03",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 5",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=48",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "During your desk officer tour, what is your responsibility regarding the base radio?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 2, 5, 20",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Base radio and command responsibility",
+    "difficulty": "Hard",
+    "prompt": "A desk officer is handling prisoner processing when the base radio broadcasts a developing incident. The Sergeant assumes the patrol supervisor is monitoring the radio and continues paperwork. An unusual arrest is then reported, requiring the CO's personal attention. Which statement best identifies the desk officer's separate obligations?",
     "choices": [
-      "Operate and monitor the base radio.",
-      "Monitor it only when the patrol supervisor is off radio.",
-      "Monitor it only during roll call.",
-      "Assign the switchboard operator to monitor it."
+      "Remain responsible for command police operations, operate and monitor the base radio, and notify the CO of the unusual arrest or other important matter requiring personal attention.",
+      "Delegate radio monitoring to the arrest processing officer and notify the CO only if the patrol supervisor requests it.",
+      "Leave the radio audible, then report the unusual arrest only in the end-of-tour Command Log.",
+      "Transfer command responsibility to the Operations Coordinator and notify the dispatcher rather than the CO."
     ],
     "correct": 0,
-    "explanation": "202-18, 5, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Operate and monitor the base radio.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "explanation": "Step 2 assigns responsibility for all police operations within the command during the tour. Step 5 separately requires operation and monitoring of the base radio. Step 20 requires notification to the CO of important matters, including unusual arrests or conditions requiring personal attention.",
     "why": [
-      "Correct. Step 5 directs the desk officer to operate and monitor the base radio.",
-      "Incorrect. The duty is not conditional on the patrol supervisor’s radio status.",
-      "Incorrect. The duty continues throughout the tour.",
-      "Incorrect. The procedure assigns this duty to the desk officer."
+      "Correct. It preserves the three distinct responsibilities: command-wide operational responsibility, active base-radio operation/monitoring, and direct CO notification.",
+      "Incorrect. The procedure assigns the radio duty to the desk officer and does not make CO notification dependent on a patrol supervisor's request.",
+      "Incorrect. Leaving the radio audible is not the same as operating and monitoring it, and the CO notification is not deferred to the end-of-tour entry.",
+      "Incorrect. The procedure does not transfer overall desk-officer responsibility to the Operations Coordinator or substitute dispatcher notification for CO notification."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official PG 202-18; replaces lieutenant-role memorization."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against official current PG 202-18 (effective 06/02/26, R.O.48), steps 2, 5, 20. Tests linked supervisory responsibilities and distinguishes related records, recipients, and timing."
   },
   {
     "id": "pg20228-04",
@@ -7171,27 +7171,27 @@
   },
   {
     "id": "pg20228-05",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 10",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=48",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "A member is unaccounted for at the start of tour. What must you do as desk officer?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 10–10(a)",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Unaccounted-for member and escalation",
+    "difficulty": "Hard",
+    "prompt": "At the start of the tour, Officer Bennett is not at the assigned post and cannot be located during initial checks. The desk officer records the absence but decides to wait two hours before taking further action because A.G. 324-17 may apply. What is the correct response?",
     "choices": [
-      "Notify only the operations coordinator and wait for the next platoon.",
-      "Conduct an immediate investigation; if the member remains unaccounted for after two hours, comply with A.G. 324-17.",
-      "Wait two hours before beginning any inquiry.",
-      "Record the absence but take no further action until the member calls."
+      "Begin an immediate investigation to locate the member; if the member remains unaccounted for after two hours, comply with A.G. 324-17.",
+      "Wait two hours before beginning an investigation, then notify the CO only if the member has not called.",
+      "Treat the absence as an Interrupted Patrol Log matter only and defer investigation to the next desk officer.",
+      "Immediately classify the member as AWOL and complete A.G. 324-17 without first investigating."
     ],
-    "correct": 1,
-    "explanation": "202-18, 10, assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Conduct an immediate investigation; if the member remains unaccounted for after two hours, comply with A.G. 324-17.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 0,
+    "explanation": "Step 10 requires an immediate investigation when a member is unaccounted for at the start of tour. Step 10(a) adds compliance with A.G. 324-17 if the member remains unaccounted for after two hours. The two-hour point is the trigger for the additional procedure, not a waiting period before investigating.",
     "why": [
-      "Incorrect. Operations Coordinator notification alone does not satisfy the immediate-investigation requirement.",
-      "Correct. Step 10 requires an immediate investigation and compliance with A.G. 324-17 if the member remains unaccounted for after two hours.",
-      "Incorrect. The investigation begins immediately; two hours is the threshold for the additional AG procedure.",
-      "Incorrect. A Command Log entry does not replace the required investigation."
+      "Correct. It applies the immediate-investigation requirement and the separate two-hour escalation threshold in the proper order.",
+      "Incorrect. It reverses the sequence: the investigation begins immediately, not after two hours.",
+      "Incorrect. A log entry does not replace the immediate investigation, and the matter cannot simply be deferred to the next tour.",
+      "Incorrect. The procedure calls for immediate investigation first and only directs compliance with A.G. 324-17 if the member remains unaccounted for after two hours."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official PG 202-18; replaces lieutenant-role memorization."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against official current PG 202-18 (effective 06/02/26, R.O.48), steps 10–10(a). Tests linked supervisory responsibilities and distinguishes related records, recipients, and timing."
   },
   {
     "id": "pg20228-06",
@@ -7339,27 +7339,27 @@
   },
   {
     "id": "pg20228-09",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 14(e)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=48",
-    "topic": "Duties and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "How must the desk officer supervise the arrest processing officer?",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 14(e)–(e)(1)",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Arrest processing officer supervision",
+    "difficulty": "Hard",
+    "prompt": "The arrest processing area is busy, and the Operations Coordinator tells the desk officer that the arrest processing officer is already being supervised. The desk officer observes several prisoners waiting, some for an extended period. What must the desk officer do?",
     "choices": [
-      "Directly supervise in conjunction with the operations coordinator, monitor processing, and periodically inspect the area, prisoner count, and time in command.",
-      "Leave all supervision to the operations coordinator.",
-      "Supervise only when the arrest processing officer requests help.",
-      "Review paperwork only after the prisoner is transferred to court."
+      "Leave all oversight to the Operations Coordinator and review completed arrest paperwork at tour end.",
+      "Directly supervise the arrest processing officer in conjunction with the Operations Coordinator, monitor processing, and periodically inspect the area to ascertain the number of prisoners on hand and their length of time in the command.",
+      "Inspect the area only when a prisoner complains or the Operations Coordinator requests assistance.",
+      "Transfer supervision to the patrol supervisor and record only the total prisoner count in the Command Log."
     ],
-    "correct": 0,
-    "explanation": "202-18, 14(e), assigns the desk officer/patrol supervisor responsibility for the action described in the correct choice: “Directly supervise in conjunction with the operations coordinator, monitor processing, and periodically inspect the area, prisoner count, and time in command.” The key supervisory point is to perform the specified action and not substitute a different member, record, or timing requirement.",
+    "correct": 1,
+    "explanation": "Step 14(e) requires the desk officer to directly supervise the arrest processing officer in conjunction with the Operations Coordinator and monitor arrest processing. Step 14(e)(1) requires periodic inspection to ascertain the number of prisoners on hand and the length of time each has been in the command.",
     "why": [
-      "Correct. Step 14(e) assigns direct desk-officer supervision in conjunction with the operations coordinator and requires monitoring and periodic inspection.",
-      "Incorrect. The procedure assigns shared supervisory responsibility.",
-      "Incorrect. Supervision is routine, not request-triggered.",
-      "Incorrect. The desk officer monitors processing while prisoners are in the command."
+      "Incorrect. Supervision is shared with the Operations Coordinator, not transferred entirely to that coordinator; monitoring continues during the tour.",
+      "Correct. It states the shared direct-supervision responsibility and the two specific facts to ascertain during periodic inspections.",
+      "Incorrect. Inspections are periodic supervisory checks, not complaint-triggered or dependent on a request.",
+      "Incorrect. The procedure does not transfer supervision to the patrol supervisor, and the check includes length of time in command, not just a total count."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Sergeant/desk-officer scenario verified against current official PG 202-18; replaces lieutenant-role memorization."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against official current PG 202-18 (effective 06/02/26, R.O.48), steps 14(e)–(e)(1). Tests linked supervisory responsibilities and distinguishes related records, recipients, and timing."
   },
   {
     "id": "pg20228-10",
@@ -11275,51 +11275,51 @@
   },
   {
     "id": "pg20218-14",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · step 16",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 16–17(b)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer",
-    "difficulty": "Medium",
-    "prompt": "How often must the desk officer visit all areas of the command facility?",
+    "topic": "Facility, privacy, parking, and accessibility inspections",
+    "difficulty": "Hard",
+    "prompt": "During the tour, Sgt. Williams conducts the required command-facility and surrounding-area inspections. The Sergeant discovers a locker-room partition defect that allows outside visual access, an obstructed ADA-accessible path, and an NYPD vehicle parked across a pedestrian ramp. Which response best follows PG 202-18?",
     "choices": [
-      "Only at the beginning of each month.",
-      "At least once each tour.",
-      "Only when a complaint is received.",
-      "At least once each week."
+      "Take immediate corrective action for the privacy defect when circumstances dictate, ensure public and ADA-accessible paths are clear of obstacles, address the improperly parked Department vehicle, and document the step 17 inspection and corrective action in the Command Log.",
+      "Record all three conditions in the Command Log and defer corrective action to the next tour because the inspections are informational.",
+      "Notify only the CO; the desk officer is not responsible for corrective action or parking issues.",
+      "Correct the locker-room defect but leave the accessible path and vehicle issue to the property clerk because step 16 covers only the interior."
     ],
-    "correct": 1,
-    "explanation": "Step 16 requires visiting all areas of the command facility at least once each tour.",
+    "correct": 0,
+    "explanation": "Step 16 requires a tour visit to all command-facility areas, including personal checks of restrooms and locker rooms for structural defects permitting outside visual access and immediate corrective action when circumstances dictate. Step 17 requires inspection of parking facilities and nearby streets/sidewalks for illegal Department or restricted-permit vehicle parking and equipment violations, and ensuring public/ADA-accessible areas are clear. Step 17(b) requires Command Log documentation of the inspection and corrective action.",
     "why": [
-      "Incorrect. Monthly visits are less frequent than required.",
-      "Correct. This is the minimum frequency.",
-      "Incorrect. The visits are routine, not complaint-triggered.",
-      "Incorrect. Weekly visits are less frequent than required."
+      "Correct. It distinguishes the privacy-related corrective response from the broader parking/accessibility inspection and required Command Log documentation.",
+      "Incorrect. The procedure calls for immediate corrective action for the specified privacy defect when circumstances dictate; the other inspection duties are not merely informational.",
+      "Incorrect. These are desk-officer inspection duties; the procedure does not replace them with a notification-only response to the CO.",
+      "Incorrect. Step 17 expressly covers surrounding parking, streets/sidewalks, and accessible paths; these duties are not assigned to the property clerk."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified and updated against official NYPD PG 202-18, effective 06/02/26, R.O.48. Desk officer is a uniformed Sergeant or above; includes direct CO notification under step 20 and Operations Coordinator notification under step 6(d)."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against official current PG 202-18 (effective 06/02/26, R.O.48), steps 16–17(b). Tests linked supervisory responsibilities and distinguishes related records, recipients, and timing."
   },
   {
     "id": "pg20218-15",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · step 18",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 18, 41",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer",
-    "difficulty": "Medium",
-    "prompt": "When a post change occurs, what notifications are required?",
+    "topic": "Post changes, notifications, and platoon turnover",
+    "difficulty": "Hard",
+    "prompt": "A member returns from court and is reassigned to a fixed post. The desk officer updates CPR System Roll Call and the Command Log but does not notify the telephone switchboard operator or patrol supervisor. The incoming platoon is due to begin shortly. What remains to be done?",
     "choices": [
-      "No notification is required if the member remains in the same command.",
-      "Notify only the radio dispatcher if an arrest occurs.",
-      "Notify the telephone switchboard operator of all post changes and notify the patrol supervisor when members return from court or other details are reassigned.",
-      "Notify only the commanding officer at the end of the month."
+      "Notify the communications dispatcher only; the CPR and Command Log entries eliminate the need for any other notification.",
+      "Notify the telephone switchboard operator of the post change, notify the patrol supervisor because the member is returning from court and being reassigned, and ensure required CPR System Roll Call changes are made before the incoming platoon starts.",
+      "Notify the CO and leave all CPR changes for the incoming desk officer because the reassignment occurred during the prior tour.",
+      "Notify the patrol supervisor only; the switchboard operator is notified only when a member is assigned to a new command."
     ],
-    "correct": 2,
-    "explanation": "Step 18 requires notification to the switchboard operator of all post changes and to the patrol supervisor regarding reassignment of members returning from court or details.",
+    "correct": 1,
+    "explanation": "Step 18 requires recording post adjustments/changes in CPR System Roll Call and the Command Log as they occur, notifying the telephone switchboard operator of all post changes, and notifying the patrol supervisor when members returning from court or other details are reassigned. Step 41 requires required CPR System Roll Call entries and changes before the incoming platoon starts.",
     "why": [
-      "Incorrect. The procedure requires notification for post changes.",
-      "Incorrect. The notification is not limited to arrests.",
-      "Correct. Both notifications are included.",
-      "Incorrect. Notification is not deferred until month end."
+      "Incorrect. The dispatcher is not the specified recipient for these post-change notifications, and the two record entries do not replace the switchboard-operator and patrol-supervisor notifications.",
+      "Correct. It includes both specific notifications and the deadline for completing CPR changes before the incoming platoon begins.",
+      "Incorrect. The procedure does not defer required changes to the incoming desk officer or replace the specified notifications with CO notification.",
+      "Incorrect. Step 18 requires the switchboard operator to be notified of all post changes, not only changes involving a new command."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified and updated against official NYPD PG 202-18, effective 06/02/26, R.O.48. Desk officer is a uniformed Sergeant or above; includes direct CO notification under step 20 and Operations Coordinator notification under step 6(d)."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against official current PG 202-18 (effective 06/02/26, R.O.48), steps 18, 41. Tests linked supervisory responsibilities and distinguishes related records, recipients, and timing."
   },
   {
     "id": "pg20218-16",
@@ -11371,27 +11371,27 @@
   },
   {
     "id": "pg20218-18",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · step 21",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 21–21(a), 26",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Desk officer",
-    "difficulty": "Medium",
-    "prompt": "What must the desk officer do when an Automatic Vehicle Location device is not functioning?",
+    "topic": "AVL malfunction, ITB notification, and Telephone Record",
+    "difficulty": "Hard",
+    "prompt": "An RMP reports that its Automatic Vehicle Location device has stopped functioning. The desk officer contacts the ITB Service Desk and follows the instructions provided. The desk officer then makes a Command Log entry but no other record or notification. Which additional actions are required?",
     "choices": [
-      "Notify the ITB Service Desk, follow its instructions, make a Telephone Record entry, and inform the patrol supervisor.",
-      "Notify only the vehicle operator.",
-      "Wait until the next tour to report the failure.",
-      "Remove the vehicle from service immediately without further notification."
+      "Enter the ITB notification in the Telephone Record and inform the patrol supervisor; the desk officer must also maintain the Telephone Record.",
+      "Notify Fleet Services Division, Fuel Control and enter the defect in the Daily Vehicle Assignment Sheet.",
+      "Notify the communications dispatcher and enter the incident in the Interrupted Patrol Log; no further notification is necessary.",
+      "Notify the CO only if the ITB Service Desk cannot repair the device remotely."
     ],
     "correct": 0,
-    "explanation": "Step 21 requires notification to the ITB Service Desk, following its instructions, making a Telephone Record entry, and informing the patrol supervisor.",
+    "explanation": "Step 21 requires the desk officer to notify the ITB Service Desk about any non-functioning AVL device and follow its instructions. Step 21(a) separately requires a Telephone Record entry regarding the notification and informing the patrol supervisor. Step 26 requires maintaining the Telephone Record.",
     "why": [
-      "Correct. This includes all required notifications and documentation.",
-      "Incorrect. The patrol supervisor must also be informed.",
-      "Incorrect. The failure must be reported, not deferred.",
-      "Incorrect. The procedure requires ITB guidance and additional notifications."
+      "Correct. It identifies both follow-up actions specifically required after ITB notification and recognizes the separate duty to maintain the Telephone Record.",
+      "Incorrect. Fleet Services Division, Fuel Control is designated for defective gas-pumping equipment under step 40, not AVL malfunctions.",
+      "Incorrect. The Interrupted Patrol Log tracks members entering the command; it is not the specified record for an AVL/ITB notification.",
+      "Incorrect. Step 21 requires ITB notification for any non-functioning AVL device and does not make the Telephone Record and patrol-supervisor notification conditional on repair failure."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified and updated against official NYPD PG 202-18, effective 06/02/26, R.O.48. Desk officer is a uniformed Sergeant or above; includes direct CO notification under step 20 and Operations Coordinator notification under step 6(d)."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and checked against official current PG 202-18 (effective 06/02/26, R.O.48), steps 21–21(a), 26. Tests linked supervisory responsibilities and distinguishes related records, recipients, and timing."
   },
   {
     "id": "pg20218-19",
