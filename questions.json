@@ -12361,123 +12361,123 @@
   },
   {
     "id": "ag305-08-007",
-    "source": "AG 305-08 · effective 01/06/26 · step 1",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Uniforms and equipment",
-    "difficulty": "Easy",
-    "prompt": "A newly assigned patrol officer has not completed Department training for a less-lethal device. What does AG 305-08 require before the officer carries that device?",
+    "source": "AG 305-08 · effective 01/06/26 · R.O. 3",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=100",
+    "topic": "Department training prerequisite for firearms, BWC, and less-lethal devices",
+    "difficulty": "Expert",
+    "prompt": "At roll call, a newly assigned officer has a Department-issued CEW and BWC but has not completed Department training for the CEW. The officer says issuance alone authorizes carrying all assigned equipment. What does AG 305-08 require?",
     "choices": [
-      "The officer may carry it after receiving a briefing from a partner.",
-      "The officer may carry it if the desk officer approves verbally.",
-      "The officer may carry it after completing one tour of patrol.",
-      "The officer must be properly trained by the Department."
+      "A Department-issued device may be carried immediately, with training completed before the end of the tour.",
+      "Only firearms require Department training; BWC and less-lethal devices may be carried without training.",
+      "Firearms, BWC, and less-lethal devices may be carried only when the member is properly trained by the Department; issuance alone does not satisfy the training prerequisite.",
+      "A supervisor may waive the Department training requirement by approving the assignment at roll call."
     ],
-    "correct": 3,
-    "explanation": "AG 305-08 states firearms, body-worn cameras, and less-lethal devices are carried only when the member is properly trained by the Department.",
+    "correct": 2,
+    "explanation": "AG 305-08, step 1, states that firearms, BWC, and less-lethal devices (including batons and CEWs) will only be carried when a member is properly trained by the Department. The fact that a device has been issued does not replace the training prerequisite, and the procedure does not provide a roll-call waiver.",
     "why": [
-      "Incorrect. A partner briefing is not a substitute for Department training.",
-      "Incorrect. Verbal approval does not replace training.",
-      "Incorrect. Completing a tour does not establish qualification.",
-      "Correct. AG 305-08 states firearms, body-worn cameras, and less-lethal devices are carried only when the member is properly trained by the Department."
+      "Incorrect. The procedure does not authorize carrying the device first and completing training later.",
+      "Incorrect. Step 1 expressly includes BWC and less-lethal devices as well as firearms.",
+      "Correct. It applies the training prerequisite to all three listed equipment categories and rejects issuance as a substitute for qualification.",
+      "Incorrect. The procedure requires proper Department training and does not provide a supervisor waiver."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 305-08; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 1, step 1."
   },
   {
     "id": "ag305-08-008",
-    "source": "AG 305-08 · effective 01/06/26 · step 3",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Uniforms and equipment",
-    "difficulty": "Easy",
-    "prompt": "During roll call, a sergeant notices an officer's assigned Department smartphone is not charged. Which equipment requirement applies?",
+    "source": "AG 305-08 · effective 01/06/26 · R.O. 3",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=100",
+    "topic": "Assigned Department smartphone: charged and carried",
+    "difficulty": "Hard",
+    "prompt": "An officer reports for uniformed patrol with a portable radio and a personal smartphone, but the assigned Department smartphone is uncharged. The officer argues that the radio and personal phone provide equivalent communications. What does AG 305-08 require?",
     "choices": [
-      "The smartphone is required only when the officer is assigned to a vehicle.",
-      "A personal phone may replace the assigned phone for the tour.",
-      "The assigned Department smartphone must be charged.",
-      "The phone may remain uncharged if the officer has a portable radio."
+      "Carry the assigned Department smartphone charged; a personal phone or portable radio does not replace the listed equipment.",
+      "A personal smartphone may replace the Department smartphone whenever it is fully charged.",
+      "The Department smartphone is required only when the officer is assigned to an RMP.",
+      "The officer may leave the Department smartphone uncharged if the portable radio is functioning."
     ],
-    "correct": 2,
-    "explanation": "AG 305-08 lists the assigned Department smartphone, charged, as equipment to be carried on the person.",
+    "correct": 0,
+    "explanation": "AG 305-08, step 3, lists the assigned Department smartphone, charged, among the equipment carried on the person. The procedure does not create a substitution exception for a personal phone or portable radio, and the requirement is not limited to vehicle assignments.",
     "why": [
-      "Incorrect. The requirement is not limited to vehicle assignments.",
-      "Incorrect. A personal phone is not identified as a substitute.",
-      "Correct. AG 305-08 lists the assigned Department smartphone, charged, as equipment to be carried on the person.",
-      "Incorrect. The portable radio does not replace the smartphone requirement."
+      "Correct. It states both the assigned-device requirement and the required charged condition.",
+      "Incorrect. The procedure identifies the assigned Department smartphone; a personal device is not listed as a substitute.",
+      "Incorrect. The smartphone is listed as equipment on person for uniformed patrol members, not only RMP assignments.",
+      "Incorrect. The portable radio does not replace the separate charged-smartphone requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 305-08; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 1, step 3."
   },
   {
     "id": "ag305-08-009",
-    "source": "AG 305-08 · effective 01/06/26 · steps 6-8",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Uniforms and equipment",
-    "difficulty": "Medium",
-    "prompt": "A patrol officer reports without Right to Know Business Cards. Which statement best reflects AG 305-08?",
+    "source": "AG 305-08 · effective 01/06/26 · R.O. 3",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=100",
+    "topic": "Right to Know Business Cards: both versions carried on person",
+    "difficulty": "Expert",
+    "prompt": "A uniformed patrol officer carries several copies of RIGHT TO KNOW BUSINESS CARDS (PD142-012) but none of the RIGHT TO KNOW BUSINESS CARDS – GENERAL (PD142-013). The officer says the two cards contain similar information and one type is enough. Which direction is correct?",
     "choices": [
-      "Only supervisors are required to carry the cards.",
-      "An appropriate amount of both types of Right to Know Business Cards is required equipment.",
-      "The cards are required only when conducting an arrest.",
-      "The cards may be kept at the command rather than carried."
+      "Carry either type, at the officer's discretion, because only one version is required.",
+      "Keep both types at the command and retrieve them only when an arrest is made.",
+      "Only supervisors must carry both types; patrol officers carry neither.",
+      "Carry an appropriate amount of both card types on the person; one type does not replace the other."
     ],
-    "correct": 1,
-    "explanation": "AG 305-08 requires an appropriate amount of both RIGHT TO KNOW BUSINESS CARDS (PD142-012) and RIGHT TO KNOW BUSINESS CARDS - GENERAL (PD142-013).",
+    "correct": 3,
+    "explanation": "AG 305-08, step 6, requires an appropriate amount of both RIGHT TO KNOW BUSINESS CARDS (PD142-012) and RIGHT TO KNOW BUSINESS CARDS – GENERAL (PD142-013). The procedure lists them as equipment on person, so carrying only one type or storing both at the command is insufficient.",
     "why": [
-      "Incorrect. The provision applies to uniformed patrol members, not only supervisors.",
-      "Correct. AG 305-08 requires an appropriate amount of both RIGHT TO KNOW BUSINESS CARDS (PD142-012) and RIGHT TO KNOW BUSINESS CARDS - GENERAL (PD142-013).",
-      "Incorrect. The requirement is not limited to arrests.",
-      "Incorrect. The procedure lists the cards as equipment on the person."
+      "Incorrect. The procedure requires both types, not one at the officer's discretion.",
+      "Incorrect. The cards are listed as equipment on person, not equipment stored at the command for occasional retrieval.",
+      "Incorrect. The requirement applies to uniformed patrol members generally, not only supervisors.",
+      "Correct. It includes both separately identified card types and the requirement to carry an appropriate amount."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 305-08; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 1, step 6."
   },
   {
     "id": "ag305-08-010",
-    "source": "AG 305-08 · effective 01/06/26 · steps 11-15",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Uniforms and equipment",
-    "difficulty": "Medium",
-    "prompt": "An officer has been assigned a CEW and is properly trained. Where does AG 305-08 direct the officer to carry the CEW and holster?",
+    "source": "AG 305-08 · effective 01/06/26 · R.O. 3",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=101",
+    "topic": "CEW placement on the duty belt",
+    "difficulty": "Expert",
+    "prompt": "A trained officer is issued a CEW and holster. During inspection, the CEW is attached on the same side as the firearm. Which correction is required by AG 305-08?",
     "choices": [
-      "On the support side, opposite the firearm.",
-      "On the same side as the firearm, behind the holster.",
-      "In the patrol vehicle's equipment compartment.",
-      "In a pocket of the uniform shirt."
+      "Attach the CEW behind the firearm on the strong side.",
+      "Attach the CEW and holster on the support side, opposite the firearm.",
+      "Store the CEW in the patrol vehicle unless a supervisor directs otherwise.",
+      "Carry the CEW in a uniform pocket, with the holster left at the command."
     ],
-    "correct": 0,
-    "explanation": "AG 305-08 directs that an assigned CEW and holster be attached on the support side, opposite the firearm.",
+    "correct": 1,
+    "explanation": "AG 305-08, step 11, directs that an assigned CEW and holster be attached on the support side, opposite the firearm. The rule is conditional on the CEW being assigned, but once assigned the specified placement applies.",
     "why": [
-      "Correct. AG 305-08 directs that an assigned CEW and holster be attached on the support side, opposite the firearm.",
-      "Incorrect. The procedure specifies the opposite side, not the firearm side.",
-      "Incorrect. The equipment is listed as carried on the belt, not stored in the vehicle.",
-      "Incorrect. The prescribed location is the support side of the belt."
+      "Incorrect. The procedure places the CEW on the opposite/support side, not on the firearm side.",
+      "Correct. It states the prescribed support-side placement opposite the firearm.",
+      "Incorrect. The procedure lists the CEW and holster as belt equipment when assigned; it does not direct vehicle storage.",
+      "Incorrect. The procedure specifies attachment of both the CEW and holster on the support side."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 305-08; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 2, step 11."
   },
   {
     "id": "ag305-08-011",
-    "source": "AG 305-08 · effective 01/06/26 · steps 24-25",
-    "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
-    "topic": "Uniforms and equipment",
-    "difficulty": "Medium",
-    "prompt": "A uniformed member below captain is assigned to enforcement duties. Which item must be readily available under AG 305-08?",
+    "source": "AG 305-08 · effective 01/06/26 · R.O. 3",
+    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=101",
+    "topic": "Summons availability for members below captain assigned to enforcement",
+    "difficulty": "Expert",
+    "prompt": "A uniformed member below the rank of captain is assigned to enforcement duties. The member carries the required equipment but has no summonses readily available, believing summons books can be obtained from the desk officer if needed. What does AG 305-08 require?",
     "choices": [
-      "A second set of handcuffs in every case.",
-      "A personal laptop for report writing.",
-      "A spare Department smartphone.",
-      "A sufficient amount of summonses."
+      "Carry summonses only when the member is assigned to traffic enforcement.",
+      "Keep summons books at the command; they need not be readily available to the member.",
+      "Carry a sufficient amount of summonses readily available while assigned to enforcement duties.",
+      "Carry summonses only if the member is assigned as a sector supervisor."
     ],
-    "correct": 3,
-    "explanation": "AG 305-08 requires a sufficient amount of summonses to be readily available for members below captain assigned to enforcement duties.",
+    "correct": 2,
+    "explanation": "AG 305-08, step 24, requires a sufficient amount of summonses to be readily available for members below the rank of captain who are assigned to enforcement duties. The requirement is based on both rank and assignment; it is not limited to traffic enforcement or supervisory assignments.",
     "why": [
-      "Incorrect. A second set of handcuffs is optional, not mandatory.",
-      "Incorrect. A personal laptop is not listed in this requirement.",
-      "Incorrect. A spare smartphone is not listed as required equipment.",
-      "Correct. AG 305-08 requires a sufficient amount of summonses to be readily available for members below captain assigned to enforcement duties."
+      "Incorrect. The provision applies to enforcement duties generally, not only traffic enforcement.",
+      "Incorrect. The procedure requires summonses to be readily available, not merely stored at the command.",
+      "Correct. It states the rank and assignment conditions and the requirement that summonses be readily available.",
+      "Incorrect. The provision applies to members below captain assigned to enforcement duties, not only sector supervisors."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 305-08; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 2, step 24."
   },
   {
     "id": "ag318-02-012",
