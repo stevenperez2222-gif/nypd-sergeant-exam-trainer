@@ -9724,195 +9724,195 @@
   },
   {
     "id": "pg20221-01",
-    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · p.1 step 1",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 1, 2 and note on page 3",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Training sergeant",
-    "difficulty": "Medium",
-    "prompt": "A training sergeant is assigned to a patrol precinct. What duties may the sergeant perform under PG 202-21?",
+    "topic": "Training-sergeant assignment boundaries and role",
+    "difficulty": "Hard",
+    "prompt": "Sgt. Alvarez is assigned as the training sergeant in a patrol precinct. Because the command is short a supervisor, the commanding officer asks the Sergeant to cover a patrol-supervisor tour, then return to training duties the following day. The Sergeant has not received authorization from the Command Level Training Section CO. Which response is consistent with PG 202-21?",
     "choices": [
-      "Only training-related duties, as directed by the Commanding Officer, Command Level Training Section.",
-      "Training duties plus patrol supervision whenever staffing is short.",
-      "All duties assigned by the desk officer, with training as a secondary responsibility.",
-      "Administrative duties assigned by the commanding officer, regardless of command type."
+      "The Sergeant must remain limited to training-related duties; the assignment is as primary instructor/coordinator for uniformed and civilian members, and the patrol/transit/housing training-sergeant position cannot be used to fill another administrative position.",
+      "The Sergeant may cover patrol supervision whenever the precinct CO directs it, because the CO's command authority overrides the training assignment limitation.",
+      "The Sergeant may perform patrol supervision if training duties are completed first and the desk officer records the temporary assignment.",
+      "The Sergeant may cover the tour because the restriction applies only to civilian administrative positions, not uniformed supervisory duties."
     ],
     "correct": 0,
-    "explanation": "Step 1 limits training sergeants assigned to patrol precincts, transit districts, or PSAs to training-related duties as directed by the Commanding Officer, Command Level Training Section.",
+    "explanation": "Step 1 limits training sergeants assigned to patrol precincts, Transit Districts, and PSAs to training-related duties as directed by the Commanding Officer, Command Level Training Section. Step 2 defines the primary instructor/coordinator role. The page 3 note states that training sergeants in patrol, transit, and housing commands cannot be used to fill another administrative position. The precinct CO's staffing request alone does not create an exception.",
     "why": [
-      "Correct. Step 1 limits the assignment in precinct, transit, and PSA commands to training-related duties under the Command Level Training Section CO.",
-      "Incorrect. Staffing shortages do not create a patrol-supervision exception.",
-      "Incorrect. The desk officer does not replace the designated training chain.",
-      "Incorrect. For the specified commands, the procedure limits the role to training-related duties."
+      "Correct. It applies the command-specific duty restriction, the training-sergeant role, and the separate page 3 prohibition against using the assignment to fill another administrative position.",
+      "Incorrect. For precinct, transit, and PSA assignments, step 1 identifies the Command Level Training Section CO as the directing authority for training-related duties; a local staffing request does not erase the restriction.",
+      "Incorrect. Completing training tasks first does not authorize the Sergeant to assume a non-training assignment that the procedure excludes.",
+      "Incorrect. The note is not limited to civilian work; it says these members cannot be utilized to fill any other administrative position, while step 1 limits the assignment to training-related duties."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against official NYPD PG 202-21, effective 11/16/22, I.O.112, steps 1, 3 and 6; Sergeant assignment duties, with actor/scope distractors."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 1, 2 and note on page 3. Integrated multi-step training-sergeant duties, scope, timing, and oversight."
   },
   {
     "id": "pg20221-02",
-    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · p.1 step 3",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 4–6(c)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Training sergeant",
-    "difficulty": "Medium",
-    "prompt": "What must the training sergeant develop and maintain for the command?",
+    "topic": "Tour direction, training exposure, and platoon coverage",
+    "difficulty": "Hard",
+    "prompt": "A training sergeant assigned to a Transit District is preparing the next training schedule. The local CO wants the Sergeant to work only the day tour because that is when most supervisors are present. Several night-tour members and members assigned outside the three platoons would receive little exposure. Which plan best complies with PG 202-21?",
     "choices": [
-      "A quarterly schedule limited to firearms qualification.",
-      "A borough-wide program set without regard to local command conditions.",
-      "A program limited to new recruits and probationary officers.",
-      "A comprehensive command-level training program responsive to members’ needs and local command conditions."
+      "Follow the local CO's schedule without adjustment; the procedure requires only that each of the three platoons receive a single roll-call lesson.",
+      "Obtain tour direction from the Command Level Training Section CO, structure tours to maximize exposure across the command, adjust tours when necessary for members outside normal working hours, and ensure members outside the three platoons receive similar training.",
+      "Schedule only off-tour classes because the procedure prohibits training during normal working tours and requires all non-platoon members to attend the Police Academy.",
+      "Have the desk officer rotate the Sergeant among platoons and exclude non-platoon members unless they submit a written request."
     ],
-    "correct": 3,
-    "explanation": "Step 3 requires a comprehensive command-level training program suitable and responsive to members and local command conditions.",
+    "correct": 1,
+    "explanation": "Step 5 assigns tour direction for Transit District training sergeants to the Commanding Officer, Command Level Training Section. Tours should maximize exposure to all command members and may be adjusted to reach members outside their normal working tour. Step 6 requires regular roll-call training for all three platoons and similar training for members not assigned to those platoons.",
     "why": [
-      "Incorrect. The program is broader than firearms qualification.",
-      "Incorrect. The command-level program must respond to local conditions.",
-      "Incorrect. It covers assigned members, not only probationary personnel.",
-      "Correct. Step 3 requires a comprehensive program tailored to assigned members and local conditions."
+      "Incorrect. It ignores the designated tour authority and the requirements to maximize exposure and reach members outside the three platoons.",
+      "Correct. It combines the correct tour authority, exposure objective, permissible tour adjustment, and coverage for members outside the three platoons.",
+      "Incorrect. The procedure permits training tours to be adjusted when necessary; it does not require all training to occur off-tour or send non-platoon members exclusively to the Academy.",
+      "Incorrect. The desk officer is not assigned authority to set the training-sergeant tours, and similar training for non-platoon members is not conditioned on a written request."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against official NYPD PG 202-21, effective 11/16/22, I.O.112, steps 1, 3 and 6; Sergeant assignment duties, with actor/scope distractors."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 4–6(c). Integrated multi-step training-sergeant duties, scope, timing, and oversight."
   },
   {
     "id": "pg20221-03",
-    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · p.1 step 6",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 6–6(c)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Training sergeant",
-    "difficulty": "Medium",
-    "prompt": "What is the maximum length of roll call training conducted by the training sergeant?",
+    "topic": "Roll-call duration, daily messages, and alternate training sessions",
+    "difficulty": "Hard",
+    "prompt": "A training sergeant conducts a 30-minute roll-call lesson for each platoon, sends a roll-call message only on Mondays, and does not arrange training for command members who do not work one of the three platoons. The command also has a unit that does not conduct roll call. Which correction is required?",
     "choices": [
-      "Fifteen minutes.",
-      "Forty-five minutes.",
-      "Twenty-five minutes.",
-      "Thirty minutes."
+      "Keep the 30-minute lesson but provide similar training only to members who request it; daily messages are optional when a weekly lesson is held.",
+      "Reduce the lesson to 20 minutes, but provide training only to the three platoons; the unit without roll call should receive a recorded video once per year.",
+      "Limit each roll-call training to no more than 25 minutes, conduct it regularly for all three platoons, ensure similar training for members outside those platoons, prepare roll-call messages daily, and schedule regular sessions for commands that do not conduct roll call at the CO's direction.",
+      "Conduct one 25-minute session each week for the entire command and have the Operations Coordinator distribute messages as needed."
     ],
     "correct": 2,
-    "explanation": "Step 6 requires regular roll call training for all three platoons, not to exceed 25 minutes.",
+    "explanation": "Step 6 requires regular roll-call training not exceeding 25 minutes for all three platoons. Subparagraphs (a)–(c) extend similar training to members outside the platoons, require daily roll-call messages, and direct training sergeants in commands without roll call to schedule regular training sessions at the commanding officer's direction.",
     "why": [
-      "Incorrect. Fifteen minutes is not the stated maximum.",
-      "Incorrect. Forty-five minutes exceeds the stated limit.",
-      "Correct. Step 6 caps regular roll-call training at 25 minutes.",
-      "Incorrect. Thirty minutes exceeds the stated limit."
+      "Incorrect. It leaves the duration over the limit and improperly makes similar training conditional on a member request.",
+      "Incorrect. It fixes the duration but wrongly excludes members outside the platoons and substitutes an annual video for regular sessions directed by the CO.",
+      "Correct. It captures the time cap, three-platoon requirement, non-platoon coverage, daily messages, and alternate session requirement for commands without roll call.",
+      "Incorrect. It omits the daily message requirement and substitutes a single weekly command-wide session for the procedure's separate requirements."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against official NYPD PG 202-21, effective 11/16/22, I.O.112, steps 1, 3 and 6; Sergeant assignment duties, with actor/scope distractors."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 6–6(c). Integrated multi-step training-sergeant duties, scope, timing, and oversight."
   },
   {
     "id": "pg20221-04",
-    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · p.1 step 6(a)",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 13–14 and TACTICS note",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Training sergeant",
-    "difficulty": "Medium",
-    "prompt": "What must the training sergeant do for members who are not assigned to one of the three platoons?",
+    "topic": "TACTICS attendance credit and unavailable generic courses",
+    "difficulty": "Hard",
+    "prompt": "A training sergeant conducts a command-specific lesson on a recurring report-writing deficiency. In TACTICS, the Sergeant selects a broad generic course that does not match the lesson, records attendance without having members scan their identification cards, and closes the session. A later search reveals no generic course that corresponds to the identified training need. What should the Sergeant have done?",
     "choices": [
-      "Defer training until they return to a platoon.",
-      "Provide equivalent training only upon written request.",
-      "Schedule them only for academy courses and exclude them from command training.",
-      "Ensure members outside the three platoons receive similar training."
+      "Record the session under any available course, because TACTICS attendance is the only required record, and ask the Borough Training Coordinator to correct member credit later.",
+      "Enter the training in a Command Log and have the desk officer verify attendance; TACTICS is used only for external courses.",
+      "Create a new course without consulting anyone, manually enter all attendance, and rely on the command CO to certify the lesson.",
+      "Use TACTICS to record the training, ensure members scan identification cards, select the general course that coincides with the command-specific topic, and confer with the Training Bureau if no matching generic course can be found."
     ],
     "correct": 3,
-    "explanation": "Step 6(a) requires similar training for members not assigned to the three platoons.",
+    "explanation": "Step 14 requires TACTICS to electronically record all training, members to scan identification cards for credit, and command-specific training to be recorded under the general course that coincides with the topic. The note directs the training sergeant to confer with the Training Bureau if no matching generic course is available.",
     "why": [
-      "Incorrect. The procedure requires similar training, not deferral until reassignment.",
-      "Incorrect. The obligation is not conditioned on a written request.",
-      "Incorrect. The procedure does not exclude these members from command training.",
-      "Correct. Step 6(a) expressly extends similar training to members outside the three platoons."
+      "Incorrect. The course should coincide with the topic, and the procedure expressly requires member ID scans for training credit.",
+      "Incorrect. The procedure designates TACTICS as the electronic training record; a Command Log entry and desk-officer verification are not substitutes.",
+      "Incorrect. The note directs consultation with the Training Bureau when no matching generic course is available; it does not authorize creating an unrelated course or bypassing the system.",
+      "Correct. It includes all three operational requirements: TACTICS recording, ID scans, topic-matched course selection, and Training Bureau guidance when no suitable generic course exists."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against official NYPD PG 202-21, effective 11/16/22, I.O.112, steps 1, 3 and 6; Sergeant assignment duties, with actor/scope distractors."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 13–14 and TACTICS note. Integrated multi-step training-sergeant duties, scope, timing, and oversight."
   },
   {
     "id": "pg20221-05",
-    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · p.2 step 8",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 15–15(b) and note",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Training sergeant",
-    "difficulty": "Medium",
-    "prompt": "Who should the training sergeant confer with frequently to identify command training needs?",
+    "topic": "Training-cycle monitoring and external-course nonattendance",
+    "difficulty": "Hard",
+    "prompt": "A member completes required command training but repeatedly fails to appear for an external Training Bureau course. The training sergeant has documented the missed sessions in TACTICS and believes only the Borough/Bureau Training Coordinator can address the matter. Which action falls within the training sergeant's stated responsibilities?",
     "choices": [
-      "The commanding officer, executive officer, community members, command uniformed and civilian supervisors, and Training Bureau.",
-      "The desk officer and platoon commander only.",
-      "The precinct detective squad commander and borough court section only.",
-      "The operations coordinator and property clerk only."
+      "Use TACTICS to schedule, coordinate, and monitor command training; ensure all members attend within the training cycle; monitor external-training attendance and recommend discipline for failures to appear, as appropriate.",
+      "Refer the matter to the Training Coordinator and take no further action because the note assigns all attendance oversight to that coordinator.",
+      "Remove the member from the training cycle and record the missed external sessions only in the Command Log.",
+      "Immediately impose discipline and suspend the member's TACTICS access without consulting command supervision."
     ],
     "correct": 0,
-    "explanation": "Step 8 identifies these command leaders, community members, supervisors, and the Training Bureau as consultation partners.",
+    "explanation": "Step 15 requires the training sergeant to use TACTICS to schedule, coordinate, and monitor command training, ensure all members attend within the training cycle, and monitor external-training attendance. It authorizes recommending discipline for members who fail to appear, as appropriate. The note separately says Borough/Bureau Training Coordinators inspect TACTICS to ensure required command-level training is being received.",
     "why": [
-      "Correct. Step 8 identifies command leadership, community members, command supervisors, and Training Bureau.",
-      "Incorrect. This omits community members, command supervisors, and Training Bureau.",
-      "Incorrect. This is not the consultation group specified in step 8.",
-      "Incorrect. These are not the required consultation group in step 8."
+      "Correct. It distinguishes the training sergeant's monitoring and recommendation duties from the separate inspection performed by Borough/Bureau Training Coordinators.",
+      "Incorrect. The note gives coordinators an inspection role; it does not eliminate the training sergeant's own monitoring and recommendation responsibilities.",
+      "Incorrect. The procedure requires monitoring and appropriate recommendations, not removal from the training cycle or substitution of a Command Log.",
+      "Incorrect. The procedure says recommend discipline as appropriate; it does not grant authority to impose discipline or suspend TACTICS access."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against official NYPD PG 202-21, effective 11/16/22, I.O.112, steps 8, 10, 14 and 15; Sergeant assignment duties, with plausible role/system distractors."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 15–15(b) and note. Integrated multi-step training-sergeant duties, scope, timing, and oversight."
   },
   {
     "id": "pg20221-06",
-    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · p.2 step 10",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 8–11",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Training sergeant",
-    "difficulty": "Medium",
-    "prompt": "What should the training sergeant look for when periodically reviewing reports and forms completed by command members?",
+    "topic": "Identifying command training needs through multiple sources",
+    "difficulty": "Hard",
+    "prompt": "A precinct experiences a new pattern of recurring report deficiencies and a change in local conditions. The training sergeant plans to select a topic based solely on the CO's latest instruction, without consulting members or reviewing completed reports. Which approach best satisfies PG 202-21?",
     "choices": [
-      "Only deficiencies in reports prepared by probationary officers.",
-      "Only omissions discovered during an annual commanding officer inspection.",
-      "Individual deficiencies and recurring patterns that training may correct.",
-      "Only errors that have already resulted in civil litigation."
+      "Wait for the annual training survey and use only topics selected by the Training Committee.",
+      "Confer frequently with the CO, XO, community members, command uniformed and civilian supervisors, and Training Bureau; stay current on command, borough, and citywide events; review reports/forms for individual or recurring deficiencies; and frequently survey members for topics and feedback.",
+      "Ask the Operations Coordinator to select the topic, then conduct a single lesson without reviewing whether the deficiency is recurring.",
+      "Use only citywide crime statistics because local command conditions and member feedback are outside the training sergeant's responsibility."
     ],
-    "correct": 2,
-    "explanation": "Step 10 directs review of reports and forms to identify individual or patterned deficiencies that may be rectified through training.",
+    "correct": 1,
+    "explanation": "Steps 8–11 require the training sergeant to consult command leadership, community members, supervisors, and the Training Bureau; stay abreast of command, borough, and citywide events; review reports/forms to identify individual or patterned deficiencies; and frequently survey members for topics and feedback. These are complementary sources for identifying training needs.",
     "why": [
-      "Incorrect. The review is not restricted to probationary officers.",
-      "Incorrect. The review is periodic, not limited to an annual CO inspection.",
-      "Correct. Step 10 directs review to identify individual or recurring deficiencies that can be rectified through training.",
-      "Incorrect. Litigation is not a prerequisite to identifying a training deficiency."
+      "Incorrect. The procedure calls for frequent consultation and surveys, not a single annual process or reliance only on Training Committee topics.",
+      "Correct. It integrates the full set of needs-assessment duties in steps 8–11 and applies them to the new local pattern and conditions.",
+      "Incorrect. The Operations Coordinator is not a substitute for the broad consultation, report review, and member-feedback requirements.",
+      "Incorrect. The procedure expressly requires awareness of local command occurrences and consultation with members and community stakeholders, not citywide data alone."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against official NYPD PG 202-21, effective 11/16/22, I.O.112, steps 8, 10, 14 and 15; Sergeant assignment duties, with plausible role/system distractors."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 8–11. Integrated multi-step training-sergeant duties, scope, timing, and oversight."
   },
   {
     "id": "pg20221-07",
-    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · p.2 step 14",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 12–13",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Training sergeant",
-    "difficulty": "Medium",
-    "prompt": "Which application must the training sergeant use to electronically record all training conducted?",
+    "topic": "Current directives and Training Bureau lesson-plan resources",
+    "difficulty": "Hard",
+    "prompt": "A new Operations Order changes a procedure used by members in the command. The training sergeant sees the FINEST message but plans to wait until a generic lesson plan is circulated, assuming the Training Bureau will automatically notify every member. What should the training sergeant do?",
     "choices": [
-      "TACTICS.",
-      "Salesforce.",
-      "Domain Awareness System (DAS).",
-      "ECMS."
+      "Forward the message only to the CO and wait for the next training cycle before communicating it to members.",
+      "Post the order on the digital display but take no further action unless a member asks for clarification.",
+      "Frequently check Department intranet, internet, and FINEST sources for current orders and messages; relay relevant information through training, announcements, and roll-call instruction; direct members to appropriate websites; and consult the Training Bureau or its intranet for relevant topics and generic lesson plans.",
+      "Ask the desk officer to issue a Command Log entry and treat that as sufficient dissemination of the order."
     ],
-    "correct": 0,
-    "explanation": "Step 14 requires use of the Training Attendance Certification Transcript Integrated Collection System (TACTICS) to electronically record training.",
+    "correct": 2,
+    "explanation": "Step 12 requires frequent checks of intranet/internet/FINEST for current orders, memos, and messages and dissemination of relevant information through training, announcements, and roll-call instruction. Subparagraph 12(a) directs members to appropriate websites. Step 13 requires consulting the Training Bureau or its intranet for current topics and generic lesson plans.",
     "why": [
-      "Correct. Step 14 designates TACTICS for electronically recording training.",
-      "Incorrect. Salesforce is used for other operational documentation, not this training record.",
-      "Incorrect. DAS supports situational awareness and resource information, not training records.",
-      "Incorrect. ECMS is a case-management system, not the training attendance application."
+      "Incorrect. The responsibility is not satisfied by forwarding the order to the CO or delaying dissemination until the next cycle.",
+      "Incorrect. A display alone does not replace the required training, announcements, and roll-call instruction; the Sergeant should also direct members to relevant sources.",
+      "Correct. It applies the active monitoring, dissemination, website-direction, and Training Bureau resource duties in steps 12–13.",
+      "Incorrect. A Command Log entry is not the procedure's prescribed method for disseminating current orders and directives to members."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against official NYPD PG 202-21, effective 11/16/22, I.O.112, steps 8, 10, 14 and 15; Sergeant assignment duties, with plausible role/system distractors."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 12–13. Integrated multi-step training-sergeant duties, scope, timing, and oversight."
   },
   {
     "id": "pg20221-08",
-    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · p.2 step 15(a)",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 16–18",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Training sergeant",
-    "difficulty": "Medium",
-    "prompt": "What must the training sergeant ensure regarding member attendance at training?",
+    "topic": "Continuity of training and evaluating effectiveness",
+    "difficulty": "Hard",
+    "prompt": "The training sergeant is scheduled for vacation during a period when several supervisors will be conducting training. Before leaving, the Sergeant posts a lesson-plan link but does not confirm supervisors can access it. On return, the Sergeant checks TACTICS attendance only and declares the training effective. Which statement best identifies the deficiencies?",
     "choices": [
-      "Require attendance only when a member has a documented performance deficiency.",
-      "Ensure only supervisors complete training within the cycle.",
-      "Ensure all members attend training within the training cycle.",
-      "Limit the requirement to members assigned to the three platoons."
+      "The Sergeant should have prepared a monthly report for the CO; TACTICS attendance is sufficient to measure training effectiveness.",
+      "The Sergeant should have assigned a supervisor to maintain the command library; only member attendance and test scores may be reviewed.",
+      "The Sergeant should have postponed all training until returning; the procedure does not require supervisors to conduct training during an absence.",
+      "Training Bureau lesson plans must be available and accessible to supervisors during the absence; effectiveness must be measured regularly through questioning members, observing performance and interactions, and reviewing their forms and reports."
     ],
-    "correct": 2,
-    "explanation": "Step 15(a) requires ensuring all members attend training within the training cycle.",
+    "correct": 3,
+    "explanation": "Step 16 requires Training Bureau lesson plans to be available and accessible to supervisors when the training sergeant is unavailable due to vacation, sick leave, etc. Step 18 requires regular effectiveness assessment through questioning members, observing uniformed members in several work settings and their interactions with others, and reviewing forms/reports. Attendance alone does not establish effectiveness.",
     "why": [
-      "Incorrect. Attendance is a cycle requirement, not only a remedial measure.",
-      "Incorrect. The requirement is not limited to supervisors.",
-      "Correct. Step 15(a) applies the training-cycle attendance requirement to all members.",
-      "Incorrect. Step 6(a) separately ensures similar training for members outside the three platoons."
+      "Incorrect. The procedure does not identify a monthly CO report as the substitute for accessible lesson plans or the multi-method effectiveness review.",
+      "Incorrect. The procedure requires the training sergeant to maintain the command library under step 19, but it does not limit effectiveness measurement to attendance and test scores.",
+      "Incorrect. Step 16 exists to allow supervisors to continue training when the training sergeant is unavailable; postponement is not required.",
+      "Correct. It captures the continuity requirement and all four categories of effectiveness assessment listed in step 18."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Verified against official NYPD PG 202-21, effective 11/16/22, I.O.112, steps 8, 10, 14 and 15; Sergeant assignment duties, with plausible role/system distractors."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 16–18. Integrated multi-step training-sergeant duties, scope, timing, and oversight."
   },
   {
     "id": "pg20225-01",
@@ -11639,27 +11639,27 @@
   },
   {
     "id": "pg20206-13",
-    "source": "PG 202-21 · effective 11/16/22 · I.O.112 · step 18(a)",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 18(a)–(d)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Administrative quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "How must the training sergeant measure whether recent training is effective?",
+    "topic": "Evaluating training effectiveness beyond attendance",
+    "difficulty": "Hard",
+    "prompt": "After a series of roll-call lessons, the training sergeant reports 100% attendance and concludes the training was effective. The CO asks what evidence supports that conclusion. Which additional review best follows PG 202-21?",
     "choices": [
-      "Count only the number of members who attended roll call.",
-      "Regularly question members about recent training topics and current Orders/directives.",
-      "Wait for the commanding officer to identify a deficiency.",
-      "Rely only on TACTICS attendance records."
+      "Regularly question members about recent topics and current Orders/directives; observe uniformed members in the field, arrest processing, and administrative tasks; observe their interactions with the public and involved persons; and review forms and reports they prepare.",
+      "Compare attendance percentages between platoons and review only reports that resulted in complaints.",
+      "Review BWC footage exclusively, because field observation, member questioning, and report review are discretionary alternatives.",
+      "Ask supervisors whether members appeared attentive during roll call and rely on their impressions without reviewing work product."
     ],
-    "correct": 1,
-    "explanation": "Step 18(a) requires questioning members on recent training topics and current Orders/directives.",
+    "correct": 0,
+    "explanation": "Step 18 identifies four recurring methods for measuring training effectiveness: questioning members on recent topics and current Orders/directives; observing uniformed members in the field, during arrest processing, and during administrative tasks; observing interactions with the public and other involved persons; and reviewing forms and reports prepared by command members.",
     "why": [
-      "Incorrect. Attendance alone does not measure whether members retained or understand the training.",
-      "Correct. Step 18(a) requires questioning members on recent training topics and current Orders/directives.",
-      "Incorrect. The training sergeant must independently and regularly assess effectiveness.",
-      "Incorrect. TACTICS records attendance, not the effectiveness of the training."
+      "Correct. It includes all four methods required by step 18 and recognizes that attendance is not proof of retained knowledge or improved performance.",
+      "Incorrect. Attendance comparisons and complaint-driven report review omit the broader observation, questioning, and routine report-review requirements.",
+      "Incorrect. Step 20 separately addresses periodic BWC review; it does not replace the four step 18 methods.",
+      "Incorrect. The procedure calls for direct questioning, observation in several work settings, and review of actual forms/reports, not only impressions of roll-call attentiveness."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Training Sergeant scenario verified against official current public PG 202-21; replaces Administrative Quality of Life Officer duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 18(a)–(d). Integrated multi-step training-sergeant duties, scope, timing, and oversight."
   },
   {
     "id": "pg20206-14",
@@ -12095,75 +12095,75 @@
   },
   {
     "id": "pg20206-17",
-    "source": "PG 202-21 · effective 11/16/22 · I.O.112 · step 20",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 20–21",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Special operations lieutenant",
-    "difficulty": "Medium",
-    "prompt": "During a periodic review of BWC video, the training sergeant observes a tactical deficiency and a commendable action. What should the sergeant do?",
+    "topic": "BWC review, feedback, and remedial compliance action",
+    "difficulty": "Hard",
+    "prompt": "During a periodic BWC review, the training sergeant observes an officer use a sound tactic but fail to comply with a requirement in PG 212-123. The Sergeant gives positive feedback about the tactic but takes no action on the compliance deficiency, believing the monthly inspection report will address it. What is required?",
     "choices": [
-      "Use the video solely to determine whether discipline is warranted.",
-      "Forward the video only to the commanding officer and take no further action.",
-      "Wait until the annual BWC inspection report to discuss either issue.",
-      "Provide positive feedback for the commendable action and address the performance/tactical deficiency."
+      "Take no further action because PG 202-21 assigns remedial action to the Compliance Division after the monthly report is submitted.",
+      "Provide positive feedback where warranted, address the observed performance/tactical deficiency, assess compliance with PG 212-123, and take necessary remedial action to correct the compliance deficiency.",
+      "Refer the video directly to IAB in every case and discontinue periodic review until the investigation ends.",
+      "Wait until the 20th of the following month, then include the deficiency in the report; no remedial action is required before submission."
     ],
-    "correct": 3,
-    "explanation": "Step 20 directs periodic BWC review to provide positive feedback and address performance or tactical deficiencies.",
+    "correct": 1,
+    "explanation": "Step 20 directs periodic BWC review to provide positive feedback and address performance or tactical deficiencies. Step 21 separately requires assessment of compliance with PG 212-123 and necessary remedial action. The monthly report under step 22 does not replace these substantive responsibilities.",
     "why": [
-      "Incorrect. The review is for training and performance improvement, not solely discipline.",
-      "Incorrect. The training sergeant has a direct feedback and remediation role, not merely forwarding.",
-      "Incorrect. Feedback and correction should occur as part of the periodic review, not be deferred.",
-      "Correct. Step 20 directs periodic BWC review to provide positive feedback and address performance or tactical deficiencies."
+      "Incorrect. The Compliance Division receives the monthly report, but step 21 assigns the training sergeant the assessment and remedial-action duties.",
+      "Correct. It distinguishes positive feedback and performance correction under step 20 from the separate compliance assessment and remedial action under step 21.",
+      "Incorrect. The procedure does not require automatic IAB referral for every observed deficiency or suspension of periodic review.",
+      "Incorrect. Step 22 sets the report deadline; it does not postpone or eliminate the immediate remedial responsibilities in steps 20–21."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Training Sergeant scenario verified against official current public PG 202-21, page 3; replaces Administrative Quality of Life Officer duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 20–21. Integrated multi-step training-sergeant duties, scope, timing, and oversight."
   },
   {
     "id": "pg20206-18",
-    "source": "PG 202-21 · effective 11/16/22 · I.O.112 · step 21",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 22",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Administrative quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "During BWC inspections, the training sergeant identifies members who are not complying with PG 212-123. What is required?",
+    "topic": "Monthly BWC inspection report deadline and reporting period",
+    "difficulty": "Hard",
+    "prompt": "A training sergeant reviews BWC videos during April and May. The Sergeant prepares one monthly report on May 20 covering April's reviews, then plans to submit the May reviews in June but is unsure of the due date and recipient. Which statement is correct?",
     "choices": [
-      "Record the issue only in TACTICS and take no corrective action.",
-      "Wait until the next annual evaluation before addressing it.",
-      "Assess compliance and take necessary remedial action to correct deficiencies.",
-      "Refer every deficiency directly to Internal Affairs Bureau."
+      "Submit both months together by June 20 to the commanding officer, because reports are due 20 days after the end of a two-month period.",
+      "Submit each report by the fifth day of the following month to the Borough Training Coordinator, covering the prior month's videos.",
+      "Submit a monthly report to the Compliance Division's Body-Worn Camera Unit by the 20th of each month, covering videos reviewed during the previous month; therefore, May reviews are reported by June 20.",
+      "Submit the report by the last day of the month in which the videos were reviewed, directly to the Training Bureau."
     ],
     "correct": 2,
-    "explanation": "Step 21 requires assessing compliance with PG 212-123 and taking necessary remedial action.",
+    "explanation": "Step 22 requires a monthly BWC inspection report to the Compliance Division's Body-Worn Camera Unit by the 20th of each month for videos reviewed during the previous month. Thus, April reviews are reported by May 20 and May reviews by June 20.",
     "why": [
-      "Incorrect. TACTICS attendance records do not correct BWC compliance deficiencies.",
-      "Incorrect. The procedure requires action when deficiencies are identified, not deferral.",
-      "Correct. Step 21 requires assessing compliance with PG 212-123 and taking necessary remedial action.",
-      "Incorrect. The procedure calls for remedial action, not automatic IAB referral for every deficiency."
+      "Incorrect. The procedure requires monthly reporting, not a combined two-month report, and specifies the Compliance Division's BWC Unit as recipient.",
+      "Incorrect. The due date is the 20th, and the recipient is the Compliance Division's Body-Worn Camera Unit, not the Borough Training Coordinator.",
+      "Correct. It identifies the monthly frequency, exact recipient, 20th-day deadline, and previous-month reporting period.",
+      "Incorrect. The deadline is not the last day of the review month, and the report is submitted to the Compliance Division's BWC Unit."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Training Sergeant scenario verified against official current public PG 202-21, page 3; replaces Administrative Quality of Life Officer duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 22. Integrated multi-step training-sergeant duties, scope, timing, and oversight."
   },
   {
     "id": "pg20206-19",
-    "source": "PG 202-21 · effective 11/16/22 · I.O.112 · step 22",
+    "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 20–22 and additional data",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Administrative quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "By what deadline must the training sergeant submit the monthly BWC inspection report, and what period does it cover?",
+    "topic": "Training-sergeant BWC duties and coordinator oversight",
+    "difficulty": "Hard",
+    "prompt": "A borough training coordinator tells a precinct training sergeant that because coordinators inspect TACTICS and ensure BWC videos are reviewed, the coordinator will also handle the precinct Sergeant's monthly BWC inspection report and all remedial action. Which statement correctly separates the responsibilities?",
     "choices": [
-      "By the fifth day of each month, covering the current month.",
-      "At the end of each quarter, covering the prior three months.",
-      "By the 20th of each month, covering videos reviewed during the previous month.",
-      "By the 30th of each month, covering videos reviewed during the current month."
+      "The coordinator assumes all duties whenever assigned to a borough, including the training sergeant's PG 212-123 compliance assessment and report submission.",
+      "The training sergeant only reviews BWC video when the coordinator requests it; the coordinator submits all reports to the Compliance Division.",
+      "The training sergeant performs BWC review but has no responsibility for assessing PG 212-123 compliance or taking remedial action; the coordinator handles those matters.",
+      "The training sergeant retains the duties to periodically review BWC video, provide feedback/address deficiencies, assess PG 212-123 compliance, take necessary remedial action, and submit the monthly report by the 20th for the prior month's videos; the additional data separately assigns coordinators a role in ensuring appropriate BWC video reviews."
     ],
-    "correct": 2,
-    "explanation": "Step 22 sets the deadline at the 20th and the report covers videos reviewed in the previous month.",
+    "correct": 3,
+    "explanation": "Steps 20–22 place periodic BWC review, feedback/correction, PG 212-123 compliance assessment, remedial action, and monthly report submission on the training sergeant. The additional data separately states that Borough/Bureau Training Coordinators will ensure BWC videos are reviewed as appropriate. That additional oversight does not transfer the listed training-sergeant duties.",
     "why": [
-      "Incorrect. The fifth-day deadline belongs to other monthly reporting procedures; this report is due by the 20th.",
-      "Incorrect. The report is monthly, not quarterly.",
-      "Correct. Step 22 sets the deadline at the 20th and the report covers videos reviewed in the previous month.",
-      "Incorrect. The due date and reporting period are both different."
+      "Incorrect. The procedure does not transfer the training sergeant's specific duties to the coordinator; the additional data assigns a separate oversight role.",
+      "Incorrect. Periodic review is a stated training-sergeant duty, and the procedure expressly assigns compliance assessment, remedial action, and monthly reporting to that role.",
+      "Incorrect. Steps 21 and 22 expressly assign compliance assessment, remedial action, and monthly reporting to the training sergeant.",
+      "Correct. It preserves the training sergeant's direct obligations while recognizing the additional coordinator oversight described after step 22."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replacement Training Sergeant scenario verified against official current public PG 202-21, page 3; replaces Administrative Quality of Life Officer duties."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 20–22 and additional data. Integrated multi-step training-sergeant duties, scope, timing, and oversight."
   },
   {
     "id": "pg20205-07",
