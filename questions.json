@@ -17370,5 +17370,389 @@
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Compared against current publicly posted NYPD Patrol Guide Part 1, PG 202-03, effective 05/27/21, paragraphs 3(c) and 5."
+  },
+  {
+    "id": "pg20204-s01",
+    "source": "PG 202-04, Motor Scooter Operator · effective 09/10/21 · I.O. 81 · paras. 1-3",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Scooter operation and assignment restrictions",
+    "difficulty": "Hard",
+    "prompt": "Officer Jordan is assigned to a two-wheel Department scooter post. A supervisor asks Jordan to assist with a motor-vehicle pursuit on a nearby parkway. The officer argues that the scooter is capable of keeping pace with traffic. Which response is consistent with PG 202-04?",
+    "choices": [
+      "Proceed only if the portable radio dispatcher approves the pursuit and the scooter's headlight is on.",
+      "Do not use the scooter to pursue motor vehicles and do not assign the scooter operator to expressways or parkways; the headlight must remain on at all times.",
+      "Pursue only on the parkway shoulder and discontinue if the speed exceeds 20 M.P.H.",
+      "A scooter may pursue a motor vehicle only when the operator is properly licensed and designated as qualified."
+    ],
+    "correct": 1,
+    "explanation": "PG 202-04 requires slow, safe operation, a headlight on at all times, and expressly prohibits using the scooter to pursue motor vehicles or assigning the operator to expressways or parkways. Qualification does not override these restrictions.",
+    "why": [
+      "Incorrect. Dispatcher approval does not create an exception to the pursuit prohibition.",
+      "Correct. It applies the express prohibition and the independent headlight requirement.",
+      "Incorrect. The procedure does not create a shoulder or speed-based pursuit exception.",
+      "Incorrect. Assignment, licensing and qualification are required, but they do not authorize prohibited pursuits or expressway/parkway assignments."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-04, effective 09/10/21, paragraphs 1-3."
+  },
+  {
+    "id": "pg20204-s02",
+    "source": "PG 202-04, Motor Scooter Operator · effective 09/10/21 · I.O. 81 · paras. 4-6",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Post inspection and hazardous conditions",
+    "difficulty": "Hard",
+    "prompt": "Officer Priya Shah arrives at a scooter post where a recent truck spill has left a slick surface. She checks only the immediate intersection, enters the Activity Log, and begins patrol. A nearby three-wheel scooter is operating in moderate rain. Which assessment is correct?",
+    "choices": [
+      "Shah complied because only the immediate intersection must be checked; the three-wheel scooter must stop in all rain.",
+      "Shah must check road conditions throughout the entire post and request reassignment when the assignment is hazardous; a three-wheel scooter may operate in moderate rain and fog, subject to the other restrictions.",
+      "Shah may remain assigned if she rides slowly; three-wheel scooters may operate in any precipitation that does not cause a crash.",
+      "Shah must notify the radio dispatcher and may continue if the desk officer approves; the moderate-rain exception applies to all scooter types."
+    ],
+    "correct": 1,
+    "explanation": "Paragraph 4 requires checking road conditions of the entire post and making an immediate digital Activity Log entry after arrival. Paragraph 5 requires requesting reassignment when the original assignment is hazardous due to spillout, construction or poor road surfaces. Paragraph 6 generally bars scooter duty when precipitation causes slippery ground, but permits three-wheel scooters in moderate rain and fog.",
+    "why": [
+      "Incorrect. The entire post must be checked, and three-wheel scooters have a specific moderate-rain/fog allowance.",
+      "Correct. It combines the full-post inspection, hazardous-assignment reassignment, and limited three-wheel exception.",
+      "Incorrect. Slow speed does not eliminate the requirement to request reassignment from a hazardous assignment; the exception is specifically moderate rain and fog.",
+      "Incorrect. The procedure does not make desk-officer approval a substitute for reassignment, and the exception is not extended to all scooter types."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-04, effective 09/10/21, paragraphs 4-6."
+  },
+  {
+    "id": "pg20204-s03",
+    "source": "PG 202-04, Motor Scooter Operator · effective 09/10/21 · I.O. 81 · para. 6",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Weather restrictions and three-wheel exception",
+    "difficulty": "Hard",
+    "prompt": "A qualified scooter operator is assigned during a tour when the temperature is 30°F. The roadway is dry, but patches of ice remain from an earlier storm and high winds are interfering with control. The vehicle is a three-wheel scooter. May the officer perform scooter duty?",
+    "choices": [
+      "Yes. Three-wheel scooters are exempt from every weather restriction in paragraph 6.",
+      "Yes, provided the officer wears the helmet and reflective vest.",
+      "No. The three-wheel exception concerns temperatures below 32°F and moderate rain/fog; it does not remove the prohibitions involving remaining snow or ice or high winds interfering with control.",
+      "No, because all scooter duty is prohibited whenever the temperature falls below 32°F, including three-wheel scooters."
+    ],
+    "correct": 2,
+    "explanation": "Paragraph 6 prohibits scooter duty when patches of snow or ice remain from a previous storm and when high winds interfere with control. The temperature restriction below 32°F expressly excepts three-wheel scooters, and the moderate-rain/fog exception is also limited to three-wheel scooters. Those exceptions do not erase the separate ice and wind restrictions.",
+    "why": [
+      "Incorrect. The exceptions are narrow; they do not waive the separate ice and wind prohibitions.",
+      "Incorrect. Protective equipment does not override the weather-based restrictions.",
+      "Correct. It distinguishes the limited three-wheel exceptions from the independent unsafe-condition prohibitions.",
+      "Incorrect. Three-wheel scooters are expressly excepted from the below-32°F restriction."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-04, effective 09/10/21, paragraph 6(a)-(d)."
+  },
+  {
+    "id": "pg20204-s04",
+    "source": "PG 202-04, Motor Scooter Operator · effective 09/10/21 · I.O. 81 · para. 7",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Refresher training triggers",
+    "difficulty": "Hard",
+    "prompt": "Three officers are being considered for scooter assignments. Officer Lewis was involved in a scooter collision; Officer Patel has not operated a Department scooter for seven months; Officer Brooks has performed scooter duty for 13 months without attending a refresher course. Which officers must receive refresher training under PG 202-04?",
+    "choices": [
+      "Lewis and Patel only.",
+      "Patel and Brooks only.",
+      "Lewis and Brooks only.",
+      "All three officers."
+    ],
+    "correct": 3,
+    "explanation": "Paragraph 7 identifies three independent refresher-training triggers: involvement in a scooter collision; not operating a Department scooter within a six-month period when being considered for assignment; and performing scooter duty for a one-year period without attending a refresher course.",
+    "why": [
+      "Incorrect. Brooks independently meets the one-year-without-refresher trigger.",
+      "Incorrect. Lewis independently meets the collision trigger.",
+      "Incorrect. Patel independently meets the six-month non-use trigger while being considered for assignment.",
+      "Correct. Each officer meets a separate trigger listed in paragraph 7."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-04, effective 09/10/21, paragraph 7(a)-(c)."
+  },
+  {
+    "id": "pg20204-s05",
+    "source": "PG 202-04, Motor Scooter Operator · effective 09/10/21 · I.O. 81 · paras. 8-10",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Inspection, qualification and radio monitoring",
+    "difficulty": "Medium",
+    "prompt": "A member is properly licensed and previously qualified as a Department Scooter Operator, but has not been assigned a scooter for the current tour. The member takes a scooter, checks its condition and begins monitoring the portable radio. Which requirement has not been satisfied?",
+    "choices": [
+      "The member may not operate because the procedure requires all three conditions: assignment, proper license, and designation as a qualified Department Scooter Operator.",
+      "The member may operate because license and prior qualification are sufficient if the portable radio is monitored.",
+      "The member may operate after entering the odometer and fuel level in the Activity Log, even without a current assignment.",
+      "The member may operate only if the desk officer records the assignment after the tour begins."
+    ],
+    "correct": 0,
+    "explanation": "Paragraph 9 requires the member to operate a scooter only when assigned, properly licensed, and designated as a qualified Department Scooter Operator. Paragraph 8 separately requires inspection and an Activity Log entry of findings, odometer reading and fuel amount; paragraph 10 requires monitoring the portable radio. Compliance with those separate duties does not replace the assignment requirement.",
+    "why": [
+      "Correct. All three paragraph 9 conditions are required; current assignment is missing.",
+      "Incorrect. The three conditions are cumulative, not alternatives.",
+      "Incorrect. The inspection and log entry do not create authority to operate without assignment.",
+      "Incorrect. The procedure requires the member to be assigned; it does not create a post-tour or retroactive assignment mechanism."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-04, effective 09/10/21, paragraphs 8-10."
+  },
+  {
+    "id": "pg20204-s06",
+    "source": "PG 202-04, Motor Scooter Operator · effective 09/10/21 · I.O. 81 · paras. 11-12",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Protective equipment and three-wheel scooter exception",
+    "difficulty": "Medium",
+    "prompt": "During hours of darkness, Officer Martinez operates a three-wheel Department scooter. The officer wears the required helmet but leaves the face shield raised and does not wear a reflective traffic safety vest. Which statement is correct?",
+    "choices": [
+      "Both choices are permitted because the face-shield and vest exceptions apply to three-wheel scooters.",
+      "The face shield need not be in place on a three-wheel scooter, but the reflective traffic safety vest is required during hours of darkness.",
+      "The face shield must be in place, but the vest is optional if the scooter has roof lights.",
+      "The officer must wear the vest only when outside the command and must lower the face shield whenever the headlight is on."
+    ],
+    "correct": 1,
+    "explanation": "Paragraph 11 requires a dual-purpose protection/scooter helmet with face shield in place, but expressly says the face shield is not required to be in place when operating a three-wheel scooter. Paragraph 12 separately requires a reflective traffic safety vest during hours of darkness, with no three-wheel exception.",
+    "why": [
+      "Incorrect. The three-wheel exception applies to the face shield, not the reflective vest.",
+      "Correct. It accurately distinguishes the narrow face-shield exception from the darkness vest requirement.",
+      "Incorrect. It reverses the face-shield rule and invents a roof-light exception to the vest requirement.",
+      "Incorrect. The vest requirement is based on hours of darkness, not command boundaries; the headlight does not eliminate it."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-04, effective 09/10/21, paragraphs 11-12."
+  },
+  {
+    "id": "pg20204-s07",
+    "source": "PG 202-04, Motor Scooter Operator · effective 09/10/21 · I.O. 81 · paras. 13-15",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Traffic controls and radio runs",
+    "difficulty": "Hard",
+    "prompt": "A scooter operator hears a radio run while approaching an intersection. The scooter is equipped with siren and roof lights. The officer activates the equipment, disregards a traffic control device, and responds without a specific direction from the radio dispatcher. Which statement best describes the violations?",
+    "choices": [
+      "Only the failure to use extreme caution at the intersection; the emergency equipment authorizes the other actions.",
+      "Only the response without direction; activated emergency equipment permits disregarding traffic control devices.",
+      "The officer must obey traffic control devices, use extreme caution at intersections and turns, and may not respond to radio runs unless specifically directed by the radio dispatcher; three-wheel scooter siren and roof lights are used when necessary.",
+      "There is no violation if the officer is qualified and the run involves an emergency."
+    ],
+    "correct": 2,
+    "explanation": "Paragraph 13 requires obedience to traffic control devices; its subparagraph states that siren and roof lights installed on three-wheel scooters will be operated when necessary. Paragraph 14 requires extreme caution at intersections and turns. Paragraph 15 prohibits responding to radio runs unless specifically directed by the radio dispatcher.",
+    "why": [
+      "Incorrect. It overlooks the traffic-control and dispatcher-direction requirements.",
+      "Incorrect. Emergency equipment does not create permission to disregard traffic controls, and the response still requires specific dispatcher direction.",
+      "Correct. It states all three applicable duties and the limited equipment language accurately.",
+      "Incorrect. Qualification does not waive these operational restrictions."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-04, effective 09/10/21, paragraphs 13-15."
+  },
+  {
+    "id": "pg20204-s08",
+    "source": "PG 202-04, Motor Scooter Operator · effective 09/10/21 · I.O. 81 · paras. 4-9, 13-15",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Integrated scooter assignment decision",
+    "difficulty": "Hard",
+    "prompt": "A Sergeant is reviewing whether Officer Nia Williams may be deployed on a three-wheel scooter. Williams is assigned and properly licensed, but has not operated a Department scooter for seven months and is being considered for the assignment. The post has a hazardous construction spill, the roadway is dry, and the temperature is 29°F. Which supervisory decision best follows PG 202-04?",
+    "choices": [
+      "Authorize the assignment because three-wheel scooters may operate below 32°F and the roadway is currently dry.",
+      "Authorize the assignment after Williams enters the road conditions in the Activity Log; refresher training is not required if the member was previously qualified.",
+      "Do not deploy Williams on the assignment as presented: the six-month non-use trigger requires refresher training before being considered for assignment, and the hazardous post requires a reassignment request; the three-wheel temperature exception does not remove those requirements.",
+      "Prohibit all three-wheel scooter duty below 32°F and require the member to respond to radio runs only after contacting the desk officer."
+    ],
+    "correct": 2,
+    "explanation": "Paragraph 7(b) requires refresher training when a member has not operated a Department scooter within six months and is being considered for assignment. Paragraph 5 requires requesting reassignment when the original assignment is hazardous due to construction or poor road surface conditions. The below-32°F restriction in paragraph 6(d) excepts three-wheel scooters, but that exception does not override the training or hazardous-assignment provisions.",
+    "why": [
+      "Incorrect. The temperature exception does not eliminate the refresher-training trigger or hazardous-assignment reassignment requirement.",
+      "Incorrect. The Activity Log entry does not substitute for required refresher training or resolve a hazardous post.",
+      "Correct. It applies the separate training and reassignment provisions while recognizing the narrow temperature exception.",
+      "Incorrect. Three-wheel scooters are excepted from the below-32°F restriction, and radio-run response is governed by specific direction from the radio dispatcher, not desk-officer contact."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-04, effective 09/10/21, paragraphs 4-9 and 15."
+  },
+  {
+    "id": "pg20205-s01",
+    "source": "PG 202-05, Neighborhood Safety Team Officer · effective 05/19/26 · R.O. 40 · scope and paras. 1-3",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "NST scope, uniform and incident communications",
+    "difficulty": "Hard",
+    "prompt": "An officer assigned to a Neighborhood Safety Team is sent to an incident in a command that is authorized to deploy an NST. The officer is in the prescribed uniform, but has not yet advised the radio dispatcher that the team is responding. The officer plans to take enforcement action without identifying as police even though doing so is feasible. Which statement is correct?",
+    "choices": [
+      "The officer must identify as a police officer before enforcement when feasible, maintain the required uniform and equipment, keep a daily digital Activity Log, and inform the radio dispatcher when responding to or present at a police incident.",
+      "The officer need only notify the dispatcher if the incident results in an arrest; identification is required only after enforcement.",
+      "The officer may operate in plainclothes if the incident involves firearms, provided the desk officer approves.",
+      "The officer must notify the desk officer but not the radio dispatcher when responding to an incident within the command."
+    ],
+    "correct": 0,
+    "explanation": "PG 202-05 paragraphs 1-3 require prescribed uniform and equipment under AG 305-08, identification as a Police Officer before enforcement when feasible, a daily digital Activity Log, and notification to the radio dispatcher when responding to or present at a police incident.",
+    "why": [
+      "Correct. It accurately combines the four express requirements.",
+      "Incorrect. Dispatcher notification applies when responding to or present at a police incident, not only after an arrest; identification is required when feasible before enforcement.",
+      "Incorrect. Paragraph 9 prohibits plainclothes duty and decoy operations.",
+      "Incorrect. Paragraph 3 specifically identifies the radio dispatcher."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-05, effective 05/19/26, paragraphs 1-3."
+  },
+  {
+    "id": "pg20205-s02",
+    "source": "PG 202-05, Neighborhood Safety Team Officer · effective 05/19/26 · R.O. 40 · paras. 4-6",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "NST deployment and vehicle staffing limits",
+    "difficulty": "Hard",
+    "prompt": "A commanding officer directs an NST to deploy based on recent shooting patterns. The supervisor proposes assigning four NST members, including the supervisor, to one Department vehicle for the tour because the team will remain within its command. Which statement is correct?",
+    "choices": [
+      "Permitted because the three-member limit applies only when the team leaves its command.",
+      "Permitted if one member rides in the rear compartment and is not assigned a seat.",
+      "Not permitted: no more than three NST members, including a supervisor, may be assigned to a Department vehicle per tour; deployment should be based on current crime trends and statistics within the command as directed by the CO.",
+      "Not permitted only because a supervisor may not be assigned to a Department vehicle with team members."
+    ],
+    "correct": 2,
+    "explanation": "Paragraph 5 directs deployment based on current crime trends and statistics, focusing on locations and times prone to violent street crime within the command, as directed by the CO. Paragraph 6 sets a maximum of three NST members, including a supervisor, assigned to a Department vehicle per tour.",
+    "why": [
+      "Incorrect. The three-member limit is stated per tour and is not limited to out-of-command deployment.",
+      "Incorrect. The procedure does not create a seating-position exception to the staffing cap.",
+      "Correct. It identifies the deployment basis and applies the vehicle staffing maximum.",
+      "Incorrect. A supervisor may be included in the vehicle assignment, but counts toward the maximum of three."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-05, effective 05/19/26, paragraphs 4-6."
+  },
+  {
+    "id": "pg20205-s03",
+    "source": "PG 202-05, Neighborhood Safety Team Officer · effective 05/19/26 · R.O. 40 · paras. 7-8",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "NST intelligence development and investigative permissions",
+    "difficulty": "Hard",
+    "prompt": "An NST officer receives information during a prisoner debriefing about a possible firearm cache and several associates from prior crimes. The officer wants to arrange a photo array immediately to confirm one associate's identity. Which course is consistent with PG 202-05?",
+    "choices": [
+      "Develop the intelligence with assistance of the command field intelligence officer, and do not conduct a lineup or show photographs without permission of the precinct detective squad supervisor or a qualified supervisor of the investigating unit.",
+      "Conduct the photo array because intelligence obtained during a prisoner debriefing may be acted upon without further approval.",
+      "Forward the information only to the desk officer; NST officers are prohibited from developing intelligence from confidential informants.",
+      "Obtain permission from any supervisor in the command, after which a lineup or photo display may be conducted."
+    ],
+    "correct": 0,
+    "explanation": "Paragraph 7 directs NST officers to develop intelligence for possible search warrants, associates from past crimes and other crime-related information with assistance from the command Field Intelligence Officer, through prisoner debriefings and/or confidential-informant intelligence. Paragraph 8 prohibits conducting a lineup or showing photographs without permission of the precinct detective squad supervisor or a qualified supervisor of the investigating unit.",
+    "why": [
+      "Correct. It states both the intelligence-development method and the specific approval authority for lineups/photo displays.",
+      "Incorrect. The source of the intelligence does not waive the paragraph 8 permission requirement.",
+      "Incorrect. Confidential-informant intelligence is expressly identified as a permissible source, with FIO assistance.",
+      "Incorrect. The procedure specifies the precinct detective squad supervisor or a qualified supervisor of the investigating unit, not any supervisor."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-05, effective 05/19/26, paragraphs 7-8."
+  },
+  {
+    "id": "pg20205-s04",
+    "source": "PG 202-05, Neighborhood Safety Team Officer · effective 05/19/26 · R.O. 40 · paras. 9-10",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "NST prohibited assignments and mandatory training",
+    "difficulty": "Hard",
+    "prompt": "A newly selected NST officer has not yet attended the Department's NST training. A supervisor proposes having the officer work a plainclothes decoy assignment for one tour to gain experience before attending the course. Which answer is correct?",
+    "choices": [
+      "Permitted if the officer is paired with a trained NST member.",
+      "Permitted only with written approval from the commanding officer.",
+      "Prohibited for two independent reasons: NST members may not perform duty in plainclothes or conduct decoy operations, and may not perform NST duty before attending Department NST training.",
+      "Prohibited only because decoy operations require prior approval from the precinct detective squad supervisor."
+    ],
+    "correct": 2,
+    "explanation": "Paragraph 9 prohibits NST members from performing duty in plainclothes or conducting decoy operations. Paragraph 10 independently prohibits performing duty as an NST member before attending Department NST training.",
+    "why": [
+      "Incorrect. Pairing with a trained officer does not create an exception to either prohibition.",
+      "Incorrect. The procedure does not provide a CO approval exception to the plainclothes/decoy or training requirements.",
+      "Correct. Both prohibitions independently apply to the proposed assignment.",
+      "Incorrect. The issue is not merely who approves a decoy operation; paragraph 9 prohibits NST members from conducting decoy operations."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-05, effective 05/19/26, paragraphs 9-10."
+  },
+  {
+    "id": "pg20205-s05",
+    "source": "PG 202-05, Neighborhood Safety Team Officer · effective 05/19/26 · R.O. 40 · paras. 1-10",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Integrated NST operational restrictions",
+    "difficulty": "Hard",
+    "prompt": "Which statements concerning a Neighborhood Safety Team officer are CORRECT? I. The officer must maintain a daily digital Activity Log. II. The officer must inform the radio dispatcher when responding to or present at a police incident. III. The officer may conduct a photo array without approval when the information came from a confidential informant. IV. The officer may perform NST duty before completing Department NST training if assigned with an experienced team.",
+    "choices": [
+      "I and II only.",
+      "I, II and III only.",
+      "II, III and IV only.",
+      "I, II, III and IV."
+    ],
+    "correct": 0,
+    "explanation": "Statements I and II are correct under paragraphs 2 and 3. Statement III is incorrect because paragraph 8 requires permission from the precinct detective squad supervisor or a qualified supervisor of the investigating unit before conducting a lineup or showing photographs. Statement IV is incorrect because paragraph 10 prohibits NST duty before Department NST training.",
+    "why": [
+      "Correct. Only I and II accurately state the requirements.",
+      "Incorrect. Statement III is false; confidential-informant sourcing does not remove the approval requirement for a photo display.",
+      "Incorrect. Statements III and IV are both false, while I is also correct.",
+      "Incorrect. Statements III and IV are prohibited by paragraphs 8 and 10."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-05, effective 05/19/26, paragraphs 2-3 and 8-10."
+  },
+  {
+    "id": "pg20205-s06",
+    "source": "PG 202-05, Neighborhood Safety Team Officer · effective 05/19/26 · R.O. 40 · scope and paras. 5-6",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "NST authorized commands and deployment",
+    "difficulty": "Hard",
+    "prompt": "A command outside the listed authorized NST deployment commands requests that a neighboring NST assist with a short-term crime-reduction initiative. The requesting CO argues that the target area has experienced an increase in robberies and shootings. Which statement most accurately applies PG 202-05?",
+    "choices": [
+      "The crime trend alone authorizes deployment to any command in the city.",
+      "The NST may deploy outside its command whenever a Patrol Borough supervisor approves.",
+      "The NST may deploy only if the requesting command is a precinct listed in the scope; PSA and Patrol Borough deployments are never authorized.",
+      "The officer's deployment must remain within the authorized command structure and be directed by the commanding officer; crime trends guide deployment within the command but do not independently expand the authorized scope."
+    ],
+    "correct": 3,
+    "explanation": "The scope limits the commands authorized to deploy NSTs. Paragraph 5 directs deployment based on current crime trends and statistics within the command of assignment, as directed by the CO. A crime trend does not itself expand the authorized scope.",
+    "why": [
+      "Incorrect. Crime trends guide deployment within authorized commands; they do not authorize citywide expansion.",
+      "Incorrect. The procedure does not create a Patrol Borough supervisor exception to the scope limitation.",
+      "Incorrect. The scope expressly includes specified PSAs and Patrol Boroughs, in addition to listed precincts and Time Square Unit.",
+      "Correct. It distinguishes the authorized deployment scope from the crime-trend criteria governing deployment within that scope."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-05, effective 05/19/26, scope and paragraph 5."
+  },
+  {
+    "id": "pg20205-s07",
+    "source": "PG 202-05, Neighborhood Safety Team Officer · effective 05/19/26 · R.O. 40 · paras. 1-6",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "NST role and community-oriented crime reduction",
+    "difficulty": "Medium",
+    "prompt": "An NST officer's Activity Log reflects repeated deployments to a location with recent robberies and shootings. The officer spends the tour conducting enforcement stops but does not communicate with community members or consider trust-building strategies. Which statement best reflects the procedure?",
+    "choices": [
+      "The officer has complied because NST duties are limited to identifying and arresting people with illegal firearms.",
+      "The officer's duties include creative crime-reduction, precision-policing and community-engagement strategies intended to improve quality of life, increase trust and build relationships, while focusing on violent street crime and public safety.",
+      "The officer must stop all enforcement activity and perform community outreach only.",
+      "The officer's deployment decisions are made independently based on personal observations, without regard to CO direction or current crime statistics."
+    ],
+    "correct": 1,
+    "explanation": "Paragraph 4 requires creative crime reduction, precision policing and community engagement strategies to improve quality of life, increase trust and build relationships. Paragraph 4(a) focuses on reducing violent street crime by identifying, investigating and apprehending individuals who possess illegal firearms, jeopardize public safety or erode quality of life. Paragraph 5 places deployment within current crime trends and CO direction.",
+    "why": [
+      "Incorrect. The procedure includes community engagement and broader quality-of-life objectives, not only firearm arrests.",
+      "Correct. It accurately combines the community-engagement mission and the targeted crime-reduction objective.",
+      "Incorrect. The procedure calls for integrating community engagement with crime-reduction work, not abandoning enforcement.",
+      "Incorrect. Deployment is based on current crime trends and statistics within the command, as directed by the CO."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-05, effective 05/19/26, paragraphs 4-5."
+  },
+  {
+    "id": "pg20205-s08",
+    "source": "PG 202-05, Neighborhood Safety Team Officer · effective 05/19/26 · R.O. 40 · paras. 1-10",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "NST officer responsibility and supervision review",
+    "difficulty": "Hard",
+    "prompt": "A Sergeant assigned to supervise an NST reviews the tour plan. The plan includes four team members assigned to one Department vehicle, one member who has not completed NST training, and a proposed photo display based on intelligence obtained from a prisoner debriefing. Which issues must the Sergeant identify under PG 202-05?",
+    "choices": [
+      "Only the four-person vehicle assignment; training and photo-display approval are matters for the detective squad alone.",
+      "Only the untrained member; three additional team members may be assigned if the supervisor is counted separately.",
+      "The vehicle assignment exceeds the three-member maximum including the supervisor; the untrained member cannot perform NST duty before completing Department training; and the photo display requires permission from the precinct detective squad supervisor or a qualified supervisor of the investigating unit.",
+      "None, provided the CO approves the tour plan and the intelligence is credible."
+    ],
+    "correct": 2,
+    "explanation": "Paragraph 6 limits a Department vehicle to no more than three NST members, including a supervisor, per tour. Paragraph 10 prohibits NST duty before Department NST training. Paragraph 8 requires permission from the precinct detective squad supervisor or a qualified supervisor of the investigating unit before a lineup or photo display. CO approval of a tour plan does not negate these specific restrictions.",
+    "why": [
+      "Incorrect. It omits two separate requirements expressly addressed in paragraphs 8 and 10.",
+      "Incorrect. The three-member limit includes the supervisor; it is not three officers plus the supervisor.",
+      "Correct. It identifies all three independent compliance issues and the required approval authority.",
+      "Incorrect. General CO approval does not override the explicit vehicle, training and photo-display restrictions."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-05, effective 05/19/26, paragraphs 6, 8 and 10."
   }
 ]
