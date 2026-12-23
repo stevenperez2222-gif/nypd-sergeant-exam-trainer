@@ -19270,5 +19270,149 @@
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 208-03, effective 06/17/26, R.O.58, Arresting Officer steps 46–47 and exculpatory-evidence note, page 12."
+  },
+  {
+    "id": "pg20201-18",
+    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · paras. 6–8",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Urgent versus non-urgent condition reporting",
+    "difficulty": "Expert",
+    "prompt": "Officer Keisha Morgan observes two conditions while inspecting her sector: an unusual occurrence requiring immediate police attention and a recurring street condition that does not require immediate attention. Which reporting approach follows PG 202-01?",
+    "choices": [
+      "Immediately notify only the patrol supervisor about the unusual occurrence; report the non-immediate condition to the platoon commander.",
+      "Report both conditions to the telephone switchboard operator, which will decide whether the patrol supervisor needs notification.",
+      "Immediately report the unusual occurrence to both the patrol supervisor and platoon commander; report the non-immediate condition to the telephone switchboard operator.",
+      "Enter both conditions in the Activity Log and advise the desk officer at the end of the tour."
+    ],
+    "correct": 2,
+    "explanation": "Paragraph 7 requires immediate reporting of any unusual crime, occurrence, or condition to both the patrol supervisor and platoon commander. Paragraph 8 directs conditions not requiring immediate attention to the telephone switchboard operator. The Activity Log does not replace either notification.",
+    "why": [
+      "Incorrect. Paragraph 7 names both the patrol supervisor and platoon commander, not the patrol supervisor alone.",
+      "Incorrect. Paragraph 7 requires immediate direct reporting to both named supervisors; it does not make the switchboard operator the sole initial recipient.",
+      "Correct. It preserves the two recipients for an unusual/immediate matter and the separate switchboard-operator channel for a condition not requiring immediate attention.",
+      "Incorrect. Logging and end-of-tour notification do not satisfy the distinct reporting duties in paragraphs 7 and 8."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current published PG 202-01, effective 10/24/25, R.O.107, paras. 6–8."
+  },
+  {
+    "id": "pg20201-19",
+    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · paras. 9–14",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Dispatch updates and police service in another command",
+    "difficulty": "Expert",
+    "prompt": "Officer Jamal Reed is dispatched by the telephone switchboard operator to an assignment. During the response, he renders police service in a neighboring command before returning to his assigned area. Which statement best describes his separate reporting responsibilities?",
+    "choices": [
+      "He reports all activity only to his assigned command's desk officer because the neighboring command was not his permanent assignment.",
+      "He keeps the telephone switchboard operator informed of police services rendered on the dispatched assignment and reports police services rendered in the other command to that command's desk officer.",
+      "He reports the dispatched assignment to the platoon commander and the neighboring-command service only in his Activity Log.",
+      "He needs to notify the telephone switchboard operator only if the assignment results in an arrest; the other command's desk officer is notified only if requested."
+    ],
+    "correct": 1,
+    "explanation": "Paragraph 13 requires the officer, when dispatched by the telephone switchboard operator, to keep that operator informed of police services rendered. Paragraph 14 separately requires reporting police services rendered in another command to the desk officer of that command. These duties are not interchangeable and are not conditioned on an arrest.",
+    "why": [
+      "Incorrect. It omits the paragraph 13 updates and paragraph 14 report to the other command's desk officer.",
+      "Correct. It identifies both reporting channels and the correct recipient for each circumstance.",
+      "Incorrect. The cited paragraphs specify the telephone switchboard operator and the desk officer of the other command, not those substitutes.",
+      "Incorrect. Paragraph 13 is not limited to arrests, and paragraph 14 does not make the report contingent on a request."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current published PG 202-01, effective 10/24/25, R.O.107, paras. 9–14."
+  },
+  {
+    "id": "pg20201-20",
+    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · para. 15",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Detention beyond scheduled tour end",
+    "difficulty": "Hard",
+    "prompt": "Officer Elena Vasquez is detained at court and knows she will be unable to return to her command by the scheduled end of her tour. She believes advising the patrol supervisor through another officer is sufficient. What does PG 202-01 specifically require?",
+    "choices": [
+      "Notify the platoon commander before leaving court; the desk officer is contacted only if the detention extends into the next tour.",
+      "Make an Activity Log entry and call the telephone switchboard operator at the end of the tour.",
+      "Call the desk officer when detained at court or elsewhere and unable to return to the command at the scheduled end of tour.",
+      "No notification is required if the officer remains at an official court facility."
+    ],
+    "correct": 2,
+    "explanation": "Paragraph 15 directs the officer to call the desk officer when detained at court or elsewhere and unable to return to the command at the scheduled end of tour. The trigger is the inability to return by the scheduled end of tour; the procedure identifies the desk officer as the contact.",
+    "why": [
+      "Incorrect. Paragraph 15 names the desk officer and does not defer notification until the next tour.",
+      "Incorrect. An Activity Log entry or switchboard call is not the specific notification required by paragraph 15.",
+      "Correct. This states the triggering circumstance and the designated recipient in paragraph 15.",
+      "Incorrect. Court detention is expressly included; it does not create an exception."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current published PG 202-01, effective 10/24/25, R.O.107, para. 15."
+  },
+  {
+    "id": "pg20201-21",
+    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · paras. 16–17",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Digital Activity Log retention and production",
+    "difficulty": "Hard",
+    "prompt": "Officer Noah Bennett maintains a digital Activity Log throughout his tour. At a later date, a competent authority requires him to produce a completed Activity Log. He argues that maintaining the log during the tour satisfied his entire obligation. Which statement is correct?",
+    "choices": [
+      "Maintaining a digital Activity Log is required, and completed ACTIVITY LOGS (PD112-145) must also be preserved and produced as required by competent authority.",
+      "The officer must preserve only paper Activity Logs; digital logs may be deleted after the tour ends.",
+      "The officer must produce a completed Activity Log only when directed by the commanding officer personally.",
+      "The officer's obligation ends once the log is submitted to the desk officer at the end of each tour."
+    ],
+    "correct": 0,
+    "explanation": "Paragraph 16 requires maintaining a digital Activity Log. Paragraph 17 adds a distinct obligation: preserve completed ACTIVITY LOGS (PD112-145) and produce them as required by competent authority. Maintaining the log does not eliminate the preservation and production requirements.",
+    "why": [
+      "Correct. It distinguishes ongoing maintenance from the separate preservation and production duties.",
+      "Incorrect. The procedure expressly refers to completed ACTIVITY LOGS (PD112-145) and does not state this paper-only limitation.",
+      "Incorrect. Paragraph 17 uses the broader term competent authority, not only the commanding officer.",
+      "Incorrect. Paragraph 17 imposes preservation and production requirements beyond routine tour-end handling."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current published PG 202-01, effective 10/24/25, R.O.107, paras. 16–17."
+  },
+  {
+    "id": "pg20201-22",
+    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · para. 18",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Meal period and post coverage",
+    "difficulty": "Expert",
+    "prompt": "Officer Priya Shah is assigned a meal period. Her designated meal location is several blocks away. At the scheduled meal time, she leaves her post early so she can travel to the location and begin eating on time. She returns to the post immediately after finishing. Which assessment follows PG 202-01?",
+    "choices": [
+      "She complied because she returned immediately after eating and did not extend the meal period.",
+      "She complied if the patrol supervisor knew the travel time was necessary.",
+      "She violated the procedure only if she was dispatched to a call while traveling.",
+      "She did not comply: she may not leave the post/sector until the meal actually commences, must be back on post when the meal is over, and travel time is not authorized."
+    ],
+    "correct": 3,
+    "explanation": "Paragraph 18 controls both ends of the meal period. The officer may not leave the post/sector until the meal actually commences and must be back on post when the meal is over; travel time is expressly not authorized. Returning promptly after eating does not cure an early departure.",
+    "why": [
+      "Incorrect. Prompt return does not cure leaving before the meal actually commences.",
+      "Incorrect. Paragraph 18 does not create a supervisor-awareness exception for travel time.",
+      "Incorrect. The violation is the early departure for unauthorized travel time, regardless of whether a call occurs.",
+      "Correct. It applies the actual commencement, return-to-post, and no-travel-time requirements together."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current published PG 202-01, effective 10/24/25, R.O.107, para. 18."
+  },
+  {
+    "id": "pg20201-23",
+    "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · paras. 7–8, 13–18",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
+    "topic": "Integrated reporting and tour-end accountability",
+    "difficulty": "Expert",
+    "prompt": "During one tour, Officer Andre Lewis is dispatched to a complaint, observes a separate unusual condition requiring immediate attention, performs police service in a second command, and is later detained at court and unable to return to his command by the scheduled end of tour. Which sequence most accurately reflects his PG 202-01 responsibilities?",
+    "choices": [
+      "Update the telephone switchboard operator about the dispatched assignment; immediately report the unusual condition to the patrol supervisor and platoon commander; report the service in the second command to that command's desk officer; call his own desk officer about the court detention preventing return by scheduled tour end.",
+      "Report the dispatched assignment and unusual condition only to his own desk officer; call the second command's desk officer only if an arrest was made; advise the platoon commander after the tour.",
+      "Immediately report the unusual condition to the telephone switchboard operator; report the second-command service to his own patrol supervisor; call the desk officer only if the court detention continues after tour end.",
+      "Record all four events in the digital Activity Log; a separate notification is unnecessary if the log is complete."
+    ],
+    "correct": 0,
+    "explanation": "This scenario combines four distinct notification rules. Paragraph 13 requires keeping the telephone switchboard operator informed of services rendered on an assignment dispatched by that operator. Paragraph 7 requires immediate reporting of an unusual crime, occurrence, or condition to both the patrol supervisor and platoon commander. Paragraph 14 directs reporting police service rendered in another command to that command's desk officer. Paragraph 15 requires calling the member's desk officer when detained at court or elsewhere and unable to return at the scheduled end of tour. The digital Activity Log is separately required under paragraph 16, but does not replace these notifications.",
+    "why": [
+      "Correct. Each event is matched to its own required recipient and trigger, without substituting one notification channel for another.",
+      "Incorrect. It omits immediate notice to both recipients under paragraph 7 and incorrectly conditions the other-command report on an arrest.",
+      "Incorrect. It assigns the wrong recipients for paragraphs 7 and 14 and delays the paragraph 15 call beyond its stated trigger.",
+      "Incorrect. Paragraph 16's Activity Log duty is additional; it does not displace the specific notification requirements in paragraphs 7, 13, 14, and 15."
+    ],
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Checked against current published PG 202-01, effective 10/24/25, R.O.107, paras. 7–8, 13–18."
   }
 ]
