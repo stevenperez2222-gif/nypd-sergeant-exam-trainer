@@ -10588,152 +10588,152 @@
   },
   {
     "id": "pg20215-01",
-    "source": "PG 202-15 · effective 12/19/22 · I.O. 123 · p.1 step 1",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Police attendant duties",
-    "difficulty": "Medium",
-    "prompt": "Police attendant Maria Lopez assumes control of a prisoner search. Which items should be removed from the prisoner?",
+    "source": "PG 202-15 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=23",
+    "topic": "Police attendant search and removal of dangerous property",
+    "difficulty": "Expert",
+    "prompt": "A prisoner is brought to the cellblock after an initial field search. The police attendant assumes control of the search and finds a glass item, a belt, and a drawstring that could be used to cause injury or facilitate escape. The attendant says only weapons and Department property may be removed. What does PG 202-15 require?",
     "choices": [
-      "Only items belonging to the Department.",
-      "Items dangerous to life, that may facilitate escape, damage property, or be used to attempt suicide or assault.",
-      "Only currency and identification.",
-      "Only items the prisoner voluntarily surrenders."
+      "Remove only firearms and knives; clothing items remain with the prisoner.",
+      "Remove only property the prisoner voluntarily surrenders.",
+      "Remove property that is dangerous to life, may facilitate escape, damage or deface property, or could be used to attempt suicide or assault another.",
+      "Remove only items belonging to the Department."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-15, p.1 step 1: “Assume control of search, if applicable, and inspect prisoners. Ensure that property that is dangerous to life, may facilitate escape, damage or deface other property, could be used to attempt/commit suicide, or assault another is removed from prisoner.” The correct answer follows this specific direction.",
+    "correct": 2,
+    "explanation": "PG 202-15, step 1(a), requires the police attendant to ensure removal of property that is dangerous to life, may facilitate escape, damage or deface property, or could be used to attempt suicide or assault another. Examples include glass or sharp-edged articles, belts, neckties, shoelaces, and drawstrings. The rule is not limited to weapons or Department property.",
     "why": [
-      "Incorrect. PG 202-15, p.1 step 1: “Assume control of search, if applicable, and inspect prisoners. Ensure that property that is dangerous to life, may facilitate escape, damage or deface other property, could be used to attempt/commit suicide, or assault another is removed from prisoner.” This option is inconsistent with the procedure: “Only items belonging to the Department.”.",
-      "Correct. PG 202-15, p.1 step 1: “Assume control of search, if applicable, and inspect prisoners. Ensure that property that is dangerous to life, may facilitate escape, damage or deface other property, could be used to attempt/commit suicide, or assault another is removed from prisoner.”",
-      "Incorrect. PG 202-15, p.1 step 1: “Assume control of search, if applicable, and inspect prisoners. Ensure that property that is dangerous to life, may facilitate escape, damage or deface other property, could be used to attempt/commit suicide, or assault another is removed from prisoner.” This option is inconsistent with the procedure: “Only currency and identification.”.",
-      "Incorrect. PG 202-15, p.1 step 1: “Assume control of search, if applicable, and inspect prisoners. Ensure that property that is dangerous to life, may facilitate escape, damage or deface other property, could be used to attempt/commit suicide, or assault another is removed from prisoner.” This option is inconsistent with the procedure: “Only items the prisoner voluntarily surrenders.”."
+      "Incorrect. The procedure includes clothing and other items that may facilitate escape, suicide, or assault; it is not limited to firearms and knives.",
+      "Incorrect. Removal is a safety requirement and is not dependent on voluntary surrender.",
+      "Correct. It states the full risk-based categories and covers the listed examples.",
+      "Incorrect. The rule applies to dangerous or potentially misused property regardless of ownership."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide text.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 1, step 1(a).",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20215-02",
-    "source": "PG 202-15 · effective 12/19/22 · I.O. 123 · p.1 step 2",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Police attendant duties",
-    "difficulty": "Medium",
-    "prompt": "What must the police attendant check regarding occupied cells?",
+    "source": "PG 202-15 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=23",
+    "topic": "Occupied-cell door checks during shift and relief",
+    "difficulty": "Expert",
+    "prompt": "A police attendant checks the occupied cells at the beginning of the tour. During relief, the outgoing attendant tells the replacement that all doors were locked earlier and no further check is necessary. What must the relieving personnel do under PG 202-15?",
     "choices": [
-      "Check only the cell doors nearest the desk.",
-      "Examine the doors of all occupied cells to ensure they are locked.",
-      "Check only the locks at the beginning of each week.",
-      "Check the doors only when prisoners are being transported."
+      "Examine doors of all occupied cells to ensure they are locked; relief personnel must also ascertain that occupied-cell doors are locked during relief.",
+      "Check only the cells nearest the desk.",
+      "Rely on the outgoing attendant's earlier inspection unless a prisoner reports a problem.",
+      "Check doors only when a prisoner is being transported."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-15, p.1 step 2: “Examine doors of all occupied cells to ensure that they are locked.” The correct answer follows this specific direction.",
+    "correct": 0,
+    "explanation": "PG 202-15, steps 2 and 4(a), requires examination of doors of all occupied cells to ensure they are locked. Relief personnel must remain within the cellblock during relief periods and ascertain that the doors of all occupied cells are locked. An earlier check by the outgoing attendant does not replace the relieving member's check.",
     "why": [
-      "Incorrect. PG 202-15, p.1 step 2: “Examine doors of all occupied cells to ensure that they are locked.” This option is inconsistent with the procedure: “Check only the cell doors nearest the desk.”.",
-      "Correct. PG 202-15, p.1 step 2: “Examine doors of all occupied cells to ensure that they are locked.”",
-      "Incorrect. PG 202-15, p.1 step 2: “Examine doors of all occupied cells to ensure that they are locked.” This option is inconsistent with the procedure: “Check only the locks at the beginning of each week.”.",
-      "Incorrect. PG 202-15, p.1 step 2: “Examine doors of all occupied cells to ensure that they are locked.” This option is inconsistent with the procedure: “Check the doors only when prisoners are being transported.”."
+      "Correct. It includes the general occupied-cell door check and the additional check assigned to relief personnel.",
+      "Incorrect. The procedure requires examination of all occupied cells, not only those nearest the desk.",
+      "Incorrect. The relief provision specifically requires the relieving personnel to ascertain that occupied-cell doors are locked.",
+      "Incorrect. The door check is not limited to prisoner transport; it is an ongoing cellblock responsibility."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide text.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 1, steps 2 and 4(a).",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20215-03",
-    "source": "PG 202-15 · effective 12/19/22 · I.O. 123 · p.1 steps 3 and 5",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Police attendant duties",
-    "difficulty": "Medium",
-    "prompt": "How often must applicable prisoner inspection results be entered on the PRISONER ROSTER?",
+    "source": "PG 202-15 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=23",
+    "topic": "Initial prisoner inspection: roster entry and immediate desk-officer notification",
+    "difficulty": "Expert",
+    "prompt": "A police attendant reports for duty and inspects prisoners already confined in the cellblock. The attendant records the inspection on the PRISONER ROSTER (PD244-145) but waits until the end of tour to advise the desk officer of the results. What does PG 202-15 require?",
     "choices": [
-      "Only at the start and end of tour.",
-      "Every fifteen minutes.",
-      "Every thirty minutes.",
-      "Every hour."
+      "Enter the inspection only in the Command Log and notify the desk officer at the end of tour.",
+      "Notify the desk officer immediately but do not make a roster entry until the next thirty-minute interval.",
+      "Make no entry unless a prisoner is injured or requests assistance.",
+      "Enter the inspection on the PRISONER ROSTER and notify the desk officer of the inspection results immediately after reporting for duty, as applicable."
     ],
-    "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-15, p.1 steps 3 and 5: “Enter results of inspection of prisoners on PRISONER ROSTER every thirty minutes, as applicable.” The correct answer follows this specific direction.",
+    "correct": 3,
+    "explanation": "PG 202-15, step 3, requires the attendant to enter the inspection of prisoners on PRISONER ROSTER (PD244-145) and notify the desk officer of the inspection results immediately after reporting for duty, as applicable. The immediate notification and roster entry are separate requirements; the thirty-minute entries under step 5 continue afterward.",
     "why": [
-      "Incorrect. PG 202-15, p.1 steps 3 and 5: “Enter results of inspection of prisoners on PRISONER ROSTER every thirty minutes, as applicable.” This option is inconsistent with the procedure: “Only at the start and end of tour.”.",
-      "Incorrect. PG 202-15, p.1 steps 3 and 5: “Enter results of inspection of prisoners on PRISONER ROSTER every thirty minutes, as applicable.” This option is inconsistent with the procedure: “Every fifteen minutes.”.",
-      "Correct. PG 202-15, p.1 steps 3 and 5: “Enter results of inspection of prisoners on PRISONER ROSTER every thirty minutes, as applicable.”",
-      "Incorrect. PG 202-15, p.1 steps 3 and 5: “Enter results of inspection of prisoners on PRISONER ROSTER every thirty minutes, as applicable.” This option is inconsistent with the procedure: “Every hour.”."
+      "Incorrect. The procedure specifies the PRISONER ROSTER and immediate notification, not an end-of-tour Command Log summary.",
+      "Incorrect. Both the initial roster entry and immediate desk-officer notification are required; the step 5 interval does not delay the initial check.",
+      "Incorrect. The initial inspection and reporting apply as applicable to prisoners in the cellblock, not only when an injury or request occurs.",
+      "Correct. It includes the required roster and the immediate notification timing."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide text.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 1, step 3.",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20215-04",
-    "source": "PG 202-15 · effective 12/19/22 · I.O. 123 · p.1 step 4",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Police attendant duties",
-    "difficulty": "Medium",
-    "prompt": "Prisoners are confined in the cellblock. Where must the police attendant remain?",
+    "source": "PG 202-15 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=23",
+    "topic": "Police attendant remains in cellblock while prisoners are confined",
+    "difficulty": "Expert",
+    "prompt": "Prisoners are confined in the cellblock. The police attendant leaves to deliver paperwork elsewhere in the command, believing the locked cell doors provide sufficient security. What does PG 202-15 require?",
     "choices": [
-      "At the front desk unless a prisoner calls.",
-      "Outside the command unless conducting inspections.",
-      "In the processing area only during meal periods.",
-      "Inside the cellblock at all times while prisoners are confined there."
+      "Remain inside only during meal periods and prisoner movement.",
+      "Remain inside the cellblock at all times while prisoners are confined and remain alert to their conditions and needs.",
+      "Leave whenever the cell doors are locked, provided the desk officer is notified.",
+      "Remain inside only when a female prisoner is confined."
     ],
-    "correct": 3,
-    "explanation": "The Patrol Guide states: PG 202-15, p.1 step 4: “Remain inside cell block at all times while prisoners are confined therein, and be alert to conditions and needs of such prisoners.” The correct answer follows this specific direction.",
+    "correct": 1,
+    "explanation": "PG 202-15, step 4, requires the police attendant to remain inside the cellblock at all times while prisoners are confined and to be alert to their conditions and needs. Locked doors and desk-officer notification do not create an exception to the attendant's presence requirement.",
     "why": [
-      "Incorrect. PG 202-15, p.1 step 4: “Remain inside cell block at all times while prisoners are confined therein, and be alert to conditions and needs of such prisoners.” This option is inconsistent with the procedure: “At the front desk unless a prisoner calls.”.",
-      "Incorrect. PG 202-15, p.1 step 4: “Remain inside cell block at all times while prisoners are confined therein, and be alert to conditions and needs of such prisoners.” This option is inconsistent with the procedure: “Outside the command unless conducting inspections.”.",
-      "Incorrect. PG 202-15, p.1 step 4: “Remain inside cell block at all times while prisoners are confined therein, and be alert to conditions and needs of such prisoners.” This option is inconsistent with the procedure: “In the processing area only during meal periods.”.",
-      "Correct. PG 202-15, p.1 step 4: “Remain inside cell block at all times while prisoners are confined therein, and be alert to conditions and needs of such prisoners.”"
+      "Incorrect. The requirement applies whenever prisoners are confined, not only during meals or movement.",
+      "Correct. It states both the continuous presence requirement and the attendant's responsibility to remain alert to prisoners' conditions and needs.",
+      "Incorrect. The procedure does not authorize departure based on locked doors or desk-officer notification.",
+      "Incorrect. The requirement applies to the cellblock whenever prisoners are confined, regardless of gender."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide text.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 1, step 4.",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20215-05",
-    "source": "PG 202-15 · effective 12/19/22 · I.O. 123 · p.1 step 6",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Police attendant duties",
-    "difficulty": "Medium",
-    "prompt": "Officer James Carter, acting as police attendant, observes a prisoner with an unusual physical condition. What should he do?",
+    "source": "PG 202-15 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=23",
+    "topic": "Thirty-minute prisoner inspection and roster documentation",
+    "difficulty": "Expert",
+    "prompt": "A police attendant performs prisoner checks every thirty minutes but records only the first and last checks of the tour. The attendant says the desk officer can verify the intervening inspections by observing the cellblock. What does PG 202-15 require?",
     "choices": [
-      "Report the physical condition or unusual need to the desk officer.",
-      "Contact the prisoner’s family before notifying anyone.",
-      "Ignore the condition unless the prisoner requests medical attention.",
-      "Wait until the next tour to document it."
+      "Enter only the number of prisoners at the start and end of tour.",
+      "Record inspections every hour unless a prisoner is injured.",
+      "Enter results of prisoner inspections on the PRISONER ROSTER every thirty minutes, as applicable.",
+      "Make roster entries only when a prisoner is moved between cells."
     ],
-    "correct": 0,
-    "explanation": "The Patrol Guide states: PG 202-15, p.1 step 6: “Report to desk officer any physical condition or unusual need of prisoner in custody or in the detention area.” The correct answer follows this specific direction.",
+    "correct": 2,
+    "explanation": "PG 202-15, step 5, requires the attendant to enter results of prisoner inspections on the PRISONER ROSTER every thirty minutes, as applicable. Performing the checks without documenting their results at the prescribed interval is incomplete; the desk officer's observation does not replace the roster entries.",
     "why": [
-      "Correct. PG 202-15, p.1 step 6: “Report to desk officer any physical condition or unusual need of prisoner in custody or in the detention area.”",
-      "Incorrect. PG 202-15, p.1 step 6: “Report to desk officer any physical condition or unusual need of prisoner in custody or in the detention area.” This option is inconsistent with the procedure: “Contact the prisoner’s family before notifying anyone.”.",
-      "Incorrect. PG 202-15, p.1 step 6: “Report to desk officer any physical condition or unusual need of prisoner in custody or in the detention area.” This option is inconsistent with the procedure: “Ignore the condition unless the prisoner requests medical attention.”.",
-      "Incorrect. PG 202-15, p.1 step 6: “Report to desk officer any physical condition or unusual need of prisoner in custody or in the detention area.” This option is inconsistent with the procedure: “Wait until the next tour to document it.”."
+      "Incorrect. The procedure requires interval entries, not merely a beginning/end headcount.",
+      "Incorrect. The specified interval is thirty minutes, not one hour or only after an injury.",
+      "Correct. It states the prescribed thirty-minute interval and the designated roster.",
+      "Incorrect. The roster entry requirement applies to inspections at the thirty-minute interval, not only cell transfers."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide text.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 1, step 5.",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20215-06",
-    "source": "PG 202-15 · effective 12/19/22 · I.O. 123 · p.1 step 7",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Police attendant duties",
-    "difficulty": "Medium",
-    "prompt": "Which of the following is included among the police attendant’s responsibilities for prisoner needs?",
+    "source": "PG 202-15 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=23",
+    "topic": "Reporting prisoner condition and detention-area repairs",
+    "difficulty": "Expert",
+    "prompt": "During the tour, the attendant notices a prisoner with an unusual physical condition and a damaged fixture in the detention area. The attendant tells the desk officer only about the prisoner and plans to report the fixture at the end of tour. What does PG 202-15 require?",
     "choices": [
-      "Provide personal necessities only after a court order.",
-      "Attend to personal needs such as meals, water, menstrual hygiene products, soap, and other essentials.",
-      "Provide only meals and no other personal necessities.",
-      "Require prisoners to obtain all essentials from visitors."
+      "Report the prisoner's physical condition or unusual need to the desk officer and report necessary command/detention-area repairs to the desk officer or appropriate supervisor.",
+      "Report both matters only to the commanding officer in writing at the end of tour.",
+      "Report the prisoner condition to the arresting officer and the repair to the property clerk only.",
+      "Record both matters on the PRISONER ROSTER without notifying anyone."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-15, p.1 step 7: “Attend to personal needs of prisoner (e.g., meals, water, menstrual hygiene products, soap, other essentials, etc.).” The correct answer follows this specific direction.",
+    "correct": 0,
+    "explanation": "PG 202-15, step 6, requires the attendant to report any physical condition or unusual need of a prisoner to the desk officer. Step 10 separately requires necessary command/detention-area repairs to be reported to the desk officer or appropriate supervisor. Both matters require notification; a roster entry or delayed end-of-tour report is not a substitute.",
     "why": [
-      "Incorrect. PG 202-15, p.1 step 7: “Attend to personal needs of prisoner (e.g., meals, water, menstrual hygiene products, soap, other essentials, etc.).” This option is inconsistent with the procedure: “Provide personal necessities only after a court order.”.",
-      "Correct. PG 202-15, p.1 step 7: “Attend to personal needs of prisoner (e.g., meals, water, menstrual hygiene products, soap, other essentials, etc.).”",
-      "Incorrect. PG 202-15, p.1 step 7: “Attend to personal needs of prisoner (e.g., meals, water, menstrual hygiene products, soap, other essentials, etc.).” This option is inconsistent with the procedure: “Provide only meals and no other personal necessities.”.",
-      "Incorrect. PG 202-15, p.1 step 7: “Attend to personal needs of prisoner (e.g., meals, water, menstrual hygiene products, soap, other essentials, etc.).” This option is inconsistent with the procedure: “Require prisoners to obtain all essentials from visitors.”."
+      "Correct. It distinguishes the recipient for prisoner conditions from the desk officer/appropriate supervisor for repairs and requires timely reporting of both.",
+      "Incorrect. The procedure identifies the desk officer or appropriate supervisor, not only a written end-of-tour report to the CO.",
+      "Incorrect. The procedure names the desk officer for prisoner conditions and the desk officer/appropriate supervisor for repairs; the arresting officer and Property Clerk are not substitutes.",
+      "Incorrect. The PRISONER ROSTER is used for prisoner inspection entries; it does not replace the required notifications about conditions and repairs."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide text.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 1 step 6 and page 2 step 10.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -11539,102 +11539,102 @@
   },
   {
     "id": "pg20215-07",
-    "source": "PG 202-15 · effective 12/19/22 · I.O. 123 · p.2 step 9",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Police attendant duties",
-    "difficulty": "Medium",
-    "prompt": "A male police attendant needs to visit the female detention cell area. Under which circumstance is this permitted?",
+    "source": "PG 202-15 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=23",
+    "topic": "Prisoner personal needs and menstrual hygiene product documentation",
+    "difficulty": "Expert",
+    "prompt": "A female prisoner requests menstrual hygiene products. The attendant provides the product but does not note the issuance on the PRISONER ROSTER or notify the desk officer. Which additional actions are required under PG 202-15?",
     "choices": [
-      "Whenever the attendant chooses, without notifying a supervisor.",
-      "Only when no prisoners are housed anywhere in the command.",
-      "Only when the female cell is occupied.",
-      "When accompanied by a female member with supervisory permission, for daily cleaning of unoccupied female cells, or in an emergency."
+      "Record the issuance only in the Command Log at the end of tour.",
+      "Require a court order before providing the product.",
+      "Notify the prisoner's family and wait for them to supply the product.",
+      "Note the issuance in the Remarks section of the PRISONER ROSTER and notify the desk officer."
     ],
     "correct": 3,
-    "explanation": "The Patrol Guide states: PG 202-15, p.2 step 9: “Visit female detention cell area, if uniformed/civilian police attendant is a male, only when accompanied by a female member of the service with permission of supervisory officer in command; for daily cleaning of unoccupied female cells; or in an emergency.” The correct answer follows this specific direction.",
+    "explanation": "PG 202-15, step 7(a)(1)-(2), requires the attendant, when issuing a menstrual hygiene product, to make a note in the Remarks section of the PRISONER ROSTER and notify the desk officer. Step 7 also requires attending to prisoners' personal needs, including meals, water, menstrual hygiene products, soap, and other essentials.",
     "why": [
-      "Incorrect. PG 202-15, p.2 step 9: “Visit female detention cell area, if uniformed/civilian police attendant is a male, only when accompanied by a female member of the service with permission of supervisory officer in command; for daily cleaning of unoccupied female cells; or in an emergency.” This option is inconsistent with the procedure: “Whenever the attendant chooses, without notifying a supervisor.”.",
-      "Incorrect. PG 202-15, p.2 step 9: “Visit female detention cell area, if uniformed/civilian police attendant is a male, only when accompanied by a female member of the service with permission of supervisory officer in command; for daily cleaning of unoccupied female cells; or in an emergency.” This option is inconsistent with the procedure: “Only when no prisoners are housed anywhere in the command.”.",
-      "Incorrect. PG 202-15, p.2 step 9: “Visit female detention cell area, if uniformed/civilian police attendant is a male, only when accompanied by a female member of the service with permission of supervisory officer in command; for daily cleaning of unoccupied female cells; or in an emergency.” This option is inconsistent with the procedure: “Only when the female cell is occupied.”.",
-      "Correct. PG 202-15, p.2 step 9: “Visit female detention cell area, if uniformed/civilian police attendant is a male, only when accompanied by a female member of the service with permission of supervisory officer in command; for daily cleaning of unoccupied female cells; or in an emergency.”"
+      "Incorrect. The procedure specifies a roster Remarks entry and desk-officer notification, not only a Command Log entry at tour end.",
+      "Incorrect. The procedure directs the attendant to attend to prisoners' personal needs; it does not require a court order for the product.",
+      "Incorrect. The attendant is responsible for attending to the prisoner's personal needs; family supply is not a prerequisite.",
+      "Correct. It identifies both additional documentation/notification steps tied to issuing the product."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide text.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 1, step 7 and 7(a).",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20215-08",
-    "source": "PG 202-15 · effective 12/19/22 · I.O. 123 · p.2 step 11",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Police attendant duties",
-    "difficulty": "Medium",
-    "prompt": "When must the police attendant wash cells thoroughly and test cellblock emergency alarms?",
+    "source": "PG 202-15 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=24",
+    "topic": "Male attendant access to female detention area",
+    "difficulty": "Expert",
+    "prompt": "A male police attendant needs to enter the female detention cell area. The cells are occupied, no emergency exists, and no female member is available to accompany the attendant. What does PG 202-15 permit?",
     "choices": [
-      "Once each week.",
-      "Each day, immediately after prisoners have been taken to court.",
-      "Only after a prisoner damages a cell.",
-      "Only when the alarm has previously malfunctioned."
+      "Enter because the attendant is assigned to the cellblock.",
+      "Do not enter under these facts; access is permitted when accompanied by a female member with permission of the supervisory officer, for daily cleaning of unoccupied female cells, or in an emergency.",
+      "Enter if the desk officer is notified after the visit.",
+      "Enter only if the attendant has a key and the cell doors are locked."
     ],
     "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-15, p.2 step 11: “Wash cells thoroughly, and test emergency alarms in the cellblock each day, immediately after prisoners have been taken to court.” The correct answer follows this specific direction.",
+    "explanation": "PG 202-15, step 9(a)-(c), permits a male uniformed or civilian police attendant to visit the female detention cell area only when accompanied by a female member of the service with permission of the supervisory officer in command, for daily cleaning of unoccupied female cells, or in an emergency. None of those conditions is present.",
     "why": [
-      "Incorrect. PG 202-15, p.2 step 11: “Wash cells thoroughly, and test emergency alarms in the cellblock each day, immediately after prisoners have been taken to court.” This option is inconsistent with the procedure: “Once each week.”.",
-      "Correct. PG 202-15, p.2 step 11: “Wash cells thoroughly, and test emergency alarms in the cellblock each day, immediately after prisoners have been taken to court.”",
-      "Incorrect. PG 202-15, p.2 step 11: “Wash cells thoroughly, and test emergency alarms in the cellblock each day, immediately after prisoners have been taken to court.” This option is inconsistent with the procedure: “Only after a prisoner damages a cell.”.",
-      "Incorrect. PG 202-15, p.2 step 11: “Wash cells thoroughly, and test emergency alarms in the cellblock each day, immediately after prisoners have been taken to court.” This option is inconsistent with the procedure: “Only when the alarm has previously malfunctioned.”."
+      "Incorrect. Assignment to the cellblock does not create unrestricted access to the female detention area.",
+      "Correct. It states all three permitted circumstances and correctly applies them to the facts, where none is present.",
+      "Incorrect. After-the-fact desk-officer notification is not one of the stated conditions for access.",
+      "Incorrect. Possession of a key and locked doors are not listed as independent grounds for entry."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide text.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 1, step 9.",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20215-09",
-    "source": "PG 202-15 · effective 12/19/22 · I.O. 123 · p.2 step 12",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Police attendant duties",
-    "difficulty": "Medium",
-    "prompt": "What must a uniformed member of the service do before entering a detention cell area or an emergency temporary detention facility?",
+    "source": "PG 202-15 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=24",
+    "topic": "Daily cell cleaning and emergency alarm testing",
+    "difficulty": "Expert",
+    "prompt": "After prisoners have been taken to court, the attendant washes the cells but postpones testing the cellblock emergency alarms until the weekly maintenance visit. What does PG 202-15 require?",
     "choices": [
-      "Leave firearms secured in the holster.",
-      "Hand the firearm to the prisoner attendant.",
-      "Remove and safeguard firearms.",
-      "Place the firearm on an unattended desk."
+      "Wash cells daily but test alarms only once a week.",
+      "Test alarms only after a prisoner damages a cell or reports a malfunction.",
+      "Wash cells thoroughly and test emergency alarms in the cellblock each day, immediately after prisoners have been taken to court.",
+      "Wash cells and test alarms only at the end of each month."
     ],
     "correct": 2,
-    "explanation": "The Patrol Guide states: PG 202-15, p.2 step 12: “Remove and safeguard firearms prior to entering detention cell area, or facilities established during emergency arrest situations (uniformed member of the service only).” The correct answer follows this specific direction.",
+    "explanation": "PG 202-15, step 11, requires the attendant to wash cells thoroughly and test cellblock emergency alarms each day, immediately after prisoners have been taken to court. Cleaning and alarm testing are both daily tasks and share the specified timing.",
     "why": [
-      "Incorrect. PG 202-15, p.2 step 12: “Remove and safeguard firearms prior to entering detention cell area, or facilities established during emergency arrest situations (uniformed member of the service only).” This option is inconsistent with the procedure: “Leave firearms secured in the holster.”.",
-      "Incorrect. PG 202-15, p.2 step 12: “Remove and safeguard firearms prior to entering detention cell area, or facilities established during emergency arrest situations (uniformed member of the service only).” This option is inconsistent with the procedure: “Hand the firearm to the prisoner attendant.”.",
-      "Correct. PG 202-15, p.2 step 12: “Remove and safeguard firearms prior to entering detention cell area, or facilities established during emergency arrest situations (uniformed member of the service only).”",
-      "Incorrect. PG 202-15, p.2 step 12: “Remove and safeguard firearms prior to entering detention cell area, or facilities established during emergency arrest situations (uniformed member of the service only).” This option is inconsistent with the procedure: “Place the firearm on an unattended desk.”."
+      "Incorrect. The procedure requires daily alarm testing, not weekly testing.",
+      "Incorrect. Testing is a routine daily duty, not triggered only by damage or a reported malfunction.",
+      "Correct. It includes both tasks, their daily frequency, and the required timing immediately after prisoners are taken to court.",
+      "Incorrect. Monthly maintenance does not satisfy the daily cleaning and alarm-testing requirement."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide text.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 2, step 11.",
     "rationaleStyle": "official-PG-wording"
   },
   {
     "id": "pg20215-10",
-    "source": "PG 202-15 · effective 12/19/22 · I.O. 123 · p.2 step 13",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
-    "topic": "Police attendant duties",
-    "difficulty": "Medium",
-    "prompt": "When may a civilian police attendant enter an occupied cell?",
+    "source": "PG 202-15 · effective 12/19/22 · I.O. 123",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=24",
+    "topic": "Firearm safeguarding before detention-area entry and civilian attendant cell entry",
+    "difficulty": "Expert",
+    "prompt": "A uniformed member is about to enter a detention cell area. A civilian police attendant is also preparing to enter an occupied cell to address a medical emergency. Which combined direction is consistent with PG 202-15?",
     "choices": [
-      "Only when the prisoner is asleep.",
-      "Only when accompanied by a uniformed member, absent extraordinary or life-threatening emergencies.",
-      "Whenever the attendant has a cell key.",
-      "Whenever the desk officer is outside the command."
+      "The uniformed member removes and safeguards the firearm before entering the detention area; the civilian attendant immediately requests assistance and enters the occupied cell only when accompanied by a uniformed member, absent an extraordinary or life-threatening emergency.",
+      "The uniformed member may retain the firearm if secured in the holster; the civilian attendant may enter alone if the desk officer is notified.",
+      "The uniformed member hands the firearm to the civilian attendant; the civilian attendant enters alone after using the panic alarm.",
+      "The uniformed member removes the firearm only after entering; the civilian attendant waits until the next thirty-minute inspection."
     ],
-    "correct": 1,
-    "explanation": "The Patrol Guide states: PG 202-15, p.2 step 13: “Enter occupied cell only when accompanied by a uniformed member of the service, absent extraordinary or life threatening emergencies.” The correct answer follows this specific direction.",
+    "correct": 0,
+    "explanation": "PG 202-15, step 12, requires a uniformed member to remove and safeguard firearms before entering a detention cell area or emergency temporary detention facility; the note assigns supervisory officers responsibility to ensure weapons of uniformed members assigned to temporary detention facilities are safeguarded. For a medical emergency in a cell, step 15 requires the civilian attendant to immediately request assistance and enter only when accompanied by a uniformed member, absent an extraordinary or life-threatening emergency.",
     "why": [
-      "Incorrect. PG 202-15, p.2 step 13: “Enter occupied cell only when accompanied by a uniformed member of the service, absent extraordinary or life threatening emergencies.” This option is inconsistent with the procedure: “Only when the prisoner is asleep.”.",
-      "Correct. PG 202-15, p.2 step 13: “Enter occupied cell only when accompanied by a uniformed member of the service, absent extraordinary or life threatening emergencies.”",
-      "Incorrect. PG 202-15, p.2 step 13: “Enter occupied cell only when accompanied by a uniformed member of the service, absent extraordinary or life threatening emergencies.” This option is inconsistent with the procedure: “Whenever the attendant has a cell key.”.",
-      "Incorrect. PG 202-15, p.2 step 13: “Enter occupied cell only when accompanied by a uniformed member of the service, absent extraordinary or life threatening emergencies.” This option is inconsistent with the procedure: “Whenever the desk officer is outside the command.”."
+      "Correct. It combines the uniformed member's pre-entry firearm-safeguarding duty with the civilian attendant's immediate assistance request and restricted occupied-cell entry rule.",
+      "Incorrect. The firearm must be removed and safeguarded before entry; desk-officer notification alone does not authorize a civilian attendant to enter an occupied cell alone.",
+      "Incorrect. The firearm is to be safeguarded, not handed to a civilian attendant; the civilian attendant must request assistance and comply with the accompaniment rule.",
+      "Incorrect. Firearm safeguarding occurs before entry, and a medical emergency requires an immediate assistance request rather than waiting for a routine inspection."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide text.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 2, steps 12-13 and 15.",
     "rationaleStyle": "official-PG-wording"
   },
   {
