@@ -3639,123 +3639,123 @@
   },
   {
     "id": "pgx038-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 1, Prisoner Security Guidelines",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner supervision and security",
-    "difficulty": "Hard",
-    "prompt": "A Sergeant is the ranking officer supervising prisoner transport from a precinct to a detention facility. What supervisory responsibility does PG 210-01 expressly assign?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=1",
+    "topic": "Supervisory responsibility for prisoner-search compliance",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Elena Torres supervises movement of prisoners from a precinct to a detention facility. A member says the Sergeant's role ends once the transport roster is complete because escorting officers conduct the searches. Which direction is consistent with PG 210-01?",
     "choices": [
-      "Determine the charge and authorize the arresting officer to amend the arrest report.",
-      "Personally conduct every search in place of the assigned police attendant.",
-      "Ensure the escorting officer completes the Prisoner Roster before leaving the cellblock.",
-      "Ensure strict compliance with the prisoner search procedure by the personnel responsible for conducting the required searches."
+      "The Sergeant must personally conduct every search and replace the assigned searching members.",
+      "The Sergeant's responsibility begins only after prisoners arrive at the detention facility.",
+      "The Sergeant must ensure strict compliance with required prisoner-search procedures by responsible personnel; PG 210-01 refers members to PG 208-05 for search guidelines.",
+      "The Sergeant need only ensure an initial search upon entry into police custody; later facility and transport searches are the receiving command's responsibility."
     ],
-    "correct": 3,
-    "explanation": "PG 210-01, page 1, Prisoner Security Guidelines, directs the ranking officer supervising transport, supervising officers, and borough court section supervisors to ensure strict compliance with the prisoner search procedure. The procedure refers members to PG 208-05 for search guidelines.",
+    "correct": 2,
+    "explanation": "PG 210-01 requires searches on entry to and exit from police, detention, district attorney, and court facilities, and before departure from and upon arrival at other transport locations. The ranking officer supervising transport, supervising officers, and borough court section supervisors must ensure strict compliance. The searches themselves follow PG 208-05; the supervisory duty is to ensure compliance.",
     "why": [
-      "Incorrect. Charging decisions and arrest-report amendments are not the supervisory security responsibility described here.",
-      "Incorrect. The supervisor’s stated duty is to ensure compliance; the provision does not make the supervisor the automatic substitute searcher.",
-      "Incorrect. Roster entries are a separate transport/recordkeeping matter, not the specific search-compliance oversight duty.",
-      "Correct. The ranking officer has an express oversight duty to ensure the required search procedure is followed."
+      "Incorrect. The provision assigns an oversight obligation; it does not make the Sergeant the automatic substitute for every assigned searcher.",
+      "Incorrect. The obligation applies during transport and at required search points, not merely after arrival.",
+      "Correct. It states the express supervisory duty and identifies the related search procedure without transferring the search task to the supervisor.",
+      "Incorrect. The rule expressly covers entry and exit at listed facilities and departure/arrival at other transport locations."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rewritten as Sergeant-facing oversight scenario; checked against official PG 210-01, page 1, Prisoner Security Guidelines."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, Prisoner Security Guidelines; related PG 208-05."
   },
   {
     "id": "pgx038-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · holdover prisoner definition",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner custody",
-    "difficulty": "Medium",
-    "prompt": "A prisoner has entered the court process but has not yet been arraigned and is returned to police custody for overnight detention. What status should the desk officer recognize?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=1",
+    "topic": "Holdover prisoner definition and custody status",
+    "difficulty": "Hard",
+    "prompt": "A prisoner has entered the court process but has not yet been arraigned. The court process returns the prisoner to police custody for overnight detention. A member calls this ordinary temporary detention. Which defined status applies under PG 210-01?",
     "choices": [
-      "Prisoner in temporary detention.",
-      "High-risk prisoner.",
-      "Prisoner for other authority (FOA).",
-      "Holdover prisoner."
+      "A holdover prisoner, because the person entered the court process, remains unarraigned, and was returned to police custody for overnight detention.",
+      "A prisoner held for another authority, because every return from court automatically creates FOA status.",
+      "A high-risk prisoner, because overnight detention itself establishes an escape-risk designation.",
+      "A newly arrested prisoner, because the court process does not begin until arraignment."
     ],
-    "correct": 3,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: A prisoner who has entered the court process but has not yet been arraigned and has been returned to police custody for overnight detention. See page 1, definition.",
+    "correct": 0,
+    "explanation": "PG 210-01 defines a HOLDOVER PRISONER by three linked facts: the prisoner has entered the court process, has not yet been arraigned, and has been returned to police custody for overnight detention. The definition does not equate holdover status with FOA status or a high-risk escape designation.",
     "why": [
-      "Incorrect. “Temporary detention” is not the defined term for this court-process status.",
-      "Incorrect. High-risk status is a separate escape-risk determination.",
-      "Incorrect. FOA status applies when a prisoner is held for another authority.",
-      "Correct. The definition of a holdover prisoner is a person who has entered the court process, has not yet been arraigned, and is returned to police custody for overnight detention."
+      "Correct. All three elements of the defined term are present.",
+      "Incorrect. FOA status is not the defined label for every person returned from court; the holdover definition controls these facts.",
+      "Incorrect. Holdover status does not itself mean the prisoner has been designated high-risk for escape.",
+      "Incorrect. The definition expressly applies after the person has entered the court process but before arraignment."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer decision scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, definition of HOLDOVER PRISONER."
   },
   {
     "id": "pgx039-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 1, definition",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner security",
-    "difficulty": "Hard",
-    "prompt": "At what points must prisoners in Department custody be searched when entering or exiting police, detention, DA, or court facilities?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=1",
+    "topic": "Prisoner search points at police and court facilities",
+    "difficulty": "Expert",
+    "prompt": "A prisoner in Department custody is taken from a precinct cellblock to a district attorney's office, then to court, and later returned to a detention facility. The escorting officer proposes searching only at the first facility because the prisoner remained handcuffed. What must the supervising Sergeant ensure?",
     "choices": [
-      "Omit the exit search if the prisoner remains handcuffed.",
-      "Ensure a search on entry to and exit from each police, detention, DA, or court facility.",
-      "Search only when the prisoner first enters police custody.",
-      "Search only before court arrival."
+      "Search only on initial entry into police custody and immediately before court arraignment.",
+      "Search on entry to each facility, but omit exit searches when the prisoner remains continuously handcuffed.",
+      "Search only when custody changes between different agencies.",
+      "Search the prisoner on entry to and exit from each police, detention, district attorney, or court facility; restraints do not eliminate the required search points."
     ],
-    "correct": 1,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: On entry and exit from each such facility. See page 1, definition.",
+    "correct": 3,
+    "explanation": "PG 210-01 requires searches of prisoners in Department custody upon entry to and exit from any police, detention, district attorney, or court facility. The procedure does not create an exception because the prisoner remains handcuffed or because custody is continuous. Supervisors must ensure compliance with PG 208-05.",
     "why": [
-      "Incorrect. Restraints do not create an exception.",
-      "Correct. The definition requires searches on both entry and exit from each listed facility; supervisors must ensure compliance.",
-      "Incorrect. The rule applies at each listed facility, not only at initial custody.",
-      "Incorrect. Both entry and exit searches are required."
+      "Incorrect. The rule applies at every listed facility, not only at initial custody and before arraignment.",
+      "Incorrect. Exit searches are expressly required; handcuffs do not create an exception.",
+      "Incorrect. The requirement is tied to entry and exit from listed facilities, not solely to a change in custody.",
+      "Correct. It applies both required search points to each listed facility and rejects an unsupported handcuff exception."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/ranking-supervisor scenario; verified against official NYPD PG 210-01, page 1, steps 2 and prisoner security definition, effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, Prisoner Security Guidelines."
   },
   {
     "id": "pgx039-2",
-    "source": "PG 210-01 · effective 05/10/22 · I.O.49 · prisoner security definition",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner security",
-    "difficulty": "Hard",
-    "prompt": "As the ranking officer supervising prisoner transport, what must you ensure regarding searches?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=1",
+    "topic": "Prisoner searches during transport from non-facility locations",
+    "difficulty": "Expert",
+    "prompt": "A prisoner is transported from a private medical office to a Department detention facility. The origin is not a police, detention, district attorney, or court facility. The escorting officer searched the prisoner before leaving the office but proposes omitting the arrival search because the prisoner remained in Department custody. Which instruction is correct?",
     "choices": [
-      "Searches may be omitted if the prisoner remains handcuffed.",
-      "Searches only when the prisoner first enters police custody.",
-      "Searches on entry and exit at every police, detention, DA, or court facility, and before departure from and upon arrival at other transport locations.",
-      "Searches only at the final court destination."
+      "The search rule applies only to police and court facilities, so no search is required at either point.",
+      "Search the prisoner before departure from the non-listed location and again upon arrival at the transport destination.",
+      "Search only upon arrival because the private office is not a Department facility.",
+      "Search before departure only if the prisoner was not handcuffed during the trip."
     ],
-    "correct": 2,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: On entry and exit from each such facility. See page 1, definition.",
+    "correct": 1,
+    "explanation": "For transport from a location not listed as a police, detention, district attorney, or court facility, PG 210-01 requires a search before departure from that location and upon arrival at the destination. Continuous Department custody or handcuffing does not remove either search point.",
     "why": [
-      "Incorrect. Handcuffs do not create an exception.",
-      "Incorrect. The rule applies at each listed facility and during transport from other locations.",
-      "Correct. The definition places responsibility on the ranking transport supervisor and all supervising officers to ensure these search rules are followed.",
-      "Incorrect. Searches are required at each applicable entry/exit and transport point."
+      "Incorrect. The definition expressly covers transport from other locations and requires searches at both ends of the trip.",
+      "Correct. It states both required search points for transport from a location outside the listed facility categories.",
+      "Incorrect. The pre-departure search is also required.",
+      "Incorrect. The rule is not conditioned on whether the prisoner is handcuffed."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/desk-officer supervisory or notification scenario verified against official current PG 210-01."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, Prisoner Security Guidelines."
   },
   {
     "id": "pgx040-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 1, definition",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner security",
-    "difficulty": "Hard",
-    "prompt": "When a prisoner is transported from a location not listed as a police, detention, DA, or court facility, when must searches occur?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=1",
+    "topic": "Applying facility and transport search rules across a multi-leg movement",
+    "difficulty": "Expert",
+    "prompt": "A prisoner is moved from a private residence to a precinct, then from the precinct to a district attorney's office, and finally to court. Which sequence of search points must the ranking officer supervising transport ensure?",
     "choices": [
-      "Ensure a search before departure from the unlisted location and again upon arrival at the transport destination.",
-      "Search before departure only if the prisoner is unrestrained.",
-      "Apply the rule only after the prisoner reaches a police facility.",
-      "Search only upon arrival."
+      "Search only before departure from the residence and upon final arrival at court because the intermediate locations are part of one continuous transport.",
+      "Search only upon entry to each facility; searches before departure from a non-facility location and upon facility exit are unnecessary.",
+      "Search before departure from the residence and upon arrival at the precinct; search on entry to and exit from the precinct, DA office, and court.",
+      "Search only when the prisoner changes from one escorting officer to another."
     ],
-    "correct": 0,
-    "explanation": "The controlling rule in PG 210-01, Prisoners General Procedure is: Before departure from the location and upon arrival at the transport destination. See page 1, definition.",
+    "correct": 2,
+    "explanation": "PG 210-01 establishes complementary rules. For transport from a location not listed as a police, detention, district attorney, or court facility, search before departure and upon arrival at the destination. For a prisoner entering or exiting a listed facility, search at both entry and exit. A multi-leg movement does not collapse these checkpoints into a single search.",
     "why": [
-      "Correct. For an unlisted location, the definition requires a pre-departure and arrival search.",
-      "Incorrect. The rule is not conditioned on whether the prisoner is restrained.",
-      "Incorrect. The separate transport rule applies to the unlisted origin and destination.",
-      "Incorrect. The pre-departure search is also required."
+      "Incorrect. The procedure requires searches at intermediate facility entry and exit points; continuous transport does not waive them.",
+      "Incorrect. It omits the explicit search before departure from an unlisted location and the facility exit searches.",
+      "Correct. It applies the non-facility departure/arrival rule to the residence-to-precinct leg and the entry/exit rule to each listed facility thereafter.",
+      "Incorrect. The search triggers are location-based and apply regardless of whether the escorting officer changes."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Sergeant/ranking-supervisor scenario; verified against official NYPD PG 210-01, page 1, steps 2 and prisoner security definition, effective 05/10/22, I.O.49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, Prisoner Security Guidelines."
   },
   {
     "id": "pgx040-2",
@@ -3783,27 +3783,27 @@
   },
   {
     "id": "pgx041-1",
-    "source": "PG 210-01, Prisoners General Procedure · effective 05/10/22 · I.O. 49 · page 1, para. 1",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
-    "topic": "Prisoner placement",
-    "difficulty": "Medium",
-    "prompt": "A desk officer requests cell space and transportation for a prisoner at an activated detention facility. What information must be provided to the borough court section?",
+    "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=1",
+    "topic": "Desk officer request for detention space and transport",
+    "difficulty": "Expert",
+    "prompt": "A desk officer contacts the borough court section to obtain cell space and determine transportation to an activated detention facility. The desk officer provides the prisoner's name, gender, charge, and next destination, but omits physical condition, precinct of arrest/arrest number, and processing status. What should the Sergeant require before considering the request complete?",
     "choices": [
-      "Only the charge and arresting officer’s shield number.",
-      "Name and arrest number; the borough court section obtains the remaining details.",
-      "Name, age, and next court date; processing status is unnecessary.",
-      "Name, gender, physical condition, precinct of arrest and arrest number, processing status, and next destination."
+      "Provide the full set of information: name, gender, physical condition, precinct of arrest and arrest number, processing status, and next destination.",
+      "Provide the prisoner's name, gender, and age only; the borough court section obtains the arrest and processing details independently.",
+      "Provide the charge, arresting officer's shield number, and next destination; physical condition and processing status are optional.",
+      "Provide the name, gender, and physical condition only; arrest number and next destination are needed only after cell assignment."
     ],
-    "correct": 3,
-    "explanation": "PG 210-01, page 1, step 1 requires all six listed information categories.",
+    "correct": 0,
+    "explanation": "PG 210-01, step 1, requires the desk officer to request cell space and determine transportation to an activated detention facility while providing six categories: the prisoner's name, gender, physical condition, precinct of arrest and arrest number, processing status, and next destination. The scenario omits three required categories.",
     "why": [
-      "Incorrect. charge and officer identification do not replace the required information.",
-      "Incorrect. the desk officer must provide the full information when making the request.",
-      "Incorrect. age and next court date are not substitutes for the listed details.",
-      "Correct. includes the required identity, condition, arrest, processing, and destination details."
+      "Correct. It includes all six information categories specified in step 1.",
+      "Incorrect. Age is not a substitute for the required physical condition, arrest information, processing status, and destination.",
+      "Incorrect. The procedure requires the listed information; it does not make physical condition or processing status optional.",
+      "Incorrect. Arrest information and next destination are required as part of the initial request, not deferred until after cell assignment."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rewritten as Sergeant/desk-officer scenario; verified against official PG 210-01, page 1, steps 1 and 3–4, effective 05/10/22, I.O. 49."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, step 1(a)-(d)."
   },
   {
     "id": "pgx041-2",
