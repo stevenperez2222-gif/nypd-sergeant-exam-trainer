@@ -15,10 +15,10 @@
     "correct": 0,
     "explanation": "The supervisor's duties are cumulative, not interchangeable: roll call is conducted five minutes after the tour starts; directed radio messages must be acknowledged; and the supervisor must immediately respond to and direct activities at a burglary, with appropriate digital Activity Log entries.",
     "why": [
-      "Correct: Applies the timing, acknowledgment, response, and documentation duties independently.",
-      "Incorrect: The roll-call timing is wrong, acknowledgment cannot simply be delegated as described, and the supervisor's response duty is not conditioned on a lieutenant's assignment.",
-      "Incorrect: It improperly delays roll call and transfers the supervisor's required response to a sector officer; the duty is not limited to arrests.",
-      "Incorrect: It reverses the roll-call timing and substitutes a Command Log entry for the required supervisory actions."
+      "Correct. Applies the timing, acknowledgment, response, and documentation duties independently.",
+      "Incorrect. The roll-call timing is wrong, acknowledgment cannot simply be delegated as described, and the supervisor's response duty is not conditioned on a lieutenant's assignment.",
+      "Incorrect. It improperly delays roll call and transfers the supervisor's required response to a sector officer; the duty is not limited to arrests.",
+      "Incorrect. It reverses the roll-call timing and substitutes a Command Log entry for the required supervisory actions."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Scenario deepened and checked against PG 202-19, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
@@ -39,10 +39,10 @@
     "correct": 1,
     "explanation": "PG 202-19 expressly includes knives within 'any weapons.' The supervisor must immediately respond to and direct activities at qualifying runs. If the patrol supervisor of the command of occurrence is unavailable, Communications Section immediately dispatches a patrol supervisor from an adjoining command.",
     "why": [
-      "Incorrect: The rule is not limited to firearms and does not create the stated priority exception.",
-      "Correct: States both the immediate response requirement and the specific Communications Section fallback.",
-      "Incorrect: It invents a desk-officer substitution and an extra condition not stated in the procedure.",
-      "Incorrect: The trigger is a radio run involving a weapon, not confirmation or recovery of the weapon."
+      "Incorrect. The rule is not limited to firearms and does not create the stated priority exception.",
+      "Correct. States both the immediate response requirement and the specific Communications Section fallback.",
+      "Incorrect. It invents a desk-officer substitution and an extra condition not stated in the procedure.",
+      "Incorrect. The trigger is a radio run involving a weapon, not confirmation or recovery of the weapon."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Scenario deepened and checked against PG 202-19, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
@@ -63,10 +63,10 @@
     "correct": 2,
     "explanation": "PG 202-19 distinguishes the visit standards: foot and RMP members are visited frequently and at irregular intervals; hospital and special posts are visited at least once each tour. Each visit is documented with time, name, and assignment in the supervisor's digital Activity Log, and the supervisor signs the member's digital Activity Log.",
     "why": [
-      "Incorrect: It replaces irregular visits with a fixed minimum and invents a complaint-based trigger for hospital and special posts.",
-      "Incorrect: It invents a twice-per-tour requirement and substitutes a consolidated Command Log entry for the specified digital records.",
-      "Correct: Preserves both different frequency standards and both required digital documentation actions.",
-      "Incorrect: It omits frequent irregular RMP visits and changes the hospital/special-post minimum from each tour to each platoon."
+      "Incorrect. It replaces irregular visits with a fixed minimum and invents a complaint-based trigger for hospital and special posts.",
+      "Incorrect. It invents a twice-per-tour requirement and substitutes a consolidated Command Log entry for the specified digital records.",
+      "Correct. Preserves both different frequency standards and both required digital documentation actions.",
+      "Incorrect. It omits frequent irregular RMP visits and changes the hospital/special-post minimum from each tour to each platoon."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Scenario deepened and checked against PG 202-19, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
@@ -87,10 +87,10 @@
     "correct": 0,
     "explanation": "The supervisor uses AVL in DAS to monitor RMP locations for member safety and proper service delivery. If AVL is not functioning, the desk officer must be notified. An inoperable AVL alone is not a basis to remove the Department vehicle from service unless IAB or Fleet Services Division directs removal.",
     "why": [
-      "Correct: Gives the required notification and respects the stated limit on removing the vehicle from service.",
-      "Incorrect: It names the wrong immediate notification recipient and reverses the default vehicle-status rule.",
-      "Incorrect: It invents both a Communications notification requirement and an officer-explanation condition.",
-      "Incorrect: Salesforce is assigned to assist quality-of-life operations; it does not replace AVL or the desk-officer notification."
+      "Correct. Gives the required notification and respects the stated limit on removing the vehicle from service.",
+      "Incorrect. It names the wrong immediate notification recipient and reverses the default vehicle-status rule.",
+      "Incorrect. It invents both a Communications notification requirement and an officer-explanation condition.",
+      "Incorrect. Salesforce is assigned to assist quality-of-life operations; it does not replace AVL or the desk-officer notification."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Scenario deepened and checked against PG 202-19, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
@@ -603,10 +603,10 @@
     "correct": 1,
     "explanation": "PG 202-19 directs the supervisor to report serious RMP seatbelt deficiencies to the lieutenant platoon commander, or directly to the commanding officer in the lieutenant's absence. All vandalism of RMP seatbelts is reported to IAB.",
     "why": [
-      "Incorrect: It collapses two separately specified reporting paths into one.",
-      "Correct: Applies the lieutenant-present route for a serious deficiency and the separate IAB route for vandalism.",
-      "Incorrect: Direct reporting to the CO is specified when the lieutenant platoon commander is absent; the vandalism recipient is IAB, not the desk officer.",
-      "Incorrect: Documentation does not replace the required notifications and reporting."
+      "Incorrect. It collapses two separately specified reporting paths into one.",
+      "Correct. Applies the lieutenant-present route for a serious deficiency and the separate IAB route for vandalism.",
+      "Incorrect. Direct reporting to the CO is specified when the lieutenant platoon commander is absent; the vandalism recipient is IAB, not the desk officer.",
+      "Incorrect. Documentation does not replace the required notifications and reporting."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Scenario deepened and checked against PG 202-19, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
@@ -627,10 +627,10 @@
     "correct": 2,
     "explanation": "The procedure's note requires appropriate action when seatbelt defects are inconsistent with normal usage and specifically identifies buckling the belt behind the occupant's body or behind the seat as an indication of disabling or improper use. The separate IAB reporting rule concerns vandalism.",
     "why": [
-      "Incorrect: The procedure's examples are not limited to physical cutting and do not permit deferral to the next inspection.",
-      "Incorrect: Improper use is not automatically described as vandalism; the procedure separately addresses vandalism reporting.",
-      "Correct: Recognizes the specific example and the supervisor's affirmative responsibility to take appropriate action.",
-      "Incorrect: It invents an automatic vehicle-removal rule and confuses seatbelt misuse with AVL malfunction."
+      "Incorrect. The procedure's examples are not limited to physical cutting and do not permit deferral to the next inspection.",
+      "Incorrect. Improper use is not automatically described as vandalism; the procedure separately addresses vandalism reporting.",
+      "Correct. Recognizes the specific example and the supervisor's affirmative responsibility to take appropriate action.",
+      "Incorrect. It invents an automatic vehicle-removal rule and confuses seatbelt misuse with AVL malfunction."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Scenario deepened and checked against PG 202-19, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
@@ -651,10 +651,10 @@
     "correct": 1,
     "explanation": "PG 202-19 requires the patrol supervisor to respond to all arrests effected by on-duty School Safety Division personnel. For felony arrests, the supervisor reassigns the arrest to a uniformed member of the service, directs the agent to confer with the assigned arresting officer, and ensures all evidence, interviews, and points of contact are identified, preserved, and forwarded to that officer.",
     "why": [
-      "Incorrect: It disregards the mandatory reassignment and narrows the material that must be preserved and forwarded.",
-      "Correct: Includes all three required actions and the proper recipient of the investigative material.",
-      "Incorrect: Reassignment is not optional or dependent on the agent's request.",
-      "Incorrect: It substitutes a detective/prosecutor route not stated in this procedure and omits the required conference with the assigned uniformed officer."
+      "Incorrect. It disregards the mandatory reassignment and narrows the material that must be preserved and forwarded.",
+      "Correct. Includes all three required actions and the proper recipient of the investigative material.",
+      "Incorrect. Reassignment is not optional or dependent on the agent's request.",
+      "Incorrect. It substitutes a detective/prosecutor route not stated in this procedure and omits the required conference with the assigned uniformed officer."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Scenario deepened and checked against PG 202-19, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
@@ -1491,10 +1491,10 @@
     "correct": 0,
     "explanation": "PG 202-19 requires monthly review and signature of Officer Profile Reports, required entries, and delivery of completed reports to the platoon commander for review by the fifth day for the previous month. The procedure text does not state the weekend extension described in the scenario.",
     "why": [
-      "Correct: Tracks the required monthly review/signature, entries, recipient, and stated deadline without inventing an extension.",
-      "Incorrect: It changes both the deadline and the role to which the deadline applies.",
-      "Incorrect: It changes the recipient and timing.",
-      "Incorrect: Delivery is expressly required; it is not conditioned on whether deficiencies are present."
+      "Correct. Tracks the required monthly review/signature, entries, recipient, and stated deadline without inventing an extension.",
+      "Incorrect. It changes both the deadline and the role to which the deadline applies.",
+      "Incorrect. It changes the recipient and timing.",
+      "Incorrect. Delivery is expressly required; it is not conditioned on whether deficiencies are present."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Scenario deepened and checked against PG 202-19, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
@@ -7281,10 +7281,10 @@
     "correct": 0,
     "explanation": "Step 17 directs the patrol supervisor to have uniformed members assigned to scooter duty report to the lieutenant platoon commander or desk officer for reassignment when weather or road conditions make scooter operation dangerous.",
     "why": [
-      "Correct: Identifies the specific trigger and reassignment recipients.",
-      "Incorrect: It disregards the direction to report for reassignment and invents a CO-approval prerequisite.",
-      "Incorrect: Fleet Services Division is not the reassignment recipient specified in this step.",
-      "Incorrect: The procedure directs reporting for reassignment, not automatically ending field duty or remaining at the stationhouse."
+      "Correct. Identifies the specific trigger and reassignment recipients.",
+      "Incorrect. It disregards the direction to report for reassignment and invents a CO-approval prerequisite.",
+      "Incorrect. Fleet Services Division is not the reassignment recipient specified in this step.",
+      "Incorrect. The procedure directs reporting for reassignment, not automatically ending field duty or remaining at the stationhouse."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
@@ -8666,10 +8666,10 @@
     "correct": 0,
     "explanation": "PG 202-19 assigns Salesforce to assist in supervising and conducting quality-of-life operations. It separately assigns the AVL feature in DAS to monitoring RMP locations during the tour to enhance member safety and ensure proper delivery of police services.",
     "why": [
-      "Correct: Keeps the two applications and their specified purposes distinct.",
-      "Incorrect: Reverses the functions assigned to Salesforce and DAS.",
-      "Incorrect: DAS AVL has a separate, expressly stated role; the procedure does not combine both functions in Salesforce.",
-      "Incorrect: Neither application is assigned either of these functions by the cited steps."
+      "Correct. Keeps the two applications and their specified purposes distinct.",
+      "Incorrect. Reverses the functions assigned to Salesforce and DAS.",
+      "Incorrect. DAS AVL has a separate, expressly stated role; the procedure does not combine both functions in Salesforce.",
+      "Incorrect. Neither application is assigned either of these functions by the cited steps."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
@@ -8690,10 +8690,10 @@
     "correct": 0,
     "explanation": "Step 11 specifically directs the patrol supervisor to use the Automatic Vehicle Location feature in DAS to monitor RMP locations during the tour for member safety and proper delivery of police services.",
     "why": [
-      "Correct: Identifies both the feature and system, along with the purpose described in the scenario.",
-      "Incorrect: Salesforce assists with quality-of-life operations; it is not the specified AVL tool.",
-      "Incorrect: Attendance application compliance is addressed separately and does not perform the stated AVL function.",
-      "Incorrect: The procedure does not identify arrest processing as the RMP monitoring system."
+      "Correct. Identifies both the feature and system, along with the purpose described in the scenario.",
+      "Incorrect. Salesforce assists with quality-of-life operations; it is not the specified AVL tool.",
+      "Incorrect. Attendance application compliance is addressed separately and does not perform the stated AVL function.",
+      "Incorrect. The procedure does not identify arrest processing as the RMP monitoring system."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
@@ -8714,10 +8714,10 @@
     "correct": 0,
     "explanation": "PG 202-19 establishes two distinct instructions: notify the desk officer if AVL is not functioning, and do not remove the Department vehicle from service for inoperable AVL unless directed by IAB or Fleet Services Division.",
     "why": [
-      "Correct: States both the notification recipient and the specific restriction on removing the vehicle.",
-      "Incorrect: Notification is required but does not itself authorize taking the vehicle out of service.",
-      "Incorrect: It substitutes a different notification recipient and invents lieutenant approval as an exception.",
-      "Incorrect: It reverses the express default rule; removal requires direction from one of the two named entities."
+      "Correct. States both the notification recipient and the specific restriction on removing the vehicle.",
+      "Incorrect. Notification is required but does not itself authorize taking the vehicle out of service.",
+      "Incorrect. It substitutes a different notification recipient and invents lieutenant approval as an exception.",
+      "Incorrect. It reverses the express default rule; removal requires direction from one of the two named entities."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
@@ -10218,10 +10218,10 @@
     "correct": 0,
     "explanation": "Step 2 assigns the patrol supervisor responsibility to supervise all police field operations within the command during the tour. It is not limited to one sector or triggered only by the absence of a lieutenant.",
     "why": [
-      "Correct: Tracks the command-wide scope and tour duration stated in the procedure.",
-      "Incorrect: It improperly narrows command-wide responsibility to one sector.",
-      "Incorrect: The duty covers all police field operations, not only arrests or selected radio runs.",
-      "Incorrect: The procedure does not make the responsibility contingent on the lieutenant's absence."
+      "Correct. Tracks the command-wide scope and tour duration stated in the procedure.",
+      "Incorrect. It improperly narrows command-wide responsibility to one sector.",
+      "Incorrect. The duty covers all police field operations, not only arrests or selected radio runs.",
+      "Incorrect. The procedure does not make the responsibility contingent on the lieutenant's absence."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
@@ -10242,10 +10242,10 @@
     "correct": 0,
     "explanation": "Step 5 requires immediate supervisory response and direction at radio runs involving any weapons, expressly including knives, as well as serious crimes, burglaries, and emergencies. The rule does not require recovery of the weapon or a reported injury.",
     "why": [
-      "Correct: Applies the express inclusion of knives and the immediate response requirement.",
-      "Incorrect: The procedure says any weapons, not firearms only, and does not require serious injury.",
-      "Incorrect: It adds a recovery prerequisite that is not in the procedure.",
-      "Incorrect: It omits the weapons category and invents a desk-officer substitution."
+      "Correct. Applies the express inclusion of knives and the immediate response requirement.",
+      "Incorrect. The procedure says any weapons, not firearms only, and does not require serious injury.",
+      "Incorrect. It adds a recovery prerequisite that is not in the procedure.",
+      "Incorrect. It omits the weapons category and invents a desk-officer substitution."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
@@ -10290,10 +10290,10 @@
     "correct": 0,
     "explanation": "Step 8 requires the patrol supervisor to keep the lieutenant platoon commander or desk officer notified of current matters of importance. The procedure identifies either of those tour-level recipients; it does not permit deferral solely to an end-of-tour report.",
     "why": [
-      "Correct: States the required recipients and ongoing notification responsibility.",
-      "Incorrect: It substitutes a different recipient and timing.",
-      "Incorrect: It omits both recipients expressly named in step 8.",
-      "Incorrect: The notification duty is not conditioned on an arrest or the next roll call."
+      "Correct. States the required recipients and ongoing notification responsibility.",
+      "Incorrect. It substitutes a different recipient and timing.",
+      "Incorrect. It omits both recipients expressly named in step 8.",
+      "Incorrect. The notification duty is not conditioned on an arrest or the next roll call."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
@@ -11749,10 +11749,10 @@
     "correct": 0,
     "explanation": "Step 16 requires the patrol supervisor to notify the switchboard operator of the location where the meal will be taken and to relieve the lieutenant platoon commander or desk officer for a meal when designated.",
     "why": [
-      "Correct: Includes both the switchboard notification and the designated relief responsibility.",
-      "Incorrect: It omits the separately specified switchboard notification.",
-      "Incorrect: It changes the recipient and delays a required notification until after the meal.",
-      "Incorrect: It substitutes an Activity Log entry and delegation for the direct notification to the switchboard operator."
+      "Correct. Includes both the switchboard notification and the designated relief responsibility.",
+      "Incorrect. It omits the separately specified switchboard notification.",
+      "Incorrect. It changes the recipient and delays a required notification until after the meal.",
+      "Incorrect. It substitutes an Activity Log entry and delegation for the direct notification to the switchboard operator."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
