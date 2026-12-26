@@ -905,7 +905,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Crime-condition analysis and command-specific debriefing strategy",
     "difficulty": "Expert",
-    "prompt": "A command experiences a rise in robberies and recurring quality-of-life conditions. The Sergeant has identified a potential pattern but has not yet developed focused debriefing questions. Which supervisory approach best satisfies PG 202-25?",
+    "prompt": "A command experiences a rise in robberies and recurring quality-of-life conditions. The Field Intelligence Sergeant has reviewed the trend data but has not developed command-specific debriefing questions or conferred with the relevant command supervisors. Which supervisory approach is required?",
     "choices": [
       "Confer regularly with the listed Intelligence Division, command, investigative, and quality-of-life supervisors to identify crime and quality-of-life conditions; develop command-specific debriefing questions; participate regularly in command supervisor and crime-strategy meetings; and promote intelligence gathering through roll calls and training sessions.",
       "Wait until the weekly Intelligence Division Activity Report is completed, then ask the Detective Bureau to develop all questions and brief only FIOs outside roll call.",
@@ -921,15 +921,15 @@
       "Incorrect. Steps 21–22 expressly require regular participation in command supervisor/crime-strategy meetings and promotion of intelligence gathering through roll calls and training."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against the NYPD-published Patrol Guide Part 1, PG 202-25, effective 10/24/25, R.O.109, pages 1–2. Exact steps and conditional language checked against the current published procedure."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-12",
     "source": "PG 202-25 · effective 10/24/25 · R.O.109 · step 23(a)–(b)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Weekly Intelligence Division Activity Report",
-    "difficulty": "Hard",
-    "prompt": "A Field Intelligence Sergeant completes the weekly Intelligence Division Activity Report. The Sergeant plans to send it to the Commanding Officer, Criminal Intelligence Section, and retain the only other copy in the command file. What correction is required?",
+    "difficulty": "Expert",
+    "prompt": "A Field Intelligence Sergeant completes the weekly Intelligence Division Activity Report and forwards one copy to the Commanding Officer, Criminal Intelligence Section. The Sergeant retains the only other copy locally and does not send it to the command CO. What must be corrected?",
     "choices": [
       "Submit the report monthly to the precinct detective squad commander and send a copy to the Borough Field Intelligence Coordinator.",
       "Forward it to the Commanding Officer, Criminal Intelligence Section, but do not submit it to the assigned-command CO unless specifically requested.",
@@ -945,7 +945,7 @@
       "Correct. It includes the required frequency, preparer, and both distinct recipients."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against the NYPD-published Patrol Guide Part 1, PG 202-25, effective 10/24/25, R.O.109, pages 1–2. Exact steps and conditional language checked against the current published procedure."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-13",
@@ -977,7 +977,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Intelligence dissemination and destination accountability",
     "difficulty": "Expert",
-    "prompt": "An FIO obtains intelligence relevant to a neighboring command, an active investigation, and a separate precinct concern. The Sergeant confirms that the information has been entered into ECMS. Which additional action must the Sergeant ensure?",
+    "prompt": "An FIO obtains actionable intelligence relevant to a neighboring command, an active investigation, and a separate precinct concern. The Sergeant confirms the information was entered into ECMS but has not ensured dissemination to the appropriate units and commands. What additional action is required?",
     "choices": [
       "Disseminate the information only to the Intelligence Division because ECMS entry satisfies all other routing obligations.",
       "Ensure intelligence is disseminated to the proper command field intelligence sergeant, the appropriate investigative unit, and the precinct concerned.",
@@ -993,15 +993,15 @@
       "Incorrect. The Operations Coordinator is not the designated substitute for the three recipients specified in step 24."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against the NYPD-published Patrol Guide Part 1, PG 202-25, effective 10/24/25, R.O.109, pages 1–2. Exact steps and conditional language checked against the current published procedure."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-15",
     "source": "PG 202-25 · effective 10/24/25 · R.O.109 · step 25",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Field Intelligence Support Team follow-up resources",
-    "difficulty": "Hard",
-    "prompt": "After reviewing intelligence gathered by an FIO, the Sergeant determines that additional follow-up may require surveillance and reconnaissance. Which resource does PG 202-25 identify, and how is its use framed?",
+    "difficulty": "Expert",
+    "prompt": "An FIO develops actionable intelligence that may require surveillance, a controlled buy, reconnaissance, or a reverse-sting operation. The Sergeant plans to assign these follow-up activities directly to the FIO without using the specialized support resource identified by the procedure. Which resource should be considered?",
     "choices": [
       "The command's telephone switchboard operator, whose approval is required before any surveillance is considered.",
       "The precinct detective squad, which must take over every intelligence follow-up regardless of the circumstances.",
@@ -1017,7 +1017,7 @@
       "Incorrect. The procedure identifies FIST as the assisting resource; it does not assign all such operations personally to the Borough Field Intelligence Coordinator."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against the NYPD-published Patrol Guide Part 1, PG 202-25, effective 10/24/25, R.O.109, pages 1–2. Exact steps and conditional language checked against the current published procedure."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg21320-04",
@@ -8215,7 +8215,7 @@
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "NST deployment and investigative authority",
     "difficulty": "Expert",
-    "prompt": "A precinct CO proposes assigning an NST to a command not listed in PG 202-05 because that command has experienced a sharp increase in shootings. The team would include four members in one Department vehicle and plans to show photographs based on intelligence developed with the command FIO. Which assessment is correct?",
+    "prompt": "A precinct CO proposes deploying a Neighborhood Safety Team to a command not on the authorized list because that command has experienced a sharp increase in shootings. The proposed deployment includes four members in one Department vehicle, and the team plans to show photographs based on intelligence developed through a prisoner debriefing. Which assessment correctly addresses the deployment, vehicle complement, and investigative restriction?",
     "choices": [
       "The CO’s direction and crime trend authorize the deployment; the four-person vehicle assignment is permitted if one member is a supervisor; photographs may be shown if the intelligence is credible.",
       "NST deployment is limited to authorized commands; crime trends guide deployment within the command but do not independently expand the authorized scope; no more than three NST members including a supervisor may be assigned to a Department vehicle; and photo displays require permission from the precinct detective squad supervisor or a qualified supervisor of the investigating unit.",
@@ -8231,15 +8231,15 @@
       "Incorrect. The vehicle maximum expressly includes the supervisor, and FIO consultation does not create an exception to the authorized-command scope."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as an integrated scope, staffing and investigative-approval problem; verified against current PG 202-05 scope and steps 5–8."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-05, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20205-02",
     "source": "PG 202-05 · effective 05/19/26 · R.O. 40 · steps 1–4, 7, 9–10",
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "NST eligibility and operational restrictions",
-    "difficulty": "Hard",
-    "prompt": "A newly assigned NST officer has not attended Department NST training. The officer proposes to work in plainclothes as a decoy, identify as a police officer only after making an enforcement stop, and omit the Activity Log because the team uses intelligence reports. Which statements are correct? I. The officer may not perform NST duty before attending Department NST training. II. The officer may not perform duty in plainclothes or conduct decoy operations. III. The officer must maintain a daily digital Activity Log. IV. The officer must identify as a police officer before enforcement action when feasible.",
+    "difficulty": "Expert",
+    "prompt": "A newly assigned NST officer has not attended Department NST training. The officer proposes working in plainclothes as a decoy, identifying as police only after an enforcement stop, and omitting the daily Activity Log because the team uses intelligence reports. Which combination of requirements applies?",
     "choices": [
       "I and II only.",
       "I, II and III only.",
@@ -8255,15 +8255,15 @@
       "Incorrect. It omits statement I, which prohibits NST duty before Department NST training."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as a multi-statement test of eligibility, uniform, documentation and identification; verified against current PG 202-05 steps 1–4 and 9–10."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-05, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20205-03",
     "source": "PG 202-05 · effective 05/19/26 · R.O. 40 · p.1 step 5",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=8",
     "topic": "Neighborhood Safety Team duties",
-    "difficulty": "Medium",
-    "prompt": "Sgt. Carlos Rivera is deploying NST members for a tour. Which factor should guide the areas and times selected?",
+    "difficulty": "Expert",
+    "prompt": "A Sergeant must select NST deployment areas for the next tour. Recent statistics show a pattern of violent street crime concentrated at particular locations and hours, while a separate area has only recurring low-level complaints. Which deployment factor should control the team's focus?",
     "choices": [
       "A fixed geographic post regardless of current conditions.",
       "Only the personal preferences of assigned officers.",
@@ -8278,8 +8278,8 @@
       "Incorrect. PG 202-05, p.1 step 5: “Deploy in areas based on current crime trends and statistics, giving special attention to times/locations prone to violent street crimes (e.g., robberies, felonious assaults, shootings, and firearms/weapons-related offenses) within command of assignment, as directed by the commanding officer.” This choice does not follow the stated direction: “Only locations where summonses are most frequently issued.”.",
       "Correct. PG 202-05, p.1 step 5: “Deploy in areas based on current crime trends and statistics, giving special attention to times/locations prone to violent street crimes (e.g., robberies, felonious assaults, shootings, and firearms/weapons-related offenses) within command of assignment, as directed by the commanding officer.”"
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against updated PG 202-05, effective 05/19/26, R.O.40, NYPD-hosted public manual copy.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-05, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -8287,8 +8287,8 @@
     "source": "PG 202-05 · effective 05/19/26 · R.O. 40 · p.2 step 7",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=9",
     "topic": "Neighborhood Safety Team duties",
-    "difficulty": "Medium",
-    "prompt": "Officer Danielle Price is conducting prisoner debriefings with assistance from the command FIO. What is one purpose of developing this intelligence under PG 202-05?",
+    "difficulty": "Expert",
+    "prompt": "An NST officer obtains information during a prisoner debriefing about a possible firearm cache and associates from prior crimes. The officer wants to retain the information locally and proceed without coordinating with the command FIO. What is the proper intelligence-development approach?",
     "choices": [
       "To develop intelligence for possible search warrants, associates from past crimes, and other crime-related information.",
       "To determine the sentence a prisoner will receive.",
@@ -8303,8 +8303,8 @@
       "Incorrect. PG 202-05, p.2 step 7: “Develop intelligence for possible search warrants, associates from past crimes and any crime related information, with the assistance of the command field intelligence officer, through prisoner debriefings and/or confidential informant’s intelligence.” This choice does not follow the stated direction: “To authorize a search without a warrant.”.",
       "Incorrect. PG 202-05, p.2 step 7: “Develop intelligence for possible search warrants, associates from past crimes and any crime related information, with the assistance of the command field intelligence officer, through prisoner debriefings and/or confidential informant’s intelligence.” This choice does not follow the stated direction: “To replace the need for investigative follow-up.”."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against updated PG 202-05, effective 05/19/26, R.O.40, NYPD-hosted public manual copy.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-05, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -8312,8 +8312,8 @@
     "source": "PG 202-05 · effective 05/19/26 · R.O. 40 · p.2 step 8",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=9",
     "topic": "Neighborhood Safety Team duties",
-    "difficulty": "Medium",
-    "prompt": "Detective supervisor permission has not been obtained. May Officer Marcus Young conduct a lineup or show photographs while assigned to an NST?",
+    "difficulty": "Expert",
+    "prompt": "An NST officer develops information identifying a possible associate of a suspect and proposes a photo display to confirm the identity. The officer has not obtained permission from the precinct detective squad supervisor or a qualified investigating-unit supervisor. May the officer proceed?",
     "choices": [
       "Yes, if the officer believes the identification will be useful.",
       "Yes, after notifying the desk officer.",
@@ -8328,8 +8328,8 @@
       "Correct. PG 202-05, p.2 step 8: “Do not conduct lineup or show photographs without permission of precinct detective squad supervisor or qualified supervisor of investigating unit.”",
       "Incorrect. PG 202-05, p.2 step 8: “Do not conduct lineup or show photographs without permission of precinct detective squad supervisor or qualified supervisor of investigating unit.” This choice does not follow the stated direction: “Yes, if the subject is already in custody.”."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against updated PG 202-05, effective 05/19/26, R.O.40, NYPD-hosted public manual copy.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-05, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -8337,8 +8337,8 @@
     "source": "PG 202-05 · effective 05/19/26 · R.O. 40 · p.2 step 10",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=9",
     "topic": "Neighborhood Safety Team duties",
-    "difficulty": "Medium",
-    "prompt": "Officer Tiana Moore has not yet attended Department Neighborhood Safety Team training. May she perform duty as an NST member?",
+    "difficulty": "Expert",
+    "prompt": "A newly selected NST officer is assigned to ride with an experienced team for a tour before attending Department NST training. The supervisor argues that direct oversight makes the training prerequisite unnecessary. What is the correct response?",
     "choices": [
       "Yes, for one tour while awaiting the course.",
       "No. She must attend the Department’s NST training before performing NST duty.",
@@ -8353,8 +8353,8 @@
       "Incorrect. PG 202-05, p.2 step 10: “Do not perform duty as a member of a neighborhood safety team prior to attending the Department’s neighborhood safety team training.” This choice does not follow the stated direction: “Yes, if she has completed field training.”.",
       "Incorrect. PG 202-05, p.2 step 10: “Do not perform duty as a member of a neighborhood safety team prior to attending the Department’s neighborhood safety team training.” This choice does not follow the stated direction: “Yes, if a supervisor accompanies her.”."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against updated PG 202-05, effective 05/19/26, R.O.40, NYPD-hosted public manual copy.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-05, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -8363,7 +8363,7 @@
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Crash-report routing and crossover collisions",
     "difficulty": "Expert",
-    "prompt": "An Administrative Quality of Life Officer reviews a Police Crash Report (MV-104P) for a collision on a limited-access highway. The report contains deficiencies, and the vehicle struck a guardrail separating opposing traffic. The officer also receives a Traffic Intelligence Report about a dangerous intersection that can be addressed at the precinct level. Which routing is correct?",
+    "prompt": "An Administrative Quality of Life Officer reviews an MV-104P for a collision on a limited-access highway. The report is deficient, and a vehicle crossed a median separating opposing traffic. The officer also receives a Traffic Intelligence Report about a dangerous intersection that can be addressed locally. Which routing and review duties apply to these separate matters?",
     "choices": [
       "Bring the MV-104P deficiencies to the precinct training sergeant; duplicate and forward the limited-access-highway collision report daily to the concerned Highway Unit; fax a copy of the crossover report to Corporation Counsel and the Highway District; analyze/process the Traffic Intelligence Report and forward the precinct-level issue to the Patrol Borough Traffic Safety Coordinator.",
       "Forward the original MV-104P only to Corporation Counsel; send the Traffic Intelligence Report to the Highway Unit; report deficiencies to the desk officer.",
@@ -8379,7 +8379,7 @@
       "Incorrect. A crossover includes a vehicle striking or crossing over any median separating opposing traffic; it need not cross fully into the opposing lane. The Traffic Intelligence Report route is also incorrect."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten to test multiple report types and distinct routing paths; verified against current PG 202-06 steps 6–11 and crossover definition."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-06, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-02",
@@ -8410,8 +8410,8 @@
     "source": "PG 202-06 · effective 05/05/26 · R.O. 33 · steps 12–20, 29–30",
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Traffic safety analysis and summons processing",
-    "difficulty": "Hard",
-    "prompt": "A Sergeant reviews the AQO’s work after several pedestrian collisions and construction-related complaints. The AQO identified collision-prone locations but did not survey them, did not share days/hours and contributing factors with enforcement units, and entered Moving summonses in FORMS using the electronic option. A missing traffic control device was also found. Which corrective direction is consistent with PG 202-06?",
+    "difficulty": "Expert",
+    "prompt": "A Sergeant reviews the AQO's work after several pedestrian collisions and construction-related complaints. The AQO identified collision-prone locations but did not survey them, share collision days/hours and contributing factors with enforcement units, or coordinate a missing traffic-control-device issue with the appropriate agency. Which corrective direction is most accurate?",
     "choices": [
       "The AQO need only issue summonses at collision-prone locations; surveys and enforcement information are optional, and the electronic option is preferred.",
       "The AQO must survey collision-prone locations and identify contributing factors; recommend engineering, enforcement and education strategies; share necessary enforcement information with relevant units; enter each Moving summons daily in FORMS using the Paper option with the serial number and required caption; and prepare a Missing Traffic Control Device Report for the appropriate DOT Borough Commissioner.",
@@ -8427,7 +8427,7 @@
       "Incorrect. The procedure assigns these traffic-safety responsibilities to the AQO and does not defer daily summons processing to a monthly meeting."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten to combine analytical duties, summons entry and missing-device reporting; verified against current PG 202-06 steps 12–20 and 29–30."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-06, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-04",
@@ -8458,8 +8458,8 @@
     "source": "PG 202-08 · effective 10/24/25 · R.O. 111 · steps 1–6",
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Youth Coordination Officer scheduling and liaison",
-    "difficulty": "Hard",
-    "prompt": "A Youth Coordination Officer’s proposed schedule covers school dismissal and early evening hours but contains no third-platoon time. The officer also plans to handle youth-related cases independently without regular communication with precinct quality-of-life officers, domestic violence prevention officers or FIOs. Which assessment is correct?",
+    "difficulty": "Expert",
+    "prompt": "A Youth Coordination Officer proposes a schedule covering school dismissal and early evening hours but no time during the third platoon. The officer also plans to handle youth-related cases independently without regular coordination with quality-of-life, domestic-violence prevention, and field-intelligence personnel. Which assessment is correct?",
     "choices": [
       "The schedule and communication plan are acceptable if approved by the desk officer.",
       "The officer must work the entire third platoon and report directly to the precinct detective squad commander.",
@@ -8475,7 +8475,7 @@
       "Incorrect. The minimum third-platoon time is four hours, and coordination with the listed units is required."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten to combine schedule and inter-unit coordination; verified against current PG 202-08 steps 1–6."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-08, effective 10/24/25, R.O. 111. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20208-02",
@@ -8483,7 +8483,7 @@
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Youth follow-up and home-visit preparation",
     "difficulty": "Expert",
-    "prompt": "A Youth Coordination Officer reviews a youth arrest notification, learns that the youth is involved in several petty offenses and may also be connected to an ongoing detective investigation. The officer plans a home visit and has not yet contacted the investigative units. Which action is required before proceeding?",
+    "prompt": "A YCO reviews an arrest notification involving a repeat youthful offender and learns that the youth may also be connected to an active detective investigation. The officer plans a home visit immediately, without conferring with the investigative units. Which action must occur before the visit?",
     "choices": [
       "Proceed with the visit because a youth coordination officer is responsible for follow-up on petty and serious youth crimes, and notify detectives afterward.",
       "Follow up on the youth-related crimes, confer with the precinct detective squad, domestic violence investigators and FIO before the home visit to avoid compromising an ongoing investigation, and perform the applicable review/referral and parent/guardian contact duties based on the notification and case circumstances.",
@@ -8499,7 +8499,7 @@
       "Incorrect. The procedure does not limit pre-visit consultation to serious felonies, and parent/guardian contact does not replace consultation with investigative units."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as a multi-stage youth case-management scenario; verified against current PG 202-08 steps 8–13, including mandatory pre-home-visit consultation."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-08, effective 10/24/25, R.O. 111. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20208-03",
@@ -8507,7 +8507,7 @@
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Home-visit notification and BWC",
     "difficulty": "Expert",
-    "prompt": "Before a Youth Coordination Officer conducts a home visit, the officer consults the precinct detective squad, domestic violence investigators and FIO. The visit is unsuccessful, and an involved party asks the officer to deactivate the BWC because of privacy concerns. Which statement most accurately applies PG 202-08?",
+    "prompt": "Before a YCO conducts a home visit, the officer confers with the detective squad, domestic violence investigators, and FIO. The visit is unsuccessful, and a family member asks the officer to deactivate the BWC for privacy. Which statement correctly applies the pre-visit, post-visit, and recording requirements?",
     "choices": [
       "The officer must use 10-75Y2 before the visit and 10-75Y1 afterward; the BWC must remain on regardless of circumstances.",
       "The officer must notify the dispatcher with 10-75Y before the visit and 10-75Y2 after an unsuccessful visit; activate the BWC during the visit, but may deactivate it upon an involved party’s request when safe and advisable after considering all circumstances, including privacy/confidentiality, and tag the recording appropriately.",
@@ -8523,15 +8523,15 @@
       "Incorrect. The procedure requires dispatcher notifications and documentation in the digital Activity Log and ECMS as needed."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten to test notification sequence, unsuccessful outcome and limited BWC discretion; verified against current PG 202-08 step 13(a)–(e)."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-08, effective 10/24/25, R.O. 111. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20208-04",
     "source": "PG 202-08 · effective 10/24/25 · R.O. 111 · p.1 step 6",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=13",
     "topic": "Youth coordination officer",
-    "difficulty": "Medium",
-    "prompt": "Officer Michael Tran is investigating youth-related crime. Which group of command personnel must he maintain close communication and coordinate with?",
+    "difficulty": "Expert",
+    "prompt": "A YCO is investigating a youth-related crime pattern. The officer maintains contact with patrol but rarely communicates with quality-of-life officers, domestic violence prevention officers, or FIOs. Which coordination group is required?",
     "choices": [
       "Quality of life officers, domestic violence prevention officers, and field intelligence officers.",
       "Only the patrol supervisor and radio dispatcher.",
@@ -8546,8 +8546,8 @@
       "Incorrect. PG 202-08, p.1 step 6: “Maintain close communication, and coordinate with quality of life officers, domestic violence prevention officers, and field intelligence officers when investigating youth related crime.” This option does not match the stated requirement: “Only the precinct property clerk and training sergeant.”.",
       "Incorrect. PG 202-08, p.1 step 6: “Maintain close communication, and coordinate with quality of life officers, domestic violence prevention officers, and field intelligence officers when investigating youth related crime.” This option does not match the stated requirement: “Only the school crossing guards.”."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.111.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-08, effective 10/24/25, R.O. 111. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -8555,8 +8555,8 @@
     "source": "PG 202-08 · effective 10/24/25 · R.O. 111 · p.1 step 8",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=13",
     "topic": "Youth coordination officer",
-    "difficulty": "Medium",
-    "prompt": "Officer Gabriella Flores is following up on a petty offense committed by a youth. Which action is specifically contemplated by PG 202-08?",
+    "difficulty": "Expert",
+    "prompt": "A YCO follows up on a petty offense committed by a youth. The officer wants to refer the youth to a positive youth group but believes that option is limited to serious offenses. Which action is contemplated by the procedure?",
     "choices": [
       "Refer the youth exclusively to the property clerk.",
       "Close the matter without follow-up.",
@@ -8571,8 +8571,8 @@
       "Incorrect. PG 202-08, p.1 step 8: “Follow up on all crimes, petty and serious, committed by youths. Attempt to involve petty offenders in positive youth groups.” This option does not match the stated requirement: “Automatically arrest the youth for any subsequent contact.”.",
       "Correct. PG 202-08, p.1 step 8: “Follow up on all crimes, petty and serious, committed by youths. Attempt to involve petty offenders in positive youth groups.”"
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.111.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-08, effective 10/24/25, R.O. 111. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -8580,8 +8580,8 @@
     "source": "PG 202-08 · effective 10/24/25 · R.O. 111 · p.1 step 9(b)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=13",
     "topic": "Youth coordination officer",
-    "difficulty": "Medium",
-    "prompt": "Officer David Park takes investigative steps regarding youth crime. Where should those steps be documented, as appropriate?",
+    "difficulty": "Expert",
+    "prompt": "A YCO takes investigative steps regarding youth crime, including follow-up on a repeat offender and a pattern involving multiple incidents. The officer keeps handwritten notes but does not enter appropriate investigative steps into ECMS. What is required?",
     "choices": [
       "Only the officer’s personal notebook.",
       "The vehicle maintenance log.",
@@ -8596,8 +8596,8 @@
       "Correct. PG 202-08, p.1 step 9(b): “Document investigative steps taken regarding youth crime in Enterprise Case Management System (ECMS), as appropriate.”",
       "Incorrect. PG 202-08, p.1 step 9(b): “Document investigative steps taken regarding youth crime in Enterprise Case Management System (ECMS), as appropriate.” This option does not match the stated requirement: “The command library register.”."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.111.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-08, effective 10/24/25, R.O. 111. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -8605,8 +8605,8 @@
     "source": "PG 202-08 · effective 10/24/25 · R.O. 111 · p.1 step 10",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=13",
     "topic": "Youth coordination officer",
-    "difficulty": "Medium",
-    "prompt": "Officer Amara King is assigned as the youth coordination officer. How often must she review COMPLAINT REPORTS involving youth victims and perpetrators?",
+    "difficulty": "Expert",
+    "prompt": "A YCO has a backlog of youth-related complaints and proposes reviewing only serious crimes at the end of each week. How frequently must Complaint Reports involving youth victims and perpetrators be reviewed?",
     "choices": [
       "Monthly.",
       "Only when directed by the commanding officer.",
@@ -8621,8 +8621,8 @@
       "Incorrect. PG 202-08, p.1 step 10: “Review COMPLAINT REPORTS (PD313-152) involving youth victims and perpetrators daily.” This option does not match the stated requirement: “Weekly.”.",
       "Correct. PG 202-08, p.1 step 10: “Review COMPLAINT REPORTS (PD313-152) involving youth victims and perpetrators daily.”"
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.111.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-08, effective 10/24/25, R.O. 111. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -8630,8 +8630,8 @@
     "source": "PG 202-08 · effective 10/24/25 · R.O. 111 · p.1 step 11",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=13",
     "topic": "Youth coordination officer",
-    "difficulty": "Medium",
-    "prompt": "Officer Lucas Bennett receives a JUVENILE REPORT SYSTEM WORKSHEET prepared for a youth residing in his assigned precinct. What should he do?",
+    "difficulty": "Expert",
+    "prompt": "A YCO receives a Juvenile Report System Worksheet concerning a youth who resides in the assigned precinct. The officer says only arrest notifications require follow-up and leaves the worksheet unreviewed. Which responsibility applies?",
     "choices": [
       "Destroy it after confirming the youth’s address.",
       "Forward it automatically to the Highway District.",
@@ -8646,8 +8646,8 @@
       "Incorrect. PG 202-08, p.1 step 11: “Review JUVENILE REPORT SYSTEM WORKSHEETS (PD377-159A) prepared for youths residing in precinct or police service area, as appropriate.” This option does not match the stated requirement: “Review it only if the youth is a repeat offender.”.",
       "Correct. PG 202-08, p.1 step 11: “Review JUVENILE REPORT SYSTEM WORKSHEETS (PD377-159A) prepared for youths residing in precinct or police service area, as appropriate.”"
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.111.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-08, effective 10/24/25, R.O. 111. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -9631,8 +9631,8 @@
     "source": "PG 202-20 · effective 05/19/26 · R.O. 40 · scope, steps 2–3",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Supervisor of Neighborhood Safety Team",
-    "difficulty": "Medium",
-    "prompt": "Who may serve as a patrol supervisor for a Neighborhood Safety Team?",
+    "difficulty": "Expert",
+    "prompt": "A Neighborhood Safety Team is scheduled to deploy, but the only available supervisor is a sergeant who will also be responsible for a separate patrol assignment during the tour. The CO argues that the sergeant can supervise both functions by radio. Which supervisory requirement controls deployment?",
     "choices": [
       "A police officer may supervise up to ten NST members if a lieutenant is available by phone.",
       "Any supervisor may supervise the team while also performing unrelated command duties, with no numerical limit.",
@@ -9647,16 +9647,16 @@
       "Correct. The current scope requires a uniformed supervisor at Sergeant rank or above assigned solely to supervision, and step 3(b) caps supervision at five members per tour.",
       "Incorrect. The five-member maximum is per tour, not adjusted by sectors."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-20, effective 05/19/26, R.O.40. Sergeant-only supervisory duties; direct CO notification and distinct chain/recipient distractors."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-20, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20220-02",
     "source": "PG 202-20 · effective 05/19/26 · R.O. 40 · step 4",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Supervisor of Neighborhood Safety Team",
-    "difficulty": "Medium",
-    "prompt": "How many Neighborhood Safety Team members may one supervisor supervise per tour?",
+    "difficulty": "Expert",
+    "prompt": "A supervisor is assigned to an NST tour with six officers. The supervisor plans to divide the team into two groups and remain responsible for both groups by radio. What is the maximum number of NST members one supervisor may supervise per tour?",
     "choices": [
       "The operations coordinator.",
       "The desk officer.",
@@ -9671,16 +9671,16 @@
       "Correct. Step 4 directs the NST supervisor to report to the special operations lieutenant.",
       "Incorrect. The platoon commander is not the designated reporting supervisor for this assignment."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-20, effective 05/19/26, R.O.40. Sergeant-only supervisory duties; direct CO notification and distinct chain/recipient distractors."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-20, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20220-03",
     "source": "PG 202-20 · effective 05/19/26 · R.O. 40 · step 6",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Supervisor of Neighborhood Safety Team",
-    "difficulty": "Medium",
-    "prompt": "To whom does the Supervisor of Neighborhood Safety Team report?",
+    "difficulty": "Expert",
+    "prompt": "An NST supervisor receives operational direction from the precinct CO and special operations lieutenant. The supervisor asks which officer is the designated reporting line for the assignment. To whom does the supervisor report?",
     "choices": [
       "Report team locations only to the special operations lieutenant at the end of the tour.",
       "Enter locations only in the team members’ Activity Logs.",
@@ -9695,16 +9695,16 @@
       "Incorrect. This bypasses the expressly named desk officer and the purpose of informing patrol members.",
       "Correct. Step 6 requires informing the desk officer so patrol MOS can be given the locations."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-20, effective 05/19/26, R.O.40. Sergeant-only supervisory duties; direct CO notification and distinct chain/recipient distractors."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-20, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20220-04",
     "source": "PG 202-20 · effective 05/19/26 · R.O. 40 · step 7",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Supervisor of Neighborhood Safety Team",
-    "difficulty": "Medium",
-    "prompt": "Why must the NST supervisor inform the desk officer of team locations?",
+    "difficulty": "Expert",
+    "prompt": "The NST supervisor plans to move the team to a developing crime pattern but does not advise the desk officer of the team's locations. The supervisor believes only command staff need to know the deployment. Why must the desk officer be informed?",
     "choices": [
       "Notify the platoon commander only if an arrest results.",
       "Notify the commanding officer of all incidents of importance occurring during the tour within the command.",
@@ -9719,8 +9719,8 @@
       "Incorrect. The notification is not limited to property incidents or routed only through the operations coordinator.",
       "Incorrect. The rule names the CO directly; it does not make notification discretionary or defer it to tour end."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-20, effective 05/19/26, R.O.40. Sergeant-only supervisory duties; direct CO notification and distinct chain/recipient distractors."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-20, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20221-01",
@@ -9920,7 +9920,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "FIS assignment limits, attendance, attire, and readiness",
     "difficulty": "Expert",
-    "prompt": "A Field Intelligence Sergeant is directed by the Commanding Officer, Criminal Intelligence Section, to assist with an intelligence operation. The assigned-command CO asks the Sergeant to cover a routine patrol-supervisor vacancy, while the FIO reports for duty without required equipment. Which response is consistent with PG 202-25?",
+    "prompt": "A Field Intelligence Sergeant is directed by the Commanding Officer, Criminal Intelligence Section, to perform intelligence-related duties. The assigned-command CO asks the Sergeant to cover a routine patrol-supervisor vacancy, while the FIO reports without required equipment. Which responsibilities and restrictions govern?",
     "choices": [
       "The Sergeant may accept the patrol assignment because the assigned-command CO has operational control, but the FIO equipment issue is handled by the desk officer.",
       "The Sergeant must perform only intelligence-related duties as directed by the CIS CO, confer with the assigned-command CO, comply with AG 322-20, perform duty in civilian clothes, and ensure the FIO is appropriately equipped.",
@@ -9936,15 +9936,15 @@
       "Incorrect. The procedure does not create an exception allowing routine patrol coverage when an FIO is unavailable. The Borough Field Intelligence Coordinator is not the authority that expands the Sergeant's assigned duties."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against the NYPD-published Patrol Guide Part 1, PG 202-25, effective 10/24/25, R.O.109, pages 1–2. Exact steps and conditional language checked against the current published procedure."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20225-02",
     "source": "PG 202-25 · effective 10/24/25 · R.O.109 · steps 5–8",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "FIS field response and FIO supervision",
-    "difficulty": "Hard",
-    "prompt": "A shooting pattern develops in the command. An FIO has gathered information suggesting a second location may be targeted, but has not initiated follow-up. The Sergeant is already at another location and learns that assistance is needed at the scene. Which course most accurately reflects the Sergeant's responsibilities?",
+    "difficulty": "Expert",
+    "prompt": "A shooting pattern develops in the command. An FIO reports actionable information suggesting a second location may be targeted, but follow-up has not begun. The Sergeant is already at another location and learns assistance is needed at the scene. Which combined field response and supervision duties apply?",
     "choices": [
       "Respond to the field incident to assist and gather information, supervise and evaluate the FIO, and ensure appropriate follow-up on the actionable intelligence.",
       "Direct the FIO to stop work until the next crime-strategy meeting, because only the Detective Bureau may act on intelligence gathered by an FIO.",
@@ -9960,7 +9960,7 @@
       "Incorrect. Initial transmission does not end the FIO's follow-up obligation, and the Sergeant must ensure appropriate follow-up under step 8."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against the NYPD-published Patrol Guide Part 1, PG 202-25, effective 10/24/25, R.O.109, pages 1–2. Exact steps and conditional language checked against the current published procedure."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20225-03",
@@ -9968,7 +9968,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Prisoner debriefings and coordination",
     "difficulty": "Expert",
-    "prompt": "A prisoner arrested in a robbery pattern provides information that may connect the offense to several other incidents. The command FIO is available, and Detective Bureau involvement may be useful. Which statement correctly describes the Field Intelligence Sergeant's duties?",
+    "prompt": "A prisoner arrested in a robbery pattern provides information potentially connecting several other incidents. The command FIO is available, and Detective Bureau involvement may be useful. Which coordination and debriefing responsibilities belong to the Field Intelligence Sergeant?",
     "choices": [
       "The Sergeant must personally conduct every debriefing and may not involve the command FIO or Detective Bureau.",
       "The Sergeant may conduct a debriefing only after the prisoner is convicted and the Detective Bureau submits a written request.",
@@ -9984,7 +9984,7 @@
       "Correct. This accurately distinguishes the coordination duty in step 9 from the Sergeant's own debriefing responsibility in step 10."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against the NYPD-published Patrol Guide Part 1, PG 202-25, effective 10/24/25, R.O.109, pages 1–2. Exact steps and conditional language checked against the current published procedure."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20225-04",
@@ -9992,7 +9992,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "ECMS entries and positive debriefing review",
     "difficulty": "Expert",
-    "prompt": "During a supervisory review, the Sergeant finds several ECMS Positive Debriefing entries. Some relate to active criminal investigations; others do not. One active-investigation entry has not yet been reviewed, while another has been reviewed but not electronically forwarded. What is required?",
+    "prompt": "A Sergeant reviews ECMS Positive Debriefing entries. One relates to an active investigation and has not been reviewed; another has been reviewed but not electronically forwarded to the appropriate investigative unit. Which sequence is required?",
     "choices": [
       "Forward every entry immediately, including entries unrelated to active investigations, and conduct review only if an investigative unit requests it.",
       "Ensure FIOs enter information into ECMS and other Department databases as appropriate; track and review all Positive Debriefing entries related to active investigations; and ensure copies are electronically forwarded to appropriate investigative units after review.",
@@ -10008,15 +10008,15 @@
       "Incorrect. The procedure does not direct deletion of entries that do not produce arrests, nor does it require holding reviewed entries until an investigation closes."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against the NYPD-published Patrol Guide Part 1, PG 202-25, effective 10/24/25, R.O.109, pages 1–2. Exact steps and conditional language checked against the current published procedure."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20225-05",
     "source": "PG 202-25 · effective 10/24/25 · R.O.109 · steps 14–15",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Command Recidivist List and restricted database access",
-    "difficulty": "Hard",
-    "prompt": "A Sergeant is updating the command's intelligence resources. The Command Recidivist List was last updated three months ago, and the Sergeant also needs information from a computer database unavailable at command level. Which action is correct?",
+    "difficulty": "Expert",
+    "prompt": "The command's Recidivist List was last updated more than three months ago. The Sergeant also needs information from a database not accessible at command level. Which actions must be taken to keep the list current and obtain the additional information?",
     "choices": [
       "Update the list monthly through the desk officer and request restricted database access through the Borough Field Intelligence Coordinator.",
       "Update the list quarterly through ECMS and obtain unavailable database information directly from the precinct detective squad commander.",
@@ -10032,15 +10032,15 @@
       "Incorrect. The procedure does not make updates event-driven only, and the Operations Coordinator is not the designated access channel."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against the NYPD-published Patrol Guide Part 1, PG 202-25, effective 10/24/25, R.O.109, pages 1–2. Exact steps and conditional language checked against the current published procedure."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20225-06",
     "source": "PG 202-25 · effective 10/24/25 · R.O.109 · steps 16–17",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Confidential-informant supervision and liaison",
-    "difficulty": "Hard",
-    "prompt": "An FIO is handling a confidential informant and asks the Sergeant to clarify the supervisory framework. At the same time, an issue requires coordination with the Borough Field Intelligence Coordinator. Which statement is correct?",
+    "difficulty": "Expert",
+    "prompt": "An FIO is handling a confidential informant and asks the Sergeant to clarify the supervisory framework. A separate issue requires liaison with the Borough Field Intelligence Coordinator. Which responsibilities and related procedure govern these matters?",
     "choices": [
       "When necessary, the Sergeant performs the supervisor duties outlined in PG 212-68, Confidential Informants, and liaises with the Borough Field Intelligence Coordinator, Criminal Intelligence Section, as necessary.",
       "The Sergeant transfers all informant supervision to the precinct desk officer and contacts the Borough Field Intelligence Coordinator only after a complaint is filed.",
@@ -10056,7 +10056,7 @@
       "Incorrect. The procedure does not require personally registering every informant or mandatory contact at the start of every tour."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against the NYPD-published Patrol Guide Part 1, PG 202-25, effective 10/24/25, R.O.109, pages 1–2. Exact steps and conditional language checked against the current published procedure."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20225-07",
@@ -10064,7 +10064,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Search warrant request review and pre-execution notification",
     "difficulty": "Expert",
-    "prompt": "An FIO develops information supporting a search warrant. The Sergeant reviews the SEARCH WARRANT REQUEST (PD374-162), and execution is planned. The Commanding Officer, Criminal Intelligence Section, may be reachable before execution, but operational confidentiality is a concern. Which course complies with PG 202-25?",
+    "prompt": "An FIO develops information supporting a search warrant. The Sergeant reviews and signs the request, and execution is planned. The Commanding Officer, Criminal Intelligence Section, may be reachable before execution, but confidentiality is important. Which notification and confidentiality requirements apply?",
     "choices": [
       "Allow the FIO to sign the request, notify the desk officer after execution, and distribute the operational plan to all command supervisors.",
       "Review and sign the request, comply with PG 212-75 when applicable, notify the CIS CO before execution if possible, and maintain confidentiality to protect involved members and investigative integrity.",
@@ -10080,15 +10080,15 @@
       "Incorrect. Confidentiality is required, but it does not cancel the stated pre-execution notification when possible."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against the NYPD-published Patrol Guide Part 1, PG 202-25, effective 10/24/25, R.O.109, pages 1–2. Exact steps and conditional language checked against the current published procedure."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20225-08",
     "source": "PG 202-25 · effective 10/24/25 · R.O.109 · step 19",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Search warrant execution and Intelligence Division representation",
-    "difficulty": "Hard",
-    "prompt": "A search warrant supported by intelligence developed by the command is being executed. The Sergeant has already reviewed and signed the request. Which additional responsibility applies at the scene?",
+    "difficulty": "Expert",
+    "prompt": "A search warrant supported by command intelligence is being executed. The Sergeant has reviewed and signed the request, but intends to remain at the command and leave the scene entirely to the FIO. Which additional supervisory responsibility applies?",
     "choices": [
       "Remain at the command and delegate all Intelligence Division representation to the precinct desk officer.",
       "Assume command of the entire search regardless of the designated incident commander and disregard PG 221-17 once the warrant is signed.",
@@ -10104,15 +10104,15 @@
       "Incorrect. The procedure does not condition attendance on a District Attorney request or assign this supervisory responsibility exclusively to the FIO."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against the NYPD-published Patrol Guide Part 1, PG 202-25, effective 10/24/25, R.O.109, pages 1–2. Exact steps and conditional language checked against the current published procedure."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20220-05",
     "source": "PG 202-20 · effective 05/19/26 · R.O. 40 · step 8",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Supervisor of Neighborhood Safety Team",
-    "difficulty": "Medium",
-    "prompt": "What inspection must the NST supervisor conduct daily?",
+    "difficulty": "Expert",
+    "prompt": "An NST supervisor completes a tour but does not conduct the required daily inspection of assigned team members' equipment and records. The supervisor says the members' own inspections are sufficient. Which inspection responsibility applies?",
     "choices": [
       "Inspect NST members daily for proper uniforms and equipment under A.G. 305-08.",
       "Inspect vehicles daily but not members’ uniforms or equipment.",
@@ -10127,16 +10127,16 @@
       "Incorrect. The duty belongs to the NST supervisor and is routine, not complaint-triggered.",
       "Incorrect. The specified inspection is daily, not weekly."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-20, effective 05/19/26, R.O.40, page 2. Current Sergeant supervisory requirements and realistic responsibility/frequency distractors."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-20, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20220-06",
     "source": "PG 202-20 · effective 05/19/26 · R.O. 40 · steps 9–10",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Supervisor of Neighborhood Safety Team",
-    "difficulty": "Medium",
-    "prompt": "Before a member is assigned to an NST, what training must the supervisor ensure the member has attended?",
+    "difficulty": "Expert",
+    "prompt": "A member is selected for an NST assignment but has not attended the Department's required NST training. The supervisor proposes pairing the member with an experienced officer until the training becomes available. May the member be deployed?",
     "choices": [
       "Ensure each member has attended Department NST training before assignment to the team.",
       "Permit assignment first and schedule NST training during the member’s first month.",
@@ -10151,16 +10151,16 @@
       "Incorrect. Prior patrol experience is not stated as a substitute.",
       "Incorrect. The requirement applies to uniformed members assigned to NSTs."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-20, effective 05/19/26, R.O.40, page 2. Current Sergeant supervisory requirements and realistic responsibility/frequency distractors."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-20, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20220-07",
     "source": "PG 202-20 · effective 05/19/26 · R.O. 40 · steps 11–12",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Supervisor of Neighborhood Safety Team",
-    "difficulty": "Medium",
-    "prompt": "How should the NST supervisor evaluate the effectiveness of assigned members?",
+    "difficulty": "Expert",
+    "prompt": "The NST supervisor measures effectiveness solely by the number of arrests made during the tour. The team has also conducted intelligence development and community engagement. Which broader evaluation is required?",
     "choices": [
       "Regularly evaluate effectiveness by reviewing crime reduction, problem-solving strategies, case preparation, and engagement with other units and community residents; inspect and sign Activity Logs daily.",
       "Delegate all performance evaluation to the operations coordinator.",
@@ -10175,16 +10175,16 @@
       "Incorrect. Activity Logs must be inspected and signed daily, and evaluation is broader than attendance.",
       "Incorrect. Arrest and summons counts alone do not cover the required measures or frequency."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-20, effective 05/19/26, R.O.40, page 2. Current Sergeant supervisory requirements and realistic responsibility/frequency distractors."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-20, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20220-08",
     "source": "PG 202-20 · effective 05/19/26 · R.O. 40 · steps 13–14",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Supervisor of Neighborhood Safety Team",
-    "difficulty": "Medium",
-    "prompt": "How often must the NST supervisor inspect and sign members’ digital Activity Logs?",
+    "difficulty": "Expert",
+    "prompt": "The NST supervisor reviews team members' digital Activity Logs at the end of the tour but does not inspect and sign them at the required interval. Which supervisory documentation duty applies?",
     "choices": [
       "Systematically review BWC video, including arrest and use-of-force videos, give positive feedback and address deficiencies; use the CRAFT Supervisor Feedback Form to highlight commendable actions when warranted.",
       "Review all videos monthly but document commendations only in the member’s Activity Log.",
@@ -10199,8 +10199,8 @@
       "Incorrect. Review is systematic, not complaint-only, and the specified commendation tool is the CRAFT form.",
       "Incorrect. The review includes arrest videos as well as use-of-force videos; commendations are entered through CRAFT."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-20, effective 05/19/26, R.O.40, page 2. Current Sergeant supervisory requirements and realistic responsibility/frequency distractors."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-20, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20216-01",
@@ -10304,7 +10304,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=41",
     "topic": "Actionable intelligence: FIO follow-up and supervisory accountability",
     "difficulty": "Expert",
-    "prompt": "An FIO gathers information about a recurring robbery pattern and enters it into ECMS. The FIO does not conduct any follow-up, believing that database entry completes the assignment. What must the Field Intelligence Sergeant ensure?",
+    "prompt": "An FIO gathers information about a recurring robbery pattern and enters it into ECMS, then takes no follow-up action because the database entry is complete. The Sergeant's review identifies that the lead remains actionable. What must the Sergeant ensure?",
     "choices": [
       "The FIO waits until the next weekly Intelligence Division Activity Report before taking further action.",
       "The Sergeant closes the matter once the information is transmitted to the assigned-command CO.",
@@ -10320,7 +10320,7 @@
       "Incorrect. Detective Bureau coordination may be necessary for debriefings, but step 8 assigns the Sergeant responsibility to ensure appropriate FIO follow-up."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-25, effective 10/24/25, R.O.109, page 1, step 8."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20216-06",
@@ -10328,7 +10328,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=41",
     "topic": "ECMS Positive Debriefing: active-investigation review and forwarding sequence",
     "difficulty": "Expert",
-    "prompt": "A Sergeant reviews ECMS and finds Positive Debriefing entries related to active criminal investigations. One entry has not been reviewed; another has been reviewed but not electronically forwarded. Which sequence must the Sergeant ensure?",
+    "prompt": "The Sergeant reviews ECMS Positive Debriefing entries related to active criminal investigations. One entry has not been reviewed; another has been reviewed but not electronically forwarded. Which sequence must be completed?",
     "choices": [
       "Track and review all entries related to active criminal investigations, then ensure copies are electronically forwarded to the appropriate investigative units after review.",
       "Forward every entry immediately without review, regardless of whether it relates to an active investigation.",
@@ -10344,7 +10344,7 @@
       "Incorrect. The procedure does not direct deletion of entries that do not result in arrests or retention of reviewed entries until case closure."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-25, effective 10/24/25, R.O.109, page 1, steps 12-13."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20216-07",
@@ -10352,7 +10352,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=42",
     "topic": "Intelligence dissemination: three required destinations",
     "difficulty": "Expert",
-    "prompt": "An FIO obtains information relevant to a neighboring command, an active investigation, and a separate precinct concern. The Sergeant confirms that the information has been entered into ECMS. What additional dissemination must be ensured?",
+    "prompt": "An FIO obtains intelligence relevant to a neighboring command, an active investigation, and a separate precinct concern. The information is in ECMS, but no receiving investigative unit or command has acknowledged it. What must the Sergeant ensure?",
     "choices": [
       "Send the information only to the Intelligence Division because ECMS entry satisfies all other routing obligations.",
       "Send the information only to the command that originally collected it and allow other units to request it.",
@@ -10368,7 +10368,7 @@
       "Correct. It identifies each of the three destinations expressly named in step 24."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-25, effective 10/24/25, R.O.109, page 2, step 24."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20216-08",
@@ -10376,7 +10376,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=42",
     "topic": "FIO performance: direct supervision and evaluation",
     "difficulty": "Expert",
-    "prompt": "The Field Intelligence Sergeant reviews an FIO's case activity and discovers repeated missed follow-ups and incomplete intelligence entries. The Sergeant believes performance evaluation belongs exclusively to the assigned-command CO. Which responsibility does PG 202-25 expressly assign?",
+    "prompt": "The Sergeant's review of an FIO's work identifies repeated missed follow-ups and incomplete intelligence entries. The assigned-command CO believes performance evaluation belongs solely to command executive staff. Which responsibility is specifically assigned to the Field Intelligence Sergeant?",
     "choices": [
       "Approve all arrests made by members assigned to the command.",
       "Supervise and evaluate the performance of FIOs within the assigned command.",
@@ -10392,7 +10392,7 @@
       "Incorrect. The detective squad's case-tracking report is not assigned by this procedure."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-25, effective 10/24/25, R.O.109, page 1, step 6."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20216-09",
@@ -10448,7 +10448,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=41",
     "topic": "FIO equipment readiness and tour scheduling",
     "difficulty": "Expert",
-    "prompt": "A Field Intelligence Sergeant is preparing an FIO for an assigned tour. The FIO reports without required equipment and asks to choose a different tour. Which two responsibilities does PG 202-25 place on the Sergeant?",
+    "prompt": "A Field Intelligence Sergeant is preparing an FIO for an assigned tour. The FIO reports without required equipment and requests a different tour because of a personal preference. Which two supervisory duties govern the equipment and tour schedule?",
     "choices": [
       "Defer equipment checks to the precinct property clerk and allow each FIO to select any tour without coordination.",
       "Ensure the FIO carries only a Department radio and schedule tours only after the CO assigns each daily task.",
@@ -10464,7 +10464,7 @@
       "Incorrect. The procedure does not assign firearms issuance or off-duty weapon approval to the FIS Sergeant."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-25, effective 10/24/25, R.O.109, page 1, steps 4 and 7."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20216-12",
@@ -10472,7 +10472,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=41",
     "topic": "ECMS and other Department database entry",
     "difficulty": "Expert",
-    "prompt": "A Field Intelligence Sergeant reviews an FIO's work and discovers that relevant intelligence has been retained in personal notes and verbally forwarded, but not entered into ECMS or other appropriate Department databases. What must the Sergeant ensure?",
+    "prompt": "An FIO has retained relevant intelligence in personal notes and verbally forwarded it to a detective, but has not entered it into ECMS or another appropriate Department database. What must the Sergeant ensure?",
     "choices": [
       "The FIO enters the information into ECMS and other Department databases, as appropriate.",
       "The information remains in personal notes until an arrest occurs.",
@@ -10488,15 +10488,15 @@
       "Incorrect. Acknowledgment of verbal information does not replace the database-entry requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-25, effective 10/24/25, R.O.109, page 1, step 11."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20216-13",
     "source": "PG 202-25 · effective 10/24/25 · R.O.109 · page 1, steps 4, 7, 11",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Field Intelligence Sergeant supervision",
-    "difficulty": "Hard",
-    "prompt": "A Field Intelligence Sergeant reviews an FIO’s intelligence work and discovers that information has not been entered into ECMS or other appropriate Department databases. What must the Sergeant ensure?",
+    "difficulty": "Expert",
+    "prompt": "A Sergeant discovers that an FIO has entered intelligence into ECMS but has not updated other appropriate Department databases or ensured follow-up. Which supervisory action is required?",
     "choices": [
       "The information remains only in the FIO’s personal notes until an arrest occurs.",
       "The desk officer enters all intelligence into ICAD instead of ECMS.",
@@ -10511,8 +10511,8 @@
       "Correct. Step 11 assigns the Sergeant responsibility for ensuring appropriate database entry.",
       "Incorrect. Verbal forwarding does not replace the required database entry."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced FIO-only duties with direct Field Intelligence Sergeant supervisory requirements; verified against current PG 202-25, effective 10/24/25, R.O.109."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20216-14",
@@ -10520,7 +10520,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=41",
     "topic": "Search warrant request review and pre-execution notification",
     "difficulty": "Expert",
-    "prompt": "An FIO prepares a SEARCH WARRANT REQUEST (PD374-162). The Sergeant reviews and signs it, but plans to notify the Commanding Officer, Criminal Intelligence Section only after execution because the operation is sensitive. Which statement correctly applies PG 202-25?",
+    "prompt": "An FIO prepares a Search Warrant Request. The Sergeant reviews and signs it but plans to notify the Commanding Officer, Criminal Intelligence Section only after execution because the operation is sensitive. Which statement correctly applies the notification rule?",
     "choices": [
       "The Sergeant may forward the request unsigned and notify the CIS CO only after execution.",
       "The Sergeant must notify the District Attorney instead of the CIS CO before execution.",
@@ -10536,7 +10536,7 @@
       "Correct. It combines the written-request review/signature, cross-reference, conditional pre-execution notification, and confidentiality requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-25, effective 10/24/25, R.O.109, page 1, steps 18 and 18(a)."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20216-15",
@@ -10568,7 +10568,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=42",
     "topic": "Search warrant execution: FIO supervision and Intelligence Division representation",
     "difficulty": "Expert",
-    "prompt": "A search warrant supported by intelligence developed by the command is being executed. The Sergeant has already reviewed and signed the request. Which additional responsibility applies at the scene?",
+    "prompt": "A search warrant supported by intelligence developed by the command is being executed. The Sergeant has reviewed and signed the request but plans to monitor the operation remotely. What on-scene supervisory role is assigned?",
     "choices": [
       "Remain at the command and delegate all Intelligence Division representation to the precinct desk officer.",
       "Supervise field intelligence officers and represent the Intelligence Division at the scene of the search warrant execution, complying with PG 221-17.",
@@ -10584,7 +10584,7 @@
       "Incorrect. The procedure does not condition attendance on a District Attorney request or assign this supervisory responsibility exclusively to the FIO."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-25, effective 10/24/25, R.O.109, page 2, steps 19 and 19(a)."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-25, effective 10/24/25, R.O. 109. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20215-01",
@@ -12170,8 +12170,8 @@
     "source": "PG 202-05 · effective 05/19/26 · R.O. 40 · p.1 step 6",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Neighborhood Safety Team duties",
-    "difficulty": "Medium",
-    "prompt": "Sgt. Aisha Grant assigns NST members to a Department vehicle. What is the maximum number, including a supervisor?",
+    "difficulty": "Expert",
+    "prompt": "A Sergeant is preparing the vehicle roster for an NST tour. The proposed vehicle would carry the supervisor and three NST officers because the target area is geographically compact. What is the maximum authorized number of NST members, including the supervisor, assigned to one Department vehicle?",
     "choices": [
       "No maximum applies to an RMP.",
       "Five, including the supervisor.",
@@ -12186,8 +12186,8 @@
       "Correct. PG 202-05, p.1 step 6: “No more than three neighborhood safety team members, including a supervisor, may be assigned to a Department vehicle per tour.”",
       "Incorrect. PG 202-05, p.1 step 6: “No more than three neighborhood safety team members, including a supervisor, may be assigned to a Department vehicle per tour.” This choice does not follow the stated direction: “Four, excluding the supervisor.”."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against updated PG 202-05, effective 05/19/26, R.O.40, NYPD-hosted public manual copy.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-05, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -12195,8 +12195,8 @@
     "source": "PG 202-08 · effective 10/24/25 · R.O. 111 · p.2 step 13(b)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Youth coordination officer",
-    "difficulty": "Medium",
-    "prompt": "Before Officer Marcus Bell conducts a youth home visit, which radio code notifies the dispatcher?",
+    "difficulty": "Expert",
+    "prompt": "Before a YCO begins a youth home visit, the officer has completed the required investigative consultations and activated the BWC. Which radio signal must be transmitted before the visit?",
     "choices": [
       "10-75Y2.",
       "10-75Y.",
@@ -12211,8 +12211,8 @@
       "Incorrect. PG 202-08, p.2 step 13(b): “Notify radio dispatcher using radio code signal 10-75Y prior to youth home visit.” This option does not match the stated requirement: “10-75Y1.”.",
       "Incorrect. PG 202-08, p.2 step 13(b): “Notify radio dispatcher using radio code signal 10-75Y prior to youth home visit.” This option does not match the stated requirement: “10-13.”."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 10/24/25, R.O.111.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-08, effective 10/24/25, R.O. 111. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -17548,8 +17548,8 @@
     "source": "PG 202-05, Neighborhood Safety Team Officer · effective 05/19/26 · R.O. 40 · scope and paras. 1-3",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "NST scope, uniform and incident communications",
-    "difficulty": "Hard",
-    "prompt": "An officer assigned to a Neighborhood Safety Team is sent to an incident in a command that is authorized to deploy an NST. The officer is in the prescribed uniform, but has not yet advised the radio dispatcher that the team is responding. The officer plans to take enforcement action without identifying as police even though doing so is feasible. Which statement is correct?",
+    "difficulty": "Expert",
+    "prompt": "An NST officer is dispatched to a police incident. The officer is wearing the prescribed uniform but has not advised the radio dispatcher of the response and plans to take enforcement action without identifying as police, although doing so is feasible. Which requirements must be satisfied?",
     "choices": [
       "The officer must identify as a police officer before enforcement when feasible, maintain the required uniform and equipment, keep a daily digital Activity Log, and inform the radio dispatcher when responding to or present at a police incident.",
       "The officer need only notify the dispatcher if the incident results in an arrest; identification is required only after enforcement.",
@@ -17565,15 +17565,15 @@
       "Incorrect. Paragraph 3 specifically identifies the radio dispatcher."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-05, effective 05/19/26, paragraphs 1-3."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-05, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20205-s02",
     "source": "PG 202-05, Neighborhood Safety Team Officer · effective 05/19/26 · R.O. 40 · paras. 4-6",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "NST deployment and vehicle staffing limits",
-    "difficulty": "Hard",
-    "prompt": "A commanding officer directs an NST to deploy based on recent shooting patterns. The supervisor proposes assigning four NST members, including the supervisor, to one Department vehicle for the tour because the team will remain within its command. Which statement is correct?",
+    "difficulty": "Expert",
+    "prompt": "The CO directs an NST deployment based on current shooting patterns. The supervisor proposes placing four team members, including the supervisor, in one Department vehicle, arguing that the assignment remains within the command. Which restriction applies?",
     "choices": [
       "Permitted because the three-member limit applies only when the team leaves its command.",
       "Not permitted: no more than three NST members, including a supervisor, may be assigned to a Department vehicle per tour; deployment should be based on current crime trends and statistics within the command as directed by the CO.",
@@ -17589,15 +17589,15 @@
       "Incorrect. A supervisor may be included in the vehicle assignment, but counts toward the maximum of three."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-05, effective 05/19/26, paragraphs 4-6."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-05, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20205-s03",
     "source": "PG 202-05, Neighborhood Safety Team Officer · effective 05/19/26 · R.O. 40 · paras. 7-8",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "NST intelligence development and investigative permissions",
-    "difficulty": "Hard",
-    "prompt": "An NST officer receives information during a prisoner debriefing about a possible firearm cache and several associates from prior crimes. The officer wants to arrange a photo array immediately to confirm one associate's identity. Which course is consistent with PG 202-05?",
+    "difficulty": "Expert",
+    "prompt": "An NST officer obtains intelligence during a prisoner debriefing and wants to arrange a photo array to test the lead. The officer has not obtained permission from a detective squad supervisor or qualified supervisor of the investigating unit. What is the proper next step?",
     "choices": [
       "Conduct the photo array because intelligence obtained during a prisoner debriefing may be acted upon without further approval.",
       "Forward the information only to the desk officer; NST officers are prohibited from developing intelligence from confidential informants.",
@@ -17613,15 +17613,15 @@
       "Incorrect. The procedure specifies the precinct detective squad supervisor or a qualified supervisor of the investigating unit, not any supervisor."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-05, effective 05/19/26, paragraphs 7-8."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-05, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20205-s04",
     "source": "PG 202-05, Neighborhood Safety Team Officer · effective 05/19/26 · R.O. 40 · paras. 9-10",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "NST prohibited assignments and mandatory training",
-    "difficulty": "Hard",
-    "prompt": "A newly selected NST officer has not yet attended the Department's NST training. A supervisor proposes having the officer work a plainclothes decoy assignment for one tour to gain experience before attending the course. Which answer is correct?",
+    "difficulty": "Expert",
+    "prompt": "A newly assigned NST officer has not completed Department NST training. The supervisor proposes a plainclothes decoy assignment for one tour so the officer can gain experience before attending the course. Which statement is correct?",
     "choices": [
       "Permitted if the officer is paired with a trained NST member.",
       "Permitted only with written approval from the commanding officer.",
@@ -17637,15 +17637,15 @@
       "Correct. Both prohibitions independently apply to the proposed assignment."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-05, effective 05/19/26, paragraphs 9-10."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-05, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20205-s05",
     "source": "PG 202-05, Neighborhood Safety Team Officer · effective 05/19/26 · R.O. 40 · paras. 1-10",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Integrated NST operational restrictions",
-    "difficulty": "Hard",
-    "prompt": "Which statements concerning a Neighborhood Safety Team officer are CORRECT? I. The officer must maintain a daily digital Activity Log. II. The officer must inform the radio dispatcher when responding to or present at a police incident. III. The officer may conduct a photo array without approval when the information came from a confidential informant. IV. The officer may perform NST duty before completing Department NST training if assigned with an experienced team.",
+    "difficulty": "Expert",
+    "prompt": "A supervisor reviews an NST officer's proposed tour plan. The officer intends to maintain an Activity Log and notify the dispatcher when responding to incidents, but also proposes conducting an unapproved photo array and working before completing required NST training. Which statements are correct?",
     "choices": [
       "I and II only.",
       "I, II and III only.",
@@ -17661,15 +17661,15 @@
       "Incorrect. Statements III and IV are prohibited by paragraphs 8 and 10."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-05, effective 05/19/26, paragraphs 2-3 and 8-10."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-05, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20205-s06",
     "source": "PG 202-05, Neighborhood Safety Team Officer · effective 05/19/26 · R.O. 40 · scope and paras. 5-6",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "NST authorized commands and deployment",
-    "difficulty": "Hard",
-    "prompt": "A command outside the listed authorized NST deployment commands requests that a neighboring NST assist with a short-term crime-reduction initiative. The requesting CO argues that the target area has experienced an increase in robberies and shootings. Which statement most accurately applies PG 202-05?",
+    "difficulty": "Expert",
+    "prompt": "A command not listed among the authorized NST deployment commands requests a neighboring team's assistance for a short-term shooting-reduction initiative. The requesting CO cites a sharp rise in robberies and shootings. Does the seriousness of the crime pattern itself authorize the deployment?",
     "choices": [
       "The crime trend alone authorizes deployment to any command in the city.",
       "The officer's deployment must remain within the authorized command structure and be directed by the commanding officer; crime trends guide deployment within the command but do not independently expand the authorized scope.",
@@ -17685,15 +17685,15 @@
       "Incorrect. The scope expressly includes specified PSAs and Patrol Boroughs, in addition to listed precincts and Time Square Unit."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-05, effective 05/19/26, scope and paragraph 5."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-05, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20205-s07",
     "source": "PG 202-05, Neighborhood Safety Team Officer · effective 05/19/26 · R.O. 40 · paras. 1-6",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "NST role and community-oriented crime reduction",
-    "difficulty": "Medium",
-    "prompt": "An NST officer's Activity Log reflects repeated deployments to a location with recent robberies and shootings. The officer spends the tour conducting enforcement stops but does not communicate with community members or consider trust-building strategies. Which statement best reflects the procedure?",
+    "difficulty": "Expert",
+    "prompt": "An NST officer spends the entire tour conducting enforcement stops in a high-crime location but does not use community-engagement strategies or consider how the team's actions affect trust. Which part of the officer's assigned mission has been neglected?",
     "choices": [
       "The officer has complied because NST duties are limited to identifying and arresting people with illegal firearms.",
       "The officer must stop all enforcement activity and perform community outreach only.",
@@ -17709,15 +17709,15 @@
       "Incorrect. Deployment is based on current crime trends and statistics within the command, as directed by the CO."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-05, effective 05/19/26, paragraphs 4-5."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-05, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20205-s08",
     "source": "PG 202-05, Neighborhood Safety Team Officer · effective 05/19/26 · R.O. 40 · paras. 1-10",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "NST officer responsibility and supervision review",
-    "difficulty": "Hard",
-    "prompt": "A Sergeant assigned to supervise an NST reviews the tour plan. The plan includes four team members assigned to one Department vehicle, one member who has not completed NST training, and a proposed photo display based on intelligence obtained from a prisoner debriefing. Which issues must the Sergeant identify under PG 202-05?",
+    "difficulty": "Expert",
+    "prompt": "A Sergeant reviews a proposed NST deployment that includes four members in one Department vehicle, one member who has not completed NST training, and a proposed photo display based on a prisoner debriefing. Which separate restrictions must the Sergeant enforce?",
     "choices": [
       "Only the four-person vehicle assignment; training and photo-display approval are matters for the detective squad alone.",
       "Only the untrained member; three additional team members may be assigned if the supervisor is counted separately.",
@@ -17733,15 +17733,15 @@
       "Correct. It identifies all three independent compliance issues and the required approval authority."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-05, effective 05/19/26, paragraphs 6, 8 and 10."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-05, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-s01",
     "source": "PG 202-06, Administrative Quality of Life Officer · effective 05/05/26 · R.O. 33 · paras. 6-9",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Crash-report review and escalation",
-    "difficulty": "Hard",
-    "prompt": "An Administrative Quality of Life Officer reviews a Police Crash Report (MV-104P) and discovers missing information. The collision occurred on a limited-access highway and involved a vehicle crossing a median into opposing traffic. Which actions are required?",
+    "difficulty": "Expert",
+    "prompt": "An AQO reviews an MV-104P and discovers missing information. The collision occurred on a limited-access highway and involved a vehicle crossing a median into opposing traffic. Which actions must the AQO take before the report is considered properly handled?",
     "choices": [
       "Review and analyze the report, bring deficiencies to the precinct training sergeant, duplicate and forward the report daily to the concerned Highway Unit, and fax a copy of the crossover report to Corporation Counsel and the Highway District.",
       "Send the report only to the Highway Unit; the training sergeant is notified only for moving violations.",
@@ -17757,15 +17757,15 @@
       "Incorrect. Daily forwarding to the Highway Unit applies to collisions occurring on limited-access highways, not only crossover collisions."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-06, effective 05/05/26, paras. 6-9."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-06, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-s02",
     "source": "PG 202-06, Administrative Quality of Life Officer · effective 05/05/26 · R.O. 33 · paras. 10-11",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Traffic intelligence referral",
-    "difficulty": "Hard",
-    "prompt": "A Traffic Intelligence Report contains information about a recurring dangerous intersection. The issue can be addressed at the precinct level. Which processing path is specified?",
+    "difficulty": "Expert",
+    "prompt": "A Traffic Intelligence Report identifies a recurring dangerous intersection. The condition can be addressed at the precinct level, and no borough-level referral is necessary. Which processing path should the AQO follow?",
     "choices": [
       "Forward every report directly to the Department of Transportation without analysis.",
       "Analyze and process the Traffic Intelligence Report, then forward reports that can be addressed at the precinct level to the Patrol Borough Traffic Safety Coordinator.",
@@ -17781,15 +17781,15 @@
       "Incorrect. The specified recipient is the Patrol Borough Traffic Safety Coordinator for reports addressable at the precinct level, not the Highway Unit for every report."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-06, effective 05/05/26, paras. 10-11."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-06, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-s03",
     "source": "PG 202-06, Administrative Quality of Life Officer · effective 05/05/26 · R.O. 33 · paras. 19-20",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Moving summons records and storage",
-    "difficulty": "Hard",
-    "prompt": "An Administrative Quality of Life Officer serves several moving summonses during a tour. Which sequence complies with PG 202-06?",
+    "difficulty": "Expert",
+    "prompt": "An AQO serves moving summonses during a tour and is required to complete the associated processing. The officer proposes entering all summonses electronically in FORMS and forwarding the batch at the end of the week. Which sequence is required?",
     "choices": [
       "Enter only summonses returnable to OATH, using the electronic option, and give originals to the desk officer.",
       "Wait until the end of the month, then enter the summonses by category without serial numbers.",
@@ -17805,15 +17805,15 @@
       "Incorrect. The procedure specifically directs use of the Paper option and secure storage of original and copies; it does not authorize discarding the original."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-06, effective 05/05/26, paras. 19-20."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-06, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-s04",
     "source": "PG 202-06, Administrative Quality of Life Officer · effective 05/05/26 · R.O. 33 · para. 9 and definition note",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Crossover collision classification",
-    "difficulty": "Hard",
-    "prompt": "A vehicle strikes a guardrail median separating opposing traffic on a surface road, but does not cross fully into the opposing lane. Does the crossover-collision reporting requirement apply?",
+    "difficulty": "Expert",
+    "prompt": "A vehicle strikes a guardrail median separating opposing traffic on a surface road but does not cross into the opposing lane. The AQO is deciding whether the special crossover-collision reporting requirement applies. Which distinction controls?",
     "choices": [
       "No. A crossover requires the vehicle to enter the opposing lane of travel.",
       "No. The definition applies only to concrete jersey barriers on limited-access highways.",
@@ -17829,15 +17829,15 @@
       "Correct. The PG defines a crossover collision as a collision on a surface road or limited-access highway where a vehicle strikes or crosses over any type of median separating opposing traffic, including a jersey barrier, guardrail, divider or fence. Paragraph 9 requires faxing a copy of the Police Crash Report to Corporation Counsel and the Highway District."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-06, effective 05/05/26, para. 9 and definition note."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-06, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-s05",
     "source": "PG 202-06, Administrative Quality of Life Officer · effective 05/05/26 · R.O. 33 · para. 33(a)-(c)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Summons duplication and TLC notice",
-    "difficulty": "Hard",
-    "prompt": "During daily summons review, the officer identifies a moving summons issued to a vehicle licensed by the NYC Taxi and Limousine Commission. What additional processing is required?",
+    "difficulty": "Expert",
+    "prompt": "During daily summons review, the AQO identifies a moving summons issued to a vehicle licensed by the NYC Taxi and Limousine Commission. The officer proposes ordinary processing because the violation was observed by an AQO rather than a traffic enforcement unit. What additional processing is required?",
     "choices": [
       "Reproduce two photocopies, place the next respective sequential number from the Report of Violation log at the top of each, forward one photocopy to TLC, and file the remaining photocopy in the rear of the log or command file.",
       "Forward the original summons to TLC and retain both photocopies in the officer's personal file.",
@@ -17853,15 +17853,15 @@
       "Incorrect. Only one photocopy is forwarded to TLC; the remaining photocopy is filed in the rear of the log or command file."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-06, effective 05/05/26, para. 33(a)-(c)."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-06, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-s06",
     "source": "PG 202-06, Administrative Quality of Life Officer · effective 05/05/26 · R.O. 33 · Additional Data",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Administrative Quality of Life Officer assignment limits",
-    "difficulty": "Hard",
-    "prompt": "A precinct has a backlog of unrelated administrative work. The CO wants the Administrative Quality of Life Officer to fill a prisoner-transport assignment and attend a command detail during the officer's regularly scheduled tour. Which statement is correct?",
+    "difficulty": "Expert",
+    "prompt": "A precinct is short-staffed and asks its AQO to fill a prisoner-transport assignment and attend a command detail during the officer's regularly scheduled tour. The CO says both tasks are temporary. Which restriction governs the assignment?",
     "choices": [
       "The officer may be assigned to any command need by the desk officer because the position is administrative.",
       "The officer may not be used as backfill for unrelated command assignments without CO authorization, and may not be assigned to details during regularly scheduled tours without permission of the bureau chief concerned, Chief of Department or Police Commissioner.",
@@ -17877,15 +17877,15 @@
       "Incorrect. The specified detail-approval authorities are the bureau chief concerned, Chief of Department or Police Commissioner; the Patrol Borough commander and desk officer are not listed."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-06, effective 05/05/26, Additional Data."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-06, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-s07",
     "source": "PG 202-06, Administrative Quality of Life Officer · effective 05/05/26 · R.O. 33 · paras. 18 and 30",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Construction permits and traffic plans",
-    "difficulty": "Medium",
-    "prompt": "An officer discovers a construction site operating with a permit issue and a traffic control device missing from a nearby intersection. Which responsibilities fall within the Administrative Quality of Life Officer's procedure?",
+    "difficulty": "Expert",
+    "prompt": "An AQO discovers a construction site with a permit issue and a missing traffic-control device at a nearby intersection. The officer plans to record the observations but not notify the relevant agencies. Which responsibilities apply to these conditions?",
     "choices": [
       "Refer both matters exclusively to the precinct detective squad because they involve potential violations.",
       "Issue a summons for the missing traffic device and send the permit records to the radio dispatcher.",
@@ -17901,15 +17901,15 @@
       "Incorrect. The specified recipient for the Missing Traffic Control Device Report is the appropriate DOT Borough Commissioner, not the Patrol Borough Traffic Safety Coordinator."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-06, effective 05/05/26, paras. 18 and 30."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-06, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-s08",
     "source": "PG 202-06, Administrative Quality of Life Officer · effective 05/05/26 · R.O. 33 · paras. 12-17",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Integrated traffic-safety program",
-    "difficulty": "Hard",
-    "prompt": "A Sergeant is reviewing the Administrative Quality of Life Officer's annual workload. The officer has identified collision-prone locations, but has not surveyed them, shared collision timing and contributing factors with enforcement units, or coordinated engineering recommendations with DOT. Which conclusion best follows PG 202-06?",
+    "difficulty": "Expert",
+    "prompt": "A Sergeant reviews the AQO's annual workload. The officer has identified collision-prone locations but has not surveyed them, shared timing and contributing factors with enforcement units, or coordinated engineering recommendations with DOT. Which conclusion best reflects the officer's required work?",
     "choices": [
       "The officer's only responsibility is to issue summonses at locations selected by the CO.",
       "The officer must forward all collision data to the Highway Unit and has no responsibility for education or engineering recommendations.",
@@ -17925,15 +17925,15 @@
       "Correct. Paragraphs 12-17 establish a broader collision-reduction process: identify and survey collision-prone locations, determine contributing factors, recommend engineering, enforcement and education strategies, provide enforcement-relevant days/hours and contributing factors to other enforcement units, and maintain liaison with DOT regarding engineering recommendations."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-06, effective 05/05/26, paras. 12-17."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-06, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20208-s01",
     "source": "PG 202-08, Youth Coordination Officer · effective 10/24/25 · R.O. 111 · paras. 1-4",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Youth coordination coverage and tour requirements",
-    "difficulty": "Hard",
-    "prompt": "A Youth Coordination Officer is assigned to a precinct and is preparing a weekly schedule. The officer proposes working only during the first and second platoons because most youth-related incidents are reported during school hours. Which statement is correct?",
+    "difficulty": "Expert",
+    "prompt": "A YCO assigned to a precinct proposes working only the first and second platoons because most youth-related incidents arise during school hours. The schedule would omit all third-platoon duty. Which scheduling requirement controls?",
     "choices": [
       "The officer must perform tours corresponding with youth-related crime and must perform a minimum of four hours during the third platoon.",
       "The officer must work the entire third platoon every day.",
@@ -17949,15 +17949,15 @@
       "Incorrect. The specified minimum is during the third platoon, not the first."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-08, effective 10/24/25, paras. 1-4."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-08, effective 10/24/25, R.O. 111. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20208-s02",
     "source": "PG 202-08, Youth Coordination Officer · effective 10/24/25 · R.O. 111 · paras. 8-9",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Youth crime follow-up and inter-unit coordination",
-    "difficulty": "Hard",
-    "prompt": "A Youth Coordination Officer learns that a youth residing in the assigned precinct is repeatedly involved in petty offenses and a pattern of multiple crimes. Which response is consistent with PG 202-08?",
+    "difficulty": "Expert",
+    "prompt": "A YCO learns that a youth residing in the assigned command is involved in repeated petty offenses and several incidents that may form a pattern. The officer proposes handling each case independently and not consulting intelligence or investigative personnel. Which follow-up approach is required?",
     "choices": [
       "Follow up only on felony cases and refer petty offenses to the school safety officer.",
       "Follow up on all youth-committed crimes, petty and serious; confer regularly with the FIO, precinct detective squad, domestic violence investigators and crime analysis unit; review applicable arrest notifications and consider positive youth groups for petty offenders.",
@@ -17973,15 +17973,15 @@
       "Incorrect. The procedure calls for regular coordination with all listed units, not only the detective squad after an arrest."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-08, effective 10/24/25, paras. 8-9."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-08, effective 10/24/25, R.O. 111. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20208-s03",
     "source": "PG 202-08, Youth Coordination Officer · effective 10/24/25 · R.O. 111 · para. 13(a)-(e)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Home visit pre-coordination and radio signals",
-    "difficulty": "Hard",
-    "prompt": "Before visiting a youth at home, the Youth Coordination Officer confers with the precinct detective squad, domestic violence investigators and FIO. The visit is successful. Which notification sequence is required?",
+    "difficulty": "Expert",
+    "prompt": "A YCO completes required consultations before a home visit, activates the BWC, and notifies the dispatcher before leaving. The visit is successful. Which post-visit radio notification and documentation are required?",
     "choices": [
       "Use 10-75Y1 before the visit and 10-75Y after a successful visit.",
       "Notify the desk officer with 10-75Y and enter the visit only in a paper memo.",
@@ -17997,15 +17997,15 @@
       "Incorrect. 10-75Y1 is the signal after a successful visit; 10-75Y2 is for an unsuccessful visit. BWC activation is required by the procedure, subject to the stated discretion in the note."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-08, effective 10/24/25, para. 13(a)-(e)."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-08, effective 10/24/25, R.O. 111. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20208-s04",
     "source": "PG 202-08, Youth Coordination Officer · effective 10/24/25 · R.O. 111 · para. 13(c)-(d)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Unsuccessful home visit reporting",
-    "difficulty": "Hard",
-    "prompt": "A Youth Coordination Officer conducts a home visit after completing the required consultations. No one answers the door. What is the required post-visit radio signal?",
+    "difficulty": "Expert",
+    "prompt": "A YCO completes the required consultations and pre-visit notification, activates the BWC, and goes to the youth's residence. No one answers the door. Which radio signal reports the unsuccessful visit?",
     "choices": [
       "Use 10-75Y1 because the officer physically arrived at the residence.",
       "Use 10-75Y again after the visit, regardless of outcome.",
@@ -18021,15 +18021,15 @@
       "Correct. Paragraph 13 distinguishes the signals: 10-75Y before the home visit, 10-75Y1 after a successful visit, and 10-75Y2 after an unsuccessful visit."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-08, effective 10/24/25, para. 13(c)-(d)."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-08, effective 10/24/25, R.O. 111. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20208-s05",
     "source": "PG 202-08, Youth Coordination Officer · effective 10/24/25 · R.O. 111 · para. 13 note",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Youth home visit and BWC privacy request",
-    "difficulty": "Hard",
-    "prompt": "During a youth home visit, a family member requests that the Youth Coordination Officer deactivate the Body-Worn Camera. Which statement best reflects the procedure?",
+    "difficulty": "Expert",
+    "prompt": "During a youth home visit, a parent requests that the YCO deactivate the BWC because sensitive family matters may be discussed. The officer determines it is safe and advisable to honor the request. Which statement correctly applies the discretion and recording-tagging requirements?",
     "choices": [
       "The member has discretion to deactivate the BWC upon an involved party's request when safe and advisable after considering all circumstances, including privacy and confidentiality; recordings must be tagged accordingly.",
       "The officer must deactivate immediately whenever any person requests it.",
@@ -18045,15 +18045,15 @@
       "Incorrect. The procedure does not impose a desk-officer permission prerequisite; it directs the member to assess safety, advisability and all circumstances."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-08, effective 10/24/25, para. 13 note."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-08, effective 10/24/25, R.O. 111. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20208-s06",
     "source": "PG 202-08, Youth Coordination Officer · effective 10/24/25 · R.O. 111 · para. 10",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Youth complaint report review",
-    "difficulty": "Medium",
-    "prompt": "A Youth Coordination Officer is assigned to a PSA and receives several Complaint Reports involving youth victims and perpetrators. What review and follow-up are required?",
+    "difficulty": "Expert",
+    "prompt": "A YCO assigned to a PSA receives daily Complaint Reports involving youth victims and perpetrators, as well as Juvenile Report System Worksheets for youths residing in the PSA. Which review and follow-up duties apply?",
     "choices": [
       "Review only reports involving youth perpetrators and contact victims only when directed by the CO.",
       "Review the Complaint Reports daily, maintain contact with crime victims and follow up as necessary.",
@@ -18069,15 +18069,15 @@
       "Incorrect. The procedure specifically requires maintaining contact with victims of crime."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-08, effective 10/24/25, para. 10."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-08, effective 10/24/25, R.O. 111. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20208-s07",
     "source": "PG 202-08, Youth Coordination Officer · effective 10/24/25 · R.O. 111 · para. 13",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Juvenile home visit investigative safeguards",
-    "difficulty": "Hard",
-    "prompt": "A Youth Coordination Officer plans to visit a youth's home to discuss a recent incident. An ongoing detective investigation may involve the same youth. Which step must occur before the visit?",
+    "difficulty": "Expert",
+    "prompt": "A YCO plans to visit a youth at home to discuss a recent incident. The detective squad and domestic violence investigators may have an ongoing investigation involving the same household. What must the YCO do before the visit, and what additional safeguards apply during it?",
     "choices": [
       "Notify the parents first and consult investigators only if the youth is arrested.",
       "Proceed with the visit and notify the detective squad afterward to avoid delay.",
@@ -18093,15 +18093,15 @@
       "Incorrect. The procedure identifies three investigative units for consultation, not the desk officer as a substitute."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-08, effective 10/24/25, para. 13."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-08, effective 10/24/25, R.O. 111. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20208-s08",
     "source": "PG 202-08, Youth Coordination Officer · effective 10/24/25 · R.O. 111 · Additional Data",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Youth officer backfill and juvenile arrest assignment",
-    "difficulty": "Hard",
-    "prompt": "A precinct is short-staffed and asks its Youth Coordination Officer to fill a hospital post and process a juvenile arrest during the officer's regularly scheduled tour. Which statement is most accurate?",
+    "difficulty": "Expert",
+    "prompt": "A precinct is short-staffed and asks its YCO to fill a hospital post and process a juvenile arrest during regularly scheduled YCO hours. The special operations lieutenant says the work is only temporary. Which statement most accurately applies the restrictions on YCO assignments?",
     "choices": [
       "The officer may be assigned either duty by the desk officer because both are police functions.",
       "The officer may be used for backfill with permission of the precinct CO, and is ordinarily assigned juvenile arrests.",
@@ -18117,7 +18117,7 @@
       "Correct. The Additional Data states that Youth Coordination Officers will not be used as backfill for other precinct assignments or assigned to details during regularly scheduled tours without permission of the Police Commissioner, Chief of Department or bureau chief concerned. It also states they will not ordinarily be assigned juvenile arrests."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-08, effective 10/24/25, Additional Data."
+    "reviewNote": "Scenario rewritten for multi-step application and checked against PG 202-08, effective 10/24/25, R.O. 111. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20218-25",
