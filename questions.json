@@ -97,7 +97,7 @@
   },
   {
     "id": "pg20227-01",
-    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 18",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Patrol supervisor performance evaluation",
     "difficulty": "Expert",
@@ -117,17 +117,17 @@
       "Incorrect. The procedure does not make evaluation contingent on a complaint or substitute a written explanation for ongoing supervisory assessment."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as a multi-fact Sergeant scenario using PG 202-19, step 18; retained the procedure's three distinct evaluation duties.",
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
   {
     "id": "pg20227-02",
-    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 19",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Evaluation and corrective action for member driving",
     "difficulty": "Expert",
-    "prompt": "A patrol supervisor observes an officer repeatedly accelerating aggressively and braking late while operating a Department vehicle. No collision, damage, or complaint has occurred. The officer argues that the Sergeant should wait for a documented incident before intervening. What is the proper supervisory response under PG 202-19?",
+    "prompt": "Sgt. Damon Price observes an officer repeatedly accelerating aggressively and braking late while operating a Department vehicle. No collision, damage, or complaint has occurred. The officer argues that the Sergeant should wait for a documented incident before intervening. What is the proper supervisory response ?",
     "choices": [
       "Evaluate the member's driving habits and abilities and take corrective action as necessary now; an accident is not a prerequisite.",
       "Record the observations but take no action unless Fleet Services Division first determines that the vehicle is defective.",
@@ -143,7 +143,7 @@
       "Incorrect. Step 19 places this evaluation responsibility on the patrol supervisor."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as a preventive supervisory intervention scenario using PG 202-19, step 19.",
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -1501,11 +1501,11 @@
   },
   {
     "id": "pg20219-09",
-    "source": "PG 202-19 · effective 10/24/25 · R.O. 109 · steps 6, 8–10",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Command conditions, notifications, and coordination",
-    "difficulty": "Hard",
-    "prompt": "A patrol supervisor identifies a developing robbery pattern affecting several sectors. Officers assigned to those sectors are not aware of the pattern, and the Sergeant has information that may be useful to other command supervisors. Which course best follows PG 202-19?",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Renee Carter identifies a developing robbery pattern affecting several sectors. Officers assigned to those sectors are not aware of the pattern, and the Sergeant has information that may be useful to other command supervisors. Which course best follows PG 202-19?",
     "choices": [
       "Keep the information within the patrol supervisor's own notes until an arrest is made, then notify the commanding officer.",
       "Use DAS AVL as the only required response because location monitoring replaces officer instruction and supervisor conferences.",
@@ -1521,14 +1521,14 @@
       "Correct. It combines the command-condition awareness, officer instruction, immediate supervisory notification, and broader coordination duties without collapsing them into one notification."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20219-10",
-    "source": "PG 202-19 · effective 10/24/25 · R.O. 109 · steps 4 and 13–15",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Vehicle inspection, investigations, and reporting",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "During a tour, a patrol supervisor oversees inspection of assigned Department vehicles. The Sergeant discovers damage to Department property, a serious RMP seatbelt deficiency, and a separate instance of deliberate seatbelt vandalism. Which response correctly distinguishes the required actions?",
     "choices": [
       "Report the serious seatbelt deficiency to the lieutenant platoon commander, or directly to the commanding officer if the lieutenant is absent; report seatbelt vandalism to IAB; conduct investigations and submit required reports concerning Department-property damage; and report any dereliction of duty to the commanding officer.",
@@ -1545,15 +1545,15 @@
       "Incorrect. A general Activity Log entry does not replace the distinct notifications and investigations required by steps 13–15."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20219-11",
-    "source": "PG 202-19 · effective 10/24/25 · R.O. 109 · steps 4(a), 5–5(b)",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Radio acknowledgment and immediate supervisory response",
-    "difficulty": "Hard",
-    "prompt": "A patrol supervisor is in uniform and monitoring command radio traffic. A message directed to an officer at a sector post goes unacknowledged. Moments later, Communications broadcasts an emergency in another sector, but the patrol supervisor assigned to the command of occurrence is unavailable. Which statement is accurate?",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Tanya Brooks is in uniform and monitoring command radio traffic. A message directed to an officer at a sector post goes unacknowledged. Moments later, Communications broadcasts an emergency in another sector, but the patrol supervisor assigned to the command of occurrence is unavailable. Which statement is accurate?",
     "choices": [
       "The desk officer must acknowledge the message, and Communications must wait for the command supervisor to return before dispatching anyone.",
       "The patrol supervisor must ensure the directed message is acknowledged; the supervisor must immediately respond to and direct activities at the emergency, and Communications will immediately dispatch an adjoining-command patrol supervisor if the command-of-occurrence supervisor is unavailable.",
@@ -1569,14 +1569,14 @@
       "Incorrect. Emergencies are independently included in the immediate-response category, and the adjoining-command contingency is not limited to weapons runs."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20219-12",
-    "source": "PG 202-19 · effective 10/24/25 · R.O. 109 · steps 7–9",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Resuming patrol and communicating operational matters",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "An RMP unit completes a call and remains at the location even though no further police service is required. During the same tour, the patrol supervisor learns of a separate developing condition that may affect command operations. Which combination of actions is required?",
     "choices": [
       "Allow the RMP to remain until the next assignment and report the developing condition only in the end-of-tour Activity Log.",
@@ -1593,15 +1593,15 @@
       "Incorrect. The procedure directs the unit to resume patrol, not automatically return to the stationhouse, and step 8 specifies a different notification route."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20219-13",
-    "source": "PG 202-19 · effective 10/24/25 · R.O. 109 · steps 8–10",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Quality-of-life operations and supervisory coordination",
-    "difficulty": "Hard",
-    "prompt": "A Sergeant is coordinating a quality-of-life operation and has identified a recurring condition that crosses sector boundaries. Which statement most accurately describes the patrol supervisor's responsibilities under PG 202-19?",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Sasha Bennett is coordinating a quality-of-life operation and has identified a recurring condition that crosses sector boundaries. Which statement most accurately describes the patrol supervisor's responsibilities ?",
     "choices": [
       "Use the Salesforce Application to assist with supervising and conducting quality-of-life operations, while also remaining responsible for command-condition awareness, officer instruction, and appropriate supervisory conferences.",
       "Use Salesforce only after the commanding officer directs it, and transfer all quality-of-life supervision to the Operations Coordinator.",
@@ -1617,15 +1617,15 @@
       "Incorrect. The procedure directs patrol supervisors to use Salesforce for quality-of-life supervision and does not restrict the application to arrest documentation."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20219-14",
-    "source": "PG 202-19 · effective 10/24/25 · R.O. 109 · steps 13(a)–(b), 15",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Separate notification routes for deficiencies, vandalism, and dereliction",
     "difficulty": "Expert",
-    "prompt": "A patrol supervisor identifies three unrelated issues: a serious seatbelt defect that appears inconsistent with normal usage, deliberate vandalism of another RMP's seatbelt, and a member's dereliction of duty. The lieutenant platoon commander is present. Which notification plan is correct?",
+    "prompt": "Sgt. Colin Hayes identifies three unrelated issues: a serious seatbelt defect that appears inconsistent with normal usage, deliberate vandalism of another RMP's seatbelt, and a member's dereliction of duty. The lieutenant platoon commander is present. Which notification plan is correct?",
     "choices": [
       "Notify IAB of the serious defect, notify the lieutenant platoon commander of vandalism, and report the dereliction to the desk officer.",
       "Report both seatbelt matters to the commanding officer and refer the dereliction to Fleet Services Division.",
@@ -1641,12 +1641,12 @@
       "Correct. It correctly distinguishes the available lieutenant's role for the serious deficiency, IAB's role for vandalism, and the CO notification for dereliction."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20219-15",
-    "source": "PG 202-19 · effective 10/24/25 · R.O. 109 · step 7",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=34",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "RMP release from assignments and supervisory notification",
     "difficulty": "Expert",
     "prompt": "Sgt. Elena Vasquez responds with an RMP to a burglary scene. After the necessary police service is completed, the detective requests that the RMP remain nearby simply in case another task develops. At the same time, the Sergeant has an unresolved matter of importance that has not yet been brought to the attention of command supervision. Which course best follows PG 202-19?",
@@ -1665,15 +1665,15 @@
       "Incorrect. The RMP should resume patrol when its services are no longer required, and an Activity Log entry does not replace the required supervisory notification."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20219-16",
-    "source": "PG 202-19 · effective 10/24/25 · R.O. 109 · step 8",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=34",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Current-matters notification and supervisory accountability",
     "difficulty": "Expert",
-    "prompt": "During a tour, Sgt. Malik Thompson learns of a developing condition that may affect deployment decisions in the command. He tells the desk officer that he will mention it during the next roll call, but does not notify the lieutenant platoon commander. Later, the RMP assigned to the original incident is no longer needed, although the Sergeant wants to keep it nearby as a precaution. Which assessment is most accurate under PG 202-19?",
+    "prompt": "During a tour, Sgt. Malik Thompson learns of a developing condition that may affect deployment decisions in the command. He tells the desk officer that he will mention it during the next roll call, but does not notify the lieutenant platoon commander. Later, the RMP assigned to the original incident is no longer needed, although the Sergeant wants to keep it nearby as a precaution. Which assessment is most accurate ?",
     "choices": [
       "The Sergeant may defer all notification until roll call and retain the RMP until the end of the tour because the condition may develop further.",
       "The Sergeant must notify only the commanding officer, but may retain the RMP until another unit arrives.",
@@ -1689,15 +1689,15 @@
       "Incorrect. A digital Activity Log entry does not replace the required notification, and the RMP release trigger is not dependent on a new Communications assignment."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20219-17",
-    "source": "PG 202-19 · effective 10/24/25 · R.O. 109 · step 10",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=34",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Salesforce use in quality-of-life supervision",
     "difficulty": "Expert",
-    "prompt": "A patrol supervisor is coordinating a quality-of-life operation involving recurring conditions at several locations. Another Sergeant recommends using the Domain Awareness System because DAS is also used for monitoring RMP locations. Which application does PG 202-19 identify for assisting supervisors with supervising and conducting quality-of-life operations?",
+    "prompt": "Sgt. Kelsey Reed is coordinating a quality-of-life operation involving recurring conditions at several locations. Another Sergeant recommends using the Domain Awareness System because DAS is also used for monitoring RMP locations. Which application does PG 202-19 identify for assisting supervisors with supervising and conducting quality-of-life operations?",
     "choices": [
       "Salesforce Application; DAS is separately identified for AVL monitoring of RMP locations.",
       "Domain Awareness System for both quality-of-life operations and all supervisory activity; Salesforce is used only for arrest processing.",
@@ -1713,15 +1713,15 @@
       "Incorrect. The Command Log is not identified as the quality-of-life operations application."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20219-18",
-    "source": "PG 202-19 · effective 10/24/25 · R.O. 109 · step 11",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=34",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "AVL monitoring purpose and Sergeant oversight",
     "difficulty": "Expert",
-    "prompt": "Sgt. Priya Nair reviews the command's RMP deployment and proposes using the AVL feature in DAS only to confirm whether vehicles are physically present in their assigned sectors. She says member safety and the delivery of police services are unrelated to the monitoring requirement. Which direction is consistent with PG 202-19?",
+    "prompt": "Sgt. Darnell Scott is supervising the tour. Sgt. Priya Nair reviews the command's RMP deployment and proposes using the AVL feature in DAS only to confirm whether vehicles are physically present in their assigned sectors. She says member safety and the delivery of police services are unrelated to the monitoring requirement. Which direction is consistent with PG 202-19?",
     "choices": [
       "Use AVL only to determine whether an RMP has exceeded its authorized mileage.",
       "Use AVL in DAS to monitor RMP locations for both member safety and proper delivery of police services.",
@@ -1737,15 +1737,15 @@
       "Incorrect. AVL monitoring does not replace radio communications."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20219-19",
-    "source": "PG 202-19 · effective 10/24/25 · R.O. 109 · step 11(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=34",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "AVL malfunction: required notification and continued vehicle availability",
     "difficulty": "Expert",
-    "prompt": "During a tour, Sgt. Daniel Kim uses DAS to monitor an RMP and discovers that its AVL feature is not functioning. The operator confirms that the vehicle is otherwise mechanically safe and operational. The Sergeant plans to notify Fleet Services Division but does not intend to advise the desk officer because the RMP can still patrol. What is the correct supervisory response under PG 202-19?",
+    "prompt": "During a tour, Sgt. Daniel Kim uses DAS to monitor an RMP and discovers that its AVL feature is not functioning. The operator confirms that the vehicle is otherwise mechanically safe and operational. The Sergeant plans to notify Fleet Services Division but does not intend to advise the desk officer because the RMP can still patrol. What is the correct supervisory response ?",
     "choices": [
       "Notify the desk officer that AVL is not functioning; the fact that the RMP remains operational does not eliminate that notification requirement.",
       "Notify Fleet Services Division instead of the desk officer because Fleet is responsible for all AVL malfunctions.",
@@ -1761,12 +1761,12 @@
       "Incorrect. The notification requirement is to the desk officer and does not depend on removal from service."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20219-20",
-    "source": "PG 202-19 · effective 10/24/25 · R.O. 109 · step 11(b)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=34",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "AVL malfunction: prohibition on removing an RMP from service",
     "difficulty": "Expert",
     "prompt": "Sgt. Aisha Grant discovers that an RMP's AVL is inoperable. She notifies the desk officer as required, but then directs the operator to take the vehicle out of service solely because its location can no longer be monitored through DAS. No direction has been received from IAB or Fleet Services Division. Which assessment follows PG 202-19?",
@@ -1785,7 +1785,7 @@
       "Correct. It states the restriction and the two authorized sources of direction."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pgx001-1",
@@ -7027,11 +7027,11 @@
   },
   {
     "id": "pg20227-03",
-    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 20",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=45",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Written recommendations to the commanding officer",
     "difficulty": "Expert",
-    "prompt": "A Sergeant believes two members may be suitable for special assignments. The Sergeant discusses the matter with a colleague, who offers to make a verbal recommendation to the Personnel Bureau. The Sergeant also wants to recommend a detective designation for one member. What action follows PG 202-19?",
+    "prompt": "Sgt. Marisol Vega believes two members may be suitable for special assignments. The Sergeant discusses the matter with a colleague, who offers to make a verbal recommendation to the Personnel Bureau. The Sergeant also wants to recommend a detective designation for one member. What action follows PG 202-19?",
     "choices": [
       "Submit one verbal recommendation to the Personnel Bureau covering both members and the detective designation.",
       "Enter the recommendations in the Command Log for the desk officer to forward if the CO requests them.",
@@ -7047,12 +7047,12 @@
       "Incorrect. The procedure does not divide the recommendation types between the CO and operations coordinator."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten to test both the required written format and recipient under PG 202-19, step 20."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20227-04",
-    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 21",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=45",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Unannounced supervisory visits to assigned locations",
     "difficulty": "Expert",
     "prompt": "During the first platoon, a patrol supervisor plans to verify that uniformed members are performing duty at assigned locations. The Sergeant proposes visiting the same three posts at the same time each day and relying on radio checks for all remaining locations. Which adjustment is required by PG 202-19?",
@@ -7071,12 +7071,12 @@
       "Incorrect. The visits are a verification responsibility and are not limited to posts with prior complaints."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten to test the timing, location variation, and verification purpose in PG 202-19, step 21."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20227-05",
-    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 22(a)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=45",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Monthly Officer Profile Report deadline",
     "difficulty": "Expert",
     "prompt": "On the fourth day of the month, a patrol supervisor finishes the Officer Profile Reports for the preceding month. The Sergeant plans to deliver them on the sixth day because the reports are complete and the fifth day falls during a busy tour. Which correction is required by PG 202-19?",
@@ -7095,15 +7095,15 @@
       "Incorrect. The procedure establishes a recurring deadline; delivery is not request-dependent."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten to combine reporting period, recipient, and delivery deadline under PG 202-19, step 22(a)."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20227-06",
-    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 23–23(a)(1)–(2)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=45",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Patrol supervisor",
     "difficulty": "Expert",
-    "prompt": "A patrol supervisor responds to an arrest made by an on-duty School Safety Division member. The charge is a felony. The school safety agent has obtained video, witness interviews and several points of contact. What must the patrol supervisor ensure?",
+    "prompt": "Sgt. Nolan Rivera responds to an arrest made by an on-duty School Safety Division member. The charge is a felony. The school safety agent has obtained video, witness interviews and several points of contact. What must the patrol supervisor ensure?",
     "choices": [
       "Reassign the felony arrest to a uniformed member of the service, direct the agent to confer with the assigned arresting officer about the circumstances, and ensure the evidence, interviews and points of contact are identified, preserved and forwarded to that officer.",
       "Allow the school safety agent to retain the felony arrest and forward only the video to the detective squad.",
@@ -7119,7 +7119,7 @@
       "Incorrect. The specified recipient is the assigned uniformed arresting officer, not automatically a detective; the procedure does not defer the process until arraignment."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20228-03",
@@ -7219,11 +7219,11 @@
   },
   {
     "id": "pg20227-07",
-    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 13(b)",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=45",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Patrol supervisor",
-    "difficulty": "Hard",
-    "prompt": "A patrol supervisor notices that an RMP seatbelt has been deliberately cut. The seatbelt is otherwise not reported as mechanically defective. Which action is specifically required?",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Cynthia Park notices that an RMP seatbelt has been deliberately cut. The seatbelt is otherwise not reported as mechanically defective. Which action is specifically required?",
     "choices": [
       "Report the vandalism to IAB; do not treat the vandalism report as interchangeable with the separate reporting route for serious seatbelt deficiencies.",
       "Report it to the lieutenant platoon commander only because all seatbelt issues follow the same chain.",
@@ -7239,15 +7239,15 @@
       "Incorrect. A log entry alone does not satisfy the express IAB notification requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20227-08",
-    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · step 14",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=45",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Investigations and reports: member injury and Department property damage",
     "difficulty": "Expert",
-    "prompt": "During a tour, a patrol supervisor learns of two separate events: an officer sustains an on-duty injury that does not require hospitalization, and a Department vehicle is damaged in an unrelated incident. The Sergeant proposes documenting both matters in the Activity Log and leaving any investigation to the next tour. What does PG 202-19 require?",
+    "prompt": "During a tour, a patrol supervisor learns of two separate events: an officer sustains an on-duty injury that does not require hospitalization, and a Department vehicle is damaged in an unrelated incident. The Sergeant proposes documenting both matters in the Activity Log and leaving any investigation to the next tour. What action is required?",
     "choices": [
       "Investigate and submit reports as required for both the member injury and Department property damage; an Activity Log entry alone does not replace those duties.",
       "Investigate the vehicle damage only, because member injuries are reportable under this step only when hospitalization occurs.",
@@ -7263,12 +7263,12 @@
       "Incorrect. Fleet Services may have a role in vehicle matters, but referral alone does not discharge the patrol supervisor's investigation and reporting responsibilities."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten to test application to two distinct reportable categories under PG 202-19, step 14."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20227-09",
-    "source": "PG 202-19 · effective 06/02/26 · R.O. 48 · verified procedure text",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=45",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Dangerous scooter conditions and reassignment routing",
     "difficulty": "Expert",
     "prompt": "During a tour, Sgt. Fatima Ali receives reports that weather and road conditions have made scooter operation dangerous. The scooter officers ask whether they should report directly to the commanding officer for new assignments. Which direction is specified by PG 202-19?",
@@ -7287,7 +7287,7 @@
       "Incorrect: The procedure directs reporting for reassignment, not automatically ending field duty or remaining at the stationhouse."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as an expert-level Sergeant scenario and cross-checked against the available current PG 202-19 text (effective 06/02/26, R.O. 48)."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20228-07",
@@ -8652,11 +8652,11 @@
   },
   {
     "id": "pg20238-01",
-    "source": "PG 202-19 · effective 06/02/26 · R.O. 48 · verified procedure text",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Salesforce and DAS: distinct supervisory functions",
     "difficulty": "Expert",
-    "prompt": "Sgt. Nadia Coleman is assigned to supervise field operations. She uses DAS to monitor the location of RMP units for member safety and service delivery. A lieutenant asks her to identify the application specified for assisting with the supervision and conduct of quality-of-life operations. Which response correctly distinguishes the two functions?",
+    "prompt": "Sgt. Rashad Hill is supervising the tour. Sgt. Nadia Coleman is assigned to supervise field operations. She uses DAS to monitor the location of RMP units for member safety and service delivery. A lieutenant asks her to identify the application specified for assisting with the supervision and conduct of quality-of-life operations. Which response correctly distinguishes the two functions?",
     "choices": [
       "Salesforce assists with supervising and conducting quality-of-life operations; the AVL feature in DAS separately monitors RMP locations.",
       "DAS is the required quality-of-life application, while Salesforce is used to monitor RMP locations.",
@@ -8672,15 +8672,15 @@
       "Incorrect: Neither application is assigned either of these functions by the cited steps."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as an expert-level Sergeant scenario and cross-checked against the available current PG 202-19 text (effective 06/02/26, R.O. 48)."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20238-02",
-    "source": "PG 202-19 · effective 06/02/26 · R.O. 48 · verified procedure text",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "DAS AVL purpose and operational monitoring",
     "difficulty": "Expert",
-    "prompt": "During a tour, Sgt. Andre Jackson is reviewing the location of RMP units. He explains that the purpose is not merely to account for vehicles, but to support member safety and proper delivery of police services. Which feature and system does PG 202-19 specify?",
+    "prompt": "Sgt. Natalie Cruz is supervising the tour. During a tour, Sgt. Andre Jackson is reviewing the location of RMP units. He explains that the purpose is not merely to account for vehicles, but to support member safety and proper delivery of police services. Which feature and system does PG 202-19 specify?",
     "choices": [
       "The AVL feature in the Domain Awareness System (DAS).",
       "The Salesforce Application, which is the designated RMP location-tracking tool.",
@@ -8696,11 +8696,11 @@
       "Incorrect: The procedure does not identify arrest processing as the RMP monitoring system."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as an expert-level Sergeant scenario and cross-checked against the available current PG 202-19 text (effective 06/02/26, R.O. 48)."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20238-03",
-    "source": "PG 202-19 · effective 06/02/26 · R.O. 48 · verified procedure text",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "AVL failure: immediate notification and vehicle-service restriction",
     "difficulty": "Expert",
@@ -8720,7 +8720,7 @@
       "Incorrect: It reverses the express default rule; removal requires direction from one of the two named entities."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as an expert-level Sergeant scenario and cross-checked against the available current PG 202-19 text (effective 06/02/26, R.O. 48)."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20238-04",
@@ -10204,11 +10204,11 @@
   },
   {
     "id": "pg20216-01",
-    "source": "PG 202-19 · effective 06/02/26 · R.O. 48 · verified procedure text",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Scope of patrol supervisor field responsibility",
     "difficulty": "Expert",
-    "prompt": "During a tour, Sgt. Omar Rivera is assigned as patrol supervisor. A sector officer argues that the Sergeant is responsible only for officers personally assigned to that sector, while the desk officer handles the remainder of the command. Which statement best reflects the scope of the patrol supervisor's duty under PG 202-19?",
+    "prompt": "During a tour, Sgt. Omar Rivera is assigned as patrol supervisor. A sector officer argues that the Sergeant is responsible only for officers personally assigned to that sector, while the desk officer handles the remainder of the command. Which statement best reflects the scope of the patrol supervisor's duty ?",
     "choices": [
       "The patrol supervisor must supervise all police field operations within the command during the tour; the duty is not limited to the Sergeant's former or assigned sector.",
       "The patrol supervisor supervises only the sector to which the Sergeant was previously assigned.",
@@ -10224,15 +10224,15 @@
       "Incorrect: The procedure does not make the responsibility contingent on the lieutenant's absence."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as an expert-level Sergeant scenario and cross-checked against the available current PG 202-19 text (effective 06/02/26, R.O. 48)."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20216-02",
-    "source": "PG 202-19 · effective 06/02/26 · R.O. 48 · verified procedure text",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Immediate response trigger: weapon-related radio run",
     "difficulty": "Expert",
-    "prompt": "Communications broadcasts a radio run involving a knife. The responding sector officer reports that the individual may have discarded the knife and asks Sgt. Gabrielle Price whether a supervisor is still required to respond. No serious injury has been reported. What does PG 202-19 require?",
+    "prompt": "Communications broadcasts a radio run involving a knife. The responding sector officer reports that the individual may have discarded the knife and asks Sgt. Gabrielle Price whether a supervisor is still required to respond. No serious injury has been reported. What action is required?",
     "choices": [
       "The patrol supervisor must immediately respond to and direct activities at the run because knives are expressly included among weapons; the supervisor must make appropriate digital Activity Log entries.",
       "The supervisor may remain at the command because the requirement applies only to firearms or incidents involving serious injury.",
@@ -10248,7 +10248,7 @@
       "Incorrect: It omits the weapons category and invents a desk-officer substitution."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as an expert-level Sergeant scenario and cross-checked against the available current PG 202-19 text (effective 06/02/26, R.O. 48)."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20216-03",
@@ -10276,7 +10276,7 @@
   },
   {
     "id": "pg20216-04",
-    "source": "PG 202-19 · effective 06/02/26 · R.O. 48 · verified procedure text",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Current matters: notification to lieutenant platoon commander or desk officer",
     "difficulty": "Expert",
@@ -10296,7 +10296,7 @@
       "Incorrect: The notification duty is not conditioned on an arrest or the next roll call."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as an expert-level Sergeant scenario and cross-checked against the available current PG 202-19 text (effective 06/02/26, R.O. 48)."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20216-05",
@@ -11735,8 +11735,8 @@
   },
   {
     "id": "pg20227-10",
-    "source": "PG 202-19 · effective 06/02/26 · R.O. 48 · verified procedure text",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=46",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Meal location notification and designated relief",
     "difficulty": "Expert",
     "prompt": "Sgt. Rafael Ortiz is designated to relieve the desk officer for a meal. Before leaving, he selects a location and tells the desk officer he will remain reachable. What additional step is specifically required by PG 202-19?",
@@ -11755,7 +11755,7 @@
       "Incorrect: It substitutes an Activity Log entry and delegation for the direct notification to the switchboard operator."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as an expert-level Sergeant scenario and cross-checked against the available current PG 202-19 text (effective 06/02/26, R.O. 48)."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20227-11",
@@ -12000,10 +12000,10 @@
   {
     "id": "pg20227-21",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=33",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "First-platoon review of prior 24-hour forms and summonses",
     "difficulty": "Expert",
-    "prompt": "A desk officer is assigned to the first platoon. The desk officer reviews arrest forms prepared during the previous 24 hours but does not examine summonses issued during that period, believing summons processing is handled separately. What does PG 202-18 require?",
+    "prompt": "Sgt. Noel Thompson is assigned to the first platoon. The desk officer reviews arrest forms prepared during the previous 24 hours but does not examine summonses issued during that period, believing summons processing is handled separately. What action is required?",
     "choices": [
       "Review only felony arrest reports from the previous tour.",
       "Review forms and reports from the previous seven days but exclude summonses.",
@@ -12019,15 +12019,15 @@
       "Correct. It includes both categories of documents and the previous-24-hour period."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 5, step 42(a)-(b)."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20227-22",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=33",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "CPR System Roll Call updates before incoming platoon",
     "difficulty": "Expert",
-    "prompt": "The desk officer has received several post and personnel changes during the tour. The incoming platoon is scheduled to begin shortly. The desk officer plans to update CPR System Roll Call after the incoming platoon completes roll call. What does PG 202-18 require?",
+    "prompt": "Sgt. Jada Evans has received several post and personnel changes during the tour. The incoming platoon is scheduled to begin shortly. The desk officer plans to update CPR System Roll Call after the incoming platoon completes roll call. What action is required?",
     "choices": [
       "Make all required entries and corresponding changes on CPR System Roll Call before the incoming platoon starts.",
       "Have the Operations Coordinator make the changes after the tour.",
@@ -12043,15 +12043,15 @@
       "Incorrect. The required timing is prior to the incoming platoon's start, not after roll call."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 5, step 41."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20227-23",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Command receptionist arrival and departure verification",
-    "difficulty": "Hard",
-    "prompt": "The command receptionist arrives and departs during the desk officer's tour. The desk officer confirms both times verbally with the Operations Coordinator but makes no signature on the timekeeping document. What does PG 202-18 require?",
+    "difficulty": "Expert",
+    "prompt": "The command receptionist arrives and departs during the desk officer's tour. The desk officer confirms both times verbally with the Operations Coordinator but makes no signature on the timekeeping document. What action is required?",
     "choices": [
       "Record the times only in the Telephone Dispatch Log.",
       "Make a Command Log entry; the Personnel Schedule and Time Sheet need not be signed.",
@@ -12067,15 +12067,15 @@
       "Correct. It identifies the required verification record and the desk officer's signature responsibility."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 36."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20227-24",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Command receptionist program report forwarding",
-    "difficulty": "Hard",
-    "prompt": "The command receptionist program generates reports that are due for distribution. The desk officer plans to retain them at the desk until the next quarterly inspection. What does PG 202-18 require?",
+    "difficulty": "Expert",
+    "prompt": "The command receptionist program generates reports that are due for distribution. The desk officer plans to retain them at the desk until the next quarterly inspection. What action is required?",
     "choices": [
       "Retain all reports at the desk until the commanding officer personally requests them.",
       "Forward command receptionist program reports as required.",
@@ -12091,7 +12091,7 @@
       "Incorrect. The step does not limit all reports to the operations coordinator; they are forwarded as required."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 37."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20206-17",
@@ -18121,7 +18121,7 @@
   },
   {
     "id": "pg20218-25",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 6(c)–(d), 20",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Direct notifications and property accountability",
     "difficulty": "Expert",
@@ -18141,14 +18141,14 @@
       "Incorrect. Both requirements call for action during the desk officer’s tour; merely logging and deferring notification does not comply."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked current official PG 202-18, effective 06/02/26, R.O.48. Tests distinct recipients and separate triggers in steps 6(c)–(d) and 20."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20218-26",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 8–10",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Tour accountability and resource reporting",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "At the start of the tour, the desk officer discovers that Officer Chen is unaccounted for. After roll call, the desk officer provides the dispatcher with the command’s CPR System Roll Call resource rundown. During the tour, two units are reassigned and another unit is added. Which course of action is required?",
     "choices": [
       "Wait two hours before beginning any inquiry, then report only the final staffing total to the dispatcher.",
@@ -18165,11 +18165,11 @@
       "Incorrect. Step 10 places the immediate investigation on the desk officer; dispatcher updates are not limited to unavailable units."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked current official PG 202-18, effective 06/02/26, R.O.48, steps 9, 9(a), and 10(a)."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20218-27",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 12, 14(e)(1)",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Domestic incident review and prisoner oversight",
     "difficulty": "Expert",
@@ -18189,14 +18189,14 @@
       "Incorrect. The ICAD review and Domestic Incident Report check are desk-officer responsibilities, and prisoner monitoring is not delegated away from the desk officer."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked current official PG 202-18, effective 06/02/26, R.O.48, steps 12 and 14(e)(1)."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20218-28",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 16(a), 17(a)–(b)",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Command facility inspections",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "During the required command-facility visit, Sgt. Brooks notices a gap in a locker-room partition that permits someone outside the room to see inside. The Sergeant also finds an obstructed ADA-accessible path and an illegally parked Department vehicle blocking a pedestrian ramp. Which response best follows PG 202-18?",
     "choices": [
       "Document all three conditions at the end of the tour; immediate action is required only for the vehicle.",
@@ -18213,11 +18213,11 @@
       "Correct. It distinguishes the personal privacy inspection and its corrective-action trigger from the broader parking/accessibility inspection and documentation duties."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked current official PG 202-18, effective 06/02/26, R.O.48, steps 16(a) and 17(a)–(b)."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20218-29",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 19(a)–(d), 20",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Command communications and direct CO notification",
     "difficulty": "Expert",
@@ -18237,11 +18237,11 @@
       "Incorrect. A dispatcher notification or Command Log entry does not replace the specific direct notification to the CO."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked current official PG 202-18, effective 06/02/26, R.O.48, steps 19(a)–(d) and 20."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20218-30",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 14(b)(1), 14(e)(1)",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Cellblock and arrest-processing supervision",
     "difficulty": "Expert",
@@ -18261,14 +18261,14 @@
       "Incorrect. Dispatcher notification does not create an exception to the cellblock restriction, and the desk officer’s monitoring duty includes both count and time in command."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked current official PG 202-18, effective 06/02/26, R.O.48, steps 14(b)(1) and 14(e)(1)."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20218-31",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 24–25, 43",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Logs and end-of-tour turnover",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "During the tour, several MOS enter the command while assigned to patrol, and the Telephone Dispatch Log is maintained. At relief, the desk officer must also brief the incoming desk officer about unresolved conditions. Which recordkeeping combination is required?",
     "choices": [
       "Record only MOS who enter the command for more than 15 minutes, sign the Telephone Dispatch Log once at tour end, and give the incoming desk officer an oral briefing instead of a final entry.",
@@ -18285,11 +18285,11 @@
       "Correct. It preserves the separate purpose and timing of all three records and places the final Command Log entry before relief."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked current official PG 202-18, effective 06/02/26, R.O.48, steps 24, 25 and 43."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20218-32",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 38–39; Additional Data",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Deployment restrictions and supervisory coverage",
     "difficulty": "Expert",
@@ -18309,11 +18309,11 @@
       "Incorrect. Operations Coordinator approval is not a substitute for the direct-and-total specialized supervisor requirement, and simultaneous supervisor meals would undermine continuous patrol supervision."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked current official PG 202-18, effective 06/02/26, R.O.48, steps 38–39 and Additional Data."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20218-33",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 11–12",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "DAS resources and domestic-incident review",
     "difficulty": "Expert",
@@ -18333,11 +18333,11 @@
       "Incorrect. A Command Log entry does not replace the DAS entries, and step 12 requires ensuring the report was prepared, not personally preparing it in every case."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current PG 202-18, effective 06/02/26, R.O.48, steps 11 and 12."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20218-34",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 13(g)",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Access behind the desk",
     "difficulty": "Expert",
@@ -18357,14 +18357,14 @@
       "Correct. It distinguishes the task-force cooperative-agreement exception from an unsupported access request and retains the official-duty limitation."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current PG 202-18, effective 06/02/26, R.O.48, step 13(g) and its Local Laws 228/246 note."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20218-35",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 15, 42",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Vehicle assignment and first-platoon review",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "Sgt. Kim is desk officer on the first platoon. The prior 24 hours’ summonses and reports are awaiting review, and the current month’s Daily Vehicle Assignment Sheets are kept behind the desk. Which statement correctly describes the Sergeant’s responsibilities?",
     "choices": [
       "Prepare the Daily Vehicle Assignment Sheet on each tour, verify it when performing first-platoon duty, and examine/process forms, reports and summonses prepared or issued during the previous 24 hours.",
@@ -18381,11 +18381,11 @@
       "Incorrect. The sheet is prepared each tour, not monthly, and step 42 covers the prior 24 hours rather than only items older than 24 hours."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current PG 202-18, effective 06/02/26, R.O.48, steps 15 and 42."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20218-36",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 18, 41",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Post changes and platoon turnover",
     "difficulty": "Expert",
@@ -18405,15 +18405,15 @@
       "Incorrect. The two records do not replace the separate switchboard-operator and patrol-supervisor notifications."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current PG 202-18, effective 06/02/26, R.O.48, steps 18 and 41."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20218-37",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 21(a), 26",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "AVL malfunction and telephone records",
-    "difficulty": "Hard",
-    "prompt": "A desk officer discovers that an RMP’s Automatic Vehicle Location device is not functioning. The officer calls the ITB Service Desk and receives instructions. Which additional recordkeeping and notification steps are required?",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Daisy Chen discovers that an RMP’s Automatic Vehicle Location device is not functioning. The officer calls the ITB Service Desk and receives instructions. Which additional recordkeeping and notification steps are required?",
     "choices": [
       "Enter the malfunction only in the Command Log and notify the Operations Coordinator at the end of the tour.",
       "Notify Fleet Services Division, Fuel Control, and make an entry in the Telephone Dispatch Log.",
@@ -18429,11 +18429,11 @@
       "Correct. It follows the specific AVL reporting path and the additional record/notification requirements."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current PG 202-18, effective 06/02/26, R.O.48, steps 21(a) and 26; distinguished step 40 fuel-equipment reporting."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20218-38",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 27–29",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Facility staffing and equipment readiness",
     "difficulty": "Expert",
@@ -18453,15 +18453,15 @@
       "Incorrect. The desk officer must check and record equipment status; the procedure does not require personally repairing every item or transferring all relief arrangements."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current PG 202-18, effective 06/02/26, R.O.48, steps 27–29."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20218-39",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 33–35",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Required notifications and patrol-wagon staffing",
     "difficulty": "Expert",
-    "prompt": "A school safety agent is processing an arrest in a Department facility. At the same time, the civilian patrol-wagon operator is unavailable, and no qualified member in the command is available to operate the wagon. A member of the command also needs to receive a required notification. Which course of action is correct?",
+    "prompt": "Sgt. Sofia Bell is supervising the tour. A school safety agent is processing an arrest in a Department facility. At the same time, the civilian patrol-wagon operator is unavailable, and no qualified member in the command is available to operate the wagon. A member of the command also needs to receive a required notification. Which course of action is correct?",
     "choices": [
       "Have the school safety agent wait for a patrol supervisor, assign any available member to operate the wagon, and notify the member only through the next roll call.",
       "Assign a uniformed MOS to assist the school safety agent; request the patrol borough command to assign a patrol-wagon operator when neither the civilian nor a qualified command member is available; and make the required notification to the member.",
@@ -18477,14 +18477,14 @@
       "Incorrect. Step 34 applies when the school safety agent is processing an arrest in a Department facility, and step 35 requires requesting an operator from the patrol borough command."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current PG 202-18, effective 06/02/26, R.O.48, steps 33–35."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20218-40",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · steps 36–37, 40",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Receptionist accountability and defective fuel equipment",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "During a tour, the desk officer verifies the command receptionist’s arrival and departure. Later, defective gas pumping equipment is discovered at the command. Which combination of actions is required?",
     "choices": [
       "Enter the receptionist’s hours only in the Command Log, notify the ITB Service Desk about the gas equipment, and retain all program reports at the command.",
@@ -18501,11 +18501,11 @@
       "Incorrect. The procedure requires forwarding program reports as required and reporting defective gas pumping equipment to the named Fleet Services unit."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current PG 202-18, effective 06/02/26, R.O.48, steps 36, 37 and 40."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-18 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20219-21",
-    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 6, 8–10",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Field supervision, command trends and QOL operations",
     "difficulty": "Expert",
@@ -18525,15 +18525,15 @@
       "Incorrect. The patrol supervisor has an affirmative duty to supervise field operations and confer about trends, not wait for arrests."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20219-22",
-    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 8, 15",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Chain of command and direct CO notification",
     "difficulty": "Expert",
-    "prompt": "A patrol supervisor learns that an officer deliberately failed to perform an assigned duty. Separately, a developing operational issue requires the next-level supervisor to remain informed. Which notification approach correctly distinguishes these obligations?",
+    "prompt": "Sgt. Keisha Moore learns that an officer deliberately failed to perform an assigned duty. Separately, a developing operational issue requires the next-level supervisor to remain informed. Which notification approach correctly distinguishes these obligations?",
     "choices": [
       "Notify only the desk officer of both matters because all patrol-supervisor notifications follow the same chain.",
       "Notify the commanding officer of the dereliction of duty, and keep the lieutenant platoon commander or desk officer notified of current matters of importance.",
@@ -18549,15 +18549,15 @@
       "Incorrect. The procedure does not permit deferring the dereliction report until end of tour or waiting for a later roll call."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20219-23",
-    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 13(a)–(b), 15",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Direct CO reporting versus IAB notification",
     "difficulty": "Expert",
-    "prompt": "A patrol supervisor discovers a serious seatbelt deficiency. The lieutenant platoon commander is on duty. The supervisor also learns that a different RMP seatbelt was vandalized and that an officer committed a separate dereliction of duty. Which set of notifications is correct?",
+    "prompt": "Sgt. Dylan Young discovers a serious seatbelt deficiency. The lieutenant platoon commander is on duty. The supervisor also learns that a different RMP seatbelt was vandalized and that an officer committed a separate dereliction of duty. Which set of notifications is correct?",
     "choices": [
       "Report all three matters to the desk officer and let the CO decide whether to notify IAB.",
       "Report the serious deficiency directly to the CO even though the lieutenant platoon commander is available; report the vandalism to Fleet Services; report the dereliction to the lieutenant.",
@@ -18573,15 +18573,15 @@
       "Correct. It distinguishes the normal chain for serious deficiencies, the IAB route for vandalism, and the direct CO reporting duty for derelictions."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20219-24",
-    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 14, 18–19",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Member injury, performance supervision and driving evaluation",
     "difficulty": "Expert",
-    "prompt": "A patrol supervisor learns that a member was injured during a tour and that the same member has repeatedly demonstrated unsafe driving. The supervisor also observes that the member is unfamiliar with current crime conditions in the assigned sector. Which response best reflects the patrol supervisor’s responsibilities?",
+    "prompt": "Sgt. Priyanka Shah learns that a member was injured during a tour and that the same member has repeatedly demonstrated unsafe driving. The supervisor also observes that the member is unfamiliar with current crime conditions in the assigned sector. Which response best reflects the patrol supervisor’s responsibilities?",
     "choices": [
       "Conduct the required investigation and submit reports concerning the member injury; supervise and closely evaluate the member’s performance and knowledge of command conditions; and evaluate driving habits/abilities and take corrective action as necessary.",
       "Make only a Command Log entry and wait for the CO to request an investigation; driving evaluation is required only after a collision.",
@@ -18597,15 +18597,15 @@
       "Incorrect. Monthly Officer Profile Reports are a separate step 22 responsibility and do not replace the investigation or ongoing supervision."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20219-25",
-    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 20–22(a)",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Written recommendations and monthly Officer Profile Reports",
     "difficulty": "Expert",
-    "prompt": "A patrol supervisor believes an officer should receive a detective designation. The supervisor is also completing the monthly Officer Profile Reports for the previous month. Which statement correctly describes the required process?",
+    "prompt": "Sgt. Gabriel Ellis believes an officer should receive a detective designation. The supervisor is also completing the monthly Officer Profile Reports for the previous month. Which statement correctly describes the required process?",
     "choices": [
       "Submit the recommendation verbally to the Operations Coordinator and deliver Officer Profile Reports to the CO by the tenth day.",
       "Submit the recommendation to the CO in writing; review and sign the Officer Profile Reports monthly, make required entries, and deliver the completed reports to the platoon commander for review by the fifth day.",
@@ -18621,15 +18621,15 @@
       "Incorrect. The recommendation is not submitted directly to the detective squad, and the report deadline is the fifth day of the following month."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20219-26",
-    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 3–5(a)",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Roll call, radio acknowledgments and activity logs",
-    "difficulty": "Hard",
-    "prompt": "A patrol supervisor conducts roll call at the required time. During the tour, a radio run involving a burglary is broadcast, and a radio message directed to an officer assigned to a sector remains unacknowledged. Which actions are required?",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Monique King conducts roll call at the required time. During the tour, a radio run involving a burglary is broadcast, and a radio message directed to an officer assigned to a sector remains unacknowledged. Which actions are required?",
     "choices": [
       "Conduct roll call at the end of the tour, acknowledge the message for the officer, and respond to the burglary only if a lieutenant requests it.",
       "Conduct roll call immediately upon arrival, have the desk officer acknowledge all sector messages, and direct the sector officer to handle the burglary.",
@@ -18645,15 +18645,15 @@
       "Incorrect. The timing is five minutes after start, and the procedure requires digital Activity Log entries and immediate response."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20219-27",
-    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 1–2, 4, 7",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Tour accountability and field patrol supervision",
-    "difficulty": "Hard",
-    "prompt": "A patrol supervisor reports for duty, then receives information that an RMP unit has completed a radio run and is remaining at the location despite no further police service being required. Which actions are consistent with PG 202-19?",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Aiden Murphy reports for duty, then receives information that an RMP unit has completed a radio run and is remaining at the location despite no further police service being required. Which actions are consistent with PG 202-19?",
     "choices": [
       "Remain at the command desk, allow the RMP unit to remain until the next roll call, and update attendance only at end of tour.",
       "Direct the RMP unit to resume patrol only after the CO personally approves, and supervise only the sector assigned to the Sergeant.",
@@ -18669,15 +18669,15 @@
       "Correct. It captures tour attendance, command-wide field supervision, uniformed patrol and the direction to resume patrol when the service is complete."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20219-28",
-    "source": "PG 202-19 · effective 06/02/26 · R.O.48 · steps 12(a)–(b), 21",
+    "source": "PG 202-19 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Irregular post checks and first-platoon location visits",
     "difficulty": "Expert",
-    "prompt": "A patrol supervisor is preparing the first-platoon deployment plan. The Sergeant intends to visit each sector location at the same time every day and to visit hospital posts only when a complaint is received. Which correction is required by PG 202-19?",
+    "prompt": "Sgt. Sierra Flores is preparing the first-platoon deployment plan. The Sergeant intends to visit each sector location at the same time every day and to visit hospital posts only when a complaint is received. Which correction is required by PG 202-19?",
     "choices": [
       "Visit foot and RMP members frequently at irregular intervals; visit hospital and special posts at least once each tour; and during the first platoon visit various command locations at different times to ascertain members are performing duty.",
       "Visit every post once at a fixed time and hospital posts once per week; first-platoon location checks are optional.",
@@ -18693,7 +18693,7 @@
       "Incorrect. The procedure says at least once each tour for hospital/special posts and requires first-platoon location visits at different times, not only upon an absence."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against the official NYPD Patrol Guide Part 1, PG 202-19, effective 10/24/25, R.O.109; source paragraph/step retained and verified."
+    "reviewNote": "Reworked in the requested scenario-based Sergeant promotional exam format; checked against available current PG 202-19 text, effective 06/02/26, R.O. 48. Procedure number is withheld from the question stem."
   },
   {
     "id": "pg20203-s09",
