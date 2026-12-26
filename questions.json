@@ -489,7 +489,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Immediate post-arrest search and scene-area search",
     "difficulty": "Expert",
-    "prompt": "Officer Amira Patel handcuffs a prisoner following an arrest. She begins walking the prisoner toward the RMP without conducting a field search, explaining that the desk officer will conduct a thorough search at the stationhouse. Which direction is consistent with PG 208-03?",
+    "prompt": "Officer Amira Patel arrests and handcuffs a suspect after a street encounter. The prisoner is cooperative, the RMP is waiting nearby, and the desk officer plans to conduct a thorough search at the stationhouse. Before the prisoner is moved, what must Patel do at the scene?",
     "choices": [
       "Immediately field search/frisk the prisoner and search the adjacent vicinity for weapons, evidence, and/or contraband.",
       "Search the prisoner only if the arrest involved a weapon or felony.",
@@ -505,7 +505,7 @@
       "Incorrect. A stationhouse search does not replace the immediate field search/frisk and adjacent-vicinity search."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -515,7 +515,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Juvenile custody notifications and interrogation safeguards",
     "difficulty": "Expert",
-    "prompt": "A 16-year-old is arrested and brought to a command. The arresting officer promptly notifies the Juvenile Strategies Unit and the parent. The officer then proposes questioning the juvenile before activating the BWC, stating that the parent has already been notified. Which supervisory response is correct under PG 208-03?",
+    "prompt": "A 16-year-old is arrested, handcuffed, and brought to the command. The arresting officer immediately notifies the Juvenile Strategies Unit and the parent, who arrives at the stationhouse. The officer wants to begin questioning before activating the recording device because the parent is present. What must the supervisor require?",
     "choices": [
       "Permit questioning because immediate parent notification satisfies the juvenile safeguards.",
       "Permit questioning if the juvenile verbally agrees, even if the required recording device is not activated.",
@@ -531,7 +531,7 @@
       "Incorrect. The parent does not separately waive Miranda rights; the procedure requires the parent to be advised, and recording is not optional."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -541,7 +541,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Desk officer escape-risk assessment and escort staffing",
     "difficulty": "Expert",
-    "prompt": "Two prisoners are awaiting processing. Prisoner A is charged with a serious offense but has no known escape history, made no threats, and cooperated with identification. Prisoner B is charged with a less serious offense but threatened to escape, forcibly resisted arrest, and has a documented prior escape attempt. Which approach is required of the desk officer under PG 208-03?",
+    "prompt": "Two prisoners arrive for processing. One faces a serious charge but cooperated, identified himself, and made no threats; the other faces a less serious charge but forcibly resisted, threatened escape, and has a documented prior escape attempt. What individualized assessment and staffing decision must the desk officer make?",
     "choices": [
       "Allow the arresting officer to decide whether either prisoner is high risk, with no further desk officer review.",
       "Automatically designate Prisoner A high risk because the seriousness of the charge controls.",
@@ -557,7 +557,7 @@
       "Correct. It applies the case-by-case assessment and the mandatory two-member escort once a prisoner is designated high risk."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -567,7 +567,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Preferred-name booking and respectful address",
     "difficulty": "Expert",
-    "prompt": "During booking, an arrestee's photo identification displays one name, but the arrestee asks to be addressed by a different preferred name. Which procedure should the arresting officer follow?",
+    "prompt": "During booking, the arrestee's government identification displays one name, but the arrestee requests a different preferred name. The officer says the identification controls the booking and the desk officer says the preferred name can be added only as an informal note. Which procedure should be followed?",
     "choices": [
       "Use the photo ID name in all records and refuse to use the preferred name until arraignment.",
       "Use the preferred name only in the Command Log; do not include it on the Prisoner Pedigree Card or Arrest Worksheet.",
@@ -583,7 +583,7 @@
       "Correct. It distinguishes the formal booking pedigree from the preferred-name entries and the required manner of address."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -713,7 +713,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer review: seller determination in arrest worksheet",
     "difficulty": "Expert",
-    "prompt": "A prisoner is charged with criminal possession of a controlled substance with intent to sell. The arresting officer's worksheet lists the charge but does not state whether the prisoner is a seller or explain the basis for that conclusion. What must the desk officer ensure before approving the arrest packet?",
+    "prompt": "A prisoner is charged with criminal possession of a controlled substance with intent to sell. The arrest worksheet lists the charge but omits whether the prisoner is a seller and the facts supporting that conclusion. The desk officer is preparing to approve the packet. What must be ensured?",
     "choices": [
       "The Complaint Report lists the quantity recovered, which replaces any seller determination in the worksheet.",
       "The ON-LINE BOOKING SYSTEM ARREST WORKSHEET narrative states that the prisoner is a seller and includes the reasons for that conclusion.",
@@ -729,7 +729,7 @@
       "Incorrect. The required entry is in the worksheet narrative, not merely a Command Log entry."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-04",
@@ -737,7 +737,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer review: complete arrestee contact information",
     "difficulty": "Expert",
-    "prompt": "During arrest processing, the desk officer sees that the arrest worksheet contains the arrestee's residence address but no preferred mailing address, telephone numbers, or email address. The desk officer considers the entry complete because the arrestee provided a residence address. What must be ensured under PG 208-03?",
+    "prompt": "The arrest worksheet contains the prisoner's residence address but omits a preferred mailing address, telephone numbers, and email address. The desk officer considers the packet complete because the residence address is present. What information must be ensured on the appropriate forms?",
     "choices": [
       "Contact information, including residence address, preferred mailing address, available cell/home/work numbers, and email address, is entered on all appropriate forms.",
       "Only the address appearing on the arrestee's government identification is required.",
@@ -753,7 +753,7 @@
       "Incorrect. The procedure says all appropriate forms, not only the Complaint Report."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-05",
@@ -761,7 +761,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer review: witness contact information and report location",
     "difficulty": "Expert",
-    "prompt": "An arrest investigation identifies two civilian witnesses. Their names and telephone numbers appear in the arresting officer's Activity Log, but their addresses are missing from the complaint paperwork. Which correction must the desk officer ensure under PG 208-03?",
+    "prompt": "Two civilian witnesses are identified during the arrest investigation. Their names and telephone numbers appear in the Activity Log, but their addresses are absent from the Complaint Report. What must the desk officer ensure before approving the paperwork?",
     "choices": [
       "Enter each witness's name, address, and telephone number on the COMPLAINT REPORT or the OMNIFORM COMPLAINT REVISION, if one is prepared.",
       "Enter only the witnesses' names in the Command Log because the Activity Log already contains their telephone numbers.",
@@ -777,7 +777,7 @@
       "Incorrect. The requirement concerns documenting witness contact details, not whether an interview has already occurred."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-06",
@@ -785,7 +785,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer review: valuable marked property and SPIU notification",
     "difficulty": "Expert",
-    "prompt": "A property invoice is prepared for a valuable watch recovered during an arrest. The watch bears identifying marks, and the desk officer confirms that SPIU was contacted. The invoice says only 'SPIU notified' but omits who was contacted. What must be added?",
+    "prompt": "A valuable watch bearing identifying marks is vouchered as property. SPIU was contacted, but the Property Clerk Invoice says only 'SPIU notified' and does not identify the person contacted. Which missing information must be entered?",
     "choices": [
       "A statement that the property was photographed and that the arresting officer approved the invoice.",
       "The SPIU telephone number only, without identifying the person contacted or describing the property.",
@@ -801,7 +801,7 @@
       "Correct. It includes all three required property/notification details and the identity and rank/title of the SPIU contact."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-07",
@@ -809,7 +809,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer review: alarm information and outside-agency identification",
     "difficulty": "Expert",
-    "prompt": "An alarm was transmitted and later cancelled during an incident associated with an arrest. The alarm originated from a police agency outside New York State. Which documentation must the desk officer ensure under PG 208-03?",
+    "prompt": "An alarm associated with the incident was transmitted and later cancelled by an agency outside New York State. The arrest packet records the alarm number but omits the transmitting agency and operator. What must the desk officer ensure?",
     "choices": [
       "Record the alarm only if the arresting officer personally heard it.",
       "Enter alarm information, including the operator's name, on the COMPLAINT REPORT and PROPERTY CLERK INVOICE as required, and identify the state and police agency that transmitted the alarm.",
@@ -825,7 +825,7 @@
       "Incorrect. The procedure requires more than a cancellation time and expressly includes the operator's name on the specified documents."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-08",
@@ -833,7 +833,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer review: documenting absence of an alarm",
     "difficulty": "Expert",
-    "prompt": "The desk officer confirms that no alarm was transmitted in connection with the incident. The arresting officer leaves the alarm section blank, reasoning that there is nothing to report. What must the desk officer ensure?",
+    "prompt": "No alarm was transmitted during the incident. The arresting officer leaves the alarm portion of the paperwork blank, and the desk officer assumes a blank field is sufficient when no alarm exists. What entry is required?",
     "choices": [
       "A statement that no alarm was transmitted is entered, rather than leaving the alarm information undocumented.",
       "Leave the fields blank because step 29(e) applies only when an alarm was transmitted.",
@@ -849,7 +849,7 @@
       "Incorrect. The desk officer must ensure the entry during arrest processing; it is not deferred to the District Attorney."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-09",
@@ -857,7 +857,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer review: FINEST SPIU screen attachment based on current status",
     "difficulty": "Expert",
-    "prompt": "A stolen vehicle is recovered, and the FINEST screen reflects notification to SPIU. The desk officer is deciding whether to attach the screen to the Complaint Report, an Omniform Complaint Revision, or the Property Clerk Invoice. What selection rule does PG 208-03 require?",
+    "prompt": "A stolen vehicle is recovered during an arrest, and the FINEST screen reflects that SPIU was notified. The desk officer is deciding whether to attach the screen to the Complaint Report, Omniform Complaint Revision, or Property Clerk Invoice. Which document should receive it?",
     "choices": [
       "Attach a hard copy of the FINEST screen to whichever of those documents most accurately reflects the vehicle's, boat's, or plate's current status.",
       "Attach the screen to all three documents in every case, regardless of which document reflects the current status.",
@@ -873,7 +873,7 @@
       "Incorrect. The procedure identifies the Complaint Report, Omniform Complaint Revision, or Property Clerk Invoice, not only the Command Log."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-10",
@@ -881,7 +881,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer review: Highway District prisoner release log",
     "difficulty": "Expert",
-    "prompt": "A prisoner is released to a member of the Highway District so that required tests can be conducted. The desk officer records the Highway District member's name in the transport dispatch but makes no Command Log entry. What must be corrected?",
+    "prompt": "A prisoner is temporarily released to a Highway District member for required testing. The desk officer records the transfer in the transport paperwork but makes no Command Log entry. Which recordkeeping requirement remains?",
     "choices": [
       "Enter only the Highway District vehicle number on the Prisoner Roster.",
       "Record the release in the arresting officer's Activity Log only.",
@@ -897,7 +897,7 @@
       "Correct. It identifies the required event and the designated record."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-11",
@@ -1049,7 +1049,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer review: completeness and accuracy of arrest packet",
     "difficulty": "Expert",
-    "prompt": "The arresting officer submits the arrest packet with all forms signed. The desk officer plans to forward it without reviewing the forms because the arresting officer has certified the packet. What does PG 208-03 require the desk officer to do?",
+    "prompt": "The arresting officer submits a complete-looking arrest packet and checklist. The desk officer proposes forwarding the packet without reviewing it because the arresting officer has signed each document. What independent review is required?",
     "choices": [
       "Forward the packet if the arresting officer signed every form; desk-officer review is optional.",
       "Examine all documents and forms for completeness and accuracy and sign all documents/forms as required; the arresting officer's signatures do not replace this review.",
@@ -1065,7 +1065,7 @@
       "Incorrect. Step 27 applies to all documents/forms, not only the Arrest Checklist."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg21320-06",
@@ -1073,7 +1073,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer review: Arrest Checklist routing",
     "difficulty": "Expert",
-    "prompt": "The desk officer reviews the ARREST CHECKLIST and confirms that all documents and forms prepared in connection with the arrest are listed and available. What must happen to the checklist next?",
+    "prompt": "The desk officer reviews the ARREST CHECKLIST and confirms that every form prepared in connection with the arrest is listed and physically available. The checklist is complete. What must the desk officer do with it next?",
     "choices": [
       "Return it to the arresting officer for delivery to the District Attorney or Corporation Counsel in the Complaint Room, or deliver it in accordance with borough guidelines.",
       "Retain it at the desk until the next tour so the incoming desk officer can forward it.",
@@ -1089,7 +1089,7 @@
       "Incorrect. The checklist is a required processing document and must be delivered as directed."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg21320-07",
@@ -1097,7 +1097,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer verification of related procedure compliance",
     "difficulty": "Expert",
-    "prompt": "An arrest packet is being finalized, and the circumstances indicate that PG 214-07, Cases for Legal Action Program, may apply. The desk officer says that checking the related procedure is the arresting officer's responsibility alone. What does PG 208-03 assign to the desk officer?",
+    "prompt": "The circumstances indicate that the arrest may fall under the Cases for Legal Action Program. The arresting officer has checked the applicable procedure, but the desk officer plans to omit any independent review of compliance. What does the desk officer have to ensure?",
     "choices": [
       "Ensure that the arresting officer has complied with PG 214-07, if applicable.",
       "Automatically forward every arrest to the Housing Bureau, regardless of whether PG 214-07 applies.",
@@ -1113,7 +1113,7 @@
       "Incorrect. The desk officer's verification occurs during arrest processing and is not deferred until a prosecutor requests the file."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg21320-08",
@@ -1121,7 +1121,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer Command Log: notification details for specified prisoners",
     "difficulty": "Expert",
-    "prompt": "A prisoner is under nineteen years of age and is admitted to a hospital. The desk officer makes a Command Log entry stating only that a family member was notified. What additional details does PG 208-03 require?",
+    "prompt": "A prisoner under nineteen is admitted to a hospital. A relative is successfully notified, but the Command Log entry states only that notification occurred. What details must the desk officer ensure are documented?",
     "choices": [
       "Enter the name of the arresting officer and the prisoner's arrest number only.",
       "No additional information is required once the fact of notification is recorded.",
@@ -1137,7 +1137,7 @@
       "Correct. It includes the three required details and applies the step to the under-19 and hospital-admission triggers."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg21320-09",
@@ -5131,7 +5131,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=186",
     "topic": "Preferred name: definition and respectful reference",
     "difficulty": "Expert",
-    "prompt": "During arrest processing, an arrestee asks to be addressed by a name that differs from the name on the identification document. The arresting officer says the request cannot be honored because the booking ID controls. Which statement best applies PG 208-03?",
+    "prompt": "An arrestee's government identification displays one name, but the arrestee requests a different preferred name. The arresting officer refuses to use it when speaking to the prisoner because it differs from the identification document. Which rule governs how the member addresses the arrestee and records the name?",
     "choices": [
       "The preferred name is the name on the photo ID; the arrestee's request is recorded only as an alias.",
       "The preferred name is the name the arrestee prefers to be called based on gender identity and may differ from identification documents; the member should use the requested preferred name and consistent pronouns as directed by the procedure.",
@@ -5147,7 +5147,7 @@
       "Incorrect. The procedure does not make the officer the source of the preferred name or defer its use until arraignment."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5157,7 +5157,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=197",
     "topic": "Preferred name: booking documentation and forms",
     "difficulty": "Expert",
-    "prompt": "An arrestee's government identification displays one name, but the arrestee requests a different preferred name. The desk officer is checking the booking packet and asks where the preferred name must be reflected. Which answer is consistent with PG 208-03?",
+    "prompt": "The arrestee's identification document displays a legal name, while the arrestee requests a preferred name. The desk officer is checking the booking package and asks where the preferred name must appear. Which set of records is required?",
     "choices": [
       "Enter the preferred name in the Preferred Name section of the Prisoner Pedigree Card, next to the defendant's name on the Prisoner Movement Slip prefaced by 'Preferred Name:', and in the specified nickname/alias section of the On-Line Booking System Arrest Worksheet prefaced by 'P-.'",
       "Record the preferred name only in the Command Log; all booking documents must use the ID name without notation.",
@@ -5173,7 +5173,7 @@
       "Incorrect. The procedure expressly requires preferred-name entries on the identified booking documents."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5183,7 +5183,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=186",
     "topic": "Immediate field search and adjacent-vicinity search after arrest",
     "difficulty": "Expert",
-    "prompt": "After Officer Maya Ellis effects an arrest and handcuffs the prisoner, she begins transporting the prisoner without conducting a field search. She explains that the desk officer will conduct a thorough search at the stationhouse. What must the Sergeant identify as the immediate omission under PG 208-03?",
+    "prompt": "Officer Maya Ellis handcuffs a prisoner after an arrest and begins moving the prisoner to the RMP. Ellis plans to rely on the desk officer's later search at the stationhouse. What immediate post-arrest action has been omitted?",
     "choices": [
       "The arresting officer must immediately field search/frisk the prisoner and search the adjacent vicinity for weapons, evidence, and/or contraband; a later stationhouse search does not replace this step.",
       "The desk officer must first interview the prisoner to determine escape risk, after which the arresting officer may search the prisoner.",
@@ -5199,7 +5199,7 @@
       "Incorrect. The requirement is immediate after arrest and handcuffing; continued restraint does not create a deferral exception."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5209,7 +5209,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=186",
     "topic": "Scope of post-arrest field search",
     "difficulty": "Expert",
-    "prompt": "An arresting officer immediately frisks the handcuffed prisoner but does not search the surrounding area, believing the frisk satisfies the entire requirement. Which statement is correct under PG 208-03?",
+    "prompt": "The arresting officer conducts an immediate frisk of the handcuffed prisoner but does not search the surrounding area, believing the frisk satisfies the entire requirement. Which statement correctly identifies the remaining duty?",
     "choices": [
       "The adjacent vicinity is searched only by the desk officer after the prisoner arrives at the command.",
       "The frisk satisfies the procedure unless the arresting officer sees property fall to the ground.",
@@ -5225,7 +5225,7 @@
       "Correct. It preserves both distinct search duties and the immediate timing."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5235,7 +5235,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=186",
     "topic": "Rights advisement before questioning",
     "difficulty": "Expert",
-    "prompt": "An officer has completed the initial post-arrest search and wants to ask the prisoner questions about the incident. The officer argues that the prisoner has already been handcuffed and searched, so questioning may begin. What must occur under PG 208-03?",
+    "prompt": "After the initial post-arrest search, an officer begins asking the prisoner about the incident while walking toward the RMP. The officer argues that rights need not be advised until formal stationhouse questioning. What must occur before questioning?",
     "choices": [
       "Question the prisoner first to determine whether the prisoner understands the incident, then provide rights if necessary.",
       "Advise the prisoner of rights before questioning in accordance with PG 208-09, Rights of Persons Taken into Custody.",
@@ -5251,7 +5251,7 @@
       "Incorrect. The procedure requires advisement before questioning; it does not authorize postponing it until after an interview."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5261,7 +5261,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Rights advisement before custodial questioning",
     "difficulty": "Expert",
-    "prompt": "An officer has completed the initial arrest search and wants to question an adult prisoner about the incident. The officer says rights advisement is unnecessary because the prisoner has not yet made an incriminating statement. What does PG 208-03 require?",
+    "prompt": "An adult prisoner has not made any incriminating statement and has not been questioned. The arresting officer argues that rights advisement can wait until the prisoner asks for an attorney. What does the procedure require before questioning?",
     "choices": [
       "Question the prisoner first and provide rights only if an incriminating statement is made.",
       "Obtain desk-officer permission to question; rights advisement is optional if the prisoner is cooperative.",
@@ -5277,7 +5277,7 @@
       "Incorrect. The juvenile warnings form is specifically for juvenile interrogations, not every prisoner."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5287,7 +5287,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=186",
     "topic": "Juvenile custody: immediate notifications",
     "difficulty": "Expert",
-    "prompt": "Officer Kiara Davis takes a juvenile into custody. The officer plans to notify the parent after arriving at the command and to contact the Juvenile Strategies Unit only if questioning is planned. Which instruction is consistent with PG 208-03?",
+    "prompt": "Officer Kiara Davis takes a juvenile into custody, notifies the parent immediately, and plans to contact the Juvenile Strategies Unit only if an interview becomes necessary. Which notification is required regardless of whether questioning is planned?",
     "choices": [
       "Notify only the desk officer; the Juvenile Strategies Unit and parent/guardian are notified after arrest processing.",
       "Immediately notify both the Juvenile Strategies Unit, which is available 24 hours a day/seven days a week, and the parent or guardian when the juvenile is taken into custody.",
@@ -5303,7 +5303,7 @@
       "Incorrect. Parent/guardian notification is also immediate at the time the juvenile is taken into custody."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5313,7 +5313,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Juvenile custody: immediate notification sequence",
     "difficulty": "Expert",
-    "prompt": "A juvenile is taken into custody. The arresting officer notifies the parent immediately but plans to wait until the next business day to contact the Juvenile Strategies Unit. Which correction is required?",
+    "prompt": "A juvenile is taken into custody. The parent is notified immediately, but the arresting officer proposes to notify the Juvenile Strategies Unit during the next business day because the unit is not physically present at the command. What is required?",
     "choices": [
       "Contact the Juvenile Strategies Unit during business hours and notify the parent after the juvenile arrives at the command.",
       "Notify only the desk officer, who decides whether either outside notification is necessary.",
@@ -5329,7 +5329,7 @@
       "Incorrect. Notification to the Juvenile Strategies Unit is triggered by juvenile custody, not by a later decision to question."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5339,7 +5339,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=186",
     "topic": "Juvenile questioning: recording, Miranda form, and parent presence",
     "difficulty": "Expert",
-    "prompt": "A juvenile is in custody and the arresting officer intends to question the juvenile. The parent has been notified and is present. The officer proposes to read adult Miranda warnings without activating the assigned recording device. What must occur before questioning under PG 208-03?",
+    "prompt": "A juvenile is in custody, and the parent/guardian is present. The arresting officer proposes to use adult Miranda warnings and activate the BWC only if the juvenile makes an admission. What must occur before questioning?",
     "choices": [
       "Read adult Miranda warnings and activate the recording device only if the juvenile makes an admission.",
       "Question the juvenile first, then document the advisement in the Activity Log.",
@@ -5355,7 +5355,7 @@
       "Incorrect. The parent does not separately waive Miranda, and recording is not optional merely because the parent is present."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5365,7 +5365,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Juvenile questioning: recording and prescribed Miranda warnings",
     "difficulty": "Expert",
-    "prompt": "A juvenile is in custody and the parent/guardian is present. The arresting officer plans to read the juvenile Miranda warnings using PD244-1413 but proposes to activate the assigned BWC only if the juvenile later makes an admission. What is required before questioning?",
+    "prompt": "A juvenile is in custody. The officer intends to read the juvenile Miranda form while the parent is present, but plans to activate the recording device only after the advisement. What is the correct sequence?",
     "choices": [
       "Read the juvenile Miranda warnings first; recording is required only if force is used.",
       "Obtain a separate Miranda waiver from the parent/guardian; the juvenile need not waive personally.",
@@ -5381,7 +5381,7 @@
       "Correct. It includes the recording and juvenile-specific warnings requirements and the parent-presence note."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5391,7 +5391,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=186",
     "topic": "Juvenile questioning: parent objection overrides juvenile willingness",
     "difficulty": "Expert",
-    "prompt": "A juvenile is willing to waive Miranda and answer questions in the presence of a parent. After being advised of the rights, the parent objects to questioning and requests an attorney for the juvenile. The arresting officer argues that the juvenile's willingness controls. What does PG 208-03 require?",
+    "prompt": "A juvenile is willing to waive Miranda and answer questions while the parent/guardian is present. After being advised of the rights, the parent objects and requests an attorney for the juvenile. The officer believes the juvenile's personal waiver controls. What is the required result?",
     "choices": [
       "Question only non-accusatory matters and defer the rest until the desk officer approves.",
       "Proceed because the juvenile personally waived Miranda in the parent's presence.",
@@ -5407,7 +5407,7 @@
       "Incorrect. Although the parent need not separately waive Miranda, the parent may object; the note expressly bars questioning in that circumstance."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5417,7 +5417,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Parent/guardian objection to juvenile questioning",
     "difficulty": "Expert",
-    "prompt": "The juvenile has been advised of Miranda and is willing to answer questions. The parent/guardian, who was present for the advisement, objects to questioning and requests an attorney. The arresting officer proposes proceeding because the juvenile personally waived. What is the required result?",
+    "prompt": "The juvenile is advised of Miranda in the presence of the parent/guardian and indicates willingness to answer. The parent objects to questioning and requests an attorney. Which person's objection controls the decision to proceed?",
     "choices": [
       "Proceed only with non-accusatory questions until an attorney arrives.",
       "Ask the desk officer to decide whether the parent has authority to object.",
@@ -5433,7 +5433,7 @@
       "Correct. It applies the explicit prohibition on questioning after a parent/guardian objection or request for counsel."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5443,7 +5443,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=186",
     "topic": "Truancy: general rule and permitted safety measures",
     "difficulty": "Expert",
-    "prompt": "A juvenile is encountered for truancy alone. The officer proposes making an arrest because truancy is listed in the Education Law. Which statement best reflects PG 208-03?",
+    "prompt": "A juvenile is encountered for truancy alone. The officer proposes making an arrest because truancy appears in the Education Law. Which statement correctly describes the normal arrest rule?",
     "choices": [
       "Truancy may be charged only as a top charge, and handcuffing is mandatory in every truancy encounter.",
       "Juveniles will not normally be arrested for truancy; truants may be frisked or scanned with a metal detector in all cases, and may be handcuffed if safety dictates.",
@@ -5459,7 +5459,7 @@
       "Incorrect. It reverses the general rule and improperly limits the frisk/scan authority."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5469,7 +5469,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Truancy: general rule and limited exceptions",
     "difficulty": "Expert",
-    "prompt": "A juvenile is encountered for truancy alone. The officer argues that because truancy may be added as a charge in some circumstances, the juvenile should normally be arrested for truancy. Which statement is correct under PG 208-03?",
+    "prompt": "A juvenile is encountered for truancy alone, with no other charge or safety concern. The officer argues that because truancy may sometimes be added as a charge, an arrest is ordinarily appropriate. Which statement is correct?",
     "choices": [
       "Juveniles should normally be arrested for truancy, but may be released if a parent arrives.",
       "Truancy may be charged as a top offense whenever a juvenile is absent from school.",
@@ -5485,7 +5485,7 @@
       "Incorrect. The procedure does not make Juvenile Strategies Unit approval the condition for an arrest for truancy."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5495,7 +5495,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=186",
     "topic": "Truancy as a secondary charge",
     "difficulty": "Expert",
-    "prompt": "A juvenile is lawfully taken into custody on an unrelated charge. During processing, the officer also identifies a truancy violation. How does PG 208-03 address adding truancy to the arrest?",
+    "prompt": "A juvenile is initially arrested on an unrelated criminal charge. During processing, the officer also establishes a truancy violation. How may the truancy matter be handled?",
     "choices": [
       "Truancy cannot be recorded under any circumstances when another charge is present.",
       "Truancy may be added as a second charge, if appropriate, when the juvenile was initially arrested on another charge.",
@@ -5511,7 +5511,7 @@
       "Incorrect. The cited provision does not impose a separate-warrant requirement for adding truancy as a second charge."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5521,7 +5521,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Truancy as a secondary charge after another arrest",
     "difficulty": "Expert",
-    "prompt": "A juvenile is initially arrested on an unrelated charge. During processing, the officer also establishes a truancy violation. Which charging approach is authorized by PG 208-03?",
+    "prompt": "A juvenile is lawfully taken into custody on a separate charge, and the investigation also establishes truancy. The officer asks whether truancy may be added to the arrest paperwork. Which approach is authorized?",
     "choices": [
       "Truancy may be added only if the juvenile is first arrested solely for truancy.",
       "Truancy cannot be added once any other charge has been lodged.",
@@ -5537,7 +5537,7 @@
       "Incorrect. The procedure identifies truancy as a possible second charge, not a replacement top charge."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5547,7 +5547,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=186",
     "topic": "Truancy: frisk/scan authority versus handcuffing condition",
     "difficulty": "Expert",
-    "prompt": "A juvenile truancy encounter presents no separate arrest charge. The officer asks whether a metal-detector scan is permitted and whether handcuffs may be used. Which combination matches PG 208-03?",
+    "prompt": "A juvenile is encountered for truancy and is not otherwise being arrested. The officer asks whether the juvenile may be frisked or scanned and whether handcuffing is automatic. Which combination correctly applies?",
     "choices": [
       "Handcuffing is permitted in every case, but frisking requires the juvenile's consent.",
       "Both frisking and handcuffing require prior approval from the Juvenile Strategies Unit.",
@@ -5563,7 +5563,7 @@
       "Incorrect. The procedure does not condition frisking or scanning on a separate felony charge and does not categorically prohibit handcuffing."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5573,7 +5573,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Truancy encounters: frisk/scan permission and safety-based handcuffing",
     "difficulty": "Expert",
-    "prompt": "A juvenile is encountered for truancy and is not otherwise being arrested. The officer asks whether the procedure permits a frisk or metal-detector scan and whether handcuffing is automatic. Which answer is correct?",
+    "prompt": "A truancy-only encounter involves no separate arrest charge. An officer proposes automatically handcuffing the juvenile while another says a frisk or metal-detector scan is never permitted. Which statement is accurate?",
     "choices": [
       "Both frisking and handcuffing are prohibited unless the juvenile is arrested on a felony.",
       "Handcuffing is mandatory for all truants, but frisking requires a separate criminal charge.",
@@ -5589,7 +5589,7 @@
       "Correct. It preserves the distinct standards for frisking/scanning and handcuffing."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5599,7 +5599,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=186",
     "topic": "Communication accommodations for prisoner and juvenile parent/guardian",
     "difficulty": "Expert",
-    "prompt": "An arrested juvenile's parent appears unable to understand English. The juvenile also appears Deaf or hard of hearing. The arresting officer believes the communication procedures apply only to the prisoner, not to the parent. What does PG 208-03 require?",
+    "prompt": "A juvenile is in custody and appears to understand English, but the parent/guardian appears to have difficulty communicating in English. The arresting officer believes the communication procedures apply only to the juvenile. What must be done?",
     "choices": [
       "Notify the Juvenile Strategies Unit and treat that notification as satisfying the communication requirements.",
       "Apply the communication procedures only if both the prisoner and parent have the same communication difficulty.",
@@ -5615,7 +5615,7 @@
       "Incorrect. The procedure directs compliance with the applicable communication procedures; it does not treat an informal family interpretation as a substitute."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5625,7 +5625,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "LEP/Deaf communication procedures for juvenile parents/guardians",
     "difficulty": "Expert",
-    "prompt": "A juvenile is in custody. The juvenile understands English, but the parent/guardian appears unable to communicate in English. The officer says the communication procedures apply only to the prisoner. What does PG 208-03 require?",
+    "prompt": "The juvenile communicates in English, but the parent/guardian appears Deaf or hard of hearing. The officer says no communication accommodation is needed because the prisoner understands the advisement. Which requirement applies?",
     "choices": [
       "Use the juvenile as the interpreter for the parent/guardian and make no further inquiry.",
       "Notify the Juvenile Strategies Unit and treat that notification as satisfying the communication requirements.",
@@ -5641,7 +5641,7 @@
       "Correct. It applies the cross-referenced communication procedures to either the prisoner or the juvenile's parent/guardian."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5651,7 +5651,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Desk officer high-escape-risk determination and method",
     "difficulty": "Expert",
-    "prompt": "A prisoner arrives at the command after arrest. The arresting officer describes the offense but has not completed a background check. The desk officer plans to wait for the next tour's supervisor to decide whether the prisoner presents an escape risk. What does PG 208-03 require?",
+    "prompt": "A prisoner arrives at the command after arrest. The arresting officer reports that the prisoner was cooperative, but the desk officer learns that the prisoner refused to identify himself and made an escape threat. Who must assess the escape risk and what must be considered?",
     "choices": [
       "The patrol supervisor may defer the decision until the prisoner is transported to court.",
       "The desk officer must immediately determine whether the prisoner presents a high risk of escape through an interview and a comprehensive background investigation.",
@@ -5667,7 +5667,7 @@
       "Incorrect. The procedure assigns the immediate determination to the desk officer and requires an interview and comprehensive background investigation."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5677,7 +5677,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "High-escape-risk assessment: immediate desk officer duty",
     "difficulty": "Expert",
-    "prompt": "A desk officer receives a prisoner who was compliant during arrest and has no known escape history. The desk officer says there is no need to assess escape risk because the arresting officer did not flag the prisoner. Which response is correct?",
+    "prompt": "A prisoner has no known escape history and was cooperative at the arrest scene. The desk officer proposes skipping an escape-risk assessment because the arresting officer did not flag the prisoner. What is required?",
     "choices": [
       "The desk officer must still immediately assess the prisoner through an interview and comprehensive background investigation; the determination is not dependent on an arresting officer's prior designation.",
       "The desk officer may omit the assessment unless the prisoner is charged with a violent felony.",
@@ -5693,7 +5693,7 @@
       "Incorrect. The procedure specifically requires a comprehensive background investigation in addition to an interview."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5703,7 +5703,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Escape-risk assessment: case-by-case factors",
     "difficulty": "Expert",
-    "prompt": "A desk officer is assessing a prisoner who is charged with a serious offense, refused to identify himself, forcibly resisted arrest, and previously attempted to escape. Which approach is consistent with PG 208-03?",
+    "prompt": "A prisoner is charged with a serious offense, refused to identify himself, forcibly resisted arrest, and previously attempted to escape. The desk officer is considering whether the prisoner should be designated high risk and how the escort should be staffed. Which approach applies?",
     "choices": [
       "Make a case-by-case determination considering the seriousness of the charge, unwillingness to identify, forcible resistance, and known escape history; do not treat any single factor as an automatic designation.",
       "Designate the prisoner high risk solely because the current charge is serious; the other circumstances are irrelevant.",
@@ -5719,7 +5719,7 @@
       "Incorrect. The procedure specifically identifies warrant and criminal-history check results as factors to consider."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -8387,7 +8387,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=38",
     "topic": "Training sergeant uniform and command-wide instructor responsibility",
     "difficulty": "Expert",
-    "prompt": "A Sergeant assigned as training sergeant in a patrol precinct is told to handle routine administrative desk duties and provide training only to probationary officers. Which assignment direction is consistent with PG 202-21?",
+    "prompt": "A precinct training sergeant is told to fill an uncovered desk-supervisor assignment for the first half of the tour and conduct training only for probationary officers during the second half. The Command Level Training Section has not authorized either departure from the training assignment. Which response is consistent with the training sergeant's role in a patrol command?",
     "choices": [
       "Perform only administrative duties assigned by the desk officer and train probationary officers when time permits.",
       "Perform duty in civilian clothes and coordinate training only for uniformed members.",
@@ -8403,7 +8403,7 @@
       "Incorrect. The training sergeant's role covers all uniformed and civilian members of the command, not only one platoon."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 1, steps 1-2."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-03",
@@ -8435,7 +8435,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=38",
     "topic": "Training sergeant tour direction and exposure across command",
     "difficulty": "Expert",
-    "prompt": "A training sergeant assigned to a precinct is scheduled only for the day tour because most members work that tour. The Command Level Training Section CO directs a revised schedule to expose the training sergeant to other platoons and members working outside normal hours. Which statement reflects PG 202-21?",
+    "prompt": "A precinct training sergeant has been working only days because that tour contains the largest number of members. The Command Level Training Section directs a schedule that reaches night-tour members and those assigned outside normal platoons. The local CO objects because the revised schedule creates a staffing inconvenience. Which direction governs the training sergeant's tour planning?",
     "choices": [
       "The Command Level Training Section CO directs the tours; tours should maximize exposure to all command members and may be adjusted to train members outside their normal working tour.",
       "The precinct CO alone sets tours, and the training sergeant may not work outside the normal tour.",
@@ -8451,7 +8451,7 @@
       "Incorrect. The procedure specifically contemplates adjustments to maximize exposure and accommodate training outside normal tours."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 1, step 5(a)-(c)."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20208-01",
@@ -8847,8 +8847,8 @@
     "source": "PG 202-21 · effective 11/16/22 · I.O. 112",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=38",
     "topic": "Alternate trainer when training sergeant cannot attend seminar",
-    "difficulty": "Hard",
-    "prompt": "The Training Committee selects a seminar for training sergeants. The assigned training sergeant cannot attend because of an unavoidable conflict. Who must arrange coverage under PG 202-21?",
+    "difficulty": "Expert",
+    "prompt": "A training sergeant is selected to attend a Training Committee seminar but becomes unavailable due to an unavoidable conflict. The commanding officer proposes cancelling the training opportunity rather than assigning a substitute. Who is responsible for arranging an appropriate alternate trainer?",
     "choices": [
       "The operations coordinator automatically attends in place of the training sergeant.",
       "The seminar is cancelled for the command.",
@@ -8864,7 +8864,7 @@
       "Correct. Step 7(a) expressly assigns the alternate-trainer decision to the commanding officer."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 1, step 7(a)."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-06",
@@ -8872,7 +8872,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=39",
     "topic": "Command, borough, and citywide events as training-needs indicators",
     "difficulty": "Expert",
-    "prompt": "A training sergeant reviews only incidents occurring within the assigned command and overlooks a borough-wide pattern and a Citywide event that may affect member performance. What does PG 202-21 require the training sergeant to remain current on?",
+    "prompt": "A training sergeant reviews only precinct incidents and misses a borough-wide trend and a Citywide occurrence that may expose the command to the same operational problem. The CO asks why the training plan did not address the broader pattern. What information must the training sergeant remain current on?",
     "choices": [
       "Only arrests made by members of the assigned command.",
       "Occurrences and current events within the command, borough, and Citywide to help the commanding officer identify issues that may be resolved through training.",
@@ -8888,7 +8888,7 @@
       "Incorrect. The procedure covers current events and occurrences, not only Training Bureau notices or one month's materials."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 2, step 9."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-07",
@@ -8896,7 +8896,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=39",
     "topic": "Member surveys and feedback to identify training topics",
     "difficulty": "Expert",
-    "prompt": "The training sergeant develops an annual training calendar based entirely on personal judgment and the commanding officer's preferences. No members are surveyed and no feedback is requested. Which action does PG 202-21 require?",
+    "prompt": "The training sergeant creates a calendar from the CO's priorities and the Sergeant's own experience. Recent reports show recurring deficiencies, but members were not surveyed and no feedback was requested. Which step is necessary to identify training topics responsive to the command?",
     "choices": [
       "Rely exclusively on the commanding officer's annual evaluation.",
       "Wait until a formal complaint identifies a training deficiency.",
@@ -8912,7 +8912,7 @@
       "Incorrect. The Operations Coordinator does not replace the required member surveys and feedback."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 2, step 11."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-08",
@@ -8920,7 +8920,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=39",
     "topic": "Current Orders and directives: review and dissemination",
     "difficulty": "Expert",
-    "prompt": "A new Interim Order affects a procedure used by command members. The training sergeant reads the order but does not tell members, assuming they will find it on FINEST. What does PG 202-21 require?",
+    "prompt": "An Interim Order changes a procedure used by several command units. The training sergeant reads the order and saves it, but assumes each supervisor will independently discover it on FINEST. What must the training sergeant do with relevant directives and messages?",
     "choices": [
       "Frequently check Department intranet/internet/FINEST for current Orders, memos, and messages, and relay relevant information through training, announcements, and roll-call instruction; direct members to appropriate websites for the materials.",
       "Wait until the next scheduled annual training cycle before disseminating the order.",
@@ -8936,7 +8936,7 @@
       "Incorrect. The procedure directs members to appropriate websites and requires formal training/announcement dissemination."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 2, step 12(a)."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-09",
@@ -8944,7 +8944,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=39",
     "topic": "Training Bureau consultation when no matching generic course exists",
     "difficulty": "Expert",
-    "prompt": "A training sergeant identifies a command-specific training deficiency and searches the Training Bureau intranet for a generic lesson plan. No course matches the identified need. The sergeant proposes selecting an unrelated TACTICS course to create a record. What should occur under PG 202-21?",
+    "prompt": "A command has a documented training deficiency, but no generic course in TACTICS corresponds to the topic. The training sergeant proposes selecting a vaguely related course so attendance can be recorded before the training cycle closes. What is the correct next step?",
     "choices": [
       "Select the closest unrelated course in TACTICS and record the training under that course without consultation.",
       "Wait until the Borough Training Coordinator conducts an inspection before seeking guidance.",
@@ -8960,7 +8960,7 @@
       "Correct. It follows the stated resource search and the required consultation when no matching generic course exists."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 2, step 13 and note following step 14."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-10",
@@ -8968,7 +8968,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=40",
     "topic": "Training continuity during training sergeant absence",
     "difficulty": "Expert",
-    "prompt": "The training sergeant will be out sick for several tours. Supervisors are expected to continue command-level training, but the Training Bureau lesson plans are stored in a location they cannot access. What does PG 202-21 require?",
+    "prompt": "The training sergeant will be absent for several tours, and supervisors are expected to continue training. Lesson plans exist, but they are stored in a location inaccessible to those supervisors. What must be arranged before the training sergeant becomes unavailable?",
     "choices": [
       "Cancel command-level training until the training sergeant returns.",
       "Make Training Bureau lesson plans available and accessible to command supervisors so training can continue when the training sergeant is unavailable due to vacation, sick leave, or similar absence.",
@@ -8984,15 +8984,15 @@
       "Incorrect. The procedure directs use of Training Bureau lesson plans rather than requiring supervisors to recreate materials without access."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 3, step 16."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-11",
     "source": "PG 202-21 · effective 11/16/22 · I.O. 112",
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=40",
     "topic": "Digital media displays and advance training notices",
-    "difficulty": "Hard",
-    "prompt": "A command has digital media displays. The training sergeant posts only completed training rosters after each session. Which additional use does PG 202-21 direct?",
+    "difficulty": "Expert",
+    "prompt": "A command uses digital media displays to announce operational messages. The training sergeant posts only completed course notices after training has occurred, although members have requested advance notice of upcoming subjects. Which use of the displays is required?",
     "choices": [
       "Use the displays only for emergency notifications.",
       "Use the displays only when a training session is cancelled.",
@@ -9008,7 +9008,7 @@
       "Incorrect. Paper bulletin boards are the alternative when digital media displays are unavailable."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 3, step 17(a)-(c)."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-12",
@@ -9016,7 +9016,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=40",
     "topic": "Training bulletin boards when digital displays are unavailable",
     "difficulty": "Expert",
-    "prompt": "A command does not have digital media displays. The training sergeant maintains a personal training bulletin board but does not supervise other command bulletin boards or pin maps. What must the training sergeant do under PG 202-21?",
+    "prompt": "A command has no digital media display, so the training sergeant uses a bulletin board for training information. The Sergeant does not oversee the condition of other command bulletin boards or pin maps, believing those are unrelated to training. Which additional responsibility applies?",
     "choices": [
       "Prepare and maintain training bulletin boards when digital displays are unavailable and supervise maintenance of all command bulletin boards and pin maps.",
       "Maintain only the training sergeant's personal board; other boards are the property clerk's responsibility.",
@@ -9032,7 +9032,7 @@
       "Incorrect. The procedure assigns an ongoing responsibility, not one activated only by a specific CO request."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 3, step 17(b)-(c)."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20210-01",
@@ -9727,8 +9727,8 @@
     "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 1, 2 and note on page 3",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Training-sergeant assignment boundaries and role",
-    "difficulty": "Hard",
-    "prompt": "Sgt. Alvarez is assigned as the training sergeant in a patrol precinct. Because the command is short a supervisor, the commanding officer asks the Sergeant to cover a patrol-supervisor tour, then return to training duties the following day. The Sergeant has not received authorization from the Command Level Training Section CO. Which response is consistent with PG 202-21?",
+    "difficulty": "Expert",
+    "prompt": "A patrol precinct training sergeant is directed by the local CO to cover a routine administrative vacancy because the command is short staffed. The CO says the Sergeant can return to training after the shortage ends. No authorization has been obtained from the Command Level Training Section. What should the Sergeant do?",
     "choices": [
       "The Sergeant must remain limited to training-related duties; the assignment is as primary instructor/coordinator for uniformed and civilian members, and the patrol/transit/housing training-sergeant position cannot be used to fill another administrative position.",
       "The Sergeant may cover patrol supervision whenever the precinct CO directs it, because the CO's command authority overrides the training assignment limitation.",
@@ -9744,15 +9744,15 @@
       "Incorrect. The note is not limited to civilian work; it says these members cannot be utilized to fill any other administrative position, while step 1 limits the assignment to training-related duties."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 1, 2 and note on page 3. Integrated multi-step training-sergeant duties, scope, timing, and oversight."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20221-02",
     "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 4–6(c)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Tour direction, training exposure, and platoon coverage",
-    "difficulty": "Hard",
-    "prompt": "A training sergeant assigned to a Transit District is preparing the next training schedule. The local CO wants the Sergeant to work only the day tour because that is when most supervisors are present. Several night-tour members and members assigned outside the three platoons would receive little exposure. Which plan best complies with PG 202-21?",
+    "difficulty": "Expert",
+    "prompt": "A Transit District training sergeant is scheduled only for the day tour at the local CO's request. This schedule excludes night-tour members and several members whose assignments fall outside the regular platoons. Which scheduling approach satisfies the training sergeant's responsibility?",
     "choices": [
       "Follow the local CO's schedule without adjustment; the procedure requires only that each of the three platoons receive a single roll-call lesson.",
       "Obtain tour direction from the Command Level Training Section CO, structure tours to maximize exposure across the command, adjust tours when necessary for members outside normal working hours, and ensure members outside the three platoons receive similar training.",
@@ -9768,15 +9768,15 @@
       "Incorrect. The desk officer is not assigned authority to set the training-sergeant tours, and similar training for non-platoon members is not conditioned on a written request."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 4–6(c). Integrated multi-step training-sergeant duties, scope, timing, and oversight."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20221-03",
     "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 6–6(c)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Roll-call duration, daily messages, and alternate training sessions",
-    "difficulty": "Hard",
-    "prompt": "A training sergeant conducts a 30-minute roll-call lesson for each platoon, sends a roll-call message only on Mondays, and does not arrange training for command members who do not work one of the three platoons. The command also has a unit that does not conduct roll call. Which correction is required?",
+    "difficulty": "Expert",
+    "prompt": "A training sergeant conducts a 30-minute lesson at each platoon roll call, sends a training message only once weekly, and makes no arrangement for personnel outside the three platoons or a unit that does not conduct roll call. Which combined corrections are required?",
     "choices": [
       "Keep the 30-minute lesson but provide similar training only to members who request it; daily messages are optional when a weekly lesson is held.",
       "Reduce the lesson to 20 minutes, but provide training only to the three platoons; the unit without roll call should receive a recorded video once per year.",
@@ -9792,15 +9792,15 @@
       "Incorrect. It omits the daily message requirement and substitutes a single weekly command-wide session for the procedure's separate requirements."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 6–6(c). Integrated multi-step training-sergeant duties, scope, timing, and oversight."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20221-04",
     "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 13–14 and TACTICS note",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "TACTICS attendance credit and unavailable generic courses",
-    "difficulty": "Hard",
-    "prompt": "A training sergeant conducts a command-specific lesson on a recurring report-writing deficiency. In TACTICS, the Sergeant selects a broad generic course that does not match the lesson, records attendance without having members scan their identification cards, and closes the session. A later search reveals no generic course that corresponds to the identified training need. What should the Sergeant have done?",
+    "difficulty": "Expert",
+    "prompt": "A training sergeant conducts a command-specific lesson on a report-writing deficiency. The Sergeant records attendance under a generic TACTICS course that does not match the subject and does not ensure members scan their identification cards. A search reveals no corresponding generic course. What should the Sergeant have done?",
     "choices": [
       "Record the session under any available course, because TACTICS attendance is the only required record, and ask the Borough Training Coordinator to correct member credit later.",
       "Enter the training in a Command Log and have the desk officer verify attendance; TACTICS is used only for external courses.",
@@ -9816,15 +9816,15 @@
       "Correct. It includes all three operational requirements: TACTICS recording, ID scans, topic-matched course selection, and Training Bureau guidance when no suitable generic course exists."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 13–14 and TACTICS note. Integrated multi-step training-sergeant duties, scope, timing, and oversight."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20221-05",
     "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 15–15(b) and note",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Training-cycle monitoring and external-course nonattendance",
-    "difficulty": "Hard",
-    "prompt": "A member completes required command training but repeatedly fails to appear for an external Training Bureau course. The training sergeant has documented the missed sessions in TACTICS and believes only the Borough/Bureau Training Coordinator can address the matter. Which action falls within the training sergeant's stated responsibilities?",
+    "difficulty": "Expert",
+    "prompt": "A member attends all command-level training but repeatedly fails to appear for scheduled external training. The training sergeant has entered the missed attendance in TACTICS and assumes only the Borough/Bureau Training Coordinator can address the member's nonattendance. What additional responsibility remains with the training sergeant?",
     "choices": [
       "Use TACTICS to schedule, coordinate, and monitor command training; ensure all members attend within the training cycle; monitor external-training attendance and recommend discipline for failures to appear, as appropriate.",
       "Refer the matter to the Training Coordinator and take no further action because the note assigns all attendance oversight to that coordinator.",
@@ -9840,15 +9840,15 @@
       "Incorrect. The procedure says recommend discipline as appropriate; it does not grant authority to impose discipline or suspend TACTICS access."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 15–15(b) and note. Integrated multi-step training-sergeant duties, scope, timing, and oversight."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20221-06",
     "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 8–11",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Identifying command training needs through multiple sources",
-    "difficulty": "Hard",
-    "prompt": "A precinct experiences a new pattern of recurring report deficiencies and a change in local conditions. The training sergeant plans to select a topic based solely on the CO's latest instruction, without consulting members or reviewing completed reports. Which approach best satisfies PG 202-21?",
+    "difficulty": "Expert",
+    "prompt": "A command experiences a recurring report deficiency and a change in local crime conditions. The training sergeant selects a topic based only on the CO's latest direction, without reviewing reports or consulting members and supervisors. Which approach best identifies the command's actual training needs?",
     "choices": [
       "Wait for the annual training survey and use only topics selected by the Training Committee.",
       "Confer frequently with the CO, XO, community members, command uniformed and civilian supervisors, and Training Bureau; stay current on command, borough, and citywide events; review reports/forms for individual or recurring deficiencies; and frequently survey members for topics and feedback.",
@@ -9864,15 +9864,15 @@
       "Incorrect. The procedure expressly requires awareness of local command occurrences and consultation with members and community stakeholders, not citywide data alone."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 8–11. Integrated multi-step training-sergeant duties, scope, timing, and oversight."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20221-07",
     "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 12–13",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Current directives and Training Bureau lesson-plan resources",
-    "difficulty": "Hard",
-    "prompt": "A new Operations Order changes a procedure used by members in the command. The training sergeant sees the FINEST message but plans to wait until a generic lesson plan is circulated, assuming the Training Bureau will automatically notify every member. What should the training sergeant do?",
+    "difficulty": "Expert",
+    "prompt": "A new Operations Order changes a procedure used by several units. The training sergeant sees the message on FINEST but waits for the Training Bureau to distribute a generic lesson plan before advising members. What should the training sergeant do with the directive?",
     "choices": [
       "Forward the message only to the CO and wait for the next training cycle before communicating it to members.",
       "Post the order on the digital display but take no further action unless a member asks for clarification.",
@@ -9888,15 +9888,15 @@
       "Incorrect. A Command Log entry is not the procedure's prescribed method for disseminating current orders and directives to members."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 12–13. Integrated multi-step training-sergeant duties, scope, timing, and oversight."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20221-08",
     "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 16–18",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Continuity of training and evaluating effectiveness",
-    "difficulty": "Hard",
-    "prompt": "The training sergeant is scheduled for vacation during a period when several supervisors will be conducting training. Before leaving, the Sergeant posts a lesson-plan link but does not confirm supervisors can access it. On return, the Sergeant checks TACTICS attendance only and declares the training effective. Which statement best identifies the deficiencies?",
+    "difficulty": "Expert",
+    "prompt": "Before vacation, a training sergeant posts a lesson-plan link for supervisors but does not confirm they can access it. Upon returning, the Sergeant reviews TACTICS attendance and declares the program successful without testing knowledge or observing performance. Which deficiencies must be corrected?",
     "choices": [
       "The Sergeant should have prepared a monthly report for the CO; TACTICS attendance is sufficient to measure training effectiveness.",
       "The Sergeant should have assigned a supervisor to maintain the command library; only member attendance and test scores may be reviewed.",
@@ -9912,7 +9912,7 @@
       "Correct. It captures the continuity requirement and all four categories of effectiveness assessment listed in step 18."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 16–18. Integrated multi-step training-sergeant duties, scope, timing, and oversight."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20225-01",
@@ -11642,8 +11642,8 @@
     "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 18(a)–(d)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Evaluating training effectiveness beyond attendance",
-    "difficulty": "Hard",
-    "prompt": "After a series of roll-call lessons, the training sergeant reports 100% attendance and concludes the training was effective. The CO asks what evidence supports that conclusion. Which additional review best follows PG 202-21?",
+    "difficulty": "Expert",
+    "prompt": "After a series of roll-call lessons, the training sergeant reports full attendance and tells the CO that the training was effective. The CO asks for evidence that members retained and applied the instruction. Which additional measures are required?",
     "choices": [
       "Regularly question members about recent topics and current Orders/directives; observe uniformed members in the field, arrest processing, and administrative tasks; observe their interactions with the public and involved persons; and review forms and reports they prepare.",
       "Compare attendance percentages between platoons and review only reports that resulted in complaints.",
@@ -11659,7 +11659,7 @@
       "Incorrect. The procedure calls for direct questioning, observation in several work settings, and review of actual forms/reports, not only impressions of roll-call attentiveness."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 18(a)–(d). Integrated multi-step training-sergeant duties, scope, timing, and oversight."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-14",
@@ -11667,7 +11667,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=40",
     "topic": "Measuring training effectiveness through field and processing observations",
     "difficulty": "Expert",
-    "prompt": "The training sergeant evaluates a recent training program by reviewing attendance and questioning members at roll call but does not observe members performing their duties. Which additional observation does PG 202-21 require as part of measuring training effectiveness?",
+    "prompt": "A training sergeant questions members about recent training and reviews their forms, but never observes them in the field or during arrest processing. Which additional method must be used to evaluate whether training is effective?",
     "choices": [
       "Observe only members who have received civilian complaints.",
       "Observe only members assigned to the training sergeant's platoon.",
@@ -11683,7 +11683,7 @@
       "Correct. It includes all three observation settings expressly identified in step 18(b)."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 3, step 18(b)."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-15",
@@ -11691,7 +11691,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=40",
     "topic": "Training effectiveness: member interactions and document review",
     "difficulty": "Expert",
-    "prompt": "The training sergeant observes members in the field and during arrest processing but does not evaluate interactions with the public or review their reports. Which additional measures are expressly included in PG 202-21?",
+    "prompt": "A training sergeant observes members in the field and during arrest processing, but does not review written work or observe interactions with the public, prisoners, witnesses, victims, or coworkers. Which measures must be added to the evaluation?",
     "choices": [
       "Review only arrest totals and summons counts.",
       "Observe member interactions with the general public and with prisoners, suspects, witnesses, victims, and other Department members, and review forms and reports prepared by command members.",
@@ -11707,15 +11707,15 @@
       "Incorrect. The specified interactions extend beyond supervisors, and report review is broader than training attendance."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 3, step 18(c)-(d)."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-16",
     "source": "PG 202-21 · effective 11/16/22 · I.O. 112",
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=40",
     "topic": "Command library maintenance",
-    "difficulty": "Hard",
-    "prompt": "The training sergeant maintains digital training resources but has allowed the command library to become disorganized and unavailable to members. Which separate responsibility remains under PG 202-21?",
+    "difficulty": "Expert",
+    "prompt": "The training sergeant keeps current lesson plans in a shared digital folder but allows the command library to remain disorganized and inaccessible. The Sergeant argues that electronic materials make the physical library unnecessary. Which separate responsibility remains?",
     "choices": [
       "Transfer all library maintenance to the property clerk.",
       "Maintain the library only during the first platoon.",
@@ -11731,7 +11731,7 @@
       "Incorrect. The requirement concerns the command library, not only the training sergeant's personal materials."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-21, effective 11/16/22, I.O.112, page 3, step 19."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20227-10",
@@ -12098,8 +12098,8 @@
     "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 20–21",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "BWC review, feedback, and remedial compliance action",
-    "difficulty": "Hard",
-    "prompt": "During a periodic BWC review, the training sergeant observes an officer use a sound tactic but fail to comply with a requirement in PG 212-123. The Sergeant gives positive feedback about the tactic but takes no action on the compliance deficiency, believing the monthly inspection report will address it. What is required?",
+    "difficulty": "Expert",
+    "prompt": "During a BWC review, the training sergeant observes an officer use sound tactics but also identifies a failure to comply with a BWC requirement. The Sergeant gives positive feedback and assumes the monthly inspection report alone will correct the compliance issue. What action is required?",
     "choices": [
       "Take no further action because PG 202-21 assigns remedial action to the Compliance Division after the monthly report is submitted.",
       "Provide positive feedback where warranted, address the observed performance/tactical deficiency, assess compliance with PG 212-123, and take necessary remedial action to correct the compliance deficiency.",
@@ -12115,15 +12115,15 @@
       "Incorrect. Step 22 sets the report deadline; it does not postpone or eliminate the immediate remedial responsibilities in steps 20–21."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 20–21. Integrated multi-step training-sergeant duties, scope, timing, and oversight."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-18",
     "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 22",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Monthly BWC inspection report deadline and reporting period",
-    "difficulty": "Hard",
-    "prompt": "A training sergeant reviews BWC videos during April and May. The Sergeant prepares one monthly report on May 20 covering April's reviews, then plans to submit the May reviews in June but is unsure of the due date and recipient. Which statement is correct?",
+    "difficulty": "Expert",
+    "prompt": "The training sergeant reviews BWC videos during April and May. An April report is submitted on May 20, but the Sergeant is uncertain when the May review report is due and whether it goes to the local CO or the Compliance Division's BWC Unit. Which reporting rule applies?",
     "choices": [
       "Submit both months together by June 20 to the commanding officer, because reports are due 20 days after the end of a two-month period.",
       "Submit each report by the fifth day of the following month to the Borough Training Coordinator, covering the prior month's videos.",
@@ -12139,15 +12139,15 @@
       "Incorrect. The deadline is not the last day of the review month, and the report is submitted to the Compliance Division's BWC Unit."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 22. Integrated multi-step training-sergeant duties, scope, timing, and oversight."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-19",
     "source": "PG 202-21 · effective 11/16/22 · I.O. 112 · 20–22 and additional data",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Training-sergeant BWC duties and coordinator oversight",
-    "difficulty": "Hard",
-    "prompt": "A borough training coordinator tells a precinct training sergeant that because coordinators inspect TACTICS and ensure BWC videos are reviewed, the coordinator will also handle the precinct Sergeant's monthly BWC inspection report and all remedial action. Which statement correctly separates the responsibilities?",
+    "difficulty": "Expert",
+    "prompt": "A borough training coordinator advises a precinct training sergeant that the coordinator will inspect TACTICS and ensure appropriate BWC video reviews occur. The coordinator also offers to take over the precinct Sergeant's monthly BWC inspection report and remedial action. Which statement correctly separates the responsibilities?",
     "choices": [
       "The coordinator assumes all duties whenever assigned to a borough, including the training sergeant's PG 212-123 compliance assessment and report submission.",
       "The training sergeant only reviews BWC video when the coordinator requests it; the coordinator submits all reports to the Compliance Division.",
@@ -12163,7 +12163,7 @@
       "Correct. It preserves the training sergeant's direct obligations while recognizing the additional coordinator oversight described after step 22."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and verified against the current NYPD-published PG 202-21 (effective 11/16/22, I.O.112), 20–22 and additional data. Integrated multi-step training-sergeant duties, scope, timing, and oversight."
+    "reviewNote": "Scenario rewritten for application and checked against PG 202-21, effective 11/16/22, I.O. 112. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-21; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20205-07",
