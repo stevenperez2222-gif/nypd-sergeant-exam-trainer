@@ -1792,8 +1792,8 @@
     "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · para. 1",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Uniform and assignment authority",
-    "difficulty": "Hard",
-    "prompt": "At roll call, Officer Maya Chen is assigned to perform duty in uniform. Later, a competent authority directs her to perform a specific assignment requiring a different uniform configuration. A second officer argues that the roll-call direction cannot be changed during the tour. Which statement correctly applies PG 202-01?",
+    "difficulty": "Expert",
+    "prompt": "At roll call, Officer Maya Chen is assigned to perform duty in the uniform indicated on the roll call. Mid-tour, a competent authority directs a different uniform configuration for a specific assignment. A nearby officer insists that the roll-call instruction controls for the entire tour. Which direction should the Sergeant give?",
     "choices": [
       "The roll-call instruction controls for the entire tour unless the commanding officer personally changes it.",
       "The officer must follow the uniform indicated on roll call or as directed by competent authority; the procedure does not make the roll-call instruction immutable.",
@@ -1810,15 +1810,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, para. 1."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx001-2",
     "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · para. 1",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Uniform and assignment authority",
-    "difficulty": "Hard",
-    "prompt": "Officer Daniel Brooks receives one uniform direction during roll call and a later direction specifying a different uniform configuration from a competent authority. He follows the later direction. Which conclusion is most accurate under PG 202-01?",
+    "difficulty": "Expert",
+    "prompt": "Officer Daniel Brooks reports in the uniform indicated at roll call. During the tour, a competent authority gives him a specific assignment and directs a different uniform configuration. Brooks follows that later direction, and another member alleges he violated the original roll-call instruction. Which assessment is most accurate?",
     "choices": [
       "He violated the procedure because only the original roll-call uniform direction is binding.",
       "He complied only if the later direction came from the commanding officer.",
@@ -1835,15 +1835,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, para. 1."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx002-1",
     "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · paras. 2 and 2(a)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Portable radio accountability",
-    "difficulty": "Hard",
-    "prompt": "Officer Aisha Thompson's assigned portable radio fails while she is on post. Another officer offers a spare radio, while the desk officer is available at the stationhouse. What does PG 202-01 specifically direct her to do?",
+    "difficulty": "Expert",
+    "prompt": "Officer Aisha Thompson's assigned portable radio becomes defective while she is on post. A nearby officer offers a personal radio, and a second officer suggests continuing without a portable radio until the next roll call. The desk officer is available. What action is specifically required?",
     "choices": [
       "Obtain a portable radio from the desk officer because the assigned radio is defective, and continue monitoring the portable radio.",
       "Use the other officer's radio without contacting the desk officer because any working radio satisfies the procedure.",
@@ -1860,7 +1860,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, paras. 2 and 2(a)."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx002-2",
@@ -1868,7 +1868,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Portable radio accountability",
     "difficulty": "Expert",
-    "prompt": "A supervisor asks Officer Ethan Rivera why he did not simply borrow a functioning portable radio from a nearby officer after his assigned radio became defective. Which answer is supported by PG 202-01?",
+    "prompt": "After Officer Ethan Rivera's assigned portable radio fails, he borrows another officer's radio without contacting the desk officer. During a supervisory review, Rivera argues that the only concern is having a working radio. Which response is supported by the applicable duty?",
     "choices": [
       "The PG requires the officer to wait for a replacement from Communications, regardless of whether the desk officer is available.",
       "The PG permits the officer to continue without a radio if he remains within visual range of another MOS.",
@@ -1885,15 +1885,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, paras. 2 and 2(a)."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx003-1",
     "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · paras. 3 and 3(a)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Post assignment and conduct",
-    "difficulty": "Hard",
-    "prompt": "Officer Luis Ramirez is assigned to a fixed post. During a quiet period, he and two officers from a nearby post gather to talk about an unrelated personal matter. They argue that the post is quiet and all three are on duty in the same sector. Which statement is correct under PG 202-01?",
+    "difficulty": "Expert",
+    "prompt": "Officer Luis Ramirez is assigned to a fixed post. During a lull, he joins two officers from another post for an extended personal conversation. All three remain within the same sector, and no immediate police need exists. Which supervisory direction is consistent with the member's post responsibilities?",
     "choices": [
       "The conversation is permitted whenever the post has no pending calls.",
       "The conversation is permitted if at least one officer remains facing the street.",
@@ -1910,15 +1910,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, paras. 3 and 3(a)."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx003-2",
     "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · paras. 3 and 3(a)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Post assignment and conduct",
-    "difficulty": "Hard",
-    "prompt": "A supervisor directs Officer Nia Patel to a specific sector. After reaching her post, she encounters another officer and begins an extended conversation that is not related to police work. Which fact would make the otherwise prohibited conversation permissible under PG 202-01?",
+    "difficulty": "Expert",
+    "prompt": "Officer Nia Patel is assigned to a sector and begins an extended conversation with another officer while both are on post. Patel argues that the conversation is permissible because both officers are in uniform and available by radio. Which circumstance would justify the otherwise unnecessary conversation?",
     "choices": [
       "The officers are assigned to the same sector.",
       "Police necessity exists.",
@@ -1935,15 +1935,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, paras. 3 and 3(a)."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx004-1",
     "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · para. 4",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Meal and post relief directions",
-    "difficulty": "Hard",
-    "prompt": "Officer Sofia Martinez is assigned a meal location and post-relieving point that differ from her preferred locations. She asks which command authority establishes those points under PG 202-01. Which answer is correct?",
+    "difficulty": "Expert",
+    "prompt": "Officer Sofia Martinez receives a meal location and post-relieving point from the command, but prefers to eat closer to her assigned sector. She asks the Sergeant who establishes the meal and post-relief points. Which answer is correct?",
     "choices": [
       "The individual officer, based on convenience and sector coverage.",
       "The telephone switchboard operator, based on dispatch volume.",
@@ -1960,15 +1960,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, para. 4."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx004-2",
     "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · para. 4",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Meal and post relief directions",
-    "difficulty": "Hard",
-    "prompt": "Two officers disagree about who establishes their meal and post relieving points. One says the patrol supervisor may set them independently; the other says the procedure assigns that direction to a specific command authority. Which answer is correct?",
+    "difficulty": "Expert",
+    "prompt": "Two officers receive different meal and post-relieving instructions from their commanding officer. One claims the patrol supervisor may independently substitute preferred locations without command direction. Which statement correctly identifies the authority governing these points?",
     "choices": [
       "The commanding officer directs the meal and post relieving points, and members must comply with those directions.",
       "The desk officer establishes them unless the platoon commander objects.",
@@ -1985,7 +1985,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, para. 4."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx005-1",
@@ -1993,7 +1993,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Stationhouse, PSA and Transit District accountability",
     "difficulty": "Expert",
-    "prompt": "During the tour, Officer Olivia Grant enters a precinct stationhouse, later visits a PSA facility, and then enters a Transit District to obtain information. She does not perform police service in any of those commands. What does PG 202-01 require?",
+    "prompt": "During one tour, Officer Olivia Grant enters a precinct stationhouse, later enters a PSA facility, and then visits a Transit District to obtain information. She does not render police service in any of those commands. What must she report to each facility's desk officer?",
     "choices": [
       "A single notification to her assigned command at the end of the tour is sufficient because no police service was rendered elsewhere.",
       "She must report to the desk officer when entering and leaving each covered stationhouse, PSA, or Transit District during the tour and indicate the reason for her presence.",
@@ -2010,7 +2010,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, para. 5."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx005-2",
@@ -2018,7 +2018,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Stationhouse, PSA and Transit District accountability",
     "difficulty": "Expert",
-    "prompt": "Officer Marcus Hill enters a Transit District during his tour, reports to its desk officer and explains why he is there. After completing his visit, he leaves without reporting out. He argues that paragraph 5 required only the initial report because the desk officer already knew the purpose of his visit. Which assessment is correct?",
+    "prompt": "Officer Marcus Hill reports to the Transit District desk officer upon entering during his tour and explains his reason for being there. He later leaves the facility without reporting his departure because he believes the entry notification was sufficient. What is the correct assessment?",
     "choices": [
       "He complied because the reason for entry was reported and no police service was rendered.",
       "He complied if his assigned precinct desk officer was later advised by telephone.",
@@ -2035,7 +2035,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against current official NYPD Patrol Guide Part 1, PG 202-01 effective 10/24/25, R.O.107, para. 5."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx006-1",
@@ -2043,7 +2043,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Stationhouse, PSA, and Transit District entry/exit accountability",
     "difficulty": "Expert",
-    "prompt": "Officer Keisha Brown is assigned to a precinct post but enters a Transit District stationhouse during the tour to assist with a matter. She leaves the Transit District stationhouse and returns later without reporting either movement because she remained within Department facilities. What does PG 202-01 require?",
+    "prompt": "Officer Keisha Brown is assigned to a precinct post but enters a Transit District stationhouse to assist with a matter. She later leaves, returns to that facility, and then departs for her assigned sector. She reports none of these movements because she remained inside Department facilities. Which reporting obligation applies?",
     "choices": [
       "Notify only the patrol supervisor when crossing a command boundary.",
       "Report only when entering a command outside the officer's borough.",
@@ -2060,7 +2060,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 5."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx006-2",
@@ -2068,7 +2068,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Desk officer notification: reason for presence and departure",
     "difficulty": "Expert",
-    "prompt": "An officer enters a PSA stationhouse during the tour to use a Department resource and later leaves to return to the assigned sector. The officer tells the desk officer only the officer's name on entry and says nothing on departure. Which correction is required?",
+    "prompt": "Officer Malik Carter enters a PSA stationhouse during the tour, gives the desk officer his name but not the reason for his presence, and later leaves without reporting out. He argues that the desk officer could see him enter and leave. What must the Sergeant require?",
     "choices": [
       "Report to the desk officer on both entry and departure and indicate the reason for presence at the facility.",
       "Report only on entry; the desk officer can infer departure when the officer returns to patrol.",
@@ -2085,7 +2085,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 5."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx007-1",
@@ -2093,7 +2093,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Post inspection and separate reporting channels",
     "difficulty": "Expert",
-    "prompt": "Officer Maya Ellis is assigned to a foot post. During a routine inspection she notices a suspicious vehicle circling a closed business, an unsecured condition that does not require immediate attention, and then observes a separate unusual occurrence requiring immediate police attention. Which response most accurately applies PG 202-01?",
+    "prompt": "Officer Maya Ellis is inspecting a foot post when she notices a suspicious vehicle repeatedly circling a closed business, an unsecured condition that does not require immediate attention, and then a separate unusual occurrence requiring immediate police attention. Which reporting approach correctly distinguishes the three observations?",
     "choices": [
       "Report all three matters to the telephone switchboard operator first, allowing the operator to decide whether the patrol supervisor or platoon commander needs notification.",
       "Immediately notify only the patrol supervisor of the unusual occurrence; defer the platoon commander notification and include the other two matters in the digital Activity Log.",
@@ -2110,7 +2110,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten from official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraphs 6-8 and 11."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx007-2",
@@ -2118,7 +2118,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Proactive post inspection and awareness",
     "difficulty": "Expert",
-    "prompt": "Officer Amir Johnson is assigned to a fixed post. The officer remains at the designated corner and assumes that inspection of the surrounding area is required only after a radio run. A Sergeant observes that a damaged gate and suspicious activity are going unchecked. What duty applies under PG 202-01?",
+    "prompt": "Officer Amir Johnson remains at the assigned corner and waits for radio assignments before examining surrounding conditions. A Sergeant observes a damaged access gate and suspicious activity that have not generated a complaint. Which duty should the Sergeant reinforce?",
     "choices": [
       "Inspect the post only after a complaint is received or a radio run is dispatched.",
       "Inspect only the exact point where the officer is physically standing.",
@@ -2135,15 +2135,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 6."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx008-1",
     "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Immediate notification versus routine condition reporting",
-    "difficulty": "Hard",
-    "prompt": "Officer Daniel Brooks sees a serious unusual condition developing on his post. At the same time, he recalls an unrelated recurring condition that does not require immediate attention. He tells the desk officer that he will enter both matters in his Activity Log and notify supervisors at the end of tour. Which correction should the Sergeant make?",
+    "difficulty": "Expert",
+    "prompt": "During one tour, Officer Daniel Brooks observes an unusual condition requiring immediate police attention and a separate recurring condition that does not require immediate attention. He proposes placing both in his Activity Log and notifying supervisors at the end of tour. Which correction is required?",
     "choices": [
       "The unusual condition must be reported immediately to the patrol supervisor and platoon commander; the non-immediate condition is reported to the telephone switchboard operator, and the Activity Log remains a separate duty.",
       "The officer's plan is acceptable if the Activity Log is completed before the end of tour and the desk officer acknowledges receipt.",
@@ -2160,7 +2160,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten from official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraphs 7, 8, and 16."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx008-2",
@@ -2168,7 +2168,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Non-immediate condition reporting channel",
     "difficulty": "Expert",
-    "prompt": "Officer Leah Thompson observes an unsecured condition on the post that does not require immediate attention. A separate unusual occurrence later develops that requires immediate attention. Which reporting sequence applies under PG 202-01?",
+    "prompt": "Officer Leah Thompson first observes a recurring condition that does not require immediate attention. Later, she witnesses an unusual occurrence that does require immediate attention. She records both in her Activity Log but makes no separate notifications. Which reporting sequence applies?",
     "choices": [
       "Report both matters to the patrol supervisor and platoon commander at the end of tour.",
       "Report the non-immediate condition to the telephone switchboard operator; immediately report the unusual occurrence to both the patrol supervisor and platoon commander.",
@@ -2185,15 +2185,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraphs 7-8."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx009-1",
     "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Non-immediate condition: telephone switchboard operator",
-    "difficulty": "Hard",
-    "prompt": "An officer discovers a recurring condition on the post that does not require immediate attention. The officer plans to record it in the digital Activity Log and mention it at the next roll call. What additional report does PG 202-01 require?",
+    "difficulty": "Expert",
+    "prompt": "An officer discovers a recurring, non-urgent condition in the assigned sector. The officer records it in the digital Activity Log and plans to mention it during the next roll call. Which additional reporting channel is specifically required?",
     "choices": [
       "Wait for the next roll call because the condition is not urgent.",
       "Notify the platoon commander in person before taking any other action.",
@@ -2210,7 +2210,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 8."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx009-2",
@@ -2218,7 +2218,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Urgency-based reporting: avoid substituting Activity Log for notification",
     "difficulty": "Expert",
-    "prompt": "A Sergeant reviews an officer's digital Activity Log and sees an entry describing a condition that did not require immediate attention. The officer did not notify the telephone switchboard operator because the details were preserved in the log. Was the procedure satisfied?",
+    "prompt": "A Sergeant reviews an officer's digital Activity Log and sees a detailed entry about a condition that did not require immediate attention. The officer did not notify the telephone switchboard operator, arguing that the written record preserved the information. Was the reporting requirement met?",
     "choices": [
       "No. Paragraph 8 separately requires the officer to report the non-immediate condition to the telephone switchboard operator; the Activity Log does not replace that report.",
       "Yes. A complete digital Activity Log entry always replaces verbal notifications.",
@@ -2235,7 +2235,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraphs 8 and 16."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx010-1",
@@ -2243,7 +2243,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Assigned-area service and service in another command",
     "difficulty": "Expert",
-    "prompt": "Officer Aisha Grant is assigned to a sector but is directed by a supervisor to render police service outside her immediate post. During that assignment, she also provides police service within a neighboring command. Which statement correctly describes the scope of her duty and the separate report required?",
+    "prompt": "Officer Aisha Grant is assigned to a foot post, but a supervisor directs her to provide police service outside that immediate post. During the assignment, she also renders police service in another command. Which statement correctly combines her service obligation and the additional report required after the cross-command service?",
     "choices": [
       "She may render service only within the exact post; the neighboring command is responsible for documenting anything occurring outside her assignment.",
       "She may leave the assigned area only after obtaining permission from the neighboring command's desk officer, and reports the service only to her own desk officer.",
@@ -2260,7 +2260,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten from official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraphs 9 and 14."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx010-2",
@@ -2268,7 +2268,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Police service beyond assigned post when otherwise directed",
     "difficulty": "Expert",
-    "prompt": "Officer Aisha Grant is assigned to a foot post but is directed by a supervisor to render police service outside the immediate post. During that assignment, she provides police service in a neighboring command. Which statement correctly describes her duty and the separate reporting requirement?",
+    "prompt": "Officer Aisha Grant is directed by a supervisor to assist outside her immediate post and later renders police service in a neighboring command. Her home-command desk officer already knows where she was assigned. Which separate reporting obligation remains after service in the other command?",
     "choices": [
       "She may render service outside the exact post only during an emergency and must report only to her home-command desk officer.",
       "She must refuse any direction outside the assigned post unless the neighboring command's CO approves it in advance.",
@@ -2285,7 +2285,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraphs 9 and 14."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx011-1",
@@ -2293,7 +2293,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Everyday routines of people connected to assigned post",
     "difficulty": "Expert",
-    "prompt": "A Sergeant asks an officer assigned to a commercial and residential post how the officer develops familiarity with the area. The officer says the only relevant information is the names of people previously arrested. What does PG 202-01 expect the officer to learn?",
+    "prompt": "A Sergeant asks Officer Aisha Grant how she prepares to recognize unusual activity in a mixed residential and commercial sector. Grant says she focuses exclusively on people previously arrested in the area. What broader familiarity does the officer's assignment require?",
     "choices": [
       "Only the names of people previously arrested in the sector.",
       "Everyday routines of people residing, doing business, or frequenting the post or sector.",
@@ -2310,7 +2310,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 10."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx011-2",
@@ -2318,7 +2318,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Community familiarity without political profiling",
     "difficulty": "Expert",
-    "prompt": "An officer assigned to a mixed-use sector begins compiling a list of residents' political views and private associations, believing this satisfies the requirement to know the neighborhood. Which approach is consistent with PG 202-01?",
+    "prompt": "Officer Marcus Lee is assigned to a mixed-use sector. He interprets the requirement to know the everyday routine of the area as permission to compile residents' political beliefs and private associations. Which approach properly fulfills the post-familiarity duty without turning it into unrelated profiling?",
     "choices": [
       "Collect political affiliations of all people who regularly visit the sector.",
       "Learn only the routines of people with prior arrests or outstanding warrants.",
@@ -2335,15 +2335,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 10."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx012-1",
     "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Suspicious conditions, post awareness and crime hazards",
-    "difficulty": "Hard",
-    "prompt": "While assigned to a commercial strip, Officer Marcus Lee notices an individual repeatedly testing locked storefront doors, a damaged access gate, and a location repeatedly used to conceal stolen property. No radio assignment has been received. Which approach is consistent with PG 202-01?",
+    "difficulty": "Expert",
+    "prompt": "While assigned to a commercial strip, Officer Marcus Lee notices a person repeatedly testing locked storefront doors, a damaged access gate, and a location associated with concealment of stolen property. No radio assignment or confirmed crime exists. What should Lee do under the assigned-post responsibilities?",
     "choices": [
       "Wait for a complaint or radio run before taking action because the officer's responsibilities begin only after a reported crime.",
       "Investigate the suspicious conditions and circumstances on the post, remain aware of conditions requiring police attention, and give attention to crime hazards; the absence of a radio run does not eliminate these duties.",
@@ -2360,7 +2360,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten from official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraphs 6, 11, and 12."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx012-2",
@@ -2368,7 +2368,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Investigation of suspicious conditions before a crime is confirmed",
     "difficulty": "Expert",
-    "prompt": "Officer Marcus Lee sees an individual repeatedly testing locked storefront doors and notices a damaged access gate. No complaint has been made and no radio run has been assigned. What does PG 202-01 require?",
+    "prompt": "Officer Priya Shah observes a person repeatedly testing locked storefront doors and a damaged access gate. A coworker says the officer should take no action until a complainant reports an actual crime. Which duty applies before a crime is confirmed?",
     "choices": [
       "Investigate suspicious conditions and circumstances on the post; a completed crime report or radio assignment is not a prerequisite.",
       "Wait until a completed crime is confirmed and a complaint number is issued.",
@@ -2385,7 +2385,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 11."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx013-1",
@@ -2393,7 +2393,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Dispatch updates and cross-command reporting",
     "difficulty": "Expert",
-    "prompt": "Officer Sofia Alvarez is dispatched by the telephone switchboard operator to an assignment. While handling it, she renders additional police service in a neighboring command and observes a separate unusual occurrence requiring immediate attention. Which reporting combination is required by PG 202-01?",
+    "prompt": "Officer Sofia Alvarez is dispatched by the telephone switchboard operator to an assignment. While handling it, she renders police service in a neighboring command and then observes a separate unusual occurrence requiring immediate attention. Which combined reporting duties apply?",
     "choices": [
       "Notify only the telephone switchboard operator of all three matters because that operator dispatched the original assignment.",
       "Report the dispatched assignment to her own desk officer, the neighboring-command service to her patrol supervisor, and the unusual occurrence to the platoon commander alone.",
@@ -2410,7 +2410,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten from official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraphs 7, 13, 14, and 16."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx013-2",
@@ -2418,7 +2418,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Switchboard-dispatched assignment: service updates",
     "difficulty": "Expert",
-    "prompt": "Officer Sofia Alvarez is dispatched by the telephone switchboard operator to an assignment. While handling it, the officer renders additional police service and updates the officer's Activity Log, but never tells the switchboard operator what services were rendered. What does PG 202-01 require?",
+    "prompt": "Officer Sofia Alvarez receives an assignment from the telephone switchboard operator, renders the requested police service, and records the outcome in her Activity Log. She never updates the switchboard operator. Which additional communication is required?",
     "choices": [
       "Report only to the desk officer at the end of tour because the Activity Log is complete.",
       "Notify the patrol supervisor only if an arrest is made.",
@@ -2435,7 +2435,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 13."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx014-1",
@@ -2443,7 +2443,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Cross-command police service: receiving command's desk officer",
     "difficulty": "Expert",
-    "prompt": "Officer Daniel Brooks is assigned to one precinct but assists another command with a police matter. After completing the service, he reports only to the desk officer of his home command. Which additional report does PG 202-01 require?",
+    "prompt": "Officer Daniel Brooks, assigned to Precinct A, assists with a police matter in Precinct B. He reports his activity to his home-command desk officer but does not contact the desk officer in Precinct B. Which additional report is required?",
     "choices": [
       "Report the police services rendered to the desk officer of the command where the service was rendered.",
       "Report only to the patrol supervisor of the home command.",
@@ -2460,15 +2460,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 14."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx014-2",
     "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Cross-command reporting when officer assists another precinct",
-    "difficulty": "Hard",
-    "prompt": "An officer from Precinct A renders police service in Precinct B while responding to a supervisor's direction. The officer's own desk officer already knows the officer was sent to Precinct B. Which additional action is required by PG 202-01?",
+    "difficulty": "Expert",
+    "prompt": "Officer from Precinct A renders police service in Precinct B after a supervisor directs the assistance. The home-command desk officer already knows the officer was sent there, and the receiving command's supervisor observed the service. What must the officer still do under the reporting rule?",
     "choices": [
       "Notify only the precinct CO of Precinct A.",
       "Notify the telephone switchboard operator of Precinct A and no one in Precinct B.",
@@ -2485,7 +2485,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 14."
+    "reviewNote": "Scenario wording strengthened and checked against current PG 202-01, effective 10/24/25, R.O. 107. Source text: https://finestcommand.com/manual/procedures/202-01 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx015-1",
