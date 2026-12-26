@@ -6527,7 +6527,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=226",
     "topic": "Desk officer arrest-processing supervision",
     "difficulty": "Expert",
-    "prompt": "The arresting officer submits the completed On Line Booking System Arrest Worksheet. The prisoner has apparent difficulty communicating in English, but no further investigation is planned. The officer left the interpreter caption blank because no interview is anticipated. What must be corrected?",
+    "prompt": "The arresting officer submits the completed On Line Booking System Arrest Worksheet to the desk officer. The desk officer proposes forwarding it directly to the District Attorney without independently checking the captions or returning any deficiencies to the arresting officer. What must the desk officer do?",
     "choices": [
       "Forward it directly to the District Attorney without review.",
       "Destroy it after the arrest number is generated.",
@@ -6537,10 +6537,10 @@
     "correct": 3,
     "explanation": "Desk officer step 16 requires the desk officer to ensure the arresting officer notified the Borough Court Section supervisor concerned of all arrest numbers associated with the individual(s) in custody, if additional arrest numbers are generated. The desk officer has a verification duty; a Command Log entry alone does not satisfy it.",
     "why": [
-      "Correct. It states the desk officer's verification responsibility, the specified recipient, and the requirement to cover all associated numbers.",
-      "Incorrect. The procedure identifies the Borough Court Section supervisor, not the Operations Coordinator, and requires all associated numbers.",
-      "Incorrect. The notification is part of processing and is not deferred until the prisoner reaches court.",
-      "Incorrect. A Command Log entry does not replace ensuring that the Borough Court Section supervisor was notified."
+      "Incorrect. The arrest worksheet must be reviewed at the command before it is forwarded for subsequent processing.",
+      "Incorrect. The procedure does not authorize destroying the worksheet after an arrest number is generated.",
+      "Incorrect. The prisoner's signature does not replace the desk officer's review and certification responsibilities.",
+      "Correct. The desk officer must review the worksheet for completeness and accuracy, sign it, and return it to the arresting officer."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 208-15, effective 10/27/25, R.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
@@ -6609,10 +6609,10 @@
     "correct": 0,
     "explanation": "Desk officer step 17 requires notification to the Borough Court Section supervisor concerned when generation of the arrest number is delayed beyond two hours from the time of arrest. The trigger is the elapsed time from arrest, and the desk officer is assigned to make the notification.",
     "why": [
-      "Incorrect. The procedure does not defer notification until tour end or identify the CO as the sole recipient.",
-      "Incorrect. The threshold is beyond two hours, not four, and the specified recipient is the Borough Court Section supervisor.",
-      "Incorrect. Communications is not the recipient identified in step 17.",
-      "Correct. It states the exact threshold, recipient, and responsible role."
+      "Correct. The arresting officer must notify the Borough Court Section supervisor concerned of all arrest numbers associated with the individual.",
+      "Incorrect. Notifying only the Operations Coordinator, and providing only the first number, does not satisfy the required notification.",
+      "Incorrect. The required notification is not deferred until the prisoner reaches court.",
+      "Incorrect. A Command Log entry does not replace notifying the Borough Court Section supervisor of all associated arrest numbers."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 208-15, effective 10/27/25, R.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
@@ -6633,10 +6633,10 @@
     "correct": 3,
     "explanation": "Step 17 sets the notification trigger at a delay beyond two hours from the time of arrest and identifies the Borough Court Section supervisor concerned as the recipient. At 90 minutes, the stated threshold has not yet been crossed.",
     "why": [
-      "Correct. It identifies both the precise 'beyond two hours' threshold and the designated recipient.",
-      "Incorrect. The procedure does not set a one-hour notification threshold.",
-      "Incorrect. The procedure specifies beyond two hours, not three hours.",
-      "Incorrect. The recipient is the Borough Court Section supervisor concerned, not the communications dispatcher."
+      "Incorrect. The procedure does not identify the commanding officer as the required recipient for this delay notification.",
+      "Incorrect. The procedure does not provide a four-hour threshold or designate the Operations Coordinator as the recipient.",
+      "Incorrect. The Communications dispatcher is not the specified recipient for this arrest-number delay.",
+      "Correct. When arrest-number generation is delayed beyond two hours from the time of arrest, the Borough Court Section supervisor concerned must be notified."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 208-15, effective 10/27/25, R.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
@@ -7833,10 +7833,10 @@
     "correct": 3,
     "explanation": "The incorrect statement changes the desk officer to whom an officer must report police service rendered in another command.",
     "why": [
-      "Incorrect selection. This is the incorrectly stated duty. Paragraph 14 directs the member to report police services rendered in another command to the desk officer of that command, not the member’s own command.",
-      "This statement is correct under paragraph 6.",
-      "This statement is correct under paragraph 8.",
-      "This statement is incorrect because paragraph 14 names the desk officer of the other command where the service was rendered."
+      "Incorrect. A member must be aware of and inspect the assigned post or sector for conditions requiring police attention.",
+      "Incorrect. An unusual crime, occurrence, or condition requiring immediate attention must be reported immediately to the patrol supervisor and platoon commander.",
+      "Incorrect. A condition not requiring immediate attention is reported to the telephone switchboard operator.",
+      "Correct. This is the incorrect statement: police service rendered in another command is reported to the desk officer of the command where that service occurred, not only to the member's own command."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
@@ -14895,10 +14895,10 @@
     "correct": 3,
     "explanation": "AG 324-01 requires separate selection for these groups and says the 12% limitation will be maintained, if possible.",
     "why": [
-      "Correct. The specified command staff and special-tour members make vacation selections separately from other uniformed command members, while the 12% limitation is maintained if possible.",
-      "Incorrect. The procedure calls for separate selection rather than combining these members into the same seniority list as all other uniformed members.",
-      "Incorrect. The 12% limitation is still to be maintained if possible; separate selection does not remove it in every circumstance.",
-      "Incorrect. The procedure does not require these members to wait until all patrol officers finish; it directs a separate selection process."
+      "Incorrect. These command staff and special-tour members do not select vacation together with all other command members under one combined list.",
+      "Incorrect. The procedure does not require them to wait until all patrol officers complete their selections; they select separately.",
+      "Incorrect. The 12% limitation is still to be maintained if possible; separate selection does not eliminate it in every circumstance.",
+      "Correct. The designated command staff and special-tour members make vacation selections separately from other uniformed command members, while maintaining the 12% limitation if possible."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 324-01, effective 10/20/25, R.O. 104. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
@@ -15928,9 +15928,9 @@
     "explanation": "PG 213-20 requires direct command transfer, full debrief, and radio documentation through Communications Division.",
     "why": [
       "Incorrect. A text message alone does not provide the direct transfer, substantive briefing, or required radio documentation.",
-      "Correct. The procedure requires a direct transfer, a full debrief covering conditions and deployment decisions, and documentation by radio transmission through Communications Division.",
-      "Incorrect. A change in borough does not eliminate the transfer/debrief requirements when incident command changes; continuity of the borough commander's duty is not a substitute.",
-      "Incorrect. The outgoing commander does not retain command until the event ends when command is being transferred to an incoming incident commander."
+      "Incorrect. A change in borough does not eliminate the transfer and debrief requirements when incident command changes.",
+      "Correct. The outgoing and incoming incident commanders must conduct a direct transfer with a full debrief, including conditions and deployment decisions, and document the transfer by radio transmission through Communications Division.",
+      "Incorrect. The outgoing commander does not retain command until the activity ends once a proper transfer is made."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
@@ -15975,8 +15975,8 @@
     "correct": 0,
     "explanation": "PG 213-20 limits assignment of Community Affairs members to patrol or enforcement functions to exceptional circumstances.",
     "why": [
-      "Incorrect. The incident commander's request alone does not override the restriction on assigning Community Affairs personnel to patrol or enforcement functions.",
-      "Correct. PG 213-20 permits such an assignment only in exceptional circumstances during a First Amendment activity.",
+      "Correct. Community Affairs personnel assigned to a First Amendment activity may be assigned to patrol or enforcement functions only in exceptional circumstances.",
+      "Incorrect. The incident commander's request alone does not override the restriction.",
       "Incorrect. The procedure's exception is based on exceptional circumstances, not solely on whether the activity has been declared unlawful.",
       "Incorrect. A routine staffing shortage does not automatically constitute the exceptional circumstance required by the procedure."
     ],
@@ -16359,10 +16359,10 @@
     "correct": 0,
     "explanation": "PG 217-01 lists any City-involved collision among circumstances that disqualify property-damage-only classification.",
     "why": [
-      "Incorrect. The general rule is to notify the District Attorney's Office; a direct notification to the Police Commissioner is not the ordinary route for this report.",
-      "Correct. PG 217-01 directs the member to notify the District Attorney's Office of the unusual occurrence report as required by the procedure.",
-      "Incorrect. The CCRB is not the designated recipient of the unusual occurrence report under this provision.",
-      "Incorrect. The Property Clerk Division handles property, not the District Attorney notification for the unusual occurrence."
+      "Correct. Any collision involving a City vehicle is disqualified from property-damage-only classification and requires a Police Crash Report.",
+      "Incorrect. City vehicles are not exempt from the Police Crash Report requirement when the collision is otherwise minor.",
+      "Incorrect. The motorists' agreement does not override the mandatory disqualifiers.",
+      "Incorrect. The disqualifier applies to any City-involved vehicle collision; it is not limited to a City vehicle privately owned by a member."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Scenario strengthened for procedural application and checked against PG 217-01, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
@@ -16383,10 +16383,10 @@
     "correct": 1,
     "explanation": "PG 217-01 directs the first cone to be placed at least 200 feet away on high-speed highways, bridges, and similar locations.",
     "why": [
-      "Incorrect. The report is not sent only to the desk officer; the procedure requires notification to the District Attorney's Office and the specified report routing.",
-      "Incorrect. The Command Discipline Review Panel has no role in receiving or reviewing this unusual occurrence report.",
-      "Correct. The report is forwarded through the required command channels, including the Chief of Department and Chief of Detectives, as specified by PG 217-01.",
-      "Incorrect. The Medical Division does not replace the required command-level report routing."
+      "Incorrect. Ten feet is not sufficient advance warning on a high-speed highway, bridge, or similar location.",
+      "Correct. When available, the first cone is placed at least 200 feet from the collision on high-speed highways, bridges, and similar locations.",
+      "Incorrect. The procedure specifies a minimum of 200 feet in the described setting, not a universal 50-foot distance.",
+      "Incorrect. The member should establish the warning area when necessary; arrival of a supervisor is not a prerequisite."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Scenario strengthened for procedural application and checked against PG 217-01, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
@@ -16431,10 +16431,10 @@
     "correct": 3,
     "explanation": "PG 217-01 directs the member to provide code 10-99T3 - Referred to DMV, then resume patrol or assignment.",
     "why": [
-      "Correct. The member must report the unusual occurrence immediately through the required supervisory notification process; an end-of-tour entry alone is insufficient.",
-      "Incorrect. The procedure does not permit deferring immediate notification until the next roll call.",
-      "Incorrect. A Command Log entry supplements but does not replace the required immediate notification.",
-      "Incorrect. The procedure does not assign this initial reporting duty to the desk officer alone."
+      "Incorrect. 10-97S is not the radio code for a property-damage-only collision referred to DMV.",
+      "Incorrect. 10-13 is an emergency assistance code, not the collision disposition code.",
+      "Incorrect. 10-85 relates to prisoner transport, not a property-damage-only collision.",
+      "Correct. The member transmits 10-99T3, 'Referred to DMV,' and resumes patrol or the assigned duty."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Scenario strengthened for procedural application and checked against PG 217-01, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
@@ -16455,10 +16455,10 @@
     "correct": 0,
     "explanation": "PG 217-01 requires MV104S when a qualifying vehicle is involved and a listed severity condition occurs, including immediate medical-treatment transport.",
     "why": [
-      "Incorrect. The procedure does not limit the report to events involving a uniformed member; the specified unusual occurrence reporting rules apply based on the incident.",
-      "Correct. PG 217-01 requires the designated unusual occurrence reporting and notification even when the incident does not involve a uniformed member, if the procedure's trigger is met.",
-      "Incorrect. The procedure does not make the requirement dependent on a media inquiry.",
-      "Incorrect. The report is not replaced by a routine Activity Log entry."
+      "Correct. A Truck and Bus Supplemental Police Crash Report (MV104S) is required when a qualifying vehicle is involved and a condition of severity occurs, including a person transported for immediate medical treatment.",
+      "Incorrect. A Property Clerk Invoice Worksheet is unrelated to the supplemental collision report requirement.",
+      "Incorrect. An Omniform Complaint Revision is not a substitute for the required Truck and Bus Supplemental Police Crash Report.",
+      "Incorrect. A child-removal notice is unrelated to qualifying-vehicle collision reporting."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Scenario strengthened for procedural application and checked against PG 217-01, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
