@@ -9140,7 +9140,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=16",
     "topic": "Community affairs",
     "difficulty": "Expert",
-    "prompt": "A large demonstration and an unusual community event are planned. The Community Affairs Officer learns of both but believes only the event organizer and patrol supervisor need to be informed. Which command and borough notifications are required?",
+    "prompt": "A large demonstration and an unusual community event are planned. The Community Affairs Officer learns of both and must determine whether either could contribute to tension between community groups. What investigative responsibility applies to the officer?",
     "choices": [
       "Refer all such conditions to the vehicle maintenance unit.",
       "Wait until an arrest occurs before notifying anyone.",
@@ -14333,7 +14333,7 @@
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Property - general",
     "difficulty": "Expert",
-    "prompt": "Property is seized for investigation and a COMPLAINT REPORT has been prepared, but no ONLINE BOOKING SYSTEM ARREST WORKSHEET has been prepared. The member is deciding between the investigatory and DNA-investigatory categories. Which definition applies?",
+    "prompt": "Property is seized for investigation and a COMPLAINT REPORT has been prepared, but no ONLINE BOOKING SYSTEM ARREST WORKSHEET has been prepared. Which property category applies to this non-arrest investigatory seizure?",
     "choices": [
       "Arrest Evidence.",
       "Investigatory.",
