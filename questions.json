@@ -201,7 +201,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=446",
     "topic": "First Amendment activity: neutrality and protected expression",
     "difficulty": "Expert",
-    "prompt": "A Sergeant is briefing a detail assigned to a peaceful, lawful demonstration. One officer says the detail's objective is to prevent criticism of government officials; another says members should remain neutral, maintain the peace, and avoid intruding on lawful expression or association. Which direction matches PG 213-20?",
+    "prompt": "During a peaceful demonstration, one officer proposes identifying organizers for enforcement attention because they are criticizing elected officials. Another officer says the detail must remain neutral, protect lawful expression and association, and maintain the peace. As the Sergeant responsible for the detail, which direction is most consistent with the Department's governing approach?",
     "choices": [
       "Prevent criticism of public officials by directing demonstrators to stop speaking.",
       "Treat any gathering that causes traffic disruption as unlawful and disperse it immediately.",
@@ -216,7 +216,7 @@
       "Correct. It states the procedure's core balance: neutrality, peacekeeping, and respect for protected expression and association.",
       "Incorrect. The procedure does not authorize blanket collection of participants' political views; such investigations are separately restricted under PG 212-72."
     ],
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 1, Scope.",
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative).",
     "reviewStatus": "source-reviewed"
   },
   {
@@ -225,7 +225,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=446",
     "topic": "De-escalation: stabilization, threat reduction, and voluntary compliance",
     "difficulty": "Expert",
-    "prompt": "During a tense interaction at a First Amendment activity, a subject is becoming agitated but has not yet attacked anyone. A Sergeant directs an officer to use tactical communication and request additional resources if needed. What is the procedural purpose of these actions under PG 213-20?",
+    "prompt": "At a demonstration, a participant is shouting and moving toward a police line but has not assaulted anyone or created an immediate need for force. The supervisor directs the officer to use tactical communication, request a supervisor or appropriate resources, and seek voluntary compliance when safe. What is the procedural objective of this direction?",
     "choices": [
       "Stabilize the situation and reduce the immediacy of the threat so more time, options, and resources become available, with voluntary compliance sought when appropriate and consistent with safety.",
       "Delay all police action until the subject commits an assault.",
@@ -240,7 +240,7 @@
       "Incorrect. A protest liaison supports communication with group leaders; the liaison does not replace incident command or become the sole negotiator for every subject.",
       "Incorrect. De-escalation seeks to reduce or eliminate the need for force; it does not prescribe force as the initial response."
     ],
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 1, definition of De-escalation.",
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative).",
     "reviewStatus": "source-reviewed"
   },
   {
@@ -249,7 +249,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=452",
     "topic": "Arrestee handcuff checks during transport and after arrival",
     "difficulty": "Expert",
-    "prompt": "An officer arrests a person during a First Amendment activity and uses handcuffs. The officer checks the fit before placing the arrestee in the transport van but does not check again after exiting the van or after arrival at the arrest-processing location. What does PG 213-20 require?",
+    "prompt": "An officer arrests a participant during a demonstration and checks the handcuffs before the prisoner enters the transport van. The officer then fails to recheck them after the van ride or during subsequent processing. The desk supervisor says the initial check was sufficient because the restraints were not changed. What must the Sergeant require?",
     "choices": [
       "Check only before entering the van; the initial check is sufficient for the entire transport.",
       "Check only if the arrestee complains of wrist pain.",
@@ -264,7 +264,7 @@
       "Incorrect. The procedure expressly includes checks both upon entering and exiting the van, followed by regular checks after arrival.",
       "Correct. It includes all three required checkpoints and the continuing checks after arrival."
     ],
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 7, Additional Data, handcuff checks.",
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative).",
     "reviewStatus": "source-reviewed"
   },
   {
@@ -1025,7 +1025,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=446",
     "topic": "Scheduled First Amendment activity: initial notifications",
     "difficulty": "Expert",
-    "prompt": "A uniformed member learns that a First Amendment activity is scheduled in the precinct. The member notifies the precinct commanding officer but assumes the CO will handle all other notifications. Which additional notification is directly assigned to the uniformed member by PG 213-20?",
+    "prompt": "A uniformed officer learns that organizers have scheduled a demonstration in the precinct. The officer immediately informs the precinct CO but assumes the CO's notification automatically satisfies every initial reporting duty assigned to the discovering member. Which additional notification must that member personally make?",
     "choices": [
       "Notify only the Operations Unit after the activity begins.",
       "Notify the Citywide Event Planning and Coordination Section.",
@@ -1041,7 +1041,7 @@
       "Incorrect. The uniformed member's direct notification is to the Citywide Event Planning and Coordination Section and precinct CO; the senior executive is part of later coordination."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 2, steps 1-2."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pg21320-05",
@@ -1168,8 +1168,8 @@
     "source": "PG 213-20 · effective 10/03/25 · R.O. 95",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=448",
     "topic": "Incident commander: advance arrival and assumption of command",
-    "difficulty": "Hard",
-    "prompt": "A scheduled demonstration is expected to begin at 1400 hours. The designated incident commander plans to arrive at 1400 and allow the patrol supervisor to manage police operations until then. What does PG 213-20 require of the incident commander?",
+    "difficulty": "Expert",
+    "prompt": "A demonstration is scheduled to begin at 1400 hours. The designated incident commander plans to arrive at the scheduled start, relying on the patrol supervisor to manage the initial deployment and crowd conditions. Which action is required of the incident commander before the event begins?",
     "choices": [
       "Arrive at the scheduled start time and assume command only if an arrest occurs.",
       "Remain at the command and direct the event remotely until the demonstration ends.",
@@ -1185,7 +1185,7 @@
       "Incorrect. The after-action report is a separate requirement when required and does not delay the incident commander's arrival."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 3, step 11."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pg21320-11",
@@ -1193,7 +1193,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=449",
     "topic": "Barrier plan: public access, exit, return, and police safety lanes",
     "difficulty": "Expert",
-    "prompt": "The incident commander develops a barrier plan for a scheduled demonstration. The proposed configuration provides police safety lanes but blocks all exits and prevents participants from leaving and returning, even where crowd conditions permit. What correction is required under PG 213-20?",
+    "prompt": "The proposed barrier plan for a scheduled demonstration creates police safety lanes but also traps attendees inside the event area and prevents people from leaving or returning even when conditions would safely permit it. Which correction must the incident commander make when finalizing the plan?",
     "choices": [
       "Preserve orderly movement and police safety lanes without unreasonably restricting access or participation; allow attendees to leave at any time and, when circumstances permit, leave and return through sufficient openings.",
       "Close all exits until the incident commander declares the event over, because safety lanes take priority over participant access.",
@@ -1209,7 +1209,7 @@
       "Incorrect. The procedure contemplates barriers when necessary to ensure orderly movement and police access; it does not require removing all barriers."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 4, step 13(a) and note."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pg21320-12",
@@ -1217,7 +1217,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=449",
     "topic": "Incident commander: personnel accountability and briefing",
     "difficulty": "Expert",
-    "prompt": "A scheduled activity draws personnel from several commands. The incident commander receives the deployment list but does not ensure supervisors account for the responding members and gives no briefing on balancing expression rights with public safety. Which duties must be completed under PG 213-20?",
+    "prompt": "Personnel from several commands are assigned to a scheduled demonstration. The incident commander has a deployment list but does not require supervisors to account for their members and gives no briefing about protecting expression while maintaining public safety. Which combined responsibilities remain outstanding?",
     "choices": [
       "Use CPR System Roll Call as the only event roster and leave briefing to the patrol borough commander.",
       "Have each member sign the Command Log and instruct supervisors to prioritize arrests over participant rights.",
@@ -1233,7 +1233,7 @@
       "Correct. It states the designated roster form and the content of the required member instruction."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 4, steps 14-15(a)."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pg21320-13",
@@ -1241,7 +1241,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=449",
     "topic": "Incident commander: tiered response compliance and protest-liaison deployment",
     "difficulty": "Expert",
-    "prompt": "A scheduled First Amendment activity will require uniformed members assigned to vehicular and pedestrian traffic duty. The incident commander has prepared the action plan but has not arranged for a protest liaison and has not reviewed the tiered-response procedure. What does PG 213-20 require?",
+    "prompt": "A scheduled demonstration requires uniformed officers to perform both pedestrian and vehicular traffic duties. The incident commander has prepared the action plan and reviewed the tiered-response framework but has not arranged a protest liaison. What additional requirement applies?",
     "choices": [
       "Use the older staging-distance rule as the only required action; no protest liaison is needed for traffic assignments.",
       "Comply with PG 213-21 and ensure protest liaisons are deployed when uniformed members are assigned to vehicular and/or pedestrian traffic duty.",
@@ -1257,7 +1257,7 @@
       "Incorrect. Tiered-response compliance and liaison deployment are part of scheduled-event planning and are not delayed until the event becomes unlawful."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 4, step 16 and note."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pg21320-14",
@@ -1265,7 +1265,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=450",
     "topic": "Spontaneous activity: first member notification and response sequence",
     "difficulty": "Expert",
-    "prompt": "Officer Nia Patel encounters a spontaneous First Amendment activity while on patrol. The officer immediately calls the desk officer and waits for instructions before taking any action at the scene. Which sequence does PG 213-20 assign to the first uniformed member who becomes aware of the activity?",
+    "prompt": "Officer Nia Patel encounters an unannounced demonstration while on patrol. She contacts the desk officer and waits at a distance for further instructions, without notifying her patrol supervisor or taking appropriate action at the scene. Which sequence should she have followed as the first member aware of the spontaneous activity?",
     "choices": [
       "Notify only the precinct CO and remain at the command until an incident commander is assigned.",
       "Immediately assume full incident command and remain in command until the Chief of Patrol arrives.",
@@ -1281,7 +1281,7 @@
       "Incorrect. The initial member notifies the patrol supervisor and Communications Section; the Operations Unit is notified through the desk officer's later relay."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 5, steps 23-25."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pg21320-15",
@@ -1289,7 +1289,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=450",
     "topic": "Tier One incident commander and escalation continuity",
     "difficulty": "Expert",
-    "prompt": "A First Amendment activity is not expected to escalate beyond Tier One, so a uniformed Sergeant is designated incident commander. The activity later escalates beyond Tier One before a higher-ranking supervisor arrives. What does PG 213-20 direct?",
+    "prompt": "A demonstration is initially assessed as unlikely to exceed Tier One, and a Sergeant is designated incident commander. Conditions later escalate beyond Tier One while the Sergeant remains the highest-ranking supervisor on scene. What is the Sergeant's status until a higher-ranking individual arrives?",
     "choices": [
       "The Sergeant remains incident commander until a higher-ranking individual arrives.",
       "The Sergeant automatically relinquishes command when the activity exceeds Tier One, even if no higher-ranking supervisor is present.",
@@ -1305,7 +1305,7 @@
       "Incorrect. The protest liaison's role is communication with activity leaders; it does not replace incident command."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 2, Tier One incident-command note."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pg21320-16",
@@ -1313,7 +1313,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=450",
     "topic": "Patrol supervisor command at spontaneous activity",
     "difficulty": "Expert",
-    "prompt": "A patrol supervisor arrives at a spontaneous First Amendment activity after the first responding member has notified Communications and requested resources. A higher-ranking supervisor has not yet arrived. Who commands police operations, and until when?",
+    "prompt": "A spontaneous demonstration is reported to a patrol supervisor. The supervisor arrives before any higher authority and is asked whether command remains with the first responding officer or transfers immediately to the desk officer. Who must direct police operations at the scene, and for how long?",
     "choices": [
       "The first responding officer retains command until the activity ends.",
       "The desk officer commands operations by radio until the precinct CO arrives.",
@@ -1329,7 +1329,7 @@
       "Correct. It identifies the patrol supervisor as the command authority and the relief condition."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 5, step 26."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pg21320-17",
@@ -1337,7 +1337,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=450",
     "topic": "Patrol supervisor: information relayed to desk officer",
     "difficulty": "Expert",
-    "prompt": "A patrol supervisor takes command at a spontaneous First Amendment activity. The desk officer asks only for the location and estimated crowd size. Which additional information must the supervisor provide under PG 213-20?",
+    "prompt": "After assuming command at a spontaneous demonstration, the patrol supervisor tells the desk officer only the location and approximate number of participants. The desk officer must relay the operational picture to command personnel. Which additional information should the patrol supervisor provide?",
     "choices": [
       "Only the names of persons arrested and the number of summonses issued.",
       "Activity type and purpose, group size and demeanor, planned routes, and other pertinent information, in addition to the location.",
@@ -1353,7 +1353,7 @@
       "Incorrect. Step 27 separately identifies activity type, purpose, group size and demeanor, and planned routes."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 5, step 27(a)-(f)."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pg21320-18",
@@ -1361,7 +1361,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=451",
     "topic": "After-hours contact for scheduled First Amendment activity",
     "difficulty": "Expert",
-    "prompt": "A scheduled First Amendment activity is reported at 2200 hours, outside the operating hours of the Citywide Event Planning and Coordination Section. The desk officer proposes waiting until the next business day to notify that section. What does PG 213-20 require?",
+    "prompt": "A precinct learns at 2200 hours that a demonstration is scheduled for the following morning. The Citywide Event Planning and Coordination Section is outside its stated weekday operating hours. Which unit is the proper after-hours point of contact rather than delaying notification until the section reopens?",
     "choices": [
       "Notify the precinct operations coordinator and wait for the Citywide Section to reopen.",
       "Notify the Criminal Intelligence Section only; no after-hours event contact is specified.",
@@ -1377,7 +1377,7 @@
       "Incorrect. The procedure requires notification when the scheduled activity becomes known, not only after it begins."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 6, Additional Data."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pg21320-19",
@@ -1385,7 +1385,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=451",
     "topic": "Primary duty and de-escalation priority",
     "difficulty": "Expert",
-    "prompt": "Tensions rise during a lawful First Amendment activity. A Sergeant directs members to prioritize de-escalation whenever possible, consistent with personal safety. One officer argues that the primary duty is to make arrests and clear the street. What does PG 213-20 identify as the primary duty of all members?",
+    "prompt": "As tensions rise at a demonstration, one officer argues that the Department's first priority should be clearing the street through arrests, even where de-escalation is feasible and personal safety permits. Which principle controls the Sergeant's response?",
     "choices": [
       "Protect human life; where appropriate and consistent with personal safety, prioritize de-escalation to reduce or eliminate the need for force.",
       "End the activity as quickly as possible, regardless of whether conduct is lawful.",
@@ -1401,7 +1401,7 @@
       "Incorrect. The procedure prioritizes feasible de-escalation and does not prescribe arrest as the default first action."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 6, Additional Data."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pg21320-20",
@@ -1409,7 +1409,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=451",
     "topic": "Community Affairs personnel: restriction on patrol/enforcement assignment",
     "difficulty": "Expert",
-    "prompt": "During a scheduled First Amendment activity, staffing becomes strained. The incident commander asks Community Affairs Bureau personnel assigned to the event to join patrol and enforcement teams. No exceptional circumstances are present. What does PG 213-20 require?",
+    "prompt": "During a demonstration, the incident commander is short staffed and proposes assigning Community Affairs personnel who were deployed to support the event to ordinary patrol and enforcement functions. No exceptional circumstances exist. Which restriction must the Sergeant bring to the commander's attention?",
     "choices": [
       "Assign them to enforcement whenever the incident commander requests additional personnel.",
       "Assign them to patrol only after the activity is declared unlawful.",
@@ -1425,7 +1425,7 @@
       "Correct. It preserves the express restriction and the narrow exceptional-circumstances exception."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 6, Additional Data."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pg21320-21",
@@ -1433,7 +1433,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=452",
     "topic": "BWC activation restrictions at demonstrations",
     "difficulty": "Expert",
-    "prompt": "A member assigned to a First Amendment activity activates BWC simply to record the crowd and identify participants. No action listed in PG 212-123, step 4, is occurring. What must the Sergeant direct?",
+    "prompt": "A member assigned to a demonstration activates a body-worn camera solely to record the crowd and identify attendees. No action listed in the applicable BWC procedure's activation exceptions is occurring. What instruction should the Sergeant give?",
     "choices": [
       "Keep BWC activated continuously from arrival until the activity ends.",
       "Activate BWC only after the incident commander gives verbal permission.",
@@ -1449,7 +1449,7 @@
       "Incorrect. Criticism of police is protected expression and is not itself one of the listed activation triggers."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 7, BWC reminder; cross-reference PG 212-123, step 4."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pg21320-22",
@@ -1457,7 +1457,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=452",
     "topic": "Cross-borough command transfer: direct debrief, radio documentation, and no-relief contingency",
     "difficulty": "Expert",
-    "prompt": "An incident commander leads a march that crosses into a contiguous borough. No relieving incident commander is available when the group enters the next borough. The outgoing commander plans to send an email summary and leave the group. What does PG 213-20 require?",
+    "prompt": "A march begins in one borough and crosses a bridge into a contiguous borough. The initial incident commander intends to send an email summary, leave the group, and let the next borough determine who assumes command. No relieving commander has yet been identified. What must occur before command is transferred, and what if no relief is available?",
     "choices": [
       "The initial commander remains with the group and notifies the Operations Unit; when a relieving commander is identified, command transfers directly with a full debrief, and the transfer is documented by radio transmission through Communications Division.",
       "The initial commander leaves after emailing the new borough commander; radio documentation is unnecessary if the event remains peaceful.",
@@ -1473,7 +1473,7 @@
       "Incorrect. The initial commander must notify the Operations Unit when no relief is available so it can facilitate identifying a relieving commander."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 7, Additional Data, cross-borough transfer."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pg20219-08",
@@ -6695,7 +6695,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=446",
     "topic": "First Amendment Activity Senior Executive and designee eligibility",
     "difficulty": "Expert",
-    "prompt": "A First Amendment Activity Senior Executive delegates a planning responsibility to a uniformed member holding the rank of captain. The captain has not received executive training in First Amendment Activity and is also proposed as incident commander for the same event. Which statement is correct under PG 213-20?",
+    "prompt": "A deputy-chief-level First Amendment Activity Senior Executive selects a captain to serve as the designated First Amendment Activity designee. The captain has not completed the required executive training and is also listed as the proposed incident commander for the same activity. Which statement correctly addresses both eligibility and the role conflict?",
     "choices": [
       "Any uniformed Sergeant may be designated if the precinct CO approves, and the designee may also command the event.",
       "A captain may serve as designee without executive training if the member is assigned to Community Affairs.",
@@ -6711,7 +6711,7 @@
       "Correct. It includes the rank threshold, reporting relationship, training prerequisite, and incompatibility with incident command for the same event."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 1, Definitions, First Amendment Activity Senior Executive and Designee."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx100-2",
@@ -6719,7 +6719,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=452",
     "topic": "Enforcement authority for unlawful conduct during First Amendment activity",
     "difficulty": "Expert",
-    "prompt": "During a lawful demonstration, one participant commits a specific unlawful act likely to cause public unrest. The incident commander says the First Amendment procedure prohibits any arrest until the entire gathering is dispersed. Which statement reflects PG 213-20?",
+    "prompt": "A demonstration is generally peaceful, but one participant commits an unlawful act likely to cause public unrest or prevent police from maintaining the peace. The incident commander announces that no enforcement action may occur because the event is protected by the First Amendment. Which statement correctly describes the Department's authority?",
     "choices": [
       "No enforcement action may be taken during a First Amendment activity unless the entire event is declared unlawful.",
       "The procedure does not limit members' authority to take appropriate enforcement action for unlawful acts, particularly when those acts are likely to cause public unrest or prevent police from maintaining the peace, consistent with Red Light/Green Light provisions.",
@@ -6735,7 +6735,7 @@
       "Incorrect. The procedure does not require case-by-case written District Attorney approval before enforcement action."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 7, Additional Data, enforcement authority."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx101-1",
@@ -6743,7 +6743,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=446",
     "topic": "Incident commander designation across command boundaries",
     "difficulty": "Expert",
-    "prompt": "A scheduled First Amendment activity is expected to affect two precinct commands within the same patrol borough. A precinct CO assumes that the CO of the precinct where the activity begins will automatically be incident commander. Which designation rule applies under PG 213-20?",
+    "prompt": "A demonstration is planned to move through two precinct commands within the same patrol borough. The CO of the precinct where the march begins claims automatic incident-command authority because the event starts within that command. Which command-level designation rule applies?",
     "choices": [
       "The CO of the precinct where the activity begins always remains incident commander.",
       "The highest-ranking officer physically present at the first location automatically becomes incident commander, regardless of command structure.",
@@ -6759,7 +6759,7 @@
       "Incorrect. The Chief of Patrol or designee is designated when an activity affects more than one patrol borough, not every single-precinct event."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 1, Definition of Incident Commander."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx101-2",
@@ -6767,7 +6767,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=448",
     "topic": "Protest liaison: rapport-building before, during, and after activity",
     "difficulty": "Expert",
-    "prompt": "A protest liaison contacts identifiable organizers before a scheduled activity but stops communicating once the event begins. The liaison believes the role is limited to pre-event intelligence collection. What does PG 213-20 require?",
+    "prompt": "A trained protest liaison makes contact with identifiable organizers before a demonstration but stops all outreach once the crowd assembles. The liaison says post-event contact is outside the assignment. Which expectation applies to the liaison's efforts?",
     "choices": [
       "Make attempts to contact and establish rapport with identifiable leaders before, during, and after the First Amendment activity, to foster cooperation and encourage intervention before activities become unlawful.",
       "Contact organizers only after an arrest has occurred and obtain statements for the complaint report.",
@@ -6783,7 +6783,7 @@
       "Incorrect. The liaison is assigned to communicate with activity leaders and participants, not remain at the command."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 3, step 10 and note."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx102-1",
@@ -6791,7 +6791,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=448",
     "topic": "Scheduled activity planning: required consultation group",
     "difficulty": "Expert",
-    "prompt": "The incident commander is preparing the action plan for a scheduled First Amendment activity. The commander consults the Citywide Event Planning and Coordination Section and Community Affairs Bureau but omits the First Amendment Activity Senior Executive, Legal Bureau, and borough commander or designee. Which consultation requirement applies under PG 213-20?",
+    "prompt": "Before a scheduled demonstration, the incident commander drafts an operational plan after speaking with the Citywide Event Planning and Coordination Section and Community Affairs Bureau. The commander omits consultation with Legal Bureau, the First Amendment Activity Senior Executive or designee, and the borough commander or designee. Which consultation requirement has not been satisfied?",
     "choices": [
       "Consult only the precinct CO and Operations Unit; the other consultations are optional.",
       "Consult the District Attorney's Office, Property Clerk, and Medical Division in every case.",
@@ -6807,7 +6807,7 @@
       "Correct. It lists each of the required consultation participants and preserves the sequence of considering information and preparing the plan."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 3, step 13."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx102-2",
@@ -6815,7 +6815,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=447",
     "topic": "Tier One incident command: designation and escalation",
     "difficulty": "Expert",
-    "prompt": "A scheduled activity is assessed as not expected to escalate beyond Tier One. A uniformed Sergeant is designated incident commander. The activity later escalates beyond Tier One, but no higher-ranking individual has arrived. Which statement is correct?",
+    "prompt": "A Sergeant is properly designated incident commander because the scheduled event is not expected to exceed Tier One. The event then escalates beyond Tier One, but no higher-ranking supervisor has reached the scene. Which statement correctly describes the Sergeant's continuing responsibility?",
     "choices": [
       "The Sergeant must immediately relinquish command to the first arriving police officer.",
       "The Sergeant remains incident commander until a higher-ranking individual arrives.",
@@ -6831,7 +6831,7 @@
       "Incorrect. The desk officer relays information and notifications; the note does not assign remote incident command to the desk officer."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 2, Tier One note."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx103-1",
@@ -6839,7 +6839,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=449",
     "topic": "Scheduled activity: responding members follow competent authority and incident commander",
     "difficulty": "Expert",
-    "prompt": "A member assigned to a scheduled First Amendment activity receives a deployment direction from competent authority but later receives a conflicting instruction from a different supervisor who is not the incident commander. Which operational rule does PG 213-20 establish?",
+    "prompt": "A member assigned to a scheduled demonstration receives a deployment direction from competent authority, then receives a conflicting operational instruction from a supervisor who is not the incident commander. Which direction governs the member's conduct at the event?",
     "choices": [
       "Follow whichever supervisor gives the most recent instruction, regardless of command role.",
       "Remain at the original post until the precinct CO personally arrives.",
@@ -6855,7 +6855,7 @@
       "Incorrect. Members are assigned and directed through competent authority and incident command, not by self-deployment."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 4, steps 17-18."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx103-2",
@@ -6863,7 +6863,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=450",
     "topic": "Spontaneous activity: patrol supervisor command and information relay",
     "difficulty": "Expert",
-    "prompt": "A spontaneous First Amendment activity develops. The first responding member notifies the patrol supervisor and Communications. The patrol supervisor arrives, takes command, and learns that the group has changed its route. What must the supervisor do with available operational information?",
+    "prompt": "At a spontaneous demonstration, the patrol supervisor assumes command and receives reports that the group has changed its route, its size has increased, and the crowd's demeanor has shifted. Which action best reflects the supervisor's reporting responsibility and need to keep command informed?",
     "choices": [
       "Notify the desk officer of the location, activity type and purpose, group size and demeanor, planned routes, and other pertinent information; retain command until relieved by higher authority.",
       "Notify only the Operations Unit and relinquish command when the route changes.",
@@ -6879,7 +6879,7 @@
       "Incorrect. The patrol supervisor has immediate command and notification responsibilities during the event, not merely an after-event reporting role."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 5, steps 26-27."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx104-1",
@@ -6887,7 +6887,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=451",
     "topic": "After-action reporting for First Amendment activities",
     "difficulty": "Expert",
-    "prompt": "A scheduled First Amendment activity concludes without major arrests or property damage. The incident commander assumes that an after-action report is never required unless the event becomes violent. Which statement matches PG 213-20?",
+    "prompt": "A scheduled demonstration concludes without violence, arrests, or property damage. The incident commander assumes that the absence of an adverse event automatically eliminates any after-action reporting obligation. What does the procedure actually require?",
     "choices": [
       "An after-action report is mandatory after every activity, regardless of whether the procedure requires it.",
       "The patrol supervisor prepares a Command Discipline Election Report after every scheduled event.",
@@ -6903,7 +6903,7 @@
       "Correct. It identifies the responsible role, exact form, and conditional 'when required' language."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 6, step 40."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx104-2",
@@ -6911,7 +6911,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=449",
     "topic": "Protest liaison deployment for traffic assignments",
     "difficulty": "Expert",
-    "prompt": "A scheduled First Amendment activity requires uniformed members to perform vehicular and pedestrian traffic duty. The incident commander has complied with the tiered-response procedure but has not assigned a protest liaison. What does the note following step 16 require?",
+    "prompt": "A scheduled demonstration requires uniformed members to control both pedestrian and vehicular traffic. The incident commander has assigned the traffic posts and complied with the tiered response, but has not deployed a trained protest liaison. Which requirement remains?",
     "choices": [
       "Deploy a protest liaison only if an arrest is planned.",
       "Deploy protest liaisons when uniformed members are assigned to vehicular and/or pedestrian traffic duty.",
@@ -6927,7 +6927,7 @@
       "Incorrect. The note applies based on traffic-duty assignments, not the number of boroughs affected."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 4, note following step 16."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx105-1",
@@ -6935,7 +6935,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=447",
     "topic": "Scheduled activity: commanding officer organizer outreach",
     "difficulty": "Expert",
-    "prompt": "The precinct CO receives notice of a scheduled First Amendment activity. The CO assumes the initial notification to the Citywide Event Planning and Coordination Section completes the command's outreach responsibilities. What additional action does PG 213-20 assign to the CO?",
+    "prompt": "The precinct CO receives notice of an upcoming demonstration. The CO believes that notifying the Citywide Event Planning and Coordination Section is sufficient and does not task anyone to contact organizers. What additional step is assigned to the CO when appropriate and not previously completed?",
     "choices": [
       "Direct the patrol supervisor to arrest organizers before the activity begins.",
       "Require the organizers to submit a permit before any contact is attempted.",
@@ -6951,7 +6951,7 @@
       "Incorrect. The outreach is part of scheduled-activity preparation and is not deferred until the event begins."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 2, step 3 and 3(a)."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx105-2",
@@ -6959,7 +6959,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=450",
     "topic": "Spontaneous activity: desk officer and Operations Unit notification chain",
     "difficulty": "Expert",
-    "prompt": "The patrol supervisor reports a spontaneous First Amendment activity to the desk officer. The desk officer notifies the CO and Operations Unit but omits overhead command. What must occur, and what downstream notification does the Operations Unit make?",
+    "prompt": "At a spontaneous demonstration, the patrol supervisor gives the desk officer the location, activity type, purpose, crowd size and demeanor, route, and other pertinent details. The desk officer notifies the CO and Operations Unit but omits overhead command. Which desk-officer notification and Operations Unit follow-up are required?",
     "choices": [
       "The desk officer notifies the CO, Operations Unit, and overhead command; the Operations Unit then notifies Community Affairs Bureau, Intelligence Division, Citywide Event Planning and Coordination Section, and the First Amendment Activity Senior Executive or designee.",
       "The desk officer notifies only the CO; the Operations Unit handles all remaining contacts including the desk officer's overhead command notification.",
@@ -6975,7 +6975,7 @@
       "Incorrect. Communications Section is notified by the first responding member under step 25; the desk officer has the separate step 28 relay chain."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 5, steps 28-29."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx106-1",
@@ -6983,7 +6983,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=449",
     "topic": "Unlawful activity during First Amendment event: tiered response and de-escalation",
     "difficulty": "Expert",
-    "prompt": "A member assigned to a scheduled First Amendment activity encounters a violent subject. The member proposes ignoring the incident because the gathering began lawfully. Which response is consistent with PG 213-20?",
+    "prompt": "During a scheduled demonstration, a participant begins violent conduct. An officer argues that enforcement should be deferred because the gathering began as a lawful exercise of First Amendment rights. Which response is consistent with the procedure's requirements concerning de-escalation and unlawful conduct?",
     "choices": [
       "Treat the entire gathering as unlawful and immediately disperse all participants.",
       "Ignore the subject's conduct until the incident commander gives a separate instruction to intervene.",
@@ -6999,7 +6999,7 @@
       "Correct. It combines the current cross-reference, constitutional/public-safety balance, feasible de-escalation, and ongoing awareness duties."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 4, steps 19-22."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pgx106-2",
@@ -7007,7 +7007,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=451",
     "topic": "First Amendment activity team assignments and supervision",
     "difficulty": "Expert",
-    "prompt": "The incident commander assigns members to several functions at a First Amendment activity. A Sergeant is asked to identify which team performs arrest tactics or summons activity and who supervises that team. Which description matches PG 213-20?",
+    "prompt": "At a demonstration, a Sergeant is asked to determine whether a particular enforcement or arrest team and its supervisor are specifically identified by this procedure. The Sergeant reviews the duties assigned to incident commanders, uniformed event personnel, and Community Affairs personnel. Which statement is supported by the procedure?",
     "choices": [
       "Traffic duty implements arrest tactics under the supervision of Community Affairs personnel.",
       "Enforcement duty implements appropriate arrest tactics or summons activity under the supervision of Sergeants and Lieutenants, as enforcement teams or during preplanned/spontaneous arrest situations.",
@@ -7023,7 +7023,7 @@
       "Incorrect. Escort duty provides escorts for service providers, protected persons, or sensitive groups; protecting vulnerable locations is a separate assignment."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 213-20, effective 10/03/25, R.O.95, page 7, Team Assignments."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "pg20227-03",
@@ -15868,8 +15868,8 @@
     "source": "PG 213-20 · effective 10/03/25 · R.O. 95 · additional data",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "First Amendment activity",
-    "difficulty": "Hard",
-    "prompt": "A Sergeant asks whether members may activate BWC simply because they are assigned to a demonstration. What does PG 213-20 remind members?",
+    "difficulty": "Expert",
+    "prompt": "A Sergeant observes members recording a demonstration on BWC even though they are not engaged in any activation circumstance listed in the governing BWC procedure. Which instruction is consistent with the Department's reminder in this procedure?",
     "choices": [
       "Do not activate BWC at a demonstration unless engaged in an action listed in step 4 of PG 212-123.",
       "BWC must be activated continuously from arrival.",
@@ -15885,15 +15885,15 @@
       "Incorrect. The rule is based on the member's activity under PG 212-123, step 4, not on whether the member is the incident commander."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 213-20; effective revision checked."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "extra-pg-213-20-062",
     "source": "PG 213-20 · effective 10/03/25 · R.O. 95 · additional data",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "First Amendment activity",
-    "difficulty": "Hard",
-    "prompt": "A scheduled First Amendment activity is reported after Citywide Event Planning and Coordination Section has closed. Which unit should be notified?",
+    "difficulty": "Expert",
+    "prompt": "A scheduled demonstration is brought to the command's attention after the Citywide Event Planning and Coordination Section's weekday operating window has ended. The desk officer proposes waiting until the next business day. Which after-hours notification path applies?",
     "choices": [
       "The Property Clerk's Office.",
       "The Operations Unit.",
@@ -15909,15 +15909,15 @@
       "Incorrect. The Command Discipline Review Panel handles a separate disciplinary process and is not the after-hours event contact."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 213-20; effective revision checked."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "extra-pg-213-20-063",
     "source": "PG 213-20 · effective 10/03/25 · R.O. 95 · additional data",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "First Amendment activity",
-    "difficulty": "Hard",
-    "prompt": "An activity crosses a bridge into a contiguous borough and command transfers to the next incident commander. What is required?",
+    "difficulty": "Expert",
+    "prompt": "A march proceeds from one borough into a contiguous borough. The incoming incident commander is ready to assume responsibility, but the outgoing commander has not provided an operational debrief or documented the transfer through Communications. What must be completed as part of the transfer?",
     "choices": [
       "A transfer only by text message.",
       "No debrief if the same borough commander remains on duty.",
@@ -15933,15 +15933,15 @@
       "Incorrect. The outgoing commander does not retain command until the event ends when command is being transferred to an incoming incident commander."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 213-20; effective revision checked."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "extra-pg-213-20-064",
     "source": "PG 213-20 · effective 10/03/25 · R.O. 95 · additional data",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "First Amendment activity",
-    "difficulty": "Medium",
-    "prompt": "What is identified as the primary duty of every member of the service during a First Amendment activity?",
+    "difficulty": "Expert",
+    "prompt": "At a demonstration, members are balancing participants' rights, crowd safety, and enforcement responsibilities. A supervisor asks what the procedure identifies as every member's primary duty. Which principle must guide the response?",
     "choices": [
       "Prevent all photography by attendees.",
       "Ensure the event ends before its scheduled time.",
@@ -15957,15 +15957,15 @@
       "Correct. PG 213-20 expressly identifies protection of human life as the primary duty of every member of the service."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 213-20; effective revision checked."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "extra-pg-213-20-065",
     "source": "PG 213-20 · effective 10/03/25 · R.O. 95 · additional data",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "First Amendment activity",
-    "difficulty": "Hard",
-    "prompt": "When may Community Affairs members assigned to a First Amendment activity be assigned to patrol or enforcement functions?",
+    "difficulty": "Expert",
+    "prompt": "A Community Affairs member assigned to a First Amendment activity is asked to take a patrol/enforcement post because of a staffing shortage. There are no exceptional circumstances. Under what condition may that reassignment be made?",
     "choices": [
       "Only in exceptional circumstances.",
       "Whenever the incident commander requests more personnel, without exception.",
@@ -15981,7 +15981,7 @@
       "Incorrect. A routine staffing shortage does not automatically constitute the exceptional circumstance required by the procedure."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 213-20; effective revision checked."
+    "reviewNote": "Scenario wording strengthened and checked against PG 213-20, effective 10/03/25, R.O. 95. Source text: https://finestcommand.com/manual/procedures/213-20 (independent machine-extracted convenience copy; NYPD Department Manual remains authoritative)."
   },
   {
     "id": "extra-pg-214-06-066",
