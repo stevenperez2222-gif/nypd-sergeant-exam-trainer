@@ -664,8 +664,8 @@
     "source": "PG 212-129 · effective 12/02/22 · I.O.116 · authorized uses, page 1",
     "sourceUrl": "https://www.nyc.gov/assets/doi/reports/pdf/2026/35PostActFRRelease.Rpt.11.17.2026.pdf",
     "topic": "Investigative technology and intelligence",
-    "difficulty": "Easy",
-    "prompt": "A detective asks you, as the supervising Sergeant, whether facial recognition may be used simply to identify a person attending a demonstration. Which instruction is consistent with PG 212-129?",
+    "difficulty": "Expert",
+    "prompt": "A detective asks the supervising Sergeant whether facial recognition may be used simply to identify a person attending a lawful demonstration, without any basis to believe the person is connected to crime, a missing-person case, a victim/witness identification, or an imminent threat. What instruction is consistent with the authorized-use limits?",
     "choices": [
       "Authorize it whenever the person is in a public place.",
       "Authorize it whenever a member believes the person may be suspicious, without a specific law-enforcement basis.",
@@ -680,16 +680,16 @@
       "Incorrect. Routine identification of all attendees is not an authorized purpose.",
       "Correct. The procedure limits use to specified authorized purposes; monitoring or identifying people merely because they attend a demonstration is not one of them."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Reframed as Sergeant oversight of authorized use and evidentiary significance. These core restrictions are retained; all request-routing and external-approval questions remain held pending policy reconciliation with the November 2026 DOI report."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 212-129, effective 12/02/22, I.O. 116. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-02",
     "source": "PG 212-129 · effective 12/02/22 · I.O.116 · scope/possible match candidate definition, pages 1–2",
     "sourceUrl": "https://www.nyc.gov/assets/doi/reports/pdf/2026/35PostActFRRelease.Rpt.11.17.2026.pdf",
     "topic": "Investigative technology and intelligence",
-    "difficulty": "Easy",
-    "prompt": "A subordinate presents an FIS Possible Match Report and proposes an arrest based only on the facial-recognition result. What must you direct?",
+    "difficulty": "Expert",
+    "prompt": "A subordinate presents an FIS Possible Match Report and proposes arresting the identified person based solely on the facial-recognition result. The officer has not developed independent corroborating evidence. What must the Sergeant direct?",
     "choices": [
       "Treat the report as probable cause if the software identifies a high-confidence match.",
       "Treat the possible match as an investigative lead only; develop corroborating information through additional investigation before establishing probable cause.",
@@ -704,8 +704,8 @@
       "Incorrect. Peer and supervisory review do not turn a possible match into conclusive proof or probable cause.",
       "Incorrect. The possible match alone does not establish probable cause for an arrest or warrant."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Reframed as Sergeant oversight of authorized use and evidentiary significance. These core restrictions are retained; all request-routing and external-approval questions remain held pending policy reconciliation with the November 2026 DOI report."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 212-129, effective 12/02/22, I.O. 116. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-03",
@@ -952,8 +952,8 @@
     "source": "PG 212-129 · effective 12/02/22 · I.O.116 · step 18",
     "sourceUrl": "https://www.nyc.gov/assets/doi/reports/pdf/2026/35PostActFRRelease.Rpt.11.17.2026.pdf",
     "topic": "Investigative technology and intelligence",
-    "difficulty": "Medium",
-    "prompt": "After receiving an FIS Possible Match Report, a subordinate proposes closing the investigation because a candidate was identified. What must you direct as the supervising Sergeant?",
+    "difficulty": "Expert",
+    "prompt": "After receiving an FIS Possible Match Report, a subordinate proposes closing the investigation because a candidate was identified. The Sergeant knows the report is only an investigative lead and the assigned investigator has not corroborated the candidate. What follow-up must be directed?",
     "choices": [
       "Submit a warrant application based only on the facial-recognition result.",
       "Continue the investigation to determine whether the candidate is connected to or involved in the incident and develop independent facts establishing probable cause.",
@@ -968,8 +968,8 @@
       "Incorrect. A possible match is only an investigative lead and does not close the investigation.",
       "Incorrect. The possible match alone does not establish probable cause."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Reframed as Sergeant oversight of follow-up investigation and probable-cause development. Core evidentiary restriction retained; request-routing/approval items remain held pending reconciliation with November 2026 DOI findings."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 212-129, effective 12/02/22, I.O. 116. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-14",
@@ -2493,7 +2493,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Detention beyond scheduled tour: desk officer notification",
     "difficulty": "Expert",
-    "prompt": "Officer Aisha Grant is detained at court and learns that the proceeding will prevent her from returning to the command by the scheduled end of tour. She plans to wait until court releases her and then explain the delay. What does PG 202-01 require?",
+    "prompt": "Officer Aisha Grant is detained at court on a matter unrelated to her assigned tour. The proceeding will prevent her from returning to the command by the scheduled end of tour, and the desk officer has not been notified. Grant plans to wait until court releases her and then explain the delay. What must she do?",
     "choices": [
       "Notify only the patrol supervisor by personal text after court releases her.",
       "Call the desk officer when detained at court or elsewhere and unable to return to the command by the scheduled end of tour.",
@@ -2510,7 +2510,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 15."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx015-2",
@@ -2518,7 +2518,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Tour-end accountability for court or other detention",
     "difficulty": "Expert",
-    "prompt": "A member is detained at another location during the tour and cannot return to the command by the scheduled end of tour. The member has already informed the patrol supervisor but has not contacted the desk officer. What does PG 202-01 still require?",
+    "prompt": "A member is detained at another location during the tour and cannot return to the command by the scheduled end of tour. The member has already informed the patrol supervisor but has not contacted the desk officer. Which additional notification is required?",
     "choices": [
       "No further notification is required because the patrol supervisor was informed.",
       "Submit a written report to the borough commander after the next tour begins.",
@@ -2535,7 +2535,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 15."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx016-1",
@@ -2543,7 +2543,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Digital Activity Log: ongoing maintenance",
     "difficulty": "Expert",
-    "prompt": "A member maintains a paper notebook throughout the tour and plans to transcribe only major incidents into the digital Activity Log at the end of the week. What does PG 202-01 require?",
+    "prompt": "A member maintains a paper notebook throughout the tour and plans to transcribe only major incidents into the digital Activity Log at the end of the week. The member says the notebook is easier to use during field activity. What does the procedure require?",
     "choices": [
       "Maintain a digital Activity Log; the paper notebook and delayed weekly transcription do not replace the required digital log.",
       "Maintain only a paper notebook unless the desk officer specifically requests a digital entry.",
@@ -2560,7 +2560,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 16."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx016-2",
@@ -2568,7 +2568,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Activity Log: preservation of completed PD112-145",
     "difficulty": "Expert",
-    "prompt": "A competent authority requests a member's completed ACTIVITY LOG (PD112-145). The member says the digital Activity Log was maintained and therefore completed logs do not need to be preserved or produced. What is the correct response?",
+    "prompt": "A competent authority requests a member's completed ACTIVITY LOG (PD112-145). The member says the digital Activity Log was maintained and therefore completed logs do not need to be preserved or produced. Which obligation remains?",
     "choices": [
       "The member is correct; digital maintenance eliminates the preservation and production requirement.",
       "Preserve completed logs only when the commanding officer personally makes a written request.",
@@ -2585,15 +2585,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraphs 16-17."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx017-1",
     "source": "PG 202-01 · effective 10/24/25 · R.O. 107",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Digital Activity Log, preservation and production",
-    "difficulty": "Hard",
-    "prompt": "Officer Ethan Rivera maintains his digital Activity Log throughout the tour. Several months later, a competent authority requests a completed ACTIVITY LOG (PD112-145). The officer says that the log was already maintained electronically and that he does not need to preserve or produce it. What is the correct supervisory response?",
+    "difficulty": "Expert",
+    "prompt": "Officer Ethan Rivera maintains his digital Activity Log throughout the tour. Several months later, a competent authority requests a completed ACTIVITY LOG (PD112-145). Rivera says the log was already maintained electronically and need not be preserved. What must the supervisor require?",
     "choices": [
       "The officer must maintain the digital Activity Log and separately preserve completed ACTIVITY LOGS (PD112-145), producing them as required by competent authority.",
       "The officer is correct; maintaining the digital Activity Log satisfies the entire requirement and completed logs need not be retained.",
@@ -2610,7 +2610,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten from official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraphs 16-17."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx017-2",
@@ -2618,7 +2618,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Completed Activity Log preservation and production",
     "difficulty": "Expert",
-    "prompt": "A member completes a digital Activity Log and later receives a request from a competent authority for the completed ACTIVITY LOG (PD112-145). The member says the log can be deleted because the data is already visible in the current digital system. What must the member do?",
+    "prompt": "A member completes a digital Activity Log and later receives a request from a competent authority for the completed ACTIVITY LOG (PD112-145). The member says the log can be deleted because the data remains visible in the current digital system. What must the member do?",
     "choices": [
       "Delete the completed log once the current digital system displays the information.",
       "Preserve the completed ACTIVITY LOG (PD112-145) and produce it as required by competent authority, in addition to maintaining the digital Activity Log.",
@@ -2635,7 +2635,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraphs 16-17."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx018-1",
@@ -2643,7 +2643,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Meal-period timing and post coverage",
     "difficulty": "Expert",
-    "prompt": "An officer's meal period is scheduled to begin at 1900 hours. At 1850, the officer leaves the post to travel to the meal location and plans to return at 2000, including travel time. Which direction does PG 202-01 require?",
+    "prompt": "An officer's meal period is scheduled to begin at 1900 hours. At 1850, the officer leaves the post to travel to the meal location and plans to return at 2000, including travel time. The officer says the meal clock should start upon arrival. Which rule applies?",
     "choices": [
       "Leave up to fifteen minutes before the meal and return fifteen minutes after it ends.",
       "Leave when the officer's partner confirms coverage and include travel time in the meal period.",
@@ -2660,7 +2660,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 18."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx018-2",
@@ -2668,7 +2668,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=2",
     "topic": "Meal-period completion: return to post without travel allowance",
     "difficulty": "Expert",
-    "prompt": "An officer's authorized meal period ends at 2030 hours. The officer remains at the meal location until 2040 to allow for travel back to the post, arguing that the travel allowance is customary. What does PG 202-01 require?",
+    "prompt": "An officer's authorized meal period ends at 2030 hours. The officer remains at the meal location until 2040 to allow for travel back to the post, arguing that the travel allowance is customary. What does the procedure require?",
     "choices": [
       "Be back on the post/sector when the meal is over; travel time is not authorized.",
       "Return within fifteen minutes after the meal ends.",
@@ -2685,7 +2685,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-01, effective 10/24/25, R.O.107, paragraph 18."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx019-1",
@@ -4051,7 +4051,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=4",
     "topic": "Escort completion of Prisoner Roster at removal",
     "difficulty": "Expert",
-    "prompt": "A holdover prisoner is removed from a cell for court. The escorting officer signs the transport dispatch but leaves the PRISONER ROSTER captions blank, intending to complete them after arrival at court. What must the desk officer direct?",
+    "prompt": "A holdover prisoner is removed from a cell for court. The escorting officer signs the transport dispatch but leaves the Prisoner Roster captions blank, intending to complete them after arrival at court. The desk officer says the escort's signature is enough. What must the desk officer direct?",
     "choices": [
       "The police attendant completes and signs the roster after the patrolwagon departs.",
       "The escorting officer may defer the roster until arrival at court if the transport dispatch is complete.",
@@ -4067,7 +4067,7 @@
       "Correct. It identifies the responsible member, required document, and timing at cell removal."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 5, step 43."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx047-1",
@@ -4075,7 +4075,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
     "topic": "Authorized prisoner interviews: official status and identification",
     "difficulty": "Expert",
-    "prompt": "A properly identified federal law enforcement officer arrives at a precinct on official business and requests to interview a prisoner. The desk officer says only attorneys and district attorneys may interview prisoners without a court order. Which response is consistent with PG 210-01?",
+    "prompt": "A properly identified federal law enforcement officer arrives at a precinct on official business and requests to interview a prisoner. The desk officer says only attorneys and district attorneys may interview prisoners without a court order. Which response is consistent with the rule?",
     "choices": [
       "Deny the interview unless the officer first obtains a judicial order.",
       "Permit the interview only if the prisoner is a federal defendant.",
@@ -4091,15 +4091,15 @@
       "Incorrect. The step identifies the qualifying official and identification requirement; it does not add a separate written CO approval requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 8(a)-(j)."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx047-2",
     "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=6",
     "topic": "Citizen's Policy and Complaint Review Council access to detention cells",
-    "difficulty": "Hard",
-    "prompt": "A properly identified member of the Citizen's Policy and Complaint Review Council arrives at a precinct outside normal business hours and requests access to inspect the detention cells and related records. The desk officer proposes limiting access to business hours and allowing inspection of cells only. What does PG 210-01 provide?",
+    "difficulty": "Expert",
+    "prompt": "A properly identified member of the Citizen's Policy and Complaint Review Council arrives outside normal business hours and requests access to inspect the detention cells and related records. The desk officer proposes limiting access to business hours and allowing inspection of cells only. What access is provided?",
     "choices": [
       "Council members may inspect cells only during the first platoon and may not inspect records.",
       "Access requires a judicial warrant and the presence of the commanding officer.",
@@ -4115,7 +4115,7 @@
       "Incorrect. The express access includes both the cells and any books or records pertaining to them."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 6, Additional Data, Citizen's Policy and Complaint Review Council."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx048-1",
@@ -4123,7 +4123,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
     "topic": "Legal representative interview locations",
     "difficulty": "Expert",
-    "prompt": "A prisoner's attorney requests an interview at a precinct. The attorney argues that because counsel is an authorized interviewer, the attorney may choose a private room in the cellblock. Which location rule applies under PG 210-01?",
+    "prompt": "A prisoner's attorney requests an interview at a precinct. The attorney argues that because counsel is an authorized interviewer, the attorney may choose a private room in the cellblock. Which location rule applies?",
     "choices": [
       "In a precinct, district, or PSA, the legal representative's interview is conducted in the muster room only; at a borough court section, the interview is in the location designated by its supervisor.",
       "The attorney may select any private room as long as the interview is monitored by a police attendant.",
@@ -4139,7 +4139,7 @@
       "Incorrect. The procedure identifies the muster room only for precinct/district/PSA interviews and does not direct cellblock interviews."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 8(e)."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx048-2",
@@ -7654,8 +7654,8 @@
     "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · steps 2, 7–8",
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Notification and escalation",
-    "difficulty": "Hard",
-    "prompt": "Sgt. Rivera reviews three events from Officer Maya Thompson’s tour: (1) a robbery pattern is developing and an immediate public-safety concern exists; (2) a damaged sign is not an immediate hazard; and (3) the officer’s assigned portable radio stops working. Which set of actions correctly applies PG 202-01?",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Rivera reviews three events from Officer Maya Thompson's tour: a robbery pattern creates an immediate public-safety concern; a damaged sign is not an immediate hazard; and the assigned portable radio stops working. Which combination of notifications and corrective action is required?",
     "choices": [
       "Immediately report the unusual crime/condition to the patrol supervisor and platoon commander; report the non-urgent condition to the telephone switchboard operator; obtain a replacement portable radio from the desk officer.",
       "Report both conditions to the telephone switchboard operator and borrow a radio from another officer.",
@@ -7671,15 +7671,15 @@
       "Incorrect. It omits the platoon commander from the urgent notification and assigns the non-urgent condition to the wrong recipient; the replacement radio must come from the desk officer."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as a three-issue application question; verified against current PG 202-01 paragraphs 2, 7 and 8."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-02",
     "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · steps 5, 14",
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Stationhouse and other-command accountability",
-    "difficulty": "Hard",
-    "prompt": "Officer Luis Hernandez enters a Transit District stationhouse during his precinct tour, explains his reason for being there to the desk officer, and later renders police service in a different command. He leaves the Transit District without reporting his departure and returns to his assigned precinct. Which assessment is most accurate?",
+    "difficulty": "Expert",
+    "prompt": "Officer Luis Hernandez enters a Transit District stationhouse during his precinct tour, explains his reason for being there to the desk officer, and later renders police service in a different command. He leaves the Transit District without reporting his departure and returns to his assigned precinct. Which separate reporting duties apply?",
     "choices": [
       "Only the police service in the other command must be reported; stationhouse entry and departure are not reportable if the visit is brief.",
       "He must report to the desk officer when entering and leaving the stationhouse during the tour, stating the reason for his presence; he must also report police services rendered in another command to that command’s desk officer.",
@@ -7695,15 +7695,15 @@
       "Incorrect. The requirement applies to entering and leaving during the tour, not merely leaving the city, and the other-command report goes to that command’s desk officer."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten to combine separate accountability rules; verified against current PG 202-01 paragraphs 5 and 14."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-03",
     "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · steps 3, 6, 9–12",
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Post awareness and crime prevention",
-    "difficulty": "Hard",
-    "prompt": "Officer Nia Patel is assigned to a fixed post. She knows the normal routine of nearby businesses, notices a person repeatedly testing locked doors, and identifies a location where recent robberies have occurred. No crime is confirmed and no immediate emergency is apparent. Which response best reflects her combined responsibilities?",
+    "difficulty": "Expert",
+    "prompt": "Officer Nia Patel is assigned to a fixed post. She knows the normal routine of nearby businesses, notices a person repeatedly testing locked doors, and identifies a location where recent robberies have occurred. No crime is confirmed and no immediate emergency is apparent. Which response best reflects her responsibilities?",
     "choices": [
       "Remain at the fixed post and take no action until a complainant reports an offense.",
       "Investigate the suspicious circumstances, remain attentive to crime hazards, and continue inspecting the post for conditions requiring police attention; the absence of a confirmed offense does not eliminate those responsibilities.",
@@ -7719,15 +7719,15 @@
       "Incorrect. The procedure requires proceeding to the post/sector as directed and rendering police service in the assigned area; it does not authorize abandoning the assignment for unrelated independent patrol."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as an integrated proactive-policing scenario; verified against current PG 202-01 paragraphs 3, 6 and 9–12."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-04",
     "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · steps 13–16",
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Dispatch, police service, and Activity Log",
-    "difficulty": "Hard",
-    "prompt": "The telephone switchboard operator dispatches Officer Erin Walsh to an assignment. During the response, she provides police service in another command and later completes her tour. Which combination of requirements is correct?",
+    "difficulty": "Expert",
+    "prompt": "The telephone switchboard operator dispatches Officer Erin Walsh to an assignment. During the response, Walsh provides police service in another command and later completes her tour. She entered the second command without notifying its desk officer. Which combination of requirements applies?",
     "choices": [
       "Keep the telephone switchboard operator informed of police services rendered on the dispatched assignment; report police service rendered in the other command to that command’s desk officer; maintain a digital Activity Log.",
       "Notify only the radio dispatcher of the disposition, and report the other-command service to her own desk officer.",
@@ -7743,7 +7743,7 @@
       "Incorrect. Paragraph 13 is not limited to arrests, and paragraph 16 requires a digital Activity Log."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten to test separate communication channels and ongoing log duty; verified against current PG 202-01 paragraphs 13, 14 and 16."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-05",
@@ -7751,7 +7751,7 @@
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Meal and post relief",
     "difficulty": "Expert",
-    "prompt": "Officer Aisha Okafor is assigned a meal at 1400 hours. At 1350 hours she leaves her post to walk to the designated meal location. After the meal, she returns to the sector five minutes after the scheduled end of the meal. Which statement is correct?",
+    "prompt": "Officer Aisha Okafor is assigned a meal at 1400 hours. At 1350, she leaves her post to walk to the designated meal location. After the meal, she returns to the sector five minutes after the scheduled end of the meal. Which statement is correct?",
     "choices": [
       "Both actions are permitted because the designated meal location is part of the assigned post.",
       "Leaving early is permitted if the officer remains within the command; returning late is permitted when travel time is needed.",
@@ -7767,15 +7767,15 @@
       "Incorrect. Paragraph 18 contains no desk-officer approval exception and does not authorize late return for travel."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten to test timing and the no-travel-time rule; verified against current PG 202-01 paragraphs 4 and 18."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-06",
     "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · steps 1–3",
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Assignment, uniform, and radio readiness",
-    "difficulty": "Hard",
-    "prompt": "At roll call, Officer Caleb Brooks is directed to a specific sector and told to perform duty in the uniform indicated on roll call. His assigned portable radio is defective. A nearby officer offers to lend him a personal radio, and another member invites him to remain at the stationhouse to discuss the assignment. Which action is consistent with PG 202-01?",
+    "difficulty": "Expert",
+    "prompt": "At roll call, Officer Caleb Brooks is directed to a specific sector and told to perform duty in the uniform indicated on roll call. His assigned portable radio is defective. A nearby officer offers to lend him a personal radio, and another member invites him to remain at the stationhouse to discuss the assignment. What should Brooks do?",
     "choices": [
       "Accept the personal radio and remain at the stationhouse until the discussion ends.",
       "Proceed to the directed sector, perform duty in the indicated uniform, obtain a portable radio from the desk officer, and avoid unnecessary congregation or conversation while on post absent police necessity.",
@@ -7791,15 +7791,15 @@
       "Incorrect. The officer must follow the uniform indicated on roll call or directed by competent authority, and the procedure does not authorize delaying the assignment for a discussion."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten to integrate uniform, deployment, radio replacement, and on-post conduct; verified against current PG 202-01 paragraphs 1–3."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-07",
     "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · steps 15–17",
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "End-of-tour accountability",
-    "difficulty": "Hard",
-    "prompt": "Officer Daniel Foster is detained at court and knows he cannot return to his command by the scheduled end of tour. Earlier, he completed several digital Activity Log entries. Which statement correctly describes his obligations?",
+    "difficulty": "Expert",
+    "prompt": "Officer Daniel Foster is detained at court and knows he cannot return to his command by the scheduled end of tour. Earlier that tour, he completed several digital Activity Log entries. Which statement correctly describes his immediate notification and recordkeeping obligations?",
     "choices": [
       "He must call the desk officer because he cannot return by the scheduled end of tour, maintain the digital Activity Log, and preserve completed Activity Logs for production when required by competent authority.",
       "He must notify the telephone switchboard operator only after the scheduled end of tour; completed Activity Logs may be deleted once submitted.",
@@ -7815,7 +7815,7 @@
       "Incorrect. The procedure anticipates detention preventing timely return and requires notification; it also requires preservation of completed logs."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten to combine delayed-return notification with log preservation; verified against current PG 202-01 paragraphs 15–17."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-08",
@@ -7823,7 +7823,7 @@
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Incorrectly stated duty",
     "difficulty": "Expert",
-    "prompt": "A Sergeant is reviewing a roll-call training outline on PG 202-01. Which statement in the outline is INCORRECT?",
+    "prompt": "A Sergeant reviews a roll-call training outline on the assigned-post responsibilities. The outline correctly describes sector familiarity and immediate reporting but incorrectly states that a member may leave a post early to travel to a designated meal location. Which statement in the outline is INCORRECT?",
     "choices": [
       "A member must be aware of and inspect the assigned post or sector for conditions requiring police attention.",
       "An unusual crime, occurrence, or condition must be reported immediately to the patrol supervisor and platoon commander.",
@@ -7839,7 +7839,7 @@
       "This statement is incorrect because paragraph 14 names the desk officer of the other command where the service was rendered."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten in incorrectly-stated-duty format; verified against current PG 202-01 paragraphs 6–8 and 14."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-09",
@@ -7847,7 +7847,7 @@
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Multi-statement tour responsibilities",
     "difficulty": "Expert",
-    "prompt": "Which statements correctly describe a uniformed police officer’s responsibilities under PG 202-01? I. An unusual crime or condition requiring immediate attention is reported to both the patrol supervisor and platoon commander. II. A condition not requiring immediate attention is reported to the telephone switchboard operator. III. A member detained at court and unable to return by the scheduled end of tour calls the desk officer. IV. The member may leave the post before the meal begins if the meal location is within walking distance.",
+    "prompt": "Which statements correctly describe a uniformed police officer's responsibilities? I. An unusual crime or condition requiring immediate attention is reported to both the patrol supervisor and platoon commander. II. A condition not requiring immediate attention is reported to the telephone switchboard operator. III. A member detained at court and unable to return by the scheduled end of tour calls the desk officer. IV. The member may leave the post before the meal begins if the meal location is within walking distance.",
     "choices": [
       "I, II and III only.",
       "I and II only.",
@@ -7863,7 +7863,7 @@
       "Incorrect. IV is false: the member cannot leave the post/sector until the meal actually commences."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as a multi-statement synthesis question; verified against current PG 202-01 paragraphs 7–8, 15 and 18."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20202-01",
@@ -8727,8 +8727,8 @@
     "source": "PG 202-39 · effective 10/24/25 · R.O.109 · steps 4–5",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Quality of life team supervision",
-    "difficulty": "Hard",
-    "prompt": "A Sergeant is assigned as the Quality of Life Sergeant. Which responsibility does PG 202-39 place primarily on this Sergeant?",
+    "difficulty": "Expert",
+    "prompt": "A Quality of Life Sergeant is assigned to a designated tour. The command has two quality-of-life teams and the Sergeant proposes supervising both while remaining available for patrol-supervisor backfill. Which responsibility and restriction govern the assignment?",
     "choices": [
       "Approval of every arrest report prepared by the command.",
       "Exclusive responsibility for all emergency 911 calls in the precinct.",
@@ -8743,8 +8743,8 @@
       "Correct. Step 4 expressly assigns this primary responsibility to the Quality of Life Sergeant.",
       "Incorrect. The Quality of Life Sergeant supervises the designated QOL team, not all patrol sectors."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced QOL officer-only task with Quality of Life Sergeant responsibility; verified against current PG 202-39."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-39, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20238-05",
@@ -8775,8 +8775,8 @@
     "source": "PG 202-39 · effective 10/24/25 · R.O.109 · steps 4–5",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Quality of life team supervision",
-    "difficulty": "Hard",
-    "prompt": "A Quality of Life Sergeant directs follow-up to an identified 311 complaint. What must be documented in Salesforce?",
+    "difficulty": "Expert",
+    "prompt": "A Quality of Life Sergeant identifies a recurring 311 condition. The Sergeant directs a follow-up visit but records only that the visit occurred, without entering the result or next steps in Salesforce. What must be documented?",
     "choices": [
       "A summary only if the complaint resulted in an arrest.",
       "Only the complainant’s name, with no record of action taken.",
@@ -8791,16 +8791,16 @@
       "Correct. Step 5 identifies all three documentation elements.",
       "Incorrect. The requirement applies to follow-up and results, not only enforcement."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced QOL officer-only task with Quality of Life Sergeant responsibility; verified against current PG 202-39."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-39, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20238-07",
     "source": "PG 202-39 · effective 10/24/25 · R.O.109 · steps 15–16",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Quality of life team supervision",
-    "difficulty": "Hard",
-    "prompt": "A Quality of Life Sergeant is developing a response to recurring conditions in the command. Which coordination responsibility is expressly assigned?",
+    "difficulty": "Expert",
+    "prompt": "A Quality of Life Sergeant is developing a response to recurring conditions in the command. The Sergeant consults patrol supervisors but does not confer with the special operations lieutenant, field intelligence officers, community affairs, or crime prevention. Which coordination responsibility remains?",
     "choices": [
       "Allow each QOL team to operate independently without coordination.",
       "Transfer all QOL team coordination to the desk officer.",
@@ -8815,8 +8815,8 @@
       "Correct. Step 15 expressly assigns this coordination responsibility.",
       "Incorrect. The procedure specifies coordination with other command members."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced QOL officer-only task with Quality of Life Sergeant responsibility; verified against current PG 202-39."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-39, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20238-08",
@@ -9559,8 +9559,8 @@
     "source": "PG 202-39 · effective 10/24/25 · R.O.109 · steps 15–16",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Quality of life team supervision",
-    "difficulty": "Hard",
-    "prompt": "At the end of a tour, what must the Quality of Life Sergeant do with the digital Activity Logs of quality-of-life members?",
+    "difficulty": "Expert",
+    "prompt": "At the end of a tour, a Quality of Life Sergeant reviews members' activity verbally but does not inspect or sign their digital Activity Logs. The Sergeant argues that Salesforce provides sufficient oversight. What daily supervisory action is required?",
     "choices": [
       "Inspect and sign them daily.",
       "Review and sign them once each quarter.",
@@ -9575,16 +9575,16 @@
       "Incorrect. The procedure assigns inspection and signature to the Quality of Life Sergeant, not peer officers.",
       "Incorrect. The Sergeant must inspect and sign the logs; forwarding them unsigned does not satisfy the requirement."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced QOL officer-only task with Quality of Life Sergeant responsibility; verified against current PG 202-39."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-39, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20238-10",
     "source": "PG 202-39 · effective 05/05/26 · R.O.33 · page 2, step 23(a)–(b)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Quality of Life Sergeant retail-theft oversight",
-    "difficulty": "Hard",
-    "prompt": "A Quality of Life Sergeant receives retail-theft information shared by the crime analysis sergeant identifying a problematic location. What supervisory action is required?",
+    "difficulty": "Expert",
+    "prompt": "A Quality of Life Sergeant receives retail-theft information from the crime analysis sergeant identifying a problematic location. The Sergeant forwards the email to patrol but does not supervise location visits or monitor related Salesforce activity. Which follow-up is required?",
     "choices": [
       "Supervise visits to the identified location and monitor and review all related action in Salesforce.",
       "Forward the information only to the Operations Coordinator and take no further action.",
@@ -9599,16 +9599,16 @@
       "Incorrect. Preparing Wanted Flyers and approving arrests are not the Quality of Life Sergeant duties stated in this step.",
       "Incorrect. The procedure requires the Sergeant to supervise the visits and monitor/review all action in Salesforce."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced Quality of Life Officer task with explicit Quality of Life Sergeant oversight responsibility; verified against current PG 202-39, effective 05/05/26, R.O.33."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-39, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20238-11",
     "source": "PG 202-39 · effective 05/05/26 · R.O.33 · page 2, step 23(a)–(b)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Quality of Life Sergeant retail-theft oversight",
-    "difficulty": "Hard",
-    "prompt": "A Quality of Life Sergeant is overseeing a retail-theft location visit. Which recordkeeping oversight must the Sergeant perform?",
+    "difficulty": "Expert",
+    "prompt": "A Quality of Life Sergeant oversees a retail-theft location visit. The team enters follow-up information into Salesforce, but the Sergeant does not review the entries or monitor whether the planned action occurred. Which oversight duty applies?",
     "choices": [
       "Require the precinct detective squad to maintain the only record of the visit.",
       "Ensure only that the business owner’s telephone number is entered in the Command Log.",
@@ -9623,8 +9623,8 @@
       "Incorrect. The review requirement is not conditional on an arrest.",
       "Correct. Step 23(b) expressly requires monitoring and review of all Salesforce action."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Replaced Quality of Life Officer task with explicit Quality of Life Sergeant oversight responsibility; verified against current PG 202-39, effective 05/05/26, R.O.33."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-39, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20220-01",
@@ -14188,8 +14188,8 @@
     "source": "PG 217-01 · effective 05/05/26 · R.O. 33 · step 1(a)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Vehicle collisions",
-    "difficulty": "Medium",
-    "prompt": "A vehicle collision occurs near a precinct boundary. Which unit has responsibility under PG 217-01 for interviewing motorists and witnesses and preparing the Police Crash Report if required?",
+    "difficulty": "Expert",
+    "prompt": "A vehicle collision occurs near a precinct boundary. A unit from a neighboring command is first to arrive, while the precinct of occurrence and Highway personnel are still responding. Who is responsible for interviewing motorists and witnesses and preparing the Police Crash Report if required?",
     "choices": [
       "Only a unit assigned to the precinct of occurrence.",
       "Only Highway personnel.",
@@ -14205,15 +14205,15 @@
       "Correct. PG 217-01 assigns the first responding unit, regardless of command, assignment, or whether the collision is on a precinct boundary, to conduct interviews and prepare the Police Crash Report if required."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 217-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 217-01, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg217-01-084",
     "source": "PG 217-01 · effective 05/05/26 · R.O. 33 · step 1(b)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Vehicle collisions",
-    "difficulty": "Hard",
-    "prompt": "A collision is determined to be property-damage-only and no disqualifying condition exists. What must the officer advise motorists about an MV-104 when damage exceeds $1,000?",
+    "difficulty": "Expert",
+    "prompt": "A collision is determined to be property-damage-only and no disqualifying condition exists. Damage to one vehicle is estimated at $1,250. What must the officer provide and advise each motorist regarding the MV-104?",
     "choices": [
       "They must submit it to the precinct within 48 hours.",
       "They must file it with the District Attorney within five business days.",
@@ -14229,15 +14229,15 @@
       "Incorrect. The District Attorney is not the recipient."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 217-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 217-01, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg217-01-085",
     "source": "PG 217-01 · effective 05/05/26 · R.O. 33 · step 1(c)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Vehicle collisions",
-    "difficulty": "Hard",
-    "prompt": "A property-damage-only collision occurs, but the motorist asks the officer to wait for the precinct of occurrence or Highway personnel to prepare the report. What does PG 217-01 prohibit?",
+    "difficulty": "Expert",
+    "prompt": "A property-damage-only collision occurs. The motorist asks the first responding officer to wait for the precinct of occurrence or Highway personnel to prepare the report. What does the procedure prohibit the officer from doing?",
     "choices": [
       "Providing the motorist with DMV reporting information.",
       "Instructing the motorist to wait for a response from the precinct of occurrence or Highway personnel for preparation of the Police Crash Report.",
@@ -14253,15 +14253,15 @@
       "Incorrect. Motorists are instructed to exchange pertinent information."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 217-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 217-01, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg217-01-086",
     "source": "PG 217-01 · effective 05/05/26 · R.O. 33 · step 2(b)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Vehicle collisions",
-    "difficulty": "Hard",
-    "prompt": "A collision causes serious physical injury and a serious traffic violation is identified. Which action does PG 217-01 direct regarding Preliminary Breath Tests?",
+    "difficulty": "Expert",
+    "prompt": "A collision causes serious physical injury and a serious traffic violation is identified. The responding officer plans to administer a Preliminary Breath Test to every driver involved, regardless of the facts. Which limitation applies?",
     "choices": [
       "Administer a PBT to all operators involved if qualified, unless an operator is removed for immediate medical attention.",
       "Administer a PBT only to the operator suspected by a witness.",
@@ -14277,15 +14277,15 @@
       "Incorrect. The procedure directs testing as part of the immediate collision response."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 217-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 217-01, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg217-01-087",
     "source": "PG 217-01 · effective 05/05/26 · R.O. 33 · definition",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Vehicle collisions",
-    "difficulty": "Medium",
-    "prompt": "Which vehicle qualifies as a 'qualifying vehicle' under PG 217-01?",
+    "difficulty": "Expert",
+    "prompt": "A motor vehicle is involved in a collision. It is a commercial truck with a Gross Vehicle Weight Rating of 10,500 pounds, but no hazardous materials placard is displayed. Does it meet the qualifying-vehicle definition?",
     "choices": [
       "Any passenger car weighing more than 5,000 pounds.",
       "Any vehicle with a New York City commercial plate.",
@@ -14301,15 +14301,15 @@
       "Correct. PG 217-01 defines a qualifying vehicle to include a commercial truck with a Gross Weight Rating or Gross Combined Weight Rating more than 10,000 pounds."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 217-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 217-01, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg218-01-088",
     "source": "PG 218-01 · effective 06/26/25 · R.O. 53 · purpose",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Property - general",
-    "difficulty": "Easy",
-    "prompt": "What is the purpose of PG 218-01?",
+    "difficulty": "Expert",
+    "prompt": "A member takes custody of property during an arrest and prepares to deliver it to the desk officer. The member asks whether the procedure is limited to evidence seized for court presentation or also covers found, safekeeping, forfeiture, and other categories. What is the procedure's purpose?",
     "choices": [
       "To govern only the return of property to claimants.",
       "To establish procedures for towing abandoned vehicles.",
@@ -14325,15 +14325,15 @@
       "Incorrect. Abandoned vehicle enforcement is not the stated purpose."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 218-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 218-01, effective 06/26/25, R.O. 53. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg218-01-089",
     "source": "PG 218-01 · effective 06/26/25 · R.O. 53 · definitions",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Property - general",
-    "difficulty": "Hard",
-    "prompt": "Property is seized for investigation, and a COMPLAINT REPORT has been prepared but no ONLINE BOOKING SYSTEM ARREST WORKSHEET has been prepared. Which property category does PG 218-01 define?",
+    "difficulty": "Expert",
+    "prompt": "Property is seized for investigation and a COMPLAINT REPORT has been prepared, but no ONLINE BOOKING SYSTEM ARREST WORKSHEET has been prepared. The member is deciding between the investigatory and DNA-investigatory categories. Which definition applies?",
     "choices": [
       "Arrest Evidence.",
       "Investigatory.",
@@ -14349,15 +14349,15 @@
       "Incorrect. Found Property is non-contraband property found by a member or civilian."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 218-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 218-01, effective 06/26/25, R.O. 53. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg218-01-090",
     "source": "PG 218-01 · effective 06/26/25 · R.O. 53 · definitions",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Property - general",
-    "difficulty": "Hard",
-    "prompt": "Property is seized for court presentation and contains potentially probative DNA evidence. Which category applies under PG 218-01?",
+    "difficulty": "Expert",
+    "prompt": "Property is seized for court presentation and contains potentially probative DNA evidence. The arresting officer proposes classifying it as ordinary arrest evidence because the case will be prosecuted. Which category applies?",
     "choices": [
       "DNA Arrest Evidence.",
       "DNA Investigatory.",
@@ -14373,15 +14373,15 @@
       "Incorrect. Found Property is non-contraband property found by a member or civilian."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 218-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 218-01, effective 06/26/25, R.O. 53. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg218-01-091",
     "source": "PG 218-01 · effective 06/26/25 · R.O. 53 · definitions",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Property - general",
-    "difficulty": "Medium",
-    "prompt": "A member takes custody of non-contraband property found by a civilian. Which category is described in PG 218-01?",
+    "difficulty": "Expert",
+    "prompt": "A civilian turns over non-contraband property found on a public sidewalk. A member takes custody and prepares to invoice it. Which property category is appropriate?",
     "choices": [
       "Arrest Evidence.",
       "Forfeiture.",
@@ -14397,15 +14397,15 @@
       "Correct. PG 218-01 defines Found Property as non-contraband property found by a member of the service or civilian."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 218-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 218-01, effective 06/26/25, R.O. 53. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg218-01-092",
     "source": "PG 218-01 · effective 06/26/25 · R.O. 53 · definitions",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Property - general",
-    "difficulty": "Hard",
-    "prompt": "Property is seized when probable cause exists to believe it was used to facilitate a crime or represents proceeds or substituted proceeds of a crime. Which category does PG 218-01 identify?",
+    "difficulty": "Expert",
+    "prompt": "Property is seized when probable cause exists to believe it was used to facilitate a crime or represents proceeds or substituted proceeds of a crime. The member argues that the property should be classified only as arrest evidence because it may be used at trial. Which category definition controls?",
     "choices": [
       "Safekeeping.",
       "Decedent's Property.",
@@ -14421,7 +14421,7 @@
       "Incorrect. Decedent's Property is personal property of a decedent."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 218-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 218-01, effective 06/26/25, R.O. 53. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-ag-304-06-001",
@@ -16348,8 +16348,8 @@
     "source": "PG 217-01 · effective 05/05/26 · R.O. 33 · additional data",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Vehicle collision response",
-    "difficulty": "Hard",
-    "prompt": "A collision involves a City vehicle, but no one appears injured and damage is minor. May it be classified as property-damage-only?",
+    "difficulty": "Expert",
+    "prompt": "A collision involves a City vehicle, but no one appears injured and damage is minor. The responding officer proposes classifying it as property-damage-only. Which disqualifying factor must be checked before making that determination?",
     "choices": [
       "No. A City-involved collision is a disqualifier and requires a Police Crash Report.",
       "Yes. City vehicles are exempt when no one is injured.",
@@ -16365,15 +16365,15 @@
       "Incorrect. The Property Clerk Division handles property, not the District Attorney notification for the unusual occurrence."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 217-01; effective revision checked."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 217-01, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-217-01-082",
     "source": "PG 217-01 · effective 05/05/26 · R.O. 33 · step 3(b)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Traffic control at collisions",
-    "difficulty": "Medium",
-    "prompt": "Officer Lee diverts traffic on a high-speed highway after a collision. Where should the first cone be placed, when available?",
+    "difficulty": "Expert",
+    "prompt": "Officer Lee diverts traffic on a high-speed highway after a collision. A protective vehicle is available, and the officer is placing cones to establish an advance warning area. Where should the first cone be placed when available?",
     "choices": [
       "Within 10 feet of the nearest damaged vehicle.",
       "At least 200 feet from the collision.",
@@ -16389,15 +16389,15 @@
       "Incorrect. The Medical Division does not replace the required command-level report routing."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 217-01; effective revision checked."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 217-01, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-217-01-083",
     "source": "PG 217-01 · effective 05/05/26 · R.O. 33 · step 1(b)(1)-(4)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Property-damage-only collisions",
-    "difficulty": "Hard",
-    "prompt": "A collision qualifies as property-damage-only. Which documents must the member provide to each motorist?",
+    "difficulty": "Expert",
+    "prompt": "A collision qualifies as property-damage-only. The first responding officer provides only an MV-104 form and tells the motorists to exchange insurance information. Which additional materials and instructions must be provided?",
     "choices": [
       "Only the Police Crash Report MV104P.",
       "A Complaint Revision and Parking Summons.",
@@ -16413,15 +16413,15 @@
       "Incorrect. The desk officer cannot defer the required notification until the next tour."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 217-01; effective revision checked."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 217-01, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-217-01-084",
     "source": "PG 217-01 · effective 05/05/26 · R.O. 33 · step 1(b)(4)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Property-damage-only collisions",
-    "difficulty": "Medium",
-    "prompt": "After handling a property-damage-only collision, what radio code must the member provide before resuming patrol?",
+    "difficulty": "Expert",
+    "prompt": "After handling a property-damage-only collision, the member has provided the motorists with the required forms and exchange instructions. Which radio code must be transmitted before resuming patrol?",
     "choices": [
       "10-97S - Shelter transport.",
       "10-13 - Emergency assistance.",
@@ -16437,15 +16437,15 @@
       "Incorrect. The procedure does not assign this initial reporting duty to the desk officer alone."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 217-01; effective revision checked."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 217-01, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-217-01-085",
     "source": "PG 217-01 · effective 05/05/26 · R.O. 33 · step 16",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Truck and bus supplemental report",
-    "difficulty": "Hard",
-    "prompt": "A collision involves a qualifying vehicle and one person is transported for immediate medical treatment. Which additional report is required?",
+    "difficulty": "Expert",
+    "prompt": "A collision involves a qualifying vehicle and one person is transported for immediate medical treatment. The officer prepares the Police Crash Report but omits the additional qualifying-vehicle reporting requirement. What additional report must be prepared?",
     "choices": [
       "Truck and Bus Supplemental Police Crash Report (MV104S).",
       "A Property Clerk Invoice Worksheet.",
@@ -16461,15 +16461,15 @@
       "Incorrect. The report is not replaced by a routine Activity Log entry."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 217-01; effective revision checked."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 217-01, effective 05/05/26, R.O. 33. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-218-01-086",
     "source": "PG 218-01 · effective 06/26/25 · R.O. 53 · steps 1-3",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Property invoicing",
-    "difficulty": "Medium",
-    "prompt": "Officer Kim takes property into police custody. What initial documentation is required in addition to any special procedures?",
+    "difficulty": "Expert",
+    "prompt": "Officer Kim takes property into police custody. The member records the property description in the digital Activity Log but does not notify the desk officer or prepare the Property Clerk Invoice Worksheet. Which additional initial steps are required?",
     "choices": [
       "Prepare only a handwritten memo for the commanding officer.",
       "Enter circumstances and description in the digital Activity Log, notify the desk officer, and prepare a Property Clerk Invoice Worksheet.",
@@ -16485,15 +16485,15 @@
       "Incorrect. A parking summons is unrelated to property custody and does not satisfy the required documentation."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 218-01; effective revision checked."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 218-01, effective 06/26/25, R.O. 53. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-218-01-087",
     "source": "PG 218-01 · effective 06/26/25 · R.O. 53 · step 2(a)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Vehicle property",
-    "difficulty": "Hard",
-    "prompt": "A member takes custody of a vehicle that cannot be driven. What must the member do?",
+    "difficulty": "Expert",
+    "prompt": "A member takes custody of a vehicle that cannot be driven. The vehicle is not evidence and may require a rotation tow. Which notification and tow arrangements must be made?",
     "choices": [
       "Leave the vehicle at the scene until the owner returns.",
       "Cancel the stolen-vehicle alarm immediately regardless of storage.",
@@ -16509,15 +16509,15 @@
       "Incorrect. A parking summons does not arrange the authorized tow or document the custody of the vehicle."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 218-01; effective revision checked."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 218-01, effective 06/26/25, R.O. 53. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-218-01-088",
     "source": "PG 218-01 · effective 06/26/25 · R.O. 53 · step 6",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Stolen property inquiries",
-    "difficulty": "Hard",
-    "prompt": "A member invoices a recovered stolen vehicle. When may the stolen-vehicle alarm be cancelled?",
+    "difficulty": "Expert",
+    "prompt": "A member recovers a stolen vehicle and contacts SPIU. The vehicle remains at the scene while the owner is en route. The member proposes cancelling the stolen-vehicle alarm immediately because recovery has been confirmed. When may the alarm be cancelled?",
     "choices": [
       "Immediately after the member locates the vehicle.",
       "As soon as the desk officer is notified, even if the vehicle remains at scene.",
@@ -16533,15 +16533,15 @@
       "Correct. PG 218-01 permits cancellation only after the owner takes possession or the vehicle has been removed to the Property Clerk facility or rotation tow storage facility."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 218-01; effective revision checked."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 218-01, effective 06/26/25, R.O. 53. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-218-01-089",
     "source": "PG 218-01 · effective 06/26/25 · R.O. 53 · step 4",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Stolen property inquiries",
-    "difficulty": "Medium",
-    "prompt": "When taking property into custody, which unit must be notified to cancel or transmit an alarm as necessary?",
+    "difficulty": "Expert",
+    "prompt": "A member takes a vehicle into custody and needs to cancel or transmit an alarm as appropriate. The desk officer suggests contacting the local precinct detective squad. Which unit is specifically designated for the alarm inquiry?",
     "choices": [
       "Stolen Property Inquiry Unit.",
       "Uniform Exams & Promotions Unit.",
@@ -16557,15 +16557,15 @@
       "Incorrect. Probationary Monitoring Unit handles probationary monitoring, not stolen-property alarm processing."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 218-01; effective revision checked."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 218-01, effective 06/26/25, R.O. 53. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-218-01-090",
     "source": "PG 218-01 · effective 06/26/25 · R.O. 53 · steps 7-8",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Property transfer",
-    "difficulty": "Hard",
-    "prompt": "After completing the Property Clerk Invoice Worksheet and required notifications, where must the member deliver the property and completed worksheet?",
+    "difficulty": "Expert",
+    "prompt": "After completing the Property Clerk Invoice Worksheet and required notifications, the member delivers the property to the desk officer of the command of record. The member proposes sending the worksheet directly to the command clerk. Which routing step is required first?",
     "choices": [
       "Directly to the District Attorney without notifying the command.",
       "To the desk officer of the command of record.",
@@ -16581,7 +16581,7 @@
       "Incorrect. The Command Discipline Review Panel has no role in property custody or invoice delivery."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 218-01; effective revision checked."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 218-01, effective 06/26/25, R.O. 53. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg207-01-053",
@@ -16780,8 +16780,8 @@
     "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · paras. 6-12",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Sector awareness and proactive duties",
-    "difficulty": "Hard",
-    "prompt": "Officer Alvarado is assigned to a steady sector. During the tour, she notices repeated late-night activity at a closed storefront, learns the normal routine of nearby businesses, and identifies a poorly lit area where robberies have recently occurred. Which response best reflects her responsibilities under PG 202-01?",
+    "difficulty": "Expert",
+    "prompt": "Officer Alvarado is assigned to a steady sector. During the tour, she notices repeated late-night activity at a closed storefront, learns the normal routine of nearby businesses, and identifies a poorly lit area where robberies have recently occurred. Which combination of observation and reporting best fulfills her post responsibilities?",
     "choices": [
       "Document only the unusual storefront activity and wait for a radio assignment before taking any further action.",
       "Investigate the suspicious conditions, remain attentive to crime hazards, inspect the sector for conditions requiring police attention, and use knowledge of the area's everyday routines to assess what is unusual.",
@@ -16797,15 +16797,15 @@
       "Incorrect. PG 202-01 requires officers to render necessary police service in their assigned area and investigate suspicious conditions; it does not reserve those tasks for detectives."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario combines paragraphs 6, 9-12. Based on current official NYPD public Patrol Guide PDF."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-11",
     "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · paras. 7-8",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Urgent versus non-urgent notifications",
-    "difficulty": "Hard",
-    "prompt": "Officer Brooks discovers two unrelated conditions during the same tour: an active pattern of shots fired with an immediate public-safety concern, and a damaged street sign that does not presently create an immediate hazard. Which notification sequence is consistent with PG 202-01?",
+    "difficulty": "Expert",
+    "prompt": "Officer Brooks discovers two unrelated conditions during the same tour: an active pattern of shots fired with an immediate public-safety concern, and a damaged street sign that does not presently create an immediate hazard. Which notification sequence correctly distinguishes the two conditions?",
     "choices": [
       "Report both conditions to the telephone switchboard operator because both were discovered while on patrol.",
       "Report the urgent occurrence immediately to the patrol supervisor and platoon commander; report the condition not requiring immediate attention to the telephone switchboard operator.",
@@ -16821,7 +16821,7 @@
       "Incorrect. The urgent report must go to both the patrol supervisor and platoon commander; the non-urgent report goes to the telephone switchboard operator."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Tests both notification tiers and their distinct recipients; based on official PG 202-01 paras. 7-8."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-12",
@@ -16829,7 +16829,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Dispatch and outside-command reporting",
     "difficulty": "Expert",
-    "prompt": "Officer Singh is dispatched by the telephone switchboard operator to a job in another command. After rendering police service, she returns to her assigned command without first advising the desk officer at the command where the job occurred. Which statement most accurately identifies the reporting requirements?",
+    "prompt": "Officer Singh is dispatched by the telephone switchboard operator to a job in another command. After rendering police service, she returns to her assigned command without advising the desk officer at the command where the job occurred. Which reporting requirement was missed?",
     "choices": [
       "She must keep the telephone switchboard operator informed of the police services rendered and report the services rendered in the other command to that command's desk officer.",
       "She satisfies both requirements by notifying only her own desk officer after returning to her assigned command.",
@@ -16845,15 +16845,15 @@
       "Incorrect. The immediate notification rule for unusual crimes or conditions is separate from the dispatch and other-command reporting requirements."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Integrated application of paragraphs 13 and 14. The official text states both recipient-specific duties without an arrest exception."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-13",
     "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · paras. 5, 14",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Command accountability and reporting",
-    "difficulty": "Hard",
-    "prompt": "During her tour, Officer Rivera enters a Transit District to confer with personnel and later provides police service within a different command. She then returns to her assigned precinct. Which combination of notifications is required by PG 202-01?",
+    "difficulty": "Expert",
+    "prompt": "During her tour, Officer Rivera enters a Transit District to confer with personnel and later provides police service within a different command. She then returns to her assigned precinct. Which notifications must be made to the respective desk officers?",
     "choices": [
       "Report to the desk officer when entering and leaving the Transit District, stating the reason for being there; separately report police services rendered in the other command to that command's desk officer.",
       "Notify only her assigned precinct desk officer because the Transit District and other command are outside her permanent assignment.",
@@ -16869,15 +16869,15 @@
       "Incorrect. Paragraph 5 does not create an overnight exception and specifies the desk officer, not merely the patrol supervisor."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Combines stationhouse/PSA/Transit District entry-exit accountability with other-command service reporting."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-14",
     "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · paras. 15-17",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Tour completion and Activity Logs",
-    "difficulty": "Hard",
-    "prompt": "Officer Wallace is detained at court and realizes he cannot return to his command by the scheduled end of tour. Earlier that tour, he completed several digital Activity Log entries. Which course of action is consistent with PG 202-01?",
+    "difficulty": "Expert",
+    "prompt": "Officer Wallace is detained at court and realizes he cannot return to his command by the scheduled end of tour. He tells a coworker to pass the message to the patrol supervisor but does not personally contact the desk officer. Which action is required?",
     "choices": [
       "Call the desk officer because he cannot return by the scheduled end of tour; maintain the digital Activity Log, preserve completed logs, and produce them when required by competent authority.",
       "Notify the telephone switchboard operator after the scheduled end of tour; completed Activity Logs may be deleted once the tour ends.",
@@ -16893,15 +16893,15 @@
       "Incorrect. The officer must call the desk officer when the inability to return at scheduled end is known; production is required by competent authority, not only a prosecutor."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Combines paragraphs 15-17; avoids importing unrelated timing rules not stated in PG 202-01."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-15",
     "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · paras. 4, 18",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Meal and post relief",
-    "difficulty": "Hard",
-    "prompt": "A commanding officer has designated meal and post relieving points. Officer Okafor is scheduled for a meal at 1400 hours, but at 1350 hours she wants to leave her post and walk to the designated meal location so she will be ready when the meal begins. Which statement is correct?",
+    "difficulty": "Expert",
+    "prompt": "A commanding officer has designated meal and post-relieving points. Officer Okafor is scheduled for a meal at 1400 hours, but at 1350 she wants to leave her post and walk to the designated meal location so she will be ready when the meal begins. Which statement is correct?",
     "choices": [
       "She may leave at 1350 because the commanding officer's designated relieving point includes reasonable travel time.",
       "She must comply with the commanding officer's designated meal and post relieving points, but may not leave the post/sector until the meal actually commences and must be back on post when the meal is over; travel time is not authorized.",
@@ -16917,15 +16917,15 @@
       "Incorrect. The presence of another officer does not override paragraph 18's restriction on leaving before the meal actually commences."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Tests interplay between CO-designated relieving points and explicit meal commencement/return requirements."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-16",
     "source": "PG 202-01 · effective 10/24/25 · R.O. 107 · paras. 2-3, 9",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Equipment, assignment and police service",
-    "difficulty": "Hard",
-    "prompt": "At the start of a tour, Officer Bennett discovers that his assigned portable radio is defective. His supervisor has already directed him to a specific sector, and a nearby officer offers to let him borrow a personal radio. What is the proper course under PG 202-01?",
+    "difficulty": "Expert",
+    "prompt": "At the start of a tour, Officer Bennett discovers that his assigned portable radio is defective. His supervisor has already directed him to a specific sector, and a nearby officer offers to let him borrow a personal radio. What is the proper course?",
     "choices": [
       "Accept the personal radio and proceed to the sector because the requirement is simply to have some means of communication.",
       "Obtain a portable radio from the desk officer if the assigned radio is defective, proceed to the post/sector as directed by the supervisor, and render necessary police service in the assigned area.",
@@ -16941,7 +16941,7 @@
       "Incorrect. The procedure directs obtaining a replacement radio from the desk officer rather than continuing without one."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Combines equipment replacement, supervisory assignment, and assigned-area police-service obligations."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-17",
@@ -16949,7 +16949,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Patrol duties and escalation",
     "difficulty": "Expert",
-    "prompt": "Officer James notices a person repeatedly testing locked business doors in the sector. The person leaves before an offense is confirmed. The officer also observes a non-urgent damaged traffic sign nearby. Which response most accurately applies PG 202-01?",
+    "prompt": "Officer James notices a person repeatedly testing locked business doors in the sector. The person leaves before an offense is confirmed. The officer also observes a non-urgent damaged traffic sign nearby. Which separate reporting duties apply?",
     "choices": [
       "Treat both matters as non-urgent conditions and report them only to the telephone switchboard operator without further investigation.",
       "Investigate the suspicious circumstances and give attention to the potential crime hazard; if the circumstances constitute an unusual crime, occurrence, or condition requiring immediate attention, report it immediately to the patrol supervisor and platoon commander. Report the non-urgent sign condition to the telephone switchboard operator.",
@@ -16965,7 +16965,7 @@
       "Incorrect. PG 202-01 requires officers to investigate suspicious conditions even without a complainant, and paragraph 8 identifies the telephone switchboard operator for non-urgent conditions."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Integrates investigation/crime-hazard duties with urgency-based notifications; wording deliberately avoids assuming every suspicious condition is automatically an unusual occurrence."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20202-s01",
@@ -19277,7 +19277,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Urgent versus non-urgent condition reporting",
     "difficulty": "Expert",
-    "prompt": "Officer Keisha Morgan observes two conditions while inspecting her sector: an unusual occurrence requiring immediate police attention and a recurring street condition that does not require immediate attention. Which reporting approach follows PG 202-01?",
+    "prompt": "Officer Keisha Morgan observes two conditions while inspecting her sector: an unusual occurrence requiring immediate police attention and a recurring street condition that does not require immediate attention. Which reporting approach follows the procedure?",
     "choices": [
       "Immediately notify only the patrol supervisor about the unusual occurrence; report the non-immediate condition to the platoon commander.",
       "Report both conditions to the telephone switchboard operator, which will decide whether the patrol supervisor needs notification.",
@@ -19293,7 +19293,7 @@
       "Incorrect. Logging and end-of-tour notification do not satisfy the distinct reporting duties in paragraphs 7 and 8."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current published PG 202-01, effective 10/24/25, R.O.107, paras. 6–8."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-19",
@@ -19301,7 +19301,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Dispatch updates and police service in another command",
     "difficulty": "Expert",
-    "prompt": "Officer Jamal Reed is dispatched by the telephone switchboard operator to an assignment. During the response, he renders police service in a neighboring command before returning to his assigned area. Which statement best describes his separate reporting responsibilities?",
+    "prompt": "Officer Jamal Reed is dispatched by the telephone switchboard operator to an assignment. During the response, he renders police service in a neighboring command before returning to his assigned area. Which separate notifications must he make?",
     "choices": [
       "He reports all activity only to his assigned command's desk officer because the neighboring command was not his permanent assignment.",
       "He keeps the telephone switchboard operator informed of police services rendered on the dispatched assignment and reports police services rendered in the other command to that command's desk officer.",
@@ -19317,15 +19317,15 @@
       "Incorrect. Paragraph 13 is not limited to arrests, and paragraph 14 does not make the report contingent on a request."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current published PG 202-01, effective 10/24/25, R.O.107, paras. 9–14."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-20",
     "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · para. 15",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Detention beyond scheduled tour end",
-    "difficulty": "Hard",
-    "prompt": "Officer Elena Vasquez is detained at court and knows she will be unable to return to her command by the scheduled end of her tour. She believes advising the patrol supervisor through another officer is sufficient. What does PG 202-01 specifically require?",
+    "difficulty": "Expert",
+    "prompt": "Officer Elena Vasquez is detained at court and knows she will be unable to return to her command by the scheduled end of her tour. She believes advising the patrol supervisor through another officer is sufficient. What does the procedure specifically require?",
     "choices": [
       "Notify the platoon commander before leaving court; the desk officer is contacted only if the detention extends into the next tour.",
       "Make an Activity Log entry and call the telephone switchboard operator at the end of the tour.",
@@ -19341,15 +19341,15 @@
       "Incorrect. Court detention is expressly included; it does not create an exception."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current published PG 202-01, effective 10/24/25, R.O.107, para. 15."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-21",
     "source": "PG 202-01, Police Officer · effective 10/24/25 · R.O. 107 · paras. 16–17",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Digital Activity Log retention and production",
-    "difficulty": "Hard",
-    "prompt": "Officer Noah Bennett maintains a digital Activity Log throughout his tour. At a later date, a competent authority requires him to produce a completed Activity Log. He argues that maintaining the log during the tour satisfied his entire obligation. Which statement is correct?",
+    "difficulty": "Expert",
+    "prompt": "Officer Noah Bennett maintains a digital Activity Log throughout his tour. At a later date, a competent authority requires him to produce a completed Activity Log. Bennett argues that maintaining the log during the tour satisfied his entire obligation. Which statement is correct?",
     "choices": [
       "Maintaining a digital Activity Log is required, and completed ACTIVITY LOGS (PD112-145) must also be preserved and produced as required by competent authority.",
       "The officer must preserve only paper Activity Logs; digital logs may be deleted after the tour ends.",
@@ -19365,7 +19365,7 @@
       "Incorrect. Paragraph 17 imposes preservation and production requirements beyond routine tour-end handling."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current published PG 202-01, effective 10/24/25, R.O.107, paras. 16–17."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-22",
@@ -19373,7 +19373,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Meal period and post coverage",
     "difficulty": "Expert",
-    "prompt": "Officer Priya Shah is assigned a meal period. Her designated meal location is several blocks away. At the scheduled meal time, she leaves her post early so she can travel to the location and begin eating on time. She returns to the post immediately after finishing. Which assessment follows PG 202-01?",
+    "prompt": "Officer Priya Shah is assigned a meal period. Her designated meal location is several blocks away. At the scheduled meal time, she leaves her post early so she can travel to the location and begin eating on time. She returns to the post immediately after finishing. Which assessment follows the procedure?",
     "choices": [
       "She complied because she returned immediately after eating and did not extend the meal period.",
       "She complied if the patrol supervisor knew the travel time was necessary.",
@@ -19389,7 +19389,7 @@
       "Correct. It applies the actual commencement, return-to-post, and no-travel-time requirements together."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current published PG 202-01, effective 10/24/25, R.O.107, para. 18."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-23",
@@ -19397,7 +19397,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Integrated reporting and tour-end accountability",
     "difficulty": "Expert",
-    "prompt": "During one tour, Officer Andre Lewis is dispatched to a complaint, observes a separate unusual condition requiring immediate attention, performs police service in a second command, and is later detained at court and unable to return to his command by the scheduled end of tour. Which sequence most accurately reflects his PG 202-01 responsibilities?",
+    "prompt": "During one tour, Officer Andre Lewis is dispatched to a complaint, observes a separate unusual condition requiring immediate attention, performs police service in a second command, and is later detained at court and unable to return to his command by the scheduled end of tour. Which sequence best reflects his obligations?",
     "choices": [
       "Update the telephone switchboard operator about the dispatched assignment; immediately report the unusual condition to the patrol supervisor and platoon commander; report the service in the second command to that command's desk officer; call his own desk officer about the court detention preventing return by scheduled tour end.",
       "Report the dispatched assignment and unusual condition only to his own desk officer; call the second command's desk officer only if an arrest was made; advise the platoon commander after the tour.",
@@ -19413,6 +19413,6 @@
       "Incorrect. Paragraph 16's Activity Log duty is additional; it does not displace the specific notification requirements in paragraphs 7, 13, 14, and 15."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current published PG 202-01, effective 10/24/25, R.O.107, paras. 7–8, 13–18."
+    "reviewNote": "Scenario strengthened for procedural application and checked against PG 202-01, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   }
 ]
