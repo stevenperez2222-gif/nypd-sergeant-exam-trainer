@@ -9512,7 +9512,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Telephone switchboard operator staffing and limited-duty exception",
     "difficulty": "Expert",
-    "prompt": "A civilian member is available and can be assigned as the command telephone switchboard operator. The desk officer instead assigns a full-duty uniformed member to the position so the civilian member can perform another task. , which staffing direction is correct?",
+    "prompt": "A civilian member is available and can be assigned as the command telephone switchboard operator. The desk officer instead assigns a full-duty uniformed member to the position so the civilian member can perform another task. Which staffing direction is correct?",
     "choices": [
       "Ensure a civilian member is assigned as telephone switchboard operator when feasible; a uniformed member on restricted or limited duty may be assigned if necessary.",
       "Always assign a uniformed member, even when a civilian member is available.",
