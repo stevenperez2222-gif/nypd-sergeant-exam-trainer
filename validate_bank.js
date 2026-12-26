@@ -9,7 +9,7 @@ for(const [i,x] of q.entries()){
   if(!prompt) errors.push(`Missing prompt: ${label}`);
   if(prompts.has(prompt)) errors.push(`Duplicate normalized prompt: ${label} and ${prompts.get(prompt)}`); else prompts.set(prompt,label);
   if(!x.source||!x.sourceUrl||!/^https:\/\//.test(x.sourceUrl)) errors.push(`Missing/invalid source provenance: ${label}`);
-  if(!x.topic||!['Easy','Medium','Hard'].includes(x.difficulty)) errors.push(`Missing topic/invalid difficulty: ${label}`);
+  if(!x.topic||!['Easy','Medium','Hard','Expert'].includes(x.difficulty)) errors.push(`Missing topic/invalid difficulty: ${label}`);
   if(!Array.isArray(x.choices)||x.choices.length!==4||x.choices.some(c=>typeof c!=='string'||!c.trim())) errors.push(`Invalid four choices: ${label}`);
   if(Array.isArray(x.choices)&&new Set(x.choices.map(c=>c.trim().toLowerCase())).size!==4) errors.push(`Duplicate answer choices: ${label}`);
   if(!Number.isInteger(x.correct)||x.correct<0||x.correct>3) errors.push(`Invalid answer index: ${label}`);
