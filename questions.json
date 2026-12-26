@@ -12220,8 +12220,8 @@
     "source": "AG 304-03 · effective 06/10/21 · R.O. 47 · step 2",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "General regulations",
-    "difficulty": "Easy",
-    "prompt": "A sergeant gives Officer Malik a lawful instruction while supervising the tour. What does AG 304-03 require?",
+    "difficulty": "Expert",
+    "prompt": "During a tour, a sergeant gives Officer Malik a lawful instruction concerning an assigned post. Malik disagrees with the instruction and believes a different approach would be more efficient. No emergency prevents compliance. Which obligation governs Malik's response?",
     "choices": [
       "Follow the order only if repeated by the commanding officer.",
       "Obey the lawful order and instruction of the supervising officer.",
@@ -12237,15 +12237,15 @@
       "Incorrect. The procedure does not impose a written-approval prerequisite."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 304-03; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 304-03, effective 06/10/21, I.O. 47. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "ag304-03-002",
     "source": "AG 304-03 · effective 06/10/21 · R.O. 47 · step 5 and note",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "General regulations",
-    "difficulty": "Medium",
-    "prompt": "A uniformed member tells the desk officer that the member's New York State driver's license has been suspended. What must the member do under AG 304-03?",
+    "difficulty": "Expert",
+    "prompt": "A uniformed member learns that the New York State driver's license has been suspended, but the member has not yet received a written notice from DMV. The member continues to operate Department vehicles and tells the desk officer only that the license matter is being contested. What must the member do?",
     "choices": [
       "Notify the commanding officer and provide pertinent details.",
       "Notify only the next tour's desk officer.",
@@ -12261,15 +12261,15 @@
       "Incorrect. The member's notification obligation does not depend on a later IAB inquiry."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 304-03; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 304-03, effective 06/10/21, I.O. 47. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "ag304-03-003",
     "source": "AG 304-03 · effective 06/10/21 · R.O. 47 · step 4",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "General regulations",
-    "difficulty": "Medium",
-    "prompt": "A sergeant is temporarily assigned to perform the duties of a lieutenant. Which rule applies under AG 304-03?",
+    "difficulty": "Expert",
+    "prompt": "A sergeant is temporarily assigned to perform the duties of a lieutenant for one tour. The sergeant believes only the duties of the original rank apply because the member has not been promoted. Which rule governs the temporary assignment?",
     "choices": [
       "The sergeant remains governed only by orders applicable to police officers.",
       "The sergeant may choose which rank's orders to follow.",
@@ -12285,15 +12285,15 @@
       "Correct. A member temporarily assigned to perform another rank's duties is governed by orders affecting that rank, except as otherwise indicated."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 304-03; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 304-03, effective 06/10/21, I.O. 47. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "ag304-06-004",
     "source": "AG 304-06 · effective 06/17/26 · R.O. 58 · step 11",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "General regulations",
-    "difficulty": "Hard",
-    "prompt": "A sergeant is assigned to participate in an internal disciplinary investigation and realizes the respondent is a close personal friend. What is the required immediate action under AG 304-06?",
+    "difficulty": "Expert",
+    "prompt": "A sergeant is assigned to participate in an internal disciplinary investigation and realizes the respondent is a close personal friend. The sergeant has not yet reviewed any evidence or interviewed witnesses. What immediate action is required before proceeding?",
     "choices": [
       "Continue the investigation unless the respondent submits a written objection.",
       "Notify the respondent and allow the respondent to select another investigator.",
@@ -12309,15 +12309,15 @@
       "Incorrect. Disclosure is required immediately, not deferred."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 304-06; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 304-06, effective 06/17/26, R.O. 58. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "ag304-06-005",
     "source": "AG 304-06 · effective 06/17/26 · R.O. 58 · step 13",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "General regulations",
-    "difficulty": "Medium",
-    "prompt": "A uniformed member reports for duty wearing personally owned smart glasses with video and audio recording capability. The device is not approved for Department use. What does AG 304-06 prohibit?",
+    "difficulty": "Expert",
+    "prompt": "A uniformed member reports for duty wearing personally owned smart glasses with video and audio recording capability. The device is not approved for Department use, and the member says it will only be used to record personal reminders. Which rule applies?",
     "choices": [
       "Wearing the device only while inside a stationhouse.",
       "Wearing or possessing the device while on duty, performing or representing official capacity, or within Department facilities or vehicles.",
@@ -12333,15 +12333,15 @@
       "Incorrect. The rule is not limited to patrol assignments."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 304-06; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 304-06, effective 06/17/26, R.O. 58. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "ag304-06-006",
     "source": "AG 304-06 · effective 06/17/26 · R.O. 58 · steps 9-10",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "General regulations",
-    "difficulty": "Hard",
-    "prompt": "A member is asked by a community advocate to discuss the substance of a pending disciplinary case outside an authorized Department process. Which response is consistent with AG 304-06?",
+    "difficulty": "Expert",
+    "prompt": "A member is asked by a community advocate to discuss the substance of a pending disciplinary case outside an authorized Department process. The advocate says the information is needed to correct a public misunderstanding. Which response is consistent with the member's obligations?",
     "choices": [
       "Do not discuss the substance of the pending case ex parte.",
       "Provide details as long as the advocate promises confidentiality.",
@@ -12357,7 +12357,7 @@
       "Incorrect. The procedure includes elected officials among outside parties."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 304-06; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 304-06, effective 06/17/26, R.O. 58. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "ag305-08-007",
@@ -12365,7 +12365,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=100",
     "topic": "Department training prerequisite for firearms, BWC, and less-lethal devices",
     "difficulty": "Expert",
-    "prompt": "At roll call, a newly assigned officer has a Department-issued CEW and BWC but has not completed Department training for the CEW. The officer says issuance alone authorizes carrying all assigned equipment. What does AG 305-08 require?",
+    "prompt": "At roll call, a newly assigned officer has a Department-issued CEW and BWC but has not completed Department training for the CEW. The officer says issuance alone authorizes carrying all assigned equipment. What should the patrol supervisor require?",
     "choices": [
       "A Department-issued device may be carried immediately, with training completed before the end of the tour.",
       "Only firearms require Department training; BWC and less-lethal devices may be carried without training.",
@@ -12381,15 +12381,15 @@
       "Incorrect. The procedure requires proper Department training and does not provide a supervisor waiver."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 1, step 1."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 305-08, effective 01/06/26, R.O. 3. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "ag305-08-008",
     "source": "AG 305-08 · effective 01/06/26 · R.O. 3",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=100",
     "topic": "Assigned Department smartphone: charged and carried",
-    "difficulty": "Hard",
-    "prompt": "An officer reports for uniformed patrol with a portable radio and a personal smartphone, but the assigned Department smartphone is uncharged. The officer argues that the radio and personal phone provide equivalent communications. What does AG 305-08 require?",
+    "difficulty": "Expert",
+    "prompt": "An officer reports for uniformed patrol with a portable radio and a personal smartphone, but the assigned Department smartphone is uncharged. The officer argues that the radio and personal phone provide equivalent communications. Which equipment requirement controls?",
     "choices": [
       "Carry the assigned Department smartphone charged; a personal phone or portable radio does not replace the listed equipment.",
       "A personal smartphone may replace the Department smartphone whenever it is fully charged.",
@@ -12405,7 +12405,7 @@
       "Incorrect. The portable radio does not replace the separate charged-smartphone requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 1, step 3."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 305-08, effective 01/06/26, R.O. 3. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "ag305-08-009",
@@ -12413,7 +12413,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=100",
     "topic": "Right to Know Business Cards: both versions carried on person",
     "difficulty": "Expert",
-    "prompt": "A uniformed patrol officer carries several copies of RIGHT TO KNOW BUSINESS CARDS (PD142-012) but none of the RIGHT TO KNOW BUSINESS CARDS – GENERAL (PD142-013). The officer says the two cards contain similar information and one type is enough. Which direction is correct?",
+    "prompt": "A uniformed patrol officer carries several copies of RIGHT TO KNOW BUSINESS CARDS (PD142-012) but none of the RIGHT TO KNOW BUSINESS CARDS – GENERAL (PD142-013). The officer says the two cards contain similar information and one type is enough. What must the supervisor require?",
     "choices": [
       "Carry either type, at the officer's discretion, because only one version is required.",
       "Keep both types at the command and retrieve them only when an arrest is made.",
@@ -12429,7 +12429,7 @@
       "Correct. It includes both separately identified card types and the requirement to carry an appropriate amount."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 1, step 6."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 305-08, effective 01/06/26, R.O. 3. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "ag305-08-010",
@@ -12437,7 +12437,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=101",
     "topic": "CEW placement on the duty belt",
     "difficulty": "Expert",
-    "prompt": "A trained officer is issued a CEW and holster. During inspection, the CEW is attached on the same side as the firearm. Which correction is required by AG 305-08?",
+    "prompt": "A trained officer is issued a CEW and holster. During inspection, the CEW is attached on the same side as the firearm. The officer says the holster is secure and the placement is more comfortable. Which correction is required?",
     "choices": [
       "Attach the CEW behind the firearm on the strong side.",
       "Attach the CEW and holster on the support side, opposite the firearm.",
@@ -12453,7 +12453,7 @@
       "Incorrect. The procedure specifies attachment of both the CEW and holster on the support side."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 2, step 11."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 305-08, effective 01/06/26, R.O. 3. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "ag305-08-011",
@@ -12461,7 +12461,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=101",
     "topic": "Summons availability for members below captain assigned to enforcement",
     "difficulty": "Expert",
-    "prompt": "A uniformed member below the rank of captain is assigned to enforcement duties. The member carries the required equipment but has no summonses readily available, believing summons books can be obtained from the desk officer if needed. What does AG 305-08 require?",
+    "prompt": "A uniformed member below the rank of captain is assigned to enforcement duties. The member carries the required equipment but has no summonses readily available, believing summons books can be obtained from the desk officer if needed. What must the supervisor require?",
     "choices": [
       "Carry summonses only when the member is assigned to traffic enforcement.",
       "Keep summons books at the command; they need not be readily available to the member.",
@@ -12477,7 +12477,7 @@
       "Incorrect. The provision applies to members below captain assigned to enforcement duties, not only sector supervisors."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 2, step 24."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 305-08, effective 01/06/26, R.O. 3. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "ag318-02-012",
@@ -12485,7 +12485,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=135",
     "topic": "Command discipline eligibility: rank of recommending supervisor",
     "difficulty": "Expert",
-    "prompt": "A sergeant assigned to Precinct A learns that a police officer assigned to Precinct B may have violated a Department procedure. The sergeant is considering preparing a Supervisor's Complaint Report. The officer is not the sergeant's subordinate. Does the command assignment difference change the rank requirement under AG 318-02?",
+    "prompt": "A sergeant assigned to Precinct A learns that a police officer assigned to Precinct B may have violated a Department procedure. The sergeant is one rank above the officer but does not supervise that officer. May the sergeant conduct the initial investigation and recommend command discipline?",
     "choices": [
       "Yes. The supervisor must be two ranks above a member assigned to another command.",
       "Yes. A supervisor may recommend command discipline only for a member assigned to the same command.",
@@ -12501,7 +12501,7 @@
       "Incorrect. Rank is an express eligibility requirement; the public location of the incident does not waive it."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 1, Scope."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 318-02, effective 08/12/25, R.O. 71. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "ag318-02-013",
@@ -12509,7 +12509,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=135",
     "topic": "Supervisor's initial investigation before report preparation",
     "difficulty": "Expert",
-    "prompt": "A sergeant receives information that a lower-ranking officer may have violated a Department rule. Before deciding whether a Supervisor's Complaint Report is necessary, the sergeant asks the desk officer to assign a Command Discipline Log number. Which sequence does AG 318-02 establish?",
+    "prompt": "A sergeant receives information that a lower-ranking officer may have violated a Department rule. Before investigating or notifying the officer, the sergeant asks the desk officer to assign a Command Discipline Log number. Which sequence must be followed?",
     "choices": [
       "The supervisory member first conducts an investigation, then prepares the report if necessary; if preparing it, the supervisor notifies the violator and obtains the next serial number through the desk officer of the subject member's command.",
       "The desk officer first assigns a serial number, after which the supervisor determines whether any investigation is necessary.",
@@ -12525,7 +12525,7 @@
       "Incorrect. The procedure requires an investigation first and notification of the violator when preparing the report, not after a CO finding."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 1, steps 1-4."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 318-02, effective 08/12/25, R.O. 71. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "ag318-02-014",
@@ -12549,7 +12549,7 @@
       "Correct. It identifies the proper desk officer, source log, and annual serial-number reset."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 1, steps 3-4(a)."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 318-02, effective 08/12/25, R.O. 71. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "ag318-02-015",
@@ -12557,7 +12557,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=135",
     "topic": "Command Discipline Log: desk officer's separate recordkeeping role",
     "difficulty": "Expert",
-    "prompt": "A supervisory member completes a report, notifies the violator, and obtains the serial number from the desk officer. The supervisor then tells the desk officer that the supervisor will make the Command Discipline Log entry personally. Which allocation of duties is correct under AG 318-02?",
+    "prompt": "A supervisory member completes the report, notifies the violator, and obtains the serial number from the desk officer of the subject member's command. The supervisor then tells that desk officer the supervisor will make the Command Discipline Log entry personally. Which allocation of duties is correct?",
     "choices": [
       "The supervisory member must make all Command Discipline Log entries because the supervisor prepared the report.",
       "The desk officer makes the required Command Discipline Log entries; the supervisory member remains responsible for the investigation and report process.",
@@ -12573,7 +12573,7 @@
       "Incorrect. Step 5 assigns the entries to the desk officer, not the executive officer after disposition."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 1, step 5."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 318-02, effective 08/12/25, R.O. 71. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "ag318-02-016",
@@ -12581,7 +12581,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=135",
     "topic": "CO/EO review: substantiation and command-discipline eligibility",
     "difficulty": "Expert",
-    "prompt": "A commanding officer receives a Supervisor's Complaint Report recommending a Schedule B command discipline. The CO believes the recommendation itself establishes that the violation occurred and proceeds directly to select a penalty. Which two determinations must the CO/EO make under AG 318-02 before disposition?",
+    "prompt": "A commanding officer receives a Supervisor's Complaint Report recommending Schedule B command discipline. The CO believes the recommendation itself establishes that the violation occurred and proceeds directly to select a penalty. Which two determinations must the CO/EO make before disposition?",
     "choices": [
       "Accept the supervisor's finding and select a penalty from Schedule B without further investigation.",
       "Ask the desk officer to decide whether the allegation is substantiated and whether Schedule B applies.",
@@ -12597,15 +12597,15 @@
       "Incorrect. AG 318-02 allows command discipline when the violation is substantiated and eligible under AG 318-01; formal charges are not automatic in every case."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 1, steps 8-9."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 318-02, effective 08/12/25, R.O. 71. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "ag324-01-017",
     "source": "AG 324-01 · effective 10/20/25 · R.O. 104 · step 1",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Leave, payroll and timekeeping",
-    "difficulty": "Medium",
-    "prompt": "Two police officers appointed on the same date from different exams are selecting vacation. Which factor determines seniority under AG 324-01?",
+    "difficulty": "Expert",
+    "prompt": "Two police officers were appointed on the same date, but from different civil service exams. Neither has qualifying prior service from a promotional exam. They request the same vacation period. Which factor determines their selection seniority?",
     "choices": [
       "The officer with the higher shield number has seniority.",
       "The officer hired from the older exam has seniority.",
@@ -12621,15 +12621,15 @@
       "Incorrect. Overtime hours do not determine vacation seniority."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 324-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 324-01, effective 10/20/25, R.O. 104. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag324-01-018",
     "source": "AG 324-01 · effective 10/20/25 · R.O. 104 · step 1(c)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Leave, payroll and timekeeping",
-    "difficulty": "Medium",
-    "prompt": "Two officers were appointed on the same date from the same exam. What determines their vacation selection seniority under AG 324-01?",
+    "difficulty": "Expert",
+    "prompt": "Two officers were appointed on the same date from the same exam. Their command cannot determine their relative list numbers from the local records. Which step resolves the tie?",
     "choices": [
       "Their exam list numbers.",
       "Their shield numbers.",
@@ -12645,15 +12645,15 @@
       "Incorrect. Command assignment date is not the stated criterion."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 324-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 324-01, effective 10/20/25, R.O. 104. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag324-01-019",
     "source": "AG 324-01 · effective 10/20/25 · R.O. 104 · step 2",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Leave, payroll and timekeeping",
-    "difficulty": "Easy",
-    "prompt": "A sergeant asks how supervisors' vacation selections are prioritized. Which standard applies under AG 324-01?",
+    "difficulty": "Expert",
+    "prompt": "Two sergeants seek the same vacation period. One has greater seniority in rank, while the other has greater seniority as a police officer. Which standard governs supervisors' vacation selections?",
     "choices": [
       "Date of appointment as a police officer.",
       "Exam number from the original police officer exam.",
@@ -12669,15 +12669,15 @@
       "Correct. AG 324-01 bases vacation selections for supervisors on seniority in rank."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 324-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 324-01, effective 10/20/25, R.O. 104. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag324-01-020",
     "source": "AG 324-01 · effective 10/20/25 · R.O. 104 · step 3",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Leave, payroll and timekeeping",
-    "difficulty": "Medium",
-    "prompt": "A command is planning vacation selections for police officers and detectives. What is the maximum percentage permitted to take vacation at the same time under AG 324-01?",
+    "difficulty": "Expert",
+    "prompt": "A command has 100 police officers and detectives. Twelve are already approved for vacation during a particular period, and another member requests the same period. No exigency requires an exception. What is the maximum permitted percentage at one time?",
     "choices": [
       "10%.",
       "15%.",
@@ -12693,15 +12693,15 @@
       "Incorrect. The stated cap is 12%, not 20%."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 324-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 324-01, effective 10/20/25, R.O. 104. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag324-01-021",
     "source": "AG 324-01 · effective 10/20/25 · R.O. 104 · step 4",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Leave, payroll and timekeeping",
-    "difficulty": "Medium",
-    "prompt": "Uniformed patrol command staff and members performing special tours ask whether they select vacation with the rest of the command. What does AG 324-01 provide?",
+    "difficulty": "Expert",
+    "prompt": "A uniformed patrol command's staff members and certain uniformed members performing special tours ask to select vacation with the remainder of the command. Which selection rule applies to those members?",
     "choices": [
       "They must select vacation after all other members.",
       "They select vacation separately from other uniformed members of the command.",
@@ -12717,15 +12717,15 @@
       "Incorrect. The procedure does not exclude these members."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 324-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 324-01, effective 10/20/25, R.O. 104. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag329-14-022",
     "source": "AG 329-14 · effective 09/11/26 · R.O. 81 · definition",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Career development",
-    "difficulty": "Medium",
-    "prompt": "Which group makes up the Supervisory Assignment Board under AG 329-14?",
+    "difficulty": "Expert",
+    "prompt": "A sergeant seeks assignment to the Intelligence Division through the supervisory career path. The candidate asks who sits on the board and whether the board merely forwards applications or actually screens candidates. Which statement accurately describes its composition and role?",
     "choices": [
       "Chief of Personnel, Chief of Internal Affairs, Chief of Detectives, Chief of Counterterrorism, Chief of Intelligence, and Chief of Patrol or their representatives.",
       "Chief of Personnel, Chief of Patrol, Chief of Housing, Chief of Transit, and Chief of Training.",
@@ -12741,15 +12741,15 @@
       "Incorrect. The Police Commissioner and borough commanders are not the defined board membership."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 329-14; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 329-14, effective 09/11/26, R.O. 81. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag329-14-023",
     "source": "AG 329-14 · effective 09/11/26 · R.O. 81 · definition",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Career development",
-    "difficulty": "Hard",
-    "prompt": "A sergeant seeks an assignment to the Intelligence Division through the career path in AG 329-14. What is the board's role?",
+    "difficulty": "Expert",
+    "prompt": "A sergeant seeks an Intelligence Division assignment and has a strong performance record. The candidate assumes the board automatically transfers every applicant who meets minimum eligibility. What is the board's actual role?",
     "choices": [
       "Guarantee assignment to any applicant with a minimum number of years on the job.",
       "Select only members recommended by their union representative.",
@@ -12765,15 +12765,15 @@
       "Correct. The Supervisory Assignment Board screens and selects supervisors based on motivation, skills, and potential for the covered assignments."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 329-14; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 329-14, effective 09/11/26, R.O. 81. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag329-14-024",
     "source": "AG 329-14 · effective 09/11/26 · R.O. 81 · definition",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Career development",
-    "difficulty": "Medium",
-    "prompt": "Under AG 329-14, from which pool may the covered bureaus/divisions select new supervisors?",
+    "difficulty": "Expert",
+    "prompt": "A specialized bureau has a supervisory vacancy and wants to select a sergeant who has not been approved by the Supervisory Assignment Board. The bureau argues that its own interview process is sufficient. From which pool may it select new supervisors?",
     "choices": [
       "Any supervisor who submits a transfer request.",
       "Only supervisors with a prior detective assignment.",
@@ -12789,15 +12789,15 @@
       "Incorrect. A command recommendation does not replace board approval."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 329-14; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 329-14, effective 09/11/26, R.O. 81. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag329-14-025",
     "source": "AG 329-14 · effective 09/11/26 · R.O. 81 · step 1",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Career development",
-    "difficulty": "Medium",
-    "prompt": "A lieutenant begins the AG 329-14 career-path application. Which form is identified for the application?",
+    "difficulty": "Expert",
+    "prompt": "A lieutenant begins the career-path application and prepares the required transfer form. The lieutenant signs it at home, then asks a supervisor to witness the signature afterward. Which form and signature procedure apply?",
     "choices": [
       "PERSONNEL CHANGE REPORT (PD407-150).",
       "CAREER PROGRAM APPLICATION FOR TRANSFER OF SERGEANT/LIEUTENANT (PD406-1416).",
@@ -12813,15 +12813,15 @@
       "Incorrect. PD468-123 is a command discipline report."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 329-14; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 329-14, effective 09/11/26, R.O. 81. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag329-14-026",
     "source": "AG 329-14 · effective 09/11/26 · R.O. 81 · step 1(a)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Career development",
-    "difficulty": "Hard",
-    "prompt": "When completing the AG 329-14 application, how must the sergeant/lieutenant's signature be witnessed?",
+    "difficulty": "Expert",
+    "prompt": "A sergeant completes the career-program application and asks a fellow sergeant to witness the signature. The witness is not acting in a supervisory capacity. What must be corrected before submission?",
     "choices": [
       "The member signs in the presence of a supervisor who serves as a witness.",
       "The member signs before a fellow officer of any rank.",
@@ -12837,15 +12837,15 @@
       "Incorrect. The applicant must sign personally."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 329-14; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 329-14, effective 09/11/26, R.O. 81. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag330-03-027",
     "source": "AG 330-03 · effective 05/05/26 · R.O. 33 · steps 1-3",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Medical, health and wellness",
-    "difficulty": "Medium",
-    "prompt": "Officer Rivera is injured while performing police duty. What should the officer do under AG 330-03?",
+    "difficulty": "Expert",
+    "prompt": "Officer Rivera is injured while performing police duty. The officer remains at the scene, does not need hospitalization or medical attention, and no further police action is necessary. Which immediate notifications and witness arrangements must Rivera make?",
     "choices": [
       "Leave the scene immediately and submit a report at the end of tour.",
       "Ask a witness to notify the commanding officer instead of contacting the desk officer.",
@@ -12861,15 +12861,15 @@
       "Correct. AG 330-03 directs the member to request a supervisor, notify the desk officer of the circumstances and witness names/addresses, and ask witnesses to await the supervisor."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 330-03; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 330-03, effective 05/05/26, R.O. 33. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag330-03-028",
     "source": "AG 330-03 · effective 05/05/26 · R.O. 33 · step 4",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Medical, health and wellness",
-    "difficulty": "Medium",
-    "prompt": "An injured officer is at the scene of a line-of-duty injury and does not require hospitalization or medical attention. No further police action is necessary. What does AG 330-03 direct?",
+    "difficulty": "Expert",
+    "prompt": "An injured officer is at the scene of a line-of-duty injury and does not require hospitalization or medical attention. No further police action is necessary. The officer wants to leave before the investigating supervisor arrives. What does the procedure require?",
     "choices": [
       "Leave once the desk officer has been notified.",
       "Return to the command and complete the report there.",
@@ -12885,15 +12885,15 @@
       "Incorrect. Obtaining one witness's number is not a listed exception."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 330-03; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 330-03, effective 05/05/26, R.O. 33. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag330-03-029",
     "source": "AG 330-03 · effective 05/05/26 · R.O. 33 · step 5",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Medical, health and wellness",
-    "difficulty": "Hard",
-    "prompt": "An NYPD member sustains a line-of-duty injury while outside New York City. Which immediate notifications are required under AG 330-03?",
+    "difficulty": "Expert",
+    "prompt": "An NYPD member sustains a line-of-duty injury while outside New York City. The member notifies the local police authority but waits until returning to the city to advise Operations Unit. Which immediate notifications are required?",
     "choices": [
       "Notify only the member's precinct desk officer after returning to New York City.",
       "Notify local police authorities and the Operations Unit immediately.",
@@ -12909,15 +12909,15 @@
       "Incorrect. The specified recipients are local police authorities and Operations Unit."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 330-03; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 330-03, effective 05/05/26, R.O. 33. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag330-03-030",
     "source": "AG 330-03 · effective 05/05/26 · R.O. 33 · definition/note",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Medical, health and wellness",
-    "difficulty": "Hard",
-    "prompt": "A line-of-duty injury occurs outside New York City. What rank must the investigating supervisor hold under AG 330-03?",
+    "difficulty": "Expert",
+    "prompt": "A line-of-duty injury occurs outside New York City. The injured member's assigned command has a sergeant available, but the precinct of occurrence has a lieutenant available. What rank must the investigating supervisor hold?",
     "choices": [
       "Captain or above.",
       "Sergeant or above.",
@@ -12933,15 +12933,15 @@
       "Incorrect. The procedure does not permit any supervisor regardless of rank."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 330-03; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 330-03, effective 05/05/26, R.O. 33. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag330-03-031",
     "source": "AG 330-03 · effective 05/05/26 · R.O. 33 · step 15",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Medical, health and wellness",
-    "difficulty": "Hard",
-    "prompt": "A sergeant is the investigating supervisor for a line-of-duty injury. Absent exceptional circumstances, when must the supervisor review and electronically sign the Line of Duty Injury Report?",
+    "difficulty": "Expert",
+    "prompt": "A sergeant is the investigating supervisor for a line-of-duty injury. The report is complete, but the sergeant plans to review and sign it at the start of the next tour because the investigation is time-consuming. Absent exceptional circumstances, when must the review and electronic signature occur?",
     "choices": [
       "Within 24 hours after the tour.",
       "Before the injured member leaves the hospital.",
@@ -12957,15 +12957,15 @@
       "Correct. AG 330-03 directs the investigating supervisor to review the report and electronically sign it prior to completion of tour, absent exceptional circumstances."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 330-03; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 330-03, effective 05/05/26, R.O. 33. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag331-05-032",
     "source": "AG 331-05 · effective 05/03/24 · R.O. 24 · purpose",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Evaluations",
-    "difficulty": "Easy",
-    "prompt": "What is the minimum evaluation frequency for uniformed sergeants and lieutenants under AG 331-05?",
+    "difficulty": "Expert",
+    "prompt": "A command schedules evaluations for uniformed sergeants and lieutenants. The rater proposes evaluating each supervisor only when the commanding officer requests it, rather than on a fixed annual schedule. What is the minimum evaluation frequency?",
     "choices": [
       "Once every two years.",
       "Only when promoted.",
@@ -12981,15 +12981,15 @@
       "Incorrect. Evaluation is not limited to promotion events."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 331-05; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 331-05, effective 05/03/24, R.O. 24. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag331-05-033",
     "source": "AG 331-05 · effective 05/03/24 · R.O. 24 · step 1",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Evaluations",
-    "difficulty": "Medium",
-    "prompt": "A probationary sergeant has completed the fourth month of probation. When does AG 331-05 require the next scheduled probationary evaluation?",
+    "difficulty": "Expert",
+    "prompt": "A probationary sergeant has completed the fourth month of probation. The rater proposes waiting until the end of the first year to complete the next evaluation. Which evaluation schedule applies during probation?",
     "choices": [
       "At the eighth month.",
       "At the tenth month.",
@@ -13005,15 +13005,15 @@
       "Incorrect. Month twelve is not the stated schedule."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 331-05; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 331-05, effective 05/03/24, R.O. 24. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag331-05-034",
     "source": "AG 331-05 · effective 05/03/24 · R.O. 24 · step 1 note",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Evaluations",
-    "difficulty": "Hard",
-    "prompt": "A probationary lieutenant's performance changes substantially between scheduled evaluations. What does AG 331-05 permit the rater to do?",
+    "difficulty": "Expert",
+    "prompt": "A probationary lieutenant's performance changes substantially between scheduled evaluations. The next formal evaluation is not due for several months. What may the rater do?",
     "choices": [
       "Submit an interim evaluation when necessary, such as when performance changes.",
       "Wait until the next scheduled evaluation in all circumstances.",
@@ -13029,15 +13029,15 @@
       "Incorrect. Police Commissioner approval is not identified as a prerequisite."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 331-05; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 331-05, effective 05/03/24, R.O. 24. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag331-05-035",
     "source": "AG 331-05 · effective 05/03/24 · R.O. 24 · step 3",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Evaluations",
-    "difficulty": "Medium",
-    "prompt": "A sergeant being evaluated is assigned as a precinct detective squad supervisor. What additional action is required of the rater under AG 331-05?",
+    "difficulty": "Expert",
+    "prompt": "A sergeant being evaluated is assigned as a precinct detective squad supervisor. The rater has reviewed the sergeant's work but has not consulted the precinct commanding officer. What additional action is required?",
     "choices": [
       "Obtain a written evaluation from every detective squad member.",
       "Have the desk officer complete the evaluation instead.",
@@ -13053,15 +13053,15 @@
       "Correct. AG 331-05 requires the rater to confer with the commanding officer for sergeants/lieutenants assigned as precinct detective squad supervisors/commanders and record the conferral in Overall Rater's Comments."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 331-05; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 331-05, effective 05/03/24, R.O. 24. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag331-05-036",
     "source": "AG 331-05 · effective 05/03/24 · R.O. 24 · step 4",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Evaluations",
-    "difficulty": "Easy",
-    "prompt": "Who reviews and signs the evaluation under AG 331-05?",
+    "difficulty": "Expert",
+    "prompt": "A rater completes an evaluation of a lieutenant and submits it through the online system. The rater assumes no separate reviewer action is required because the evaluation is electronically finalized. Who must review and sign the evaluation?",
     "choices": [
       "The ratee's desk officer.",
       "The training sergeant in every case.",
@@ -13077,15 +13077,15 @@
       "Incorrect. The training sergeant is not the universal reviewer."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 331-05; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 331-05, effective 05/03/24, R.O. 24. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag332-14-037",
     "source": "AG 332-14 · effective 03/17/25 · R.O. 12 · purpose/scope",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Employee rights and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "A member voluntarily reports suspected corruption and later alleges a retaliatory transfer. Which principle governs under AG 332-14?",
+    "difficulty": "Expert",
+    "prompt": "A member voluntarily reports suspected corruption through an authorized channel. Several weeks later, the member is transferred against the member's wishes and loses a previously assigned office and equipment. Which principle governs whether this may constitute retaliation?",
     "choices": [
       "Only dismissal or demotion can qualify as retaliation.",
       "Retaliation against a member for voluntarily providing information about misconduct or corruption will not be tolerated.",
@@ -13101,15 +13101,15 @@
       "Incorrect. The definition specifically includes certain transfers and assignments."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 332-14; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 332-14, effective 03/17/25, R.O. 12. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag332-14-038",
     "source": "AG 332-14 · effective 03/17/25 · R.O. 12 · definition",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Employee rights and responsibilities",
-    "difficulty": "Hard",
-    "prompt": "Which action is expressly included among examples of retaliation in AG 332-14?",
+    "difficulty": "Expert",
+    "prompt": "A member voluntarily reports misconduct and later receives a negative performance evaluation, loses an assignment, and is denied a promotion. The member believes only termination or suspension qualifies as retaliation. Which action is included in the protected definition?",
     "choices": [
       "A negative performance evaluation imposed because the member reported misconduct.",
       "A routine evaluation supported by documented performance deficiencies.",
@@ -13125,15 +13125,15 @@
       "Incorrect. A voluntary request is not an adverse action against the member's wishes."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 332-14; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 332-14, effective 03/17/25, R.O. 12. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag332-14-039",
     "source": "AG 332-14 · effective 03/17/25 · R.O. 12 · step 1",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Employee rights and responsibilities",
-    "difficulty": "Easy",
-    "prompt": "A member believes they are being retaliated against for voluntarily reporting misconduct. What does AG 332-14 direct the member to do?",
+    "difficulty": "Expert",
+    "prompt": "A member believes they are being retaliated against for voluntarily reporting misconduct or corruption. The member first tells a patrol supervisor but does not contact the designated bureau command center. What notification is required?",
     "choices": [
       "Notify only the union delegate.",
       "Submit a complaint to the precinct desk officer and take no further action.",
@@ -13149,15 +13149,15 @@
       "Correct. AG 332-14 directs the member concerned to notify the Internal Affairs Bureau Command Center."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 332-14; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 332-14, effective 03/17/25, R.O. 12. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag332-14-040",
     "source": "AG 332-14 · effective 03/17/25 · R.O. 12 · step 2(a)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Employee rights and responsibilities",
-    "difficulty": "Hard",
-    "prompt": "A unit receives a retaliation allegation from a member. What confidentiality obligation applies under AG 332-14?",
+    "difficulty": "Expert",
+    "prompt": "A unit receives a retaliation allegation from a member who requests anonymity. The receiving unit plans to circulate the member's identity to all command supervisors so they can assess the allegation. Which confidentiality obligation applies?",
     "choices": [
       "Disclose the employee's identity to all command personnel as a matter of routine.",
       "Protect identity only if the member requests it in writing.",
@@ -13173,15 +13173,15 @@
       "Incorrect. Immediate disclosure is inconsistent with the confidentiality requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 332-14; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 332-14, effective 03/17/25, R.O. 12. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "ag332-14-041",
     "source": "AG 332-14 · effective 03/17/25 · R.O. 12 · step 2",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Employee rights and responsibilities",
-    "difficulty": "Medium",
-    "prompt": "After a member notifies a unit of alleged retaliation, what must the receiving unit do under AG 332-14?",
+    "difficulty": "Expert",
+    "prompt": "After a member notifies a unit of alleged retaliation, the receiving unit forwards the information to the designated bureau. The unit believes forwarding the allegation ends its responsibility. What must the receiving unit do?",
     "choices": [
       "Refer the matter to the subject's immediate supervisor only.",
       "Notify the Internal Affairs Bureau and forward all pertinent information.",
@@ -13197,7 +13197,7 @@
       "Incorrect. A written form is not stated as a condition to forwarding."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for AG 332-14; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 332-14, effective 03/17/25, R.O. 12. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "pg207-01-042",
@@ -14428,8 +14428,8 @@
     "source": "AG 304-06 · effective 06/17/26 · R.O. 58 · step 3",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Prohibited conduct",
-    "difficulty": "Medium",
-    "prompt": "Sergeant Chen learns an officer consumed an alcoholic beverage while on duty in uniform. Which rule applies?",
+    "difficulty": "Expert",
+    "prompt": "Sergeant Chen learns that an officer consumed an alcoholic beverage while on duty in uniform. The officer argues that the amount was small and that no impairment occurred. Which rule applies?",
     "choices": [
       "Consuming any amount of intoxicants while on duty is prohibited.",
       "A single drink is permitted if the member is not driving.",
@@ -14445,15 +14445,15 @@
       "Incorrect. A meal break does not create an exception to the on-duty prohibition."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 304-06; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 304-06, effective 06/17/26, R.O. 58. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "extra-ag-304-06-002",
     "source": "AG 304-06 · effective 06/17/26 · R.O. 58 · steps 4-5",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Prohibited conduct",
-    "difficulty": "Medium",
-    "prompt": "Officer Rivera enters a restaurant serving intoxicants while off duty but wearing the uniform, with no meal, personal necessity, or police-duty purpose. What applies?",
+    "difficulty": "Expert",
+    "prompt": "Officer Rivera enters a restaurant serving intoxicants while off duty but wearing the uniform. No meal, personal necessity, or police-duty purpose exists. The officer says the prohibition applies only to consuming alcohol, not entering the premises. Which rule governs?",
     "choices": [
       "Entry is allowed if no alcohol is consumed.",
       "AG 304-06 prohibits entering premises serving intoxicants except for a meal, personal necessity, or performance of duty.",
@@ -14469,15 +14469,15 @@
       "Incorrect. Accompaniment by another uniformed member is not one of the listed exceptions."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 304-06; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 304-06, effective 06/17/26, R.O. 58. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "extra-ag-304-06-003",
     "source": "AG 304-06 · effective 06/17/26 · R.O. 58 · step 6 and note",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Supervisory conduct",
-    "difficulty": "Hard",
-    "prompt": "Sergeant Johnson routinely supervises an officer with whom the sergeant has begun a romantic relationship. What consequence does AG 304-06 identify?",
+    "difficulty": "Expert",
+    "prompt": "Sergeant Johnson routinely supervises an officer with whom the sergeant has begun a romantic relationship. Both say the relationship is consensual and does not affect their work. What consequence does the Department identify?",
     "choices": [
       "The relationship is permitted if disclosed only to the desk officer.",
       "The subordinate must automatically be placed on modified assignment.",
@@ -14493,15 +14493,15 @@
       "Incorrect. The transfer consequence is not conditioned on formal disciplinary charges being filed."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 304-06; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 304-06, effective 06/17/26, R.O. 58. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "extra-ag-304-06-004",
     "source": "AG 304-06 · effective 06/17/26 · R.O. 58 · step 7 and note",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Confidential sources and witnesses",
-    "difficulty": "Hard",
-    "prompt": "Officer Patel begins socializing with a confidential informant outside official duties. Which rule governs?",
+    "difficulty": "Expert",
+    "prompt": "Officer Patel begins socializing with a confidential informant outside official duties. The officer argues the informant initiated contact and the interaction does not involve an active investigation. Which rule governs?",
     "choices": [
       "The restriction applies only while on duty.",
       "The restriction applies only if the informant is currently active.",
@@ -14517,15 +14517,15 @@
       "Correct. AG 304-06 prohibits members from engaging in relationships beyond official duties with confidential informants, witnesses, or victims, whether on or off duty."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 304-06; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 304-06, effective 06/17/26, R.O. 58. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "extra-ag-304-06-005",
     "source": "AG 304-06 · effective 06/17/26 · R.O. 58 · step 8 and note",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Associations",
-    "difficulty": "Hard",
-    "prompt": "A member is observed associating with a person previously involved in criminal activity. What must be considered before determining whether the rule is implicated?",
+    "difficulty": "Expert",
+    "prompt": "A member is observed associating with a person previously involved in criminal activity. The member says the rule automatically prohibits any contact with anyone who has a criminal history. What must be considered before determining whether the rule is implicated?",
     "choices": [
       "The totality of circumstances, including crime type, rehabilitation, the relationship, and frequency and nature of contact.",
       "Only whether the person has ever been arrested.",
@@ -14541,15 +14541,15 @@
       "Incorrect. The procedure does not establish an automatic prohibition for every person with any criminal history; it requires a totality-of-circumstances assessment."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 304-06; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 304-06, effective 06/17/26, R.O. 58. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "extra-ag-305-08-006",
     "source": "AG 305-08 · effective 01/06/26 · R.O. 3",
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=101",
     "topic": "Reflective safety vest as readily available equipment",
-    "difficulty": "Hard",
-    "prompt": "During roll call, a uniformed patrol member has the required equipment on person but does not have a reflective safety vest readily available. The member argues that a vest is needed only when assigned to traffic duty. Which statement matches AG 305-08?",
+    "difficulty": "Expert",
+    "prompt": "During roll call, a uniformed patrol member has the required equipment on person but does not have a reflective safety vest readily available. The member argues that a vest is needed only when assigned to traffic duty. Which statement matches the equipment requirement?",
     "choices": [
       "A reflective vest is required only for Highway District members.",
       "A personally owned high-visibility jacket of any design is an authorized substitute.",
@@ -14565,7 +14565,7 @@
       "Incorrect. A flashlight is a separate equipment item and does not replace the vest."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 2, step 22."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 305-08, effective 01/06/26, R.O. 3. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "extra-ag-305-08-007",
@@ -14573,7 +14573,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=101",
     "topic": "Opioid antagonist: Department issuance and training conditions",
     "difficulty": "Expert",
-    "prompt": "A member has not received Department training on an opioid antagonist and has not been issued one by the Department. A supervisor tells the member to purchase a personal device because every officer must carry one. What does AG 305-08 actually provide?",
+    "prompt": "A member has not received Department training on an opioid antagonist and has not been issued one by the Department. A supervisor tells the member to purchase a personal device because every officer must carry one. What does the equipment rule actually provide?",
     "choices": [
       "The Department-issued opioid antagonist is required if the member is trained and it has been issued by the Department.",
       "Every member must purchase and carry a personal antagonist regardless of training or issuance.",
@@ -14589,7 +14589,7 @@
       "Incorrect. The provision does not impose a rank restriction of lieutenant or above."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 2, step 25."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 305-08, effective 01/06/26, R.O. 3. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "extra-ag-305-08-008",
@@ -14597,7 +14597,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=101",
     "topic": "Department-issued trauma kit: training condition",
     "difficulty": "Expert",
-    "prompt": "A member has not been issued a Department trauma kit and has not been trained to use one. The member is told that every uniformed patrol member must purchase and carry a personal trauma kit. Which statement is accurate under AG 305-08?",
+    "prompt": "A member has not been issued a Department trauma kit and has not been trained to use one. The member is told that every uniformed patrol member must purchase and carry a personal trauma kit. Which statement is accurate?",
     "choices": [
       "A trauma kit is mandatory for every member regardless of training or issuance.",
       "Only lieutenants may carry a Department trauma kit.",
@@ -14613,7 +14613,7 @@
       "Correct. It preserves the Department-issuance and training condition and does not invent a personal-purchase requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 2, step 27."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 305-08, effective 01/06/26, R.O. 3. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "extra-ag-305-08-009",
@@ -14621,7 +14621,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=102",
     "topic": "Supervisory inspection of unauthorized uniform adornments",
     "difficulty": "Expert",
-    "prompt": "During roll call, Sergeant Hassan sees an officer wearing an unauthorized political slogan patch. Later in the tour, the Sergeant sees another member wearing unauthorized command-related merchandise. What supervisory responsibility does AG 305-08 impose?",
+    "prompt": "During roll call, Sergeant Hassan sees an officer wearing an unauthorized political slogan patch. Later in the tour, the Sergeant sees another member wearing unauthorized command-related merchandise. What supervisory responsibility applies?",
     "choices": [
       "Address the issue only if a member of the public complains.",
       "Ensure compliance with the prohibition on unauthorized patches, emblems, insignias, and adornments during roll-call inspection and at other times during the tour.",
@@ -14637,7 +14637,7 @@
       "Incorrect. The Additional Data expressly assigns compliance oversight to patrol/unit supervisors."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 3, Additional Data."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 305-08, effective 01/06/26, R.O. 3. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "extra-ag-305-08-010",
@@ -14645,7 +14645,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=101",
     "topic": "Civilian-clothes enforcement: additional magazine and other required items",
     "difficulty": "Expert",
-    "prompt": "Officer O'Neill is assigned to civilian-clothes enforcement, not undercover duty. The officer carries an authorized firearm and holster but has no extra magazine, no charged Department smartphone, and no Right to Know Business Cards. Which statement best applies AG 305-08?",
+    "prompt": "Officer O'Neill is assigned to civilian-clothes enforcement, not undercover duty. The officer carries an authorized firearm and holster but has no extra magazine, no charged Department smartphone, and no Right to Know Business Cards. Which equipment requirements apply?",
     "choices": [
       "Only the firearm and holster are required because the officer is not in uniform.",
       "A spare magazine is optional for civilian-clothes enforcement, but a personal smartphone may replace the Department phone.",
@@ -14661,7 +14661,7 @@
       "Incorrect. The procedure requires a minimum of one extra fully loaded magazine, not two, and includes the other listed items rather than a uniform patrol cap."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 305-08, effective 01/06/26, R.O.3, page 2, steps 28-33."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 305-08, effective 01/06/26, R.O. 3. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "extra-ag-318-02-011",
@@ -14669,7 +14669,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=135",
     "topic": "Commanding/executive officer independent review and disposition eligibility",
     "difficulty": "Expert",
-    "prompt": "The commanding officer receives a Supervisor's Complaint Report with a recommended command-discipline penalty. The CO is inclined to accept the supervisor's conclusion without further review. What does AG 318-02 assign to the commanding/executive officer?",
+    "prompt": "The commanding officer receives a Supervisor's Complaint Report with a recommended command-discipline penalty. The CO is inclined to accept the supervisor's conclusion without further review. What must the CO independently determine before deciding the disposition?",
     "choices": [
       "Automatically approve the recommended penalty because the supervisor has already investigated.",
       "Return the matter to the desk officer to decide whether the allegation is substantiated.",
@@ -14685,7 +14685,7 @@
       "Incorrect. AG 318-02 permits command discipline for eligible substantiated violations and does not require formal charges in every case."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 1, steps 8-9."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 318-02, effective 08/12/25, R.O. 71. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "extra-ag-318-02-012",
@@ -14693,7 +14693,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=136",
     "topic": "Command discipline interview: representative and scheduling",
     "difficulty": "Expert",
-    "prompt": "The commanding officer schedules an interview with the subject member but selects a date when the supervisor who prepared the report is unavailable. The CO also tells the member that no representative may attend. Which correction is required under AG 318-02?",
+    "prompt": "The commanding officer schedules an interview with the subject member but selects a date when the supervisor who prepared the report is unavailable. The CO also tells the member that no representative may attend. Which correction is required?",
     "choices": [
       "If possible, schedule the interview when the preparing supervisor is available and advise the member that one local representative of a line organization may be present.",
       "The preparing supervisor must be excluded, and the member may bring any number of representatives.",
@@ -14709,7 +14709,7 @@
       "Incorrect. The specified representative is one local representative of a line organization, not necessarily the immediate supervisor."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 2, steps 11-13."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 318-02, effective 08/12/25, R.O. 71. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "extra-ag-318-02-013",
@@ -14717,7 +14717,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=136",
     "topic": "Command discipline interview: informal format, no minutes, and rebuttal",
     "difficulty": "Expert",
-    "prompt": "During a command-discipline interview, the CO advises the member of the alleged violations. The supervisor begins taking formal minutes and conducts the interview as an adversarial hearing. The member asks for an opportunity to respond to the allegations. What does AG 318-02 require?",
+    "prompt": "During a command-discipline interview, the CO advises the member of the alleged violations. The supervisor begins taking formal minutes and conducts the interview as an adversarial hearing. The member asks for an opportunity to respond. What does the procedure require?",
     "choices": [
       "Conduct a formal trial and record verbatim minutes, but permit rebuttal only after the penalty is imposed.",
       "Do not record minutes, but do not permit a rebuttal statement.",
@@ -14733,7 +14733,7 @@
       "Correct. It combines the prescribed interview format, no-minutes rule, and member's opportunity for rebuttal."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 2, steps 14-15."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 318-02, effective 08/12/25, R.O. 71. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "extra-ag-318-02-014",
@@ -14741,7 +14741,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=136",
     "topic": "Member election options and Command Discipline Review Panel authority",
     "difficulty": "Expert",
-    "prompt": "After the commanding/executive officer informs a member of the investigation results and proposed penalty, the member accepts the finding but disputes the penalty. Which option must the member be advised is available, and what is the panel's authority?",
+    "prompt": "After the commanding/executive officer informs a member of the investigation results and proposed penalty, the member accepts the finding but disputes the penalty. Which election is available and what authority does the review panel have?",
     "choices": [
       "Reject the finding but accept the penalty; the panel may only affirm the CO's recommendation.",
       "Accept the finding and appeal the proposed penalty to the Command Discipline Review Panel; the panel's decision is final and it may approve, reduce, or increase the proposed penalty up to double the CO's proposed penalty.",
@@ -14757,7 +14757,7 @@
       "Incorrect. The proposed penalty appeal is handled by the Command Discipline Review Panel, not by an informal redecision by the investigating supervisor."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 2, steps 18-20."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 318-02, effective 08/12/25, R.O. 71. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "extra-ag-318-02-015",
@@ -14765,7 +14765,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf#page=136",
     "topic": "Member election: formal charges and written election deadline",
     "difficulty": "Expert",
-    "prompt": "A member declines to accept both the finding and proposed penalty. The member tells the commanding officer verbally on the day of the interview but does not submit the election in writing within three working days. Which statement correctly applies AG 318-02?",
+    "prompt": "A member declines to accept both the finding and proposed penalty. The member tells the commanding officer verbally on the day of the interview but does not submit the election in writing within three working days. Which statement correctly applies the required election process?",
     "choices": [
       "The matter is automatically dismissed because the member declined the finding and penalty.",
       "The member has thirty calendar days to make the election, and verbal notice is sufficient.",
@@ -14781,15 +14781,15 @@
       "Incorrect. The member makes the election; the desk officer does not choose on the member's behalf."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD AG 318-02, effective 08/12/25, R.O.71, page 2, steps 19(c) and 22."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 318-02, effective 08/12/25, R.O. 71. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide1.pdf."
   },
   {
     "id": "extra-ag-324-01-016",
     "source": "AG 324-01 · effective 10/20/25 · R.O. 104 · step 1(a)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Vacation seniority",
-    "difficulty": "Hard",
-    "prompt": "Two officers share an appointment date. One was appointed from a promotional exam after qualifying prior service as a police cadet; the other has no such prior service. Who has seniority?",
+    "difficulty": "Expert",
+    "prompt": "Two officers share an appointment date. One was appointed from a promotional exam after qualifying prior service as a police cadet; the other has no such prior service. Who has seniority for vacation selection?",
     "choices": [
       "The officer with the lower tax registry number in every case.",
       "The officer who first submits a vacation request.",
@@ -14805,15 +14805,15 @@
       "Correct. When appointment dates are the same, the specified prior-service member appointed off a promotional exam receives seniority over the member without that qualifying prior service."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 324-01; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 324-01, effective 10/20/25, R.O. 104. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-324-01-017",
     "source": "AG 324-01 · effective 10/20/25 · R.O. 104 · step 1(c)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Vacation seniority",
-    "difficulty": "Medium",
-    "prompt": "Two officers were appointed on the same date from the same exam, but the command cannot determine their list numbers. Which unit should be contacted?",
+    "difficulty": "Expert",
+    "prompt": "Two officers were appointed on the same date from the same exam, but the command cannot determine their list numbers. The officers dispute their relative seniority. Which unit must be contacted to resolve the order?",
     "choices": [
       "Uniform Exams & Promotions Unit.",
       "Internal Affairs Bureau.",
@@ -14829,15 +14829,15 @@
       "Incorrect. Community Affairs is not responsible for exam/list-number verification; the procedure names Uniform Exams & Promotions Unit."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 324-01; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 324-01, effective 10/20/25, R.O. 104. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-324-01-018",
     "source": "AG 324-01 · effective 10/20/25 · R.O. 104 · step 5",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Probationary officer vacation",
-    "difficulty": "Medium",
-    "prompt": "A probationary police officer remains in training at the Police Academy and requests vacation. What does AG 324-01 provide?",
+    "difficulty": "Expert",
+    "prompt": "A probationary police officer remains in training at the Police Academy and requests vacation. The officer argues that the command may approve the request because the vacation period is outside academy hours. What does the policy provide?",
     "choices": [
       "Vacation is permitted if the command remains below 12%.",
       "Probationary police officers are not permitted to take vacation while in training at the Police Academy.",
@@ -14853,15 +14853,15 @@
       "Incorrect. The procedure does not create a one-month waiting period; the prohibition lasts while the probationary officer is in Academy training."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 324-01; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 324-01, effective 10/20/25, R.O. 104. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-324-01-019",
     "source": "AG 324-01 · effective 10/20/25 · R.O. 104 · step 5(a)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Probationary officer vacation",
-    "difficulty": "Hard",
-    "prompt": "A probationary officer completes Academy training and is assigned to a permanent command. What does AG 324-01 allow?",
+    "difficulty": "Expert",
+    "prompt": "A probationary officer completes Academy training and is assigned to a permanent command. The requested vacation period would place the command above its usual percentage limit. What does the policy allow?",
     "choices": [
       "The officer remains prohibited until probation ends.",
       "The officer may take vacation only by displacing a supervisor.",
@@ -14877,15 +14877,15 @@
       "Incorrect. The procedure expressly recognizes an exception to the 12% limitation after assignment to a permanent command."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 324-01; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 324-01, effective 10/20/25, R.O. 104. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-324-01-020",
     "source": "AG 324-01 · effective 10/20/25 · R.O. 104 · step 4",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Vacation selections",
-    "difficulty": "Medium",
-    "prompt": "Uniformed patrol command staff and members performing special tours are selecting vacation. How should their selections be handled?",
+    "difficulty": "Expert",
+    "prompt": "Uniformed patrol command staff and members performing special tours are selecting vacation. The commanding officer proposes combining their picks with the rest of the command to simplify the schedule. How should their selections be handled?",
     "choices": [
       "Together with all other command members under one seniority list.",
       "Only after all patrol officers complete their selections.",
@@ -14901,15 +14901,15 @@
       "Incorrect. The procedure does not require these members to wait until all patrol officers finish; it directs a separate selection process."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 324-01; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 324-01, effective 10/20/25, R.O. 104. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-329-14-021",
     "source": "AG 329-14 · effective 09/11/26 · R.O. 81 · note following step 1",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Career-path eligibility",
-    "difficulty": "Hard",
-    "prompt": "A newly promoted sergeant completes six months in patrol and wants to apply for an Intelligence Division assignment. What does AG 329-14 allow?",
+    "difficulty": "Expert",
+    "prompt": "A newly promoted sergeant completes six months in a patrol assignment and wants to apply for an Intelligence Division assignment. The sergeant believes application and eligibility for transfer occur at the same time. What does the career path permit?",
     "choices": [
       "The sergeant may apply after six months in patrol but is not eligible for transfer until completing one year in patrol.",
       "The sergeant must wait one full year before applying.",
@@ -14925,15 +14925,15 @@
       "Incorrect. The general requirement is one year in patrol before transfer, not two years before applying."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 329-14; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 329-14, effective 09/11/26, R.O. 81. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-329-14-022",
     "source": "AG 329-14 · effective 09/11/26 · R.O. 81 · note following step 1",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Career-path eligibility",
-    "difficulty": "Hard",
-    "prompt": "A candidate has not completed one year in patrol but possesses a specialized skill urgently needed by another bureau. Who may approve an exception?",
+    "difficulty": "Expert",
+    "prompt": "A candidate has not completed one year in patrol but possesses a specialized skill urgently needed by another bureau. The bureau chief requests an exception to the patrol-service requirement. Who may approve the exception?",
     "choices": [
       "The precinct commanding officer unilaterally.",
       "The Police Commissioner, in unusual circumstances.",
@@ -14949,15 +14949,15 @@
       "Incorrect. A lieutenant's recommendation alone is not the approval required by the procedure."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 329-14; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 329-14, effective 09/11/26, R.O. 81. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-329-14-023",
     "source": "AG 329-14 · effective 09/11/26 · R.O. 81 · steps 2-3",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Career-path routing",
-    "difficulty": "Medium",
-    "prompt": "After receiving a sergeant's completed career-program application, what must the commanding officer do?",
+    "difficulty": "Expert",
+    "prompt": "A sergeant submits the required application to the commanding officer. The CO supports the request and intends to send the original directly to the Supervisory Assignment Board. Which review and forwarding sequence is required?",
     "choices": [
       "Hold it until the next annual evaluation.",
       "Forward it directly to the Police Commissioner within 30 days.",
@@ -14973,15 +14973,15 @@
       "Incorrect. A Command Discipline Log number is unrelated to this career-program application; the procedure specifies CO review and HR routing."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 329-14; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 329-14, effective 09/11/26, R.O. 81. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-329-14-024",
     "source": "AG 329-14 · effective 09/11/26 · R.O. 81 · steps 4-5",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Career-path processing",
-    "difficulty": "Medium",
-    "prompt": "Human Resources Division receives a career-program application. What is its next specified responsibility?",
+    "difficulty": "Expert",
+    "prompt": "Human Resources Division receives a career-program application. The division acknowledges receipt but does not schedule the candidate or maintain an available pool. Which additional responsibilities are assigned to HRD?",
     "choices": [
       "Immediately assign the candidate to the requested bureau.",
       "Return the application for a Command Discipline Log number.",
@@ -14997,15 +14997,15 @@
       "Correct. HR Division acknowledges receipt by Department email or phone and schedules the candidate to appear before the Supervisory Assignment Board."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 329-14; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 329-14, effective 09/11/26, R.O. 81. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-329-14-025",
     "source": "AG 329-14 · effective 09/11/26 · R.O. 81 · step 7",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Career-path screening",
-    "difficulty": "Hard",
-    "prompt": "What does the Supervisory Assignment Board do with each candidate under AG 329-14?",
+    "difficulty": "Expert",
+    "prompt": "A candidate appears before the Supervisory Assignment Board. The candidate expects the board to recommend a preferred bureau but not determine eligibility. What must the board do?",
     "choices": [
       "Interview each candidate.",
       "Automatically approve every CO-recommended candidate.",
@@ -15021,15 +15021,15 @@
       "Incorrect. The procedure does not direct an academy written examination as the Board's step; it requires an interview."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 329-14; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 329-14, effective 09/11/26, R.O. 81. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-330-03-026",
     "source": "AG 330-03 · effective 05/05/26 · R.O. 33 · definition and step 6",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Line-of-duty injury investigation",
-    "difficulty": "Medium",
-    "prompt": "Officer Davis is injured in the line of duty. The investigating supervisor assigned to the officer's command is unavailable. Who may perform those tasks?",
+    "difficulty": "Expert",
+    "prompt": "Officer Davis is injured in the line of duty. The investigating supervisor assigned to the officer's command is unavailable, but a supervisory member from the precinct of occurrence is available. Who may perform the investigating-supervisor tasks?",
     "choices": [
       "Any civilian employee of the command.",
       "A supervisory uniformed member within the precinct of occurrence.",
@@ -15045,15 +15045,15 @@
       "Incorrect. A union delegate does not assume the assigned supervisor's investigative duties under this provision."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 330-03; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 330-03, effective 05/05/26, R.O. 33. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-330-03-027",
     "source": "AG 330-03 · effective 05/05/26 · R.O. 33 · step 8(a)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Witness documentation",
-    "difficulty": "Hard",
-    "prompt": "A civilian witness observed a member's line-of-duty injury. Which document must the investigating supervisor ensure is prepared?",
+    "difficulty": "Expert",
+    "prompt": "A civilian witness observed a member's line-of-duty injury. The investigating supervisor interviews the witness but plans to record the statement only in the supervisor's Activity Log. Which document must be prepared?",
     "choices": [
       "A Command Discipline Election Report.",
       "A Property Clerk Invoice Worksheet.",
@@ -15069,15 +15069,15 @@
       "Incorrect. A parking summons is unrelated to documenting a witness's observations in a line-of-duty injury investigation."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 330-03; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 330-03, effective 05/05/26, R.O. 33. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-330-03-028",
     "source": "AG 330-03 · effective 05/05/26 · R.O. 33 · step 8(b)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Witness documentation",
-    "difficulty": "Medium",
-    "prompt": "The only witness to Officer Morgan's injury is another NYPD member. Which documentation applies?",
+    "difficulty": "Expert",
+    "prompt": "The only witness to Officer Morgan's injury is another NYPD member. The investigating supervisor proposes using the same paper witness statement form used for civilian witnesses. Which documentation applies?",
     "choices": [
       "PD429-065 in every case.",
       "A handwritten statement only in the command log.",
@@ -15093,15 +15093,15 @@
       "Correct. AG 330-03 directs use of the Line of Duty Injury Reporting System witness statement when the witness is a member of the service."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 330-03; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 330-03, effective 05/05/26, R.O. 33. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-330-03-029",
     "source": "AG 330-03 · effective 05/05/26 · R.O. 33 · step 9",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Line-of-duty injury reports",
-    "difficulty": "Hard",
-    "prompt": "A member sustains a line-of-duty injury in a vehicle collision. Which report must the investigating supervisor prepare?",
+    "difficulty": "Expert",
+    "prompt": "A member sustains a line-of-duty injury in a vehicle collision. The investigating supervisor plans to prepare only the Line of Duty Injury Report because the medical circumstances are already documented. Which additional report is required?",
     "choices": [
       "Police Crash Report (MV-104P).",
       "MV-104 only, regardless of Department involvement.",
@@ -15117,15 +15117,15 @@
       "Incorrect. A Complaint Revision is not the vehicle-collision report required by this procedure."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 330-03; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 330-03, effective 05/05/26, R.O. 33. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-330-03-030",
     "source": "AG 330-03 · effective 05/05/26 · R.O. 33 · step 11",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Line-of-duty injury reports",
-    "difficulty": "Hard",
-    "prompt": "A member is injured during an incident involving force used by a uniformed member or civilian. Which additional procedure must the investigating supervisor consult?",
+    "difficulty": "Expert",
+    "prompt": "A member is injured during an incident involving force used by a uniformed member or civilian. The investigating supervisor plans to complete the injury investigation without reviewing the force-related procedure. Which additional procedure must be consulted?",
     "choices": [
       "PG 209-07, Parking Summonses.",
       "PG 221-06, Member of the Service Subjected to Force While Performing Lawful Duty.",
@@ -15141,15 +15141,15 @@
       "Incorrect. PG 218-01 concerns invoicing property and does not govern the force-related injury procedure."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 330-03; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 330-03, effective 05/05/26, R.O. 33. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-331-05-031",
     "source": "AG 331-05 · effective 05/03/24 · R.O. 24 · step 1 note",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Probationary evaluations",
-    "difficulty": "Medium",
-    "prompt": "A probationary sergeant's performance changes significantly before the next scheduled evaluation. What may the rater submit?",
+    "difficulty": "Expert",
+    "prompt": "A probationary sergeant's performance changes significantly before the next scheduled evaluation. The rater has already completed the fourth-month evaluation and the tenth-month evaluation is not yet due. What may the rater submit?",
     "choices": [
       "An evaluation only at the fourth and tenth months, with no interim option.",
       "A command-discipline report instead of an evaluation.",
@@ -15165,15 +15165,15 @@
       "Incorrect. The procedure permits interim evaluations during the evaluation period; it does not limit them to after probation ends."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 331-05; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 331-05, effective 05/03/24, R.O. 24. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-331-05-032",
     "source": "AG 331-05 · effective 05/03/24 · R.O. 24 · step 1",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Probationary evaluations",
-    "difficulty": "Medium",
-    "prompt": "A probationary lieutenant's probation is extended. Which additional evaluation is required?",
+    "difficulty": "Expert",
+    "prompt": "A probationary lieutenant's probation is extended beyond the ordinary period. The rater believes the two scheduled evaluations already completed satisfy the evaluation requirement. Which additional evaluation is required?",
     "choices": [
       "A second-month evaluation.",
       "A twelfth-month evaluation only.",
@@ -15189,15 +15189,15 @@
       "Correct. AG 331-05 requires a sixteenth-month evaluation when the probationary period is extended, in addition to the regular fourth- and tenth-month evaluations."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 331-05; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 331-05, effective 05/03/24, R.O. 24. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-331-05-033",
     "source": "AG 331-05 · effective 05/03/24 · R.O. 24 · step 2",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Annual evaluations",
-    "difficulty": "Easy",
-    "prompt": "A sergeant has completed probation. What is the ongoing evaluation schedule?",
+    "difficulty": "Expert",
+    "prompt": "A sergeant has completed probation. The rater proposes evaluating the sergeant only when the CO requests it, rather than on a recurring schedule. What is the required ongoing evaluation frequency?",
     "choices": [
       "Annual evaluations on the appropriate Performance Evaluation Report.",
       "One evaluation every five years.",
@@ -15213,15 +15213,15 @@
       "Incorrect. Completion of probation does not end performance evaluations; the procedure requires annual evaluations."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 331-05; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 331-05, effective 05/03/24, R.O. 24. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-331-05-034",
     "source": "AG 331-05 · effective 05/03/24 · R.O. 24 · step 5(a)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Probationary evaluation routing",
-    "difficulty": "Hard",
-    "prompt": "A rater finalizes a probationary sergeant's evaluation online. What additional action is required?",
+    "difficulty": "Expert",
+    "prompt": "A rater finalizes a probationary sergeant's evaluation online. The rater assumes the electronic submission completes the process and does not print or forward a signed copy. Which additional action is required?",
     "choices": [
       "Send the only copy to the Command Discipline Review Panel.",
       "Print a signed copy and forward it to the Probationary Monitoring Unit, One Police Plaza, Room 1000.",
@@ -15237,15 +15237,15 @@
       "Incorrect. Retaining the evaluation privately omits the required signed hard-copy submission to the Probationary Monitoring Unit."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 331-05; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 331-05, effective 05/03/24, R.O. 24. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-331-05-035",
     "source": "AG 331-05 · effective 05/03/24 · R.O. 24 · step 3",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Evaluation review",
-    "difficulty": "Medium",
-    "prompt": "A rater evaluates a sergeant assigned as a precinct detective squad supervisor. What must be documented?",
+    "difficulty": "Expert",
+    "prompt": "A rater evaluates a sergeant assigned as a precinct detective squad supervisor. The rater has reviewed the sergeant's performance but has not conferred with the precinct commanding officer. What must be documented?",
     "choices": [
       "The reviewer replaces the rater's comments with arrest statistics.",
       "The sergeant personally approves the evaluation before submission.",
@@ -15261,15 +15261,15 @@
       "Incorrect. The specified detective squad supervisory assignment triggers an additional conferral and documentation requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 331-05; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 331-05, effective 05/03/24, R.O. 24. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-332-14-036",
     "source": "AG 332-14 · effective 03/17/25 · R.O. 12 · definition",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Whistleblower protections",
-    "difficulty": "Medium",
-    "prompt": "Officer Thompson voluntarily reports misconduct and later loses assigned office space because of that report. How does AG 332-14 treat this?",
+    "difficulty": "Expert",
+    "prompt": "Officer Thompson voluntarily reports misconduct and later loses assigned office space because of that report. The command says the reassignment was an ordinary administrative change. Which factor determines whether the action falls within the protected definition?",
     "choices": [
       "Only dismissal or demotion can qualify.",
       "A change in office space can never qualify.",
@@ -15285,15 +15285,15 @@
       "Correct. AG 332-14 includes loss of staff, office space, equipment, or other benefits among examples of retaliation."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 332-14; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 332-14, effective 03/17/25, R.O. 12. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-332-14-037",
     "source": "AG 332-14 · effective 03/17/25 · R.O. 12 · definition",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Whistleblower protections",
-    "difficulty": "Hard",
-    "prompt": "A member is denied a promotion because the member voluntarily provided information about corruption. What does AG 332-14 say?",
+    "difficulty": "Expert",
+    "prompt": "A member is denied a promotion after voluntarily providing information about corruption. The member's supervisor argues that promotion decisions are excluded from the retaliation policy. What does the policy provide?",
     "choices": [
       "Failure to promote because of protected reporting is included among examples of retaliation.",
       "It is excluded because the member was not terminated.",
@@ -15309,15 +15309,15 @@
       "Incorrect. The procedure does not require the report to result in a conviction before failure to promote can constitute an example of retaliation."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 332-14; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 332-14, effective 03/17/25, R.O. 12. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-332-14-038",
     "source": "AG 332-14 · effective 03/17/25 · R.O. 12 · steps 3-4",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "IAB intake",
-    "difficulty": "Medium",
-    "prompt": "After receiving a retaliation allegation, the IAB Command Center records the pertinent information. What must it do next?",
+    "difficulty": "Expert",
+    "prompt": "After receiving a retaliation allegation, the IAB Command Center records the pertinent information and assigns a log number. The member asks whether any further immediate action is required. What must the Command Center arrange?",
     "choices": [
       "Wait for the next annual review.",
       "Assign a log number and have an immediate preliminary investigation conducted to obtain available facts and evidence.",
@@ -15333,15 +15333,15 @@
       "Incorrect. AG 332-14 does not require the member to obtain a court order before the IAB Command Center acts."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 332-14; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 332-14, effective 03/17/25, R.O. 12. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-332-14-039",
     "source": "AG 332-14 · effective 03/17/25 · R.O. 12 · step 2(a)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Confidentiality",
-    "difficulty": "Hard",
-    "prompt": "Sergeant Lewis receives a retaliation allegation from a member who fears being identified. What must the receiving unit do?",
+    "difficulty": "Expert",
+    "prompt": "Sergeant Lewis receives a retaliation allegation from a member who fears being identified. The sergeant intends to forward the allegation but also circulate the complainant's identity to all supervisors in the borough. What must the receiving unit do?",
     "choices": [
       "Promise absolute anonymity regardless of investigative needs.",
       "Disclose the member's identity to all command personnel at roll call.",
@@ -15357,15 +15357,15 @@
       "Incorrect. The procedure does not condition forwarding an allegation on the member's agreement to public disclosure."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 332-14; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 332-14, effective 03/17/25, R.O. 12. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-ag-332-14-040",
     "source": "AG 332-14 · effective 03/17/25 · R.O. 12 · scope and definition",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Protected reporting",
-    "difficulty": "Medium",
-    "prompt": "Which report falls within the Whistleblowers Law description in AG 332-14?",
+    "difficulty": "Expert",
+    "prompt": "A member reports suspected corruption involving an equal employment opportunity issue and later alleges retaliation. The member first contacts the IAB Command Center. Which additional referral rule applies to the EEO-related allegation?",
     "choices": [
       "A schedule preference with no allegation of wrongdoing.",
       "A vacation change request based solely on seniority.",
@@ -15381,7 +15381,7 @@
       "Correct. AG 332-14 describes voluntary reports of corruption, criminal activity, conflicts of interest, gross mismanagement, or abuse of authority within the agency."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for AG 332-14; effective revision checked."
+    "reviewNote": "Scenario rewritten and checked against the current NYPD public Administrative Guide: AG 332-14, effective 03/17/25, R.O. 12. Official source PDF: https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-adminguide2.pdf."
   },
   {
     "id": "extra-pg-207-01-041",
