@@ -13829,7 +13829,7 @@
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Quality of life matters",
     "difficulty": "Expert",
-    "prompt": "An officer speaks with a homeless individual who declines shelter but accepts assistance locating a service provider. The officer does not transport, arrest, summons, treat the person as aided/EDP, or request that the person leave restricted property. Does the interaction meet the procedure's definition of a reportable contact?",
+    "prompt": "An officer contacts a homeless individual who is on private property without permission. The officer requests that the individual leave the property and records the interaction. Does this type of contact meet the procedure's definition of a reportable contact?",
     "choices": [
       "A member sees an individual from a patrol vehicle but has no interaction.",
       "A member observes an individual sleeping in a public park without engaging them.",
