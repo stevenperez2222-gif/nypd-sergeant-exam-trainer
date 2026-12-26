@@ -18705,16 +18705,16 @@
     "choices": [
       "The recorder completed the required defect notifications, but the front-seat exception applies only when the vehicle lacks a fiberglass partition.",
       "The recorder should have reported the defect only to the desk officer; the front-seat rule has no transport exception.",
-      "The recorder completed the required defect notifications, and the stated front-seat exception applies when transporting the listed person in an RMP not equipped with a fiberglass partition.",
+      "The recorder completed the required defect notifications, and may occupy the front passenger seat when transporting an emotionally disturbed person even when the RMP is equipped with a fiberglass partition.",
       "The recorder was required to notify Fleet Services directly and sit in the rear seat whenever transporting an emotionally disturbed person."
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": "PG 202-03, paragraph 1(a) requires the recorder to inform the operator of deficiencies and record the findings in the digital Activity Log; the accompanying note directs that seatbelt deficiencies be reported to the Patrol Supervisor. Paragraph 2 generally places the recorder in the front seat, with the listed transport exception applying when the RMP is not equipped with a fiberglass partition. The exception is conditional, not automatic for every transport.",
     "why": [
-      "Incorrect. The exception is triggered by the specified transport in an RMP without a fiberglass partition; it is not limited to vehicles that lack a partition in all circumstances described.",
-      "Incorrect. The procedure specifically requires informing the operator, recording the finding, and reporting seatbelt deficiencies to the Patrol Supervisor.",
-      "Correct. It identifies all three required defect actions and preserves the precise condition attached to the front-seat exception.",
-      "Incorrect. PG 202-03 does not direct the recorder to report directly to Fleet Services or to sit in the rear seat for every transport of an emotionally disturbed person."
+      "Correct. It identifies the three required defect actions and correctly limits the front-seat exception to the specified transport in an RMP without a fiberglass partition.",
+      "Incorrect. The recorder must inform the operator, record the defect in the digital Activity Log, and report it to the Patrol Supervisor.",
+      "Incorrect. The front-seat exception does not apply when the RMP is equipped with a fiberglass partition.",
+      "Incorrect. The procedure does not direct the recorder to report directly to Fleet Services or to sit in the rear seat for every transport of an emotionally disturbed person."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
