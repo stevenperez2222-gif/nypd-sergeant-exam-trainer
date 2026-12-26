@@ -9090,7 +9090,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=16",
     "topic": "Community affairs",
     "difficulty": "Expert",
-    "prompt": "A precinct experiences recurring sensitive complaints. The Community Affairs Officer has been meeting with community leaders but has not coordinated regularly with the special operations lieutenant. Which contact frequency and purpose apply?",
+    "prompt": "A precinct experiences recurring sensitive complaints. The Community Affairs Officer has been meeting with community leaders but has not maintained regular contact with the special operations lieutenant. How frequently must this contact occur?",
     "choices": [
       "Only after a major incident.",
       "Weekly.",
@@ -9656,7 +9656,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Supervisor of Neighborhood Safety Team",
     "difficulty": "Expert",
-    "prompt": "A supervisor is assigned to an NST tour with six officers. The supervisor plans to divide the team into two groups and remain responsible for both groups by radio. What is the maximum number of NST members one supervisor may supervise per tour?",
+    "prompt": "An NST supervisor is assigned to a tour with six officers. The supervisor receives operational direction from the precinct CO and special operations lieutenant and asks which officer is the designated direct reporting line for the assignment. To whom does the supervisor report?",
     "choices": [
       "The operations coordinator.",
       "The desk officer.",
@@ -13925,7 +13925,7 @@
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Quality of life matters",
     "difficulty": "Expert",
-    "prompt": "A homeless individual accepts an offer of shelter. The officer is in a borough with a designated shelter destination for a particular population. Which transportation destination must be considered under the procedure?",
+    "prompt": "A homeless individual accepts shelter, and no special population-specific destination exception applies. The responding member is deciding where to transport the individual. Which general destination is required?",
     "choices": [
       "The nearest precinct stationhouse.",
       "Any shelter selected by the responding officer, regardless of availability.",
@@ -14093,7 +14093,7 @@
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Aided cases",
     "difficulty": "Expert",
-    "prompt": "A person is injured in a bicycle collision and needs medical attention. The member proposes preparing an AIDED REPORT because the person is not a prisoner and requires aid. Which exclusion in the aided-case definition applies?",
+    "prompt": "A person in police custody requires medical assistance. A member proposes preparing an AIDED REPORT because the person is not yet charged with a crime. Which exclusion in the aided-case definition applies?",
     "choices": [
       "A lost person.",
       "A person who is mentally ill.",
@@ -14117,7 +14117,7 @@
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Aided cases",
     "difficulty": "Expert",
-    "prompt": "A person is found deceased in a residence, and the death is unrelated to a vehicle or bicycle collision. The person is not in police custody. Which classification applies under the aided-case definition?",
+    "prompt": "A person is reported missing and requires assistance locating them. The person is not in police custody, and no vehicle or bicycle collision is involved. Which classification applies under the aided-case definition?",
     "choices": [
       "A prisoner requesting medical treatment while in custody.",
       "A vehicle collision victim, which is excluded from this aided-case definition.",
