@@ -273,7 +273,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=116",
     "topic": "Level 1 threshold and permitted scope",
     "difficulty": "Expert",
-    "prompt": "Officer Luis Ramirez sees a person repeatedly testing the handles of several closed businesses. The officer has an objective, articulable reason to ask about the conduct, but no founded suspicion of criminality. The person is not detained. Which plan stays within a Level 1 request for information under current PG 212-11?",
+    "prompt": "Officer Luis Ramirez sees a person repeatedly testing the handles of several closed businesses. The officer has an objective, articulable reason to ask about the conduct, but no founded suspicion of criminality. The person is not detained. Which plan stays within a Level 1 request for information?",
     "choices": [
       "Approach and ask pointed questions about the person's involvement in burglaries because an objective credible reason permits accusatory questioning.",
       "Ask for consent to search the person's bag but do not physically detain the person unless consent is refused.",
@@ -289,7 +289,7 @@
       "Incorrect. The officer may seek related information, but the person is not compelled to answer; the officer cannot turn a Level 1 encounter into a detention."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 212-11, effective 06/26/25, R.O.53, definitions and steps 1-8."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 212-11, effective 06/17/26, R.O. 55. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg21211-02",
@@ -297,7 +297,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=116",
     "topic": "Level 1 refusal, flight, and escalation",
     "difficulty": "Expert",
-    "prompt": "During a Level 1 encounter, Officer Aisha Thompson asks general questions related to an objective credible reason. The person refuses to answer, walks away, then gives a materially false answer after voluntarily stopping a short distance away. Which assessment best reflects PG 212-11?",
+    "prompt": "During a Level 1 encounter, Officer Aisha Thompson asks general questions related to an objective credible reason. The person refuses to answer and walks away, then voluntarily stops and provides materially false information. Which assessment best reflects the limits and possible escalation of the encounter?",
     "choices": [
       "The initial refusal and walking away do not escalate the encounter; the false or inconsistent information may escalate it, but the officer must assess whether the new facts actually support a higher encounter level.",
       "The refusal and walking away automatically establish founded suspicion, while the false answer automatically establishes probable cause.",
@@ -313,7 +313,7 @@
       "Incorrect. False information may be relevant to escalation, but it does not automatically create individualized reasonable suspicion authorizing detention."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 212-11, effective 06/26/25, R.O.53, Level 1 definition and step 6; Level 3 definition."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 212-11, effective 06/17/26, R.O. 55. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg21211-03",
@@ -321,7 +321,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=116",
     "topic": "Level 1 protective measures versus prohibited search",
     "difficulty": "Expert",
-    "prompt": "Officer Daniel Brooks conducts a Level 1 inquiry based on an objective credible reason. The individual repeatedly keeps one hand inside a pocket, and the officer reasonably perceives a safety concern, but has no reasonable suspicion that the person is armed and dangerous. Which action is consistent with PG 212-11?",
+    "prompt": "Officer Daniel Brooks conducts a Level 1 inquiry based on an objective credible reason. The individual repeatedly keeps one hand inside a pocket, and the officer reasonably perceives a safety concern, but has no reasonable suspicion that the person is armed and dangerous. Which protective action is permitted?",
     "choices": [
       "Conduct a frisk because any safety concern during an investigative encounter permits a pat-down.",
       "Use an appropriate protective measure short of a frisk, if justified by the perceived safety risk; do not request consent to search or conduct a frisk without the separate armed-and-dangerous basis.",
@@ -337,7 +337,7 @@
       "Incorrect. Level 1 does not authorize detention. A protective measure must remain within the procedure's limited scope and cannot be used to create a stop without reasonable suspicion."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 212-11, effective 06/26/25, R.O.53, definitions of protective measures and Level 1; steps 4 and 9."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 212-11, effective 06/17/26, R.O. 55. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg21211-04",
@@ -345,7 +345,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=116",
     "topic": "Level 2 threshold and limits on detention",
     "difficulty": "Expert",
-    "prompt": "Officer Sofia Martinez receives reliable hearsay information identifying a person and describing conduct that, together with observations at the scene, provides a present indication of criminality. The officer has founded suspicion but cannot articulate individualized reasonable suspicion of a felony or Penal Law misdemeanor. Which course is authorized?",
+    "prompt": "Officer Sofia Martinez receives reliable hearsay identifying a person and describing conduct that, together with observations at the scene, provides a present indication of criminality. The officer has founded suspicion but cannot articulate individualized reasonable suspicion of a felony or Penal Law misdemeanor. Which encounter level is authorized?",
     "choices": [
       "Conduct a Level 3 stop because founded suspicion permits temporary detention while the officer develops reasonable suspicion.",
       "Conduct a Level 2 encounter and prevent the person from leaving until the questions are answered, but do not use physical force.",
@@ -361,7 +361,7 @@
       "Correct. It accurately states the Level 2 threshold, permitted questioning and voluntary-consent option, and the continuing freedom to leave."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 212-11, effective 06/26/25, R.O.53, Level 2 definition and steps 10-15."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 212-11, effective 06/17/26, R.O. 55. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg21211-05",
@@ -369,7 +369,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=116",
     "topic": "Level 2 flight versus refusal to answer",
     "difficulty": "Expert",
-    "prompt": "During a Level 2 common-law-right-of-inquiry encounter, Officer Marcus Hill asks pointed questions based on founded suspicion. The individual first refuses to answer and walks away. Later, after the officer renews the inquiry from a lawful position, the individual suddenly runs. Which statement most accurately distinguishes the two reactions under PG 212-11?",
+    "prompt": "During a Level 2 common-law-right-of-inquiry encounter, Officer Marcus Hill asks pointed questions based on founded suspicion. The individual refuses to answer and walks away. Later, after the officer renews the inquiry from a lawful position, the individual suddenly runs. Which statement distinguishes the legal significance of refusal and flight?",
     "choices": [
       "Both refusal and walking away, and running, remain protected conduct at Level 2 and cannot affect the encounter.",
       "Refusal to answer automatically escalates the encounter to Level 3, but running does not change the level.",
@@ -385,15 +385,15 @@
       "Incorrect. Running escalates the encounter to Level 3, not automatically to an arrest; it does not itself create probable cause or automatically authorize a frisk."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 212-11, effective 06/26/25, R.O.53, Level 2 definition."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 212-11, effective 06/17/26, R.O. 55. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg21211-06",
     "source": "PG 212-11 · effective 06/26/25 · R.O. 53",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=116",
     "topic": "Level 2 consent search documentation",
-    "difficulty": "Hard",
-    "prompt": "Officer Nia Patel has founded suspicion and conducts a Level 2 inquiry. The individual voluntarily agrees to a search. The officer is not conducting a security search, and no exigent or emergency exception described in the procedure applies. Which documentation rule governs the consent request?",
+    "difficulty": "Expert",
+    "prompt": "Officer Nia Patel has founded suspicion and conducts a Level 2 inquiry. The individual voluntarily agrees to a search. No security-search, exigency, or other stated exception applies, and the officer has an assigned BWC. Which recording and documentation steps are required?",
     "choices": [
       "Prepare the COMMON LAW RIGHT OF INQUIRY – CONSENT SEARCH REPORT in FORMS before the end of tour; a STOP REPORT is not prepared for a Level 2 encounter unless it escalates to a Level 3 Terry Stop.",
       "Prepare a STOP REPORT for every Level 2 encounter, even if the person is not detained.",
@@ -409,7 +409,7 @@
       "Incorrect. A consent request at Level 2 does not convert the encounter into a Level 3 stop; the two reporting requirements are distinct."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 212-11, effective 06/26/25, R.O.53, page 10, steps 46-47 and related note."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 212-11, effective 06/17/26, R.O. 55. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg21211-07",
@@ -433,7 +433,7 @@
       "Incorrect. A frisk may not be conducted to discover evidence, proceeds, or instrumentalities of a crime."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 212-11, effective 06/26/25, R.O.53, page 3 definition of Terry Stop and Frisk."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 212-11, effective 06/17/26, R.O. 55. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg21211-08",
@@ -441,7 +441,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=116",
     "topic": "Encounter-level identification requirements",
     "difficulty": "Expert",
-    "prompt": "Sgt. Morgan reviews two encounters. In the first, Officer Olivia Grant conducts a Level 1 request for information. In the second, Officer Jordan Ellis conducts a Level 2 common-law-right-of-inquiry encounter, absent exigent circumstances. Which identification comparison is correct?",
+    "prompt": "Sgt. Morgan reviews two encounters. In the first, Officer Olivia Grant conducts a Level 1 request for information based on an objective credible reason. In the second, Officer Jordan Ellis conducts a Level 2 inquiry based on founded suspicion, with no exigent circumstances. Which identification requirements differ?",
     "choices": [
       "At Level 1, provide rank, name, shield, and command; at Level 2, verbal identification alone is sufficient.",
       "At both levels, the officer must provide a Right to Know Business Card before asking any question, and shield display is optional.",
@@ -457,7 +457,7 @@
       "Correct. It accurately distinguishes the less detailed Level 1 identification from the more specific Level 2 requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 212-11, effective 06/26/25, R.O.53, steps 3 and 12."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 212-11, effective 06/17/26, R.O. 55. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg21211-09",
@@ -465,7 +465,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=116",
     "topic": "Level 3 stop initiation, dispatcher notification and reporting",
     "difficulty": "Expert",
-    "prompt": "Officer Jordan Ellis develops individualized reasonable suspicion that two people committed a Penal Law misdemeanor and detains both for an expeditious investigation. The officer is assigned a BWC. Which set of actions is required under PG 212-11 at the outset and for documentation?",
+    "prompt": "Officer Jordan Ellis develops individualized reasonable suspicion that two people committed a Penal Law misdemeanor and detains both for an expeditious investigation. The officer has an assigned BWC and seeks consent to search. Which combination of activation, consent, and documentation requirements applies?",
     "choices": [
       "Activate the BWC only if force is used; notify the desk officer after the investigation; prepare one combined STOP REPORT for both people.",
       "Notify the radio dispatcher only if additional units are needed; prepare a STOP REPORT only if an arrest results.",
@@ -481,7 +481,7 @@
       "Incorrect. The consent-search report is for Level 2 requests to search; a STOP REPORT is required for every Level 3 Terry Stop, not only when a frisk occurs."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 212-11, effective 06/26/25, R.O.53, page 6, steps 22-28 and page 10, step 47."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 212-11, effective 06/17/26, R.O. 55. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20803-01",
@@ -3859,7 +3859,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=30",
     "topic": "Holding-pen capacity: prisoner count and expected detention time",
     "difficulty": "Expert",
-    "prompt": "The command holding pen is designed for four prisoners. Four are already lodged, and a fifth arrives who is expected to remain for several hours. The desk officer proposes placing the fifth prisoner in the pen because the total number is only one above capacity and arresting officers remain nearby. What does PG 210-08 require?",
+    "prompt": "The command holding pen is designed for four prisoners. Four are already lodged, and a fifth arrives who is expected to remain for several hours. The arresting officer offers to stay beside the fifth prisoner and argues that temporary overcrowding is permissible. What must the desk officer do?",
     "choices": [
       "Allow the additional prisoner if arresting officers remain nearby.",
       "Use every available space regardless of expected detention time.",
@@ -3875,7 +3875,7 @@
       "Incorrect. The restriction applies throughout the day and is not limited by platoon."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 1, step 5(c)."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 210-08, effective 07/19/21, I.O. 70. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx043-1",
@@ -4195,7 +4195,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=30",
     "topic": "Search before holding-pen placement and female-search assignment",
     "difficulty": "Expert",
-    "prompt": "A female prisoner is brought to the command holding pen. The arresting officer says a field search was already completed and asks to place the prisoner in the pen without another search. What must the desk officer ensure?",
+    "prompt": "A female prisoner is brought to the command holding pen. The arresting officer says a field search was completed and asks to place the prisoner in the pen without a separate search at the command. What must the desk officer ensure before placement?",
     "choices": [
       "The prisoner's clothing and person are thoroughly searched before placement; generally, a female prisoner is searched by a female police attendant or female uniformed member.",
       "Only the prisoner's pockets are checked by any available member.",
@@ -4211,7 +4211,7 @@
       "Incorrect. The search is a required placement step and is not request-triggered."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 1, step 5(d)."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 210-08, effective 07/19/21, I.O. 70. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx050-1",
@@ -4291,7 +4291,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=31",
     "topic": "Removal and secure storage of potentially dangerous clothing items",
     "difficulty": "Expert",
-    "prompt": "Before a prisoner is placed in a holding pen, the desk officer identifies a belt, necktie, shoelaces, drawstring, and overcoat. Which items must be removed and where must they be stored under PG 210-08?",
+    "prompt": "Before a prisoner is placed in a holding pen, the desk officer identifies a belt, necktie, shoelaces, drawstring, and overcoat. The prisoner says the items are needed for warmth and personal dignity. Which items must be removed and how must they be secured?",
     "choices": [
       "Only belts and shoelaces, regardless of risk.",
       "Only property the prisoner voluntarily surrenders.",
@@ -4307,7 +4307,7 @@
       "Correct. It identifies the listed categories, the potential suicide/assault risk, and the requirement to store them out of the prisoner's reach."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 2, step 5(f)."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 210-08, effective 07/19/21, I.O. 70. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx052-1",
@@ -4435,7 +4435,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=31",
     "topic": "Holding-pen separation: gender, age, and juvenile-area requirements",
     "difficulty": "Expert",
-    "prompt": "The command has two holding pens. One contains an adult male and an adult female. The other contains a juvenile and an adult prisoner. A member proposes keeping the groups together because both pens are supervised. Which direction is required under PG 210-08?",
+    "prompt": "The command has two holding pens. One contains an adult male and an adult female. The other contains a juvenile and an adult prisoner. A member proposes keeping each group together because both pens are supervised and the prisoners are not fighting. What direction is required?",
     "choices": [
       "Separate only male and female prisoners; adults and juveniles may share a pen if supervised.",
       "Never detain male and female prisoners together or adult and juvenile prisoners together; juveniles must be held in the command's designated juvenile area.",
@@ -4451,7 +4451,7 @@
       "Incorrect. Available capacity does not override the separation requirements."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 2, steps 5(g)-(h) and note."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 210-08, effective 07/19/21, I.O. 70. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx055-1",
@@ -4483,7 +4483,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=31",
     "topic": "Close monitoring of prisoner isolated in holding cell",
     "difficulty": "Expert",
-    "prompt": "A prisoner is placed alone in a holding cell after threatening another prisoner and causing a disturbance. The desk officer assumes the prisoner can be left alone because no other detainees are present. What must be ensured?",
+    "prompt": "A prisoner is placed alone in a holding cell after threatening another prisoner and causing a disturbance. The desk officer assumes that separation resolves the risk and schedules only the routine periodic inspection. What additional supervision is required?",
     "choices": [
       "The prisoner is returned to the common pen once the other prisoner leaves.",
       "The prisoner may be left alone because the cell is separate.",
@@ -4499,7 +4499,7 @@
       "Incorrect. The procedure requires close continued monitoring, not merely relying on the routine inspection interval."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 2, step 5(i)."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 210-08, effective 07/19/21, I.O. 70. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx056-1",
@@ -4531,7 +4531,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=31",
     "topic": "Menstrual hygiene products: escort and dual documentation",
     "difficulty": "Expert",
-    "prompt": "A female prisoner in the holding pen requests menstrual hygiene products. The desk officer directs the police attendant to provide them but does not arrange an escort or documentation. What additional steps are required under PG 210-08?",
+    "prompt": "A female prisoner in the holding pen requests menstrual hygiene products. The desk officer directs the police attendant to provide them but does not arrange the required escort or record the issuance. Which additional steps must be taken?",
     "choices": [
       "Assign a female uniformed member to escort the prisoner to the restroom, ensure the issuing member notes it on the Prisoner Holding Pen Roster, and make a Command Log margin entry next to the arrest entry.",
       "Deny the request until the prisoner is transferred to court.",
@@ -4547,7 +4547,7 @@
       "Incorrect. The procedure specifies a female uniformed escort and requires both the roster notation and Command Log margin entry."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 2, step 5(j)(1)-(3)."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 210-08, effective 07/19/21, I.O. 70. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx057-1",
@@ -4579,7 +4579,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=31",
     "topic": "Religious head covering during holding-pen placement",
     "difficulty": "Expert",
-    "prompt": "A prisoner arrives at the command wearing a religious head covering. The desk officer proposes removing it automatically before placement in the holding pen. What does PG 210-08 direct?",
+    "prompt": "A prisoner arrives at the command wearing a religious head covering. The desk officer proposes removing it automatically before placement in the holding pen, even though no individualized safety concern has been identified. What does the procedure require?",
     "choices": [
       "Direct the attendant to remove the head covering in every case.",
       "Refer the issue only to the Operations Coordinator.",
@@ -4595,7 +4595,7 @@
       "Correct. Step 5(e) expressly directs compliance with PG 208-83 when a prisoner is wearing a religious head covering."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 2, step 5(e)."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 210-08, effective 07/19/21, I.O. 70. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx058-1",
@@ -4627,7 +4627,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=31",
     "topic": "Prisoner conflict: non-confidential Detention Alert details",
     "difficulty": "Expert",
-    "prompt": "Two prisoners must be separated because one threatened the other. The arresting officer prepares the Prisoner Movement Slips but enters only the word 'SEPARATE' in the Detention Alert section. What additional information is required?",
+    "prompt": "Two prisoners must be separated because one threatened the other. The arresting officer prepares the Prisoner Movement Slips but enters only the word 'SEPARATE' in the Detention Alert section. What additional information must be entered without disclosing an unnecessary sensitive detail?",
     "choices": [
       "Only the word 'SEPARATE,' without identifying information.",
       "The other prisoner's name and arrest number, plus an indication of why separation is necessary.",
@@ -4643,7 +4643,7 @@
       "Incorrect. Investigator contact details are used for confidential/sensitive reasons, not as the universal entry for ordinary threats or fights."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 2, Additional Data, Prisoner Conflicts."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 210-08, effective 07/19/21, I.O. 70. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx059-1",
@@ -4675,7 +4675,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=31",
     "topic": "Prisoner conflict: confidential separation reason and unreachable investigator",
     "difficulty": "Expert",
-    "prompt": "Two prisoners must be separated because one testified against the other. The arresting officer believes the Detention Alert should state the full reason so detention personnel understand the risk. The assigned investigator may be unavailable. What should be entered and what happens if the investigator cannot be reached?",
+    "prompt": "Two prisoners must be separated because one testified against the other. The arresting officer believes the Detention Alert should state the full reason so detention personnel understand the risk. The assigned investigator may be unavailable when the form is prepared. What should be entered, and what must happen if the investigator cannot be reached?",
     "choices": [
       "Record the full confidential reason on both slips so every member understands the basis.",
       "Enter only the word 'confidential' and permit the prisoners to share a holding pen.",
@@ -4691,7 +4691,7 @@
       "Incorrect. The procedure requires a Detention Alert entry; sensitivity changes the information recorded, not whether an entry is made."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 2, Additional Data, Prisoner Conflicts."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 210-08, effective 07/19/21, I.O. 70. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx060-1",
@@ -4795,7 +4795,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=30",
     "topic": "Prisoner Holding Pen Roster: copies and 24-hour filing",
     "difficulty": "Expert",
-    "prompt": "The desk officer maintains PD244-1410 at the desk but does not provide a copy to the detective squad office where appropriate and files completed forms only at the end of the week. What does PG 210-08 require?",
+    "prompt": "The desk officer maintains the required detention form at the desk but does not provide the required copy to the detective squad office and files completed forms only at the end of the week. Which distribution and filing duties must be corrected?",
     "choices": [
       "Maintain a copy at the desk and detective squad office, as appropriate, and file completed forms at the end of every 24-hour period.",
       "Maintain the roster only at the desk and file it weekly.",
@@ -4811,7 +4811,7 @@
       "Incorrect. Step 1 expressly requires PD244-1410; the Command Log is not a substitute."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 1, step 1(a)-(b)."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 210-08, effective 07/19/21, I.O. 70. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx062-2",
@@ -4843,7 +4843,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=30",
     "topic": "Holding-pen inspections: 30-minute checks, no unattended prisoners, and roster entries",
     "difficulty": "Expert",
-    "prompt": "The desk officer designates a member to inspect prisoners every thirty minutes. The member performs the checks but does not record results or actions taken on PD244-1410. The desk officer also allows the member to leave prisoners unattended between checks. What must be corrected?",
+    "prompt": "The desk officer designates a member to inspect prisoners every thirty minutes. The member performs the checks but does not record results or actions taken on the required form. The desk officer also allows the member to leave prisoners unattended between checks. What must be corrected?",
     "choices": [
       "A member must inspect only every hour and may leave prisoners unattended between checks if the cellblock is locked.",
       "A supervisor must inspect only at the start and end of the tour; no routine roster entries are required.",
@@ -4859,7 +4859,7 @@
       "Correct. It includes the 30-minute interval, the no-unattended-prisoner rule, and the required roster documentation."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 1, steps 2-3."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 210-08, effective 07/19/21, I.O. 70. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx063-2",
@@ -4891,7 +4891,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=30",
     "topic": "Supervisor's periodic personal inspection and roster documentation",
     "difficulty": "Expert",
-    "prompt": "A supervisor periodically inspects prisoners in the holding pen but records only the number of prisoners present. What additional information must the supervisor enter on PD244-1410 under PG 210-08?",
+    "prompt": "A supervisor periodically inspects prisoners in the holding pen but records only the number of prisoners present. The supervisor argues that the attendant's inspection entries make a separate supervisory record unnecessary. What additional information and documentation are required?",
     "choices": [
       "Only the supervisor's name and the time of inspection.",
       "Inspection results, the prisoner's condition, and the prisoner's position.",
@@ -4907,7 +4907,7 @@
       "Incorrect. The supervisor must record condition and position even when no injury or unusual behavior is reported."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 1, step 4(a)-(c)."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 210-08, effective 07/19/21, I.O. 70. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx064-2",
@@ -4939,7 +4939,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=30",
     "topic": "Holding-pen detention beyond usual three-hour period",
     "difficulty": "Expert",
-    "prompt": "A prisoner has been held in a command holding pen for three hours, and circumstances require a longer detention. The desk officer is temporarily unavailable. What approval and documentation are required under PG 210-08?",
+    "prompt": "A prisoner has been held in a command holding pen for three hours, and circumstances require a longer detention. The desk officer is temporarily unavailable. The arresting officer proposes extending the detention based on the command's workload. What approval and documentation are required?",
     "choices": [
       "The operations coordinator must approve all extensions, with no Command Log entry.",
       "The arresting officer may approve the extension without a log entry.",
@@ -4955,7 +4955,7 @@
       "Incorrect. The procedure establishes a usual three-hour maximum and requires approval and a Command Log entry for an extension."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 1, step 5(a)."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 210-08, effective 07/19/21, I.O. 70. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx065-2",
@@ -4987,7 +4987,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=30",
     "topic": "Exclusion of ill, intoxicated, or emotionally disturbed prisoners from holding pens",
     "difficulty": "Expert",
-    "prompt": "A prisoner appears intoxicated and emotionally disturbed when brought to the command. The desk officer proposes placing the prisoner in the holding pen for up to three hours with more frequent checks. What does PG 210-08 require?",
+    "prompt": "A prisoner appears intoxicated and emotionally disturbed when brought to the command. The desk officer proposes placing the prisoner in the holding pen for up to three hours with more frequent checks. What must occur before the prisoner is detained there?",
     "choices": [
       "Do not detain the prisoner in the holding pen; comply with PG 210-04 when appropriate.",
       "Place the prisoner in the holding pen if no other prisoners are present.",
@@ -5003,7 +5003,7 @@
       "Incorrect. The procedure assigns the desk officer/supervisor responsibility to ensure compliance; it is not left solely to the arresting officer."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-08, effective 12/19/22, I.O.123, page 1, step 5(b)."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 210-08, effective 07/19/21, I.O. 70. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx066-2",
@@ -13588,8 +13588,8 @@
     "source": "PG 211-09 · effective 07/06/26 · R.O. 64 · step 1",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Court and agency appearances",
-    "difficulty": "Hard",
-    "prompt": "A sergeant is invited to testify in an official capacity before a private organization about NYPD policy. What initial submission does PG 211-09 require?",
+    "difficulty": "Expert",
+    "prompt": "A sergeant is invited to testify in an official capacity before a private organization about NYPD policy. The organization wants the sergeant to explain the Department's position and operational practices. What initial submission is required before accepting the appearance?",
     "choices": [
       "A written request/notification on Typed Letterhead, in triplicate, addressed to the Police Commissioner, with a synopsis and required identifying/proceeding details.",
       "An email to the precinct commanding officer after the appearance.",
@@ -13605,15 +13605,15 @@
       "Incorrect. A same-day verbal notification does not satisfy the written submission requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 211-09; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 211-09, effective 07/06/26, R.O. 64. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg211-09-059",
     "source": "PG 211-09 · effective 07/06/26 · R.O. 64 · step 2",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Court and agency appearances",
-    "difficulty": "Hard",
-    "prompt": "How far in advance must the written request/notification ordinarily be forwarded under PG 211-09?",
+    "difficulty": "Expert",
+    "prompt": "A member receives an invitation to make an official statement about Department policy at a public hearing scheduled in approximately three months. The member believes notifying the command two weeks beforehand is sufficient. What advance-notice period ordinarily applies?",
     "choices": [
       "No later than 30 calendar days before the appearance.",
       "At least 10 business days before the appearance.",
@@ -13629,15 +13629,15 @@
       "Correct. PG 211-09 sets the ordinary submission deadline at no later than 60 business days before the date of testimony or statement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 211-09; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 211-09, effective 07/06/26, R.O. 64. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg211-09-060",
     "source": "PG 211-09 · effective 07/06/26 · R.O. 64 · step 2(a)-(c)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Court and agency appearances",
-    "difficulty": "Medium",
-    "prompt": "Under PG 211-09, where are the original and copies of the request/notification sent?",
+    "difficulty": "Expert",
+    "prompt": "A member prepares the required written request/notification for an official appearance before a governmental agency. The member gives the original to the commanding officer and assumes the command will distribute all copies. Which routing sequence is required?",
     "choices": [
       "Original to the commanding officer; copies to the borough commander and desk officer.",
       "Original to the Legal Bureau; copies to Internal Affairs and the Chief of Patrol.",
@@ -13653,15 +13653,15 @@
       "Incorrect. The procedure does not direct those recipients."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 211-09; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 211-09, effective 07/06/26, R.O. 64. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg211-09-061",
     "source": "PG 211-09 · effective 07/06/26 · R.O. 64 · note",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Court and agency appearances",
-    "difficulty": "Hard",
-    "prompt": "A member receives a personal subpoena requiring testimony about Department policy, and the appearance date makes the 60-business-day notice impossible. What must the member do under PG 211-09?",
+    "difficulty": "Expert",
+    "prompt": "A member is personally subpoenaed to testify about Department policy, and the appearance date makes the ordinary advance-notice period impossible. The member plans to comply with the subpoena but not notify the Department because the court compelled attendance. What must the member do?",
     "choices": [
       "Ignore the notice requirement because a subpoena was served.",
       "Immediately notify the Office of the Police Commissioner or Legal Bureau by telephone and still send the written request/notification through channels.",
@@ -13677,15 +13677,15 @@
       "Incorrect. The specified contacts are the Police Commissioner's Office or Legal Bureau."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 211-09; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 211-09, effective 07/06/26, R.O. 64. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg211-09-062",
     "source": "PG 211-09 · effective 07/06/26 · R.O. 64 · scope/note",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Court and agency appearances",
-    "difficulty": "Medium",
-    "prompt": "A member is appearing in the normal course of duty before criminal court on an ordinary case. Does PG 211-09's special official-statement procedure apply?",
+    "difficulty": "Expert",
+    "prompt": "A member is appearing in the normal course of duty before criminal court on an ordinary case. A supervisor proposes processing the appearance through the special official-statement approval procedure. Does that procedure apply?",
     "choices": [
       "No. The procedure excludes normal-course appearances before criminal or civil courts and other listed routine forums.",
       "Yes. Every court appearance requires the 60-business-day request.",
@@ -13701,15 +13701,15 @@
       "Incorrect. The exclusion is based on type of appearance, not whether the member is on duty."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 211-09; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 211-09, effective 07/06/26, R.O. 64. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg213-03-063",
     "source": "PG 213-03 · effective 05/19/26 · R.O. 40 · step 1",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Mobilization and emergency incidents",
-    "difficulty": "Medium",
-    "prompt": "A patrol supervisor determines that immediate assistance is needed at an unusual disorder scene. Who is authorized to activate Mobilization Level 1?",
+    "difficulty": "Expert",
+    "prompt": "A rapidly developing disorder requires immediate additional personnel. The patrol supervisor believes Level 1 mobilization is warranted, but the desk officer is concerned that the supervisor may not have activation authority. Who may activate Mobilization Level 1?",
     "choices": [
       "Only the commanding officer.",
       "Only the duty captain after written approval.",
@@ -13725,15 +13725,15 @@
       "Correct. PG 213-03 authorizes patrol supervisors to activate Mobilization Level 1 through the radio dispatcher when needed."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 213-03; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 213-03, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg213-03-064",
     "source": "PG 213-03 · effective 05/19/26 · R.O. 40 · step 1(b)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Mobilization and emergency incidents",
-    "difficulty": "Hard",
-    "prompt": "A patrol supervisor is considering Level 1 mobilization for a missing person investigation. There are no exigent circumstances. What must occur before activation under PG 213-03?",
+    "difficulty": "Expert",
+    "prompt": "A patrol supervisor is considering Level 1 mobilization for a missing-person investigation. There are no exigent circumstances, and the investigation can continue through ordinary command channels. What approval must be obtained before activation?",
     "choices": [
       "Activate immediately and notify the commanding officer after the fact.",
       "Obtain approval from the Operations Unit only.",
@@ -13749,15 +13749,15 @@
       "Incorrect. The specified consultation is with the CO or duty captain."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 213-03; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 213-03, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg213-03-065",
     "source": "PG 213-03 · effective 05/19/26 · R.O. 40 · step 2",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Mobilization and emergency incidents",
-    "difficulty": "Medium",
-    "prompt": "A Level 1 mobilization is active, but the patrol supervisor determines assistance beyond Level 1 is required. What does PG 213-03 direct?",
+    "difficulty": "Expert",
+    "prompt": "A Level 1 mobilization is active, but the patrol supervisor determines that assistance beyond Level 1 is required. The supervisor proposes independently activating the next level. What does the procedure direct?",
     "choices": [
       "Activate Level 2 without notifying anyone.",
       "Notify the commanding officer or duty captain.",
@@ -13773,15 +13773,15 @@
       "Incorrect. There is no restart requirement described."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 213-03; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 213-03, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg213-03-066",
     "source": "PG 213-03 · effective 05/19/26 · R.O. 40 · purpose",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Mobilization and emergency incidents",
-    "difficulty": "Easy",
-    "prompt": "What is the primary purpose of PG 213-03?",
+    "difficulty": "Expert",
+    "prompt": "A patrol supervisor asks why the Department has a formal mobilization procedure when Communications can already dispatch additional units. What is the primary purpose of the procedure?",
     "choices": [
       "To have personnel respond rapidly to an unusual disorder or emergency incident.",
       "To establish routine roll-call procedures.",
@@ -13797,15 +13797,15 @@
       "Incorrect. Missing-person classification is not the purpose of rapid mobilization."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 213-03; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 213-03, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg213-03-067",
     "source": "PG 213-03 · effective 05/19/26 · R.O. 40 · step 1",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Mobilization and emergency incidents",
-    "difficulty": "Hard",
-    "prompt": "A patrol supervisor believes Level 1 mobilization is warranted at a rapidly developing disorder. Which statement is accurate under PG 213-03?",
+    "difficulty": "Expert",
+    "prompt": "A patrol supervisor believes Level 1 mobilization is warranted at a rapidly developing disorder. The supervisor is unsure whether the incident meets the ordinary threshold and whether exigent circumstances affect activation. Which statement is accurate?",
     "choices": [
       "The patrol supervisor must always obtain written CO approval before Level 1.",
       "Only the duty captain may activate Level 1.",
@@ -13821,15 +13821,15 @@
       "Correct. PG 213-03 grants patrol supervisors Level 1 activation authority; it separately requires consultation before Level 1 for a missing-person investigation absent exigent circumstances."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 213-03; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 213-03, effective 05/19/26, R.O. 40. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg214-06-068",
     "source": "PG 214-06 · effective 09/22/26 · R.O. 88 · definition",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Quality of life matters",
-    "difficulty": "Medium",
-    "prompt": "Under PG 214-06, which interaction is expressly included in the definition of a contact with a homeless individual?",
+    "difficulty": "Expert",
+    "prompt": "An officer speaks with a homeless individual who declines shelter but accepts assistance locating a service provider. The officer does not transport, arrest, summons, treat the person as aided/EDP, or request that the person leave restricted property. Does the interaction meet the procedure's definition of a reportable contact?",
     "choices": [
       "A member sees an individual from a patrol vehicle but has no interaction.",
       "A member observes an individual sleeping in a public park without engaging them.",
@@ -13845,15 +13845,15 @@
       "Incorrect. Mere observation without interaction is not one of the listed categories."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 214-06; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 214-06, effective 09/22/26, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg214-06-069",
     "source": "PG 214-06 · effective 09/22/26 · R.O. 88 · step 1",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Quality of life matters",
-    "difficulty": "Medium",
-    "prompt": "An officer contacts a homeless individual who appears intoxicated and whose behavior suggests risk of serious injury to the individual or others. Which additional procedure does PG 214-06 direct the officer to follow?",
+    "difficulty": "Expert",
+    "prompt": "An officer contacts a homeless individual who appears intoxicated and whose behavior suggests risk of serious injury to the individual or others. The individual refuses shelter and says they are fine. Which additional procedure must the officer follow?",
     "choices": [
       "PG 209-07, Parking Summonses.",
       "PG 221-13, Mentally Ill or Emotionally Disturbed Persons.",
@@ -13869,15 +13869,15 @@
       "Incorrect. Property invoicing is unrelated."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 214-06; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 214-06, effective 09/22/26, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg214-06-070",
     "source": "PG 214-06 · effective 09/22/26 · R.O. 88 · step 1(c)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Quality of life matters",
-    "difficulty": "Medium",
-    "prompt": "A homeless individual identifies as a client of the Department of Homeless Services. What should the responding member do under PG 214-06?",
+    "difficulty": "Expert",
+    "prompt": "A homeless individual identifies as a client of the Department of Homeless Services. The individual does not request transportation to a shelter but agrees to speak with outreach personnel. What should the responding member do?",
     "choices": [
       "Contact that agency to respond, if available, to continue outreach efforts.",
       "Transport the individual to a precinct for processing in every case.",
@@ -13893,15 +13893,15 @@
       "Incorrect. The procedure's purpose includes recording occurrences and services rendered."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 214-06; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 214-06, effective 09/22/26, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg214-06-071",
     "source": "PG 214-06 · effective 09/22/26 · R.O. 88 · step 2(a)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Quality of life matters",
-    "difficulty": "Hard",
-    "prompt": "A homeless individual repeatedly refuses available services after multiple encounters. What referral does PG 214-06 direct?",
+    "difficulty": "Expert",
+    "prompt": "A homeless individual repeatedly refuses available services after multiple encounters. The individual appears physically and mentally sound and is not violating the law. What referral does the procedure direct, and what freedom does the person retain?",
     "choices": [
       "Issue a summons solely because services were refused.",
       "Transport the individual to a shelter against their wishes.",
@@ -13917,15 +13917,15 @@
       "Correct. PG 214-06 directs referral to Department of Homeless Services personnel when an individual refuses services after repeated encounters."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 214-06; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 214-06, effective 09/22/26, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg214-06-072",
     "source": "PG 214-06 · effective 09/22/26 · R.O. 88 · step 3",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Quality of life matters",
-    "difficulty": "Medium",
-    "prompt": "A homeless individual accepts an offer of shelter. What transportation destination does PG 214-06 identify?",
+    "difficulty": "Expert",
+    "prompt": "A homeless individual accepts an offer of shelter. The officer is in a borough with a designated shelter destination for a particular population. Which transportation destination must be considered under the procedure?",
     "choices": [
       "The nearest precinct stationhouse.",
       "Any shelter selected by the responding officer, regardless of availability.",
@@ -13941,15 +13941,15 @@
       "Incorrect. The procedure specifies nearest 24-hour intake or drop-in location."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 214-06; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 214-06, effective 09/22/26, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg215-03-073",
     "source": "PG 215-03 · effective 10/20/25 · R.O. 104 · purpose",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Juvenile matters",
-    "difficulty": "Medium",
-    "prompt": "What is the central distinction PG 215-03 makes when responding to suspected child abuse or neglect?",
+    "difficulty": "Expert",
+    "prompt": "A patrol supervisor receives an allegation that a child may be abused by a parent. The facts include a physical injury that may have been accidental, but the child's condition could also reflect neglect. Which distinction between abuse, neglect, and maltreatment must guide the initial assessment?",
     "choices": [
       "Every allegation requires immediate removal regardless of danger.",
       "Emergency removal proceedings are instituted when the child is in imminent danger; otherwise, an investigation is conducted and findings reported.",
@@ -13965,15 +13965,15 @@
       "Incorrect. The procedure covers investigations beyond escort requests."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 215-03; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 215-03, effective 10/20/25, R.O. 104. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg215-03-074",
     "source": "PG 215-03 · effective 10/20/25 · R.O. 104 · definition",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Juvenile matters",
-    "difficulty": "Medium",
-    "prompt": "What agencies/personnel may comprise the Instant Response Team under PG 215-03?",
+    "difficulty": "Expert",
+    "prompt": "An allegation of child abuse requires an immediate response involving police, child protective services, and potentially medical or prosecutorial personnel. The desk officer asks which agencies or personnel may comprise the Instant Response Team. Which answer is correct?",
     "choices": [
       "ACS caseworkers and members from Special Victims/Precinct Detective Squads and/or patrol personnel, as required.",
       "Only precinct patrol officers and the desk officer.",
@@ -13989,15 +13989,15 @@
       "Incorrect. It is not limited to ACS and supervisors."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 215-03; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 215-03, effective 10/20/25, R.O. 104. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg215-03-075",
     "source": "PG 215-03 · effective 10/20/25 · R.O. 104 · definition police escort",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Juvenile matters",
-    "difficulty": "Hard",
-    "prompt": "An ACS caseworker reports information suggesting drugs, guns, or violence in a household and requests a police escort. Where must the caseworker present to request the escort under PG 215-03?",
+    "difficulty": "Expert",
+    "prompt": "An ACS caseworker reports information suggesting drugs, guns, or violence in a household and requests a police escort. The caseworker is currently at an ACS office outside the precinct of occurrence. Where must the caseworker present to request the escort under the protocol?",
     "choices": [
       "The borough command operations unit.",
       "The Special Victims Squad office in every case.",
@@ -14013,15 +14013,15 @@
       "Correct. PG 215-03 states that ACS caseworkers in these circumstances present themselves to the desk officer in the precinct of occurrence and request a police escort."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 215-03; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 215-03, effective 10/20/25, R.O. 104. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg215-03-076",
     "source": "PG 215-03 · effective 10/20/25 · R.O. 104 · definition police escort",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Juvenile matters",
-    "difficulty": "Medium",
-    "prompt": "What is the primary responsibility of police assigned to escort ACS caseworkers under PG 215-03?",
+    "difficulty": "Expert",
+    "prompt": "Police are assigned to escort an ACS caseworker to a household where allegations may involve drugs, guns, or violence. The caseworker says the officers' only duty is to provide physical security and that they should not investigate any possible crime. Which responsibility applies?",
     "choices": [
       "Conduct the ACS caseworker's entire child-welfare investigation.",
       "Remove the child from the home in every case.",
@@ -14037,15 +14037,15 @@
       "Incorrect. Removal is not automatic in every case."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 215-03; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 215-03, effective 10/20/25, R.O. 104. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg215-03-077",
     "source": "PG 215-03 · effective 10/20/25 · R.O. 104 · definition abused child",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Juvenile matters",
-    "difficulty": "Hard",
-    "prompt": "Under the quoted Family Court Act definition in PG 215-03, which circumstance can constitute an abused child?",
+    "difficulty": "Expert",
+    "prompt": "A parent uses excessive corporal punishment that creates a substantial risk of serious physical injury to a child, but the child has no visible injury at the time of the report. Which definition may be satisfied by the facts?",
     "choices": [
       "A child sustains an accidental minor scrape while playing.",
       "A parent or legally responsible person inflicts or allows non-accidental physical injury creating a substantial risk of death or serious/protracted harm.",
@@ -14061,15 +14061,15 @@
       "Incorrect. A non-injurious lawful consequence is not the described injury."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 215-03; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 215-03, effective 10/20/25, R.O. 104. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg216-01-078",
     "source": "PG 216-01 · effective 09/29/25 · R.O. 88 · definition",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Aided cases",
-    "difficulty": "Medium",
-    "prompt": "A uniformed member encounters a homeless individual who needs assistance. Is the individual included in PG 216-01's definition of an aided case?",
+    "difficulty": "Expert",
+    "prompt": "A uniformed member encounters a homeless individual who appears physically and mentally sound, declines services, and is free to leave. No arrest or summons is issued. Does the encounter fall within the aided-case definition, and how should outreach contact be recorded?",
     "choices": [
       "Yes. A homeless individual is expressly included.",
       "No. Homeless individuals are handled only under summons procedures.",
@@ -14085,15 +14085,15 @@
       "Incorrect. Hospital transport is not a condition for the listed category."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 216-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 216-01, effective 09/29/25, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg216-01-079",
     "source": "PG 216-01 · effective 09/29/25 · R.O. 88 · definition",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Aided cases",
-    "difficulty": "Medium",
-    "prompt": "Which person is excluded from PG 216-01's definition of an aided case?",
+    "difficulty": "Expert",
+    "prompt": "A person is injured in a bicycle collision and needs medical attention. The member proposes preparing an AIDED REPORT because the person is not a prisoner and requires aid. Which exclusion in the aided-case definition applies?",
     "choices": [
       "A lost person.",
       "A person who is mentally ill.",
@@ -14109,15 +14109,15 @@
       "Correct. PG 216-01 defines an aided case as requiring assistance to a person other than a prisoner."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 216-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 216-01, effective 09/29/25, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg216-01-080",
     "source": "PG 216-01 · effective 09/29/25 · R.O. 88 · definition",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Aided cases",
-    "difficulty": "Medium",
-    "prompt": "Which situation is included in PG 216-01's aided-case definition?",
+    "difficulty": "Expert",
+    "prompt": "A person is found deceased in a residence, and the death is unrelated to a vehicle or bicycle collision. The person is not in police custody. Which classification applies under the aided-case definition?",
     "choices": [
       "A prisoner requesting medical treatment while in custody.",
       "A vehicle collision victim, which is excluded from this aided-case definition.",
@@ -14133,15 +14133,15 @@
       "Incorrect. Vehicle and bicycle collision sick/injury cases are excluded from this definition."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 216-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 216-01, effective 09/29/25, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg216-01-081",
     "source": "PG 216-01 · effective 09/29/25 · R.O. 88 · note",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Aided cases",
-    "difficulty": "Hard",
-    "prompt": "A member conducts outreach contact with a homeless individual. How is the contact recorded under PG 216-01?",
+    "difficulty": "Expert",
+    "prompt": "A member conducts outreach contact with a homeless individual who accepts services but is not transported, arrested, or summonsed. Which AIDED REPORT selection and Details entry are required?",
     "choices": [
       "Prepare a complaint report in every instance.",
       "Select 'Other (Explain in Details)' on the AIDED REPORT and describe the circumstances in the Details section.",
@@ -14157,15 +14157,15 @@
       "Incorrect. The procedure specifies an AIDED REPORT entry."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 216-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 216-01, effective 09/29/25, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg216-01-082",
     "source": "PG 216-01 · effective 09/29/25 · R.O. 88 · routine sick at home note",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Aided cases",
-    "difficulty": "Hard",
-    "prompt": "A person is sick at home, conscious and properly identified. No other police service, notification, investigation, or dependent/uncared-for person is involved. What documentation does PG 216-01 require?",
+    "difficulty": "Expert",
+    "prompt": "A person is sick at home, conscious and properly identified. No other police service, notification, investigation, dependent adult, or uncared-for child is involved. The ambulance is responding. What documentation does the procedure require?",
     "choices": [
       "Only a digital Activity Log entry.",
       "A full AIDED REPORT in every case.",
@@ -14181,7 +14181,7 @@
       "Incorrect. No complaint report is required under the described facts."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 216-01; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 216-01, effective 09/29/25, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg217-01-083",
@@ -15748,8 +15748,8 @@
     "source": "PG 211-09 · effective 07/06/26 · R.O. 64 · scope",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Official appearances",
-    "difficulty": "Hard",
-    "prompt": "Officer Patel is invited to provide official expert testimony concerning Department policy before a private organization. Does PG 211-09 apply?",
+    "difficulty": "Expert",
+    "prompt": "Officer Patel is invited to provide official expert testimony concerning Department policy before a private organization. The officer believes the procedure applies only to uniformed members giving policy testimony at government hearings. Which statement correctly describes its scope?",
     "choices": [
       "No. It applies only to uniformed members subpoenaed by a court.",
       "No. Private organizations are excluded.",
@@ -15765,15 +15765,15 @@
       "Correct. PG 211-09 covers members acting in an official capacity and members providing character, opinion, or expert testimony in the specified circumstances."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 211-09; effective revision checked."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 211-09, effective 07/06/26, R.O. 64. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-211-09-057",
     "source": "PG 211-09 · effective 07/06/26 · R.O. 64 · step 1",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Official appearances",
-    "difficulty": "Medium",
-    "prompt": "What information must be included in the written request/notification under PG 211-09?",
+    "difficulty": "Expert",
+    "prompt": "A member prepares a written request/notification for an official appearance about Department operations. The draft includes the hearing date and organization but omits the subject matter, the capacity in which the member will appear, and the nature of the statement. What must be included?",
     "choices": [
       "The member's rank, name, tax registry number, command, organization details, appearance date/location, proceeding type, subpoena/invitation receipt date, and synopsis.",
       "Only the member's name and appearance date.",
@@ -15789,15 +15789,15 @@
       "Incorrect. The procedure calls for Department/member and proceeding information and a synopsis; it does not substitute home address and personal phone for those required details."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 211-09; effective revision checked."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 211-09, effective 07/06/26, R.O. 64. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-211-09-058",
     "source": "PG 211-09 · effective 07/06/26 · R.O. 64 · step 2(a)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Official appearances routing",
-    "difficulty": "Hard",
-    "prompt": "Under PG 211-09, where is the original written request/notification directed?",
+    "difficulty": "Expert",
+    "prompt": "A sergeant prepares the required request for an official appearance before a private organization. The sergeant asks whether the original and copies are distributed through the command or sent directly to the designated Department offices. Which routing is correct?",
     "choices": [
       "To the commanding officer only.",
       "To the Police Commissioner direct.",
@@ -15813,15 +15813,15 @@
       "Incorrect. The Command Discipline Review Panel has no role in the testimony-request routing."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 211-09; effective revision checked."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 211-09, effective 07/06/26, R.O. 64. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-211-09-059",
     "source": "PG 211-09 · effective 07/06/26 · R.O. 64 · scope note",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Routine court appearances",
-    "difficulty": "Medium",
-    "prompt": "A sergeant appears in the normal course of duty before the Grand Jury. Which statement is correct?",
+    "difficulty": "Expert",
+    "prompt": "A sergeant appears in the normal course of duty before the Grand Jury in connection with a criminal investigation. A supervisor asks the sergeant to submit the special official-appearance request because the testimony concerns Department operations. Which statement is correct?",
     "choices": [
       "The sergeant must submit a triplicate request 60 business days in advance in every instance.",
       "The sergeant must seek approval from the Command Discipline Review Panel.",
@@ -15837,15 +15837,15 @@
       "Incorrect. The procedure does not prohibit the member from testifying; it excludes this routine-duty appearance from the special request process."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 211-09; effective revision checked."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 211-09, effective 07/06/26, R.O. 64. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-211-09-060",
     "source": "PG 211-09 · effective 07/06/26 · R.O. 64 · scope note",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Unofficial statements",
-    "difficulty": "Hard",
-    "prompt": "A member is invited to speak in a non-official capacity at a public meeting about Department policy; the speech is not confidential. Which statement reflects PG 211-09?",
+    "difficulty": "Expert",
+    "prompt": "A member is invited to speak in a non-official capacity at a public meeting about Department policy. The speech is not confidential, and the member is not representing the Department. Which statement reflects the procedure's scope?",
     "choices": [
       "An official triplicate request is required regardless of capacity.",
       "The member is automatically prohibited from speaking.",
@@ -15861,7 +15861,7 @@
       "Correct. PG 211-09 excludes certain non-official, non-confidential statements by members who volunteer, are invited, or subpoenaed."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 211-09; effective revision checked."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 211-09, effective 07/06/26, R.O. 64. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-213-20-061",
@@ -15988,8 +15988,8 @@
     "source": "PG 214-06 · effective 09/22/26 · R.O. 88 · step 4",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Homeless contacts",
-    "difficulty": "Medium",
-    "prompt": "Officer Hassan transports a homeless individual to a shelter. Which radio code must be used?",
+    "difficulty": "Expert",
+    "prompt": "Officer Hassan transports a homeless individual to a shelter during a cold-weather emergency. The officer believes the special radio code is only required when the transport occurs during routine outreach. Which code must be used for any shelter transport?",
     "choices": [
       "10-99T3.",
       "10-97S.",
@@ -16005,15 +16005,15 @@
       "Incorrect. 10-85 is not the code assigned by PG 214-06 for transporting a homeless individual to a shelter."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 214-06; effective revision checked."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 214-06, effective 09/22/26, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-214-06-067",
     "source": "PG 214-06 · effective 09/22/26 · R.O. 88 · step 3(a)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Shelter transportation",
-    "difficulty": "Hard",
-    "prompt": "A homeless male individual in Queens accepts shelter. Which destination is specifically identified?",
+    "difficulty": "Expert",
+    "prompt": "A homeless male individual in Queens accepts shelter. The officer plans to transport him to the nearest 24-hour intake shelter because that is the general rule. Which specific destination exception applies?",
     "choices": [
       "The nearest shelter in any borough, without exception.",
       "The nearest hospital emergency department.",
@@ -16029,15 +16029,15 @@
       "Incorrect. The procedure identifies a shelter destination; it does not direct temporary detention at the precinct until the next tour."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 214-06; effective revision checked."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 214-06, effective 09/22/26, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-214-06-068",
     "source": "PG 214-06 · effective 09/22/26 · R.O. 88 · step 5(a)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Contact documentation",
-    "difficulty": "Hard",
-    "prompt": "A member prepares an AIDED REPORT for a homeless individual who is not sick or injured. What must the Details section state?",
+    "difficulty": "Expert",
+    "prompt": "A member prepares an AIDED REPORT for a homeless individual who is not sick or injured. The member records that services were offered but does not state the individual's homeless status in the Details section. What must be included?",
     "choices": [
       "That the individual refused all services, regardless of what occurred.",
       "Only the member's radio call sign.",
@@ -16053,15 +16053,15 @@
       "Correct. PG 214-06 directs the member to state in the Details section that the individual is not sick or injured, but is homeless."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 214-06; effective revision checked."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 214-06, effective 09/22/26, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-214-06-069",
     "source": "PG 214-06 · effective 09/22/26 · R.O. 88 · step 5(a)(1)-(2)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Contact documentation",
-    "difficulty": "Medium",
-    "prompt": "What service-related information must be included in the AIDED REPORT Details?",
+    "difficulty": "Expert",
+    "prompt": "A homeless individual is offered shelter transportation and other services. The person accepts one service but refuses the shelter offer. Which service-related information must the member record in the AIDED REPORT?",
     "choices": [
       "Whether shelter transportation was requested and whether services were offered and accepted or refused.",
       "Only estimated age and clothing.",
@@ -16077,15 +16077,15 @@
       "Incorrect. Prior arrests are not the service-related details specified for this AIDED REPORT entry."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 214-06; effective revision checked."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 214-06, effective 09/22/26, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-214-06-070",
     "source": "PG 214-06 · effective 09/22/26 · R.O. 88 · step 5",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Contact documentation",
-    "difficulty": "Hard",
-    "prompt": "A member issues a summons to a homeless individual during a contact. What documentation applies?",
+    "difficulty": "Expert",
+    "prompt": "A member has a homeless-individual contact that results in a summons rather than an aided case. The officer proposes completing only an AIDED REPORT because the contact falls within the procedure's definition. What documentation is required?",
     "choices": [
       "Prepare both an AIDED REPORT and arrest worksheet in every case.",
       "Prepare the appropriate summons paperwork rather than an AIDED REPORT for that contact.",
@@ -16101,15 +16101,15 @@
       "Incorrect. A digital Activity Log entry alone does not replace the appropriate summons paperwork."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 214-06; effective revision checked."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 214-06, effective 09/22/26, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-215-03-071",
     "source": "PG 215-03 · effective 10/20/25 · R.O. 104 · step 3",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Emergency child removal",
-    "difficulty": "Hard",
-    "prompt": "A child faces imminent danger to life or health and there is insufficient time to apply for a court order. What may the patrol supervisor direct?",
+    "difficulty": "Expert",
+    "prompt": "A child faces imminent danger to life or health and there is insufficient time to apply for a court order. The patrol supervisor determines that emergency removal may be necessary. What authority and direction may the supervisor invoke?",
     "choices": [
       "Wait for a court order in every circumstance, regardless of urgency.",
       "Leave the child at home and submit a report after the tour.",
@@ -16125,15 +16125,15 @@
       "Incorrect. The procedure assigns the emergency direction to the patrol supervisor; it does not permit the supervisor to transfer the decision to the desk officer and avoid responding."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 215-03; effective revision checked."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 215-03, effective 10/20/25, R.O. 104. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-215-03-072",
     "source": "PG 215-03 · effective 10/20/25 · R.O. 104 · step 6",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Emergency child removal",
-    "difficulty": "Medium",
-    "prompt": "When a child is removed without a court order, which document must the patrol supervisor direct the member to serve?",
+    "difficulty": "Expert",
+    "prompt": "A child is removed without a court order because immediate danger makes prior judicial authorization impracticable. The member proposes leaving the family with only an oral explanation. Which written document must be served?",
     "choices": [
       "A Complaint Revision.",
       "A Command Discipline Election Report.",
@@ -16149,15 +16149,15 @@
       "Correct. PG 215-03 directs service of NOTICE - TEMPORARY REMOVAL OF CHILD AND RIGHT TO HEARING (PD377-156) when a child is removed without a court order."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 215-03; effective revision checked."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 215-03, effective 10/20/25, R.O. 104. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-215-03-073",
     "source": "PG 215-03 · effective 10/20/25 · R.O. 104 · step 7",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Emergency child removal",
-    "difficulty": "Hard",
-    "prompt": "A child removed from a home requires immediate medical attention. Where should the member take the child?",
+    "difficulty": "Expert",
+    "prompt": "A child removed from a home without a court order requires immediate medical attention. The responding officer plans to take the child to the precinct first to complete paperwork. What destination takes priority?",
     "choices": [
       "Immediately to an appropriate hospital facility.",
       "To the precinct and wait for ACS pickup.",
@@ -16173,15 +16173,15 @@
       "Incorrect. A shelter is not an appropriate destination for a child requiring immediate medical attention."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 215-03; effective revision checked."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 215-03, effective 10/20/25, R.O. 104. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-215-03-074",
     "source": "PG 215-03 · effective 10/20/25 · R.O. 104 · step 8(a)-(b)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Child abuse notifications",
-    "difficulty": "Hard",
-    "prompt": "After responding to a suspected child-abuse case, which two agencies must be notified in all cases?",
+    "difficulty": "Expert",
+    "prompt": "After responding to a suspected child-abuse case, the investigating member completes the required report. A supervisor asks which outside agencies must be notified in every case, independent of whether a criminal arrest is made. Which notifications are required?",
     "choices": [
       "The DMV and Property Clerk.",
       "The New York State Child Abuse and Maltreatment Register and the Administration for Children's Services.",
@@ -16197,15 +16197,15 @@
       "Incorrect. Notification to the local District Attorney alone does not satisfy the two required notifications."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 215-03; effective revision checked."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 215-03, effective 10/20/25, R.O. 104. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-215-03-075",
     "source": "PG 215-03 · effective 10/20/25 · R.O. 104 · step 8(a) note",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Child abuse notifications",
-    "difficulty": "Hard",
-    "prompt": "The State Central Registry refuses to accept a case. What must the member document?",
+    "difficulty": "Expert",
+    "prompt": "The State Central Registry refuses to accept a report concerning suspected child abuse or maltreatment. The member intends to note only that the hotline declined the report. What additional details must be documented?",
     "choices": [
       "Only the refusal in personal notes.",
       "No entry if ACS accepts the case.",
@@ -16221,15 +16221,15 @@
       "Incorrect. The procedure specifies the Telephone Record, not the Command Discipline Log, for documenting the Registry refusal."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 215-03; effective revision checked."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 215-03, effective 10/20/25, R.O. 104. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-216-01-076",
     "source": "PG 216-01 · effective 09/29/25 · R.O. 88 · definition",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Aided cases",
-    "difficulty": "Hard",
-    "prompt": "A person is injured in a bicycle collision and needs medical attention. Is this included in the PG 216-01 aided-case definition?",
+    "difficulty": "Expert",
+    "prompt": "A person is injured in a bicycle collision and needs medical attention. The officer requests an ambulance and begins an AIDED REPORT. Which distinction must the Sergeant identify when reviewing the classification?",
     "choices": [
       "Yes. Every injured person is an aided case.",
       "Yes, but only if the bicycle was privately owned.",
@@ -16245,7 +16245,7 @@
       "Correct. PG 216-01 excludes sick or injured persons resulting from vehicle or bicycle collisions from its aided-case definition."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 216-01; effective revision checked."
+    "reviewNote": "Scenario rewritten to test procedural application and checked against PG 216-01, effective 09/29/25, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-216-01-077",
