@@ -1145,7 +1145,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=4",
     "topic": "Detention area activation: integrated supervisory inspection sequence",
     "difficulty": "Expert",
-    "prompt": "A command's detention area is being opened for use. The supervisor observes the opening and inspects the cells, but plans to make no Command Log entry because no unauthorized items were found. Which complete sequence does PG 210-01 require of the supervisory officer concerned?",
+    "prompt": "A command's detention area is being opened for use. The supervisor observes the opening and inspects the cells, but plans to make no Command Log entry because no unauthorized items were found. Which complete sequence does the supervisory officer concerned have to perform?",
     "choices": [
       "Observe the opening and inspect only the first cell; make a Command Log entry only if contraband is discovered.",
       "Have the police attendant inspect the cells and enter the time of activation in the Prisoner Roster.",
@@ -1161,7 +1161,7 @@
       "Incorrect. The supervisor must observe the opening and inspect each cell as part of activation; the required log entry is not deferred to an end-of-tour report."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 4, steps 39-41."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg21320-10",
@@ -3643,7 +3643,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=1",
     "topic": "Supervisory responsibility for prisoner-search compliance",
     "difficulty": "Expert",
-    "prompt": "Sgt. Elena Torres supervises movement of prisoners from a precinct to a detention facility. A member says the Sergeant's role ends once the transport roster is complete because escorting officers conduct the searches. Which direction is consistent with PG 210-01?",
+    "prompt": "Sgt. Elena Torres supervises movement of prisoners from a precinct to a detention facility. A member says the Sergeant's role ends once the transport roster is complete because escorting officers conduct the searches. Which direction is consistent with the prisoner's security guidelines?",
     "choices": [
       "The Sergeant must personally conduct every search and replace the assigned searching members.",
       "The Sergeant's responsibility begins only after prisoners arrive at the detention facility.",
@@ -3659,15 +3659,15 @@
       "Incorrect. The rule expressly covers entry and exit at listed facilities and departure/arrival at other transport locations."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, Prisoner Security Guidelines; related PG 208-05."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx038-2",
     "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=1",
     "topic": "Holdover prisoner definition and custody status",
-    "difficulty": "Hard",
-    "prompt": "A prisoner has entered the court process but has not yet been arraigned. The court process returns the prisoner to police custody for overnight detention. A member calls this ordinary temporary detention. Which defined status applies under PG 210-01?",
+    "difficulty": "Expert",
+    "prompt": "A prisoner has entered the court process but has not yet been arraigned. The court process returns the prisoner to police custody for overnight detention. A member calls this ordinary temporary detention. Which defined status applies?",
     "choices": [
       "A holdover prisoner, because the person entered the court process, remains unarraigned, and was returned to police custody for overnight detention.",
       "A prisoner held for another authority, because every return from court automatically creates FOA status.",
@@ -3683,7 +3683,7 @@
       "Incorrect. The definition expressly applies after the person has entered the court process but before arraignment."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, definition of HOLDOVER PRISONER."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx039-1",
@@ -3707,7 +3707,7 @@
       "Correct. It applies both required search points to each listed facility and rejects an unsupported handcuff exception."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, Prisoner Security Guidelines."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx039-2",
@@ -3731,7 +3731,7 @@
       "Incorrect. The rule is not conditioned on whether the prisoner is handcuffed."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, Prisoner Security Guidelines."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx040-1",
@@ -3739,7 +3739,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf#page=1",
     "topic": "Applying facility and transport search rules across a multi-leg movement",
     "difficulty": "Expert",
-    "prompt": "A prisoner is moved from a private residence to a precinct, then from the precinct to a district attorney's office, and finally to court. Which sequence of search points must the ranking officer supervising transport ensure?",
+    "prompt": "A prisoner is moved from a private residence to a precinct, then from the precinct to a district attorney's office, and finally to court. Which sequence of search points must the ranking officer supervising the transport ensure?",
     "choices": [
       "Search only before departure from the residence and upon final arrival at court because the intermediate locations are part of one continuous transport.",
       "Search only upon entry to each facility; searches before departure from a non-facility location and upon facility exit are unnecessary.",
@@ -3755,15 +3755,15 @@
       "Incorrect. The search triggers are location-based and apply regardless of whether the escorting officer changes."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, Prisoner Security Guidelines."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx040-2",
     "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=4",
     "topic": "Supervisory observation of detention-area opening",
-    "difficulty": "Hard",
-    "prompt": "A detention area is being activated. The desk officer tells the supervisor that the police attendant can open the area and that the supervisor need only inspect it later. What must the supervisor personally observe under PG 210-01?",
+    "difficulty": "Expert",
+    "prompt": "A detention area is being activated. The desk officer tells the supervisor that the police attendant can open the area and that the supervisor need only inspect it later. What must the supervisor personally observe?",
     "choices": [
       "The opening of the detention area.",
       "Only the first prisoner's arrival at the cellblock.",
@@ -3779,7 +3779,7 @@
       "Incorrect. Court removal occurs later and is not the event the supervisory officer is directed to observe under step 39."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 4, step 39."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx041-1",
@@ -3803,15 +3803,15 @@
       "Incorrect. Arrest information and next destination are required as part of the initial request, not deferred until after cell assignment."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, step 1(a)-(d)."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx041-2",
     "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=4",
     "topic": "Inspection of every cell during detention-area activation",
-    "difficulty": "Hard",
-    "prompt": "After observing the opening of a detention area, a supervisor inspects the cell assigned to the first prisoner but skips the remaining cells because they will not be occupied during the tour. What does PG 210-01 require?",
+    "difficulty": "Expert",
+    "prompt": "After observing the opening of a detention area, a supervisor inspects the cell assigned to the first prisoner but skips the remaining cells because they will not be occupied during the tour. What does the procedure require?",
     "choices": [
       "Inspect only cells that will be occupied during the current tour.",
       "Inspect only the cell assigned to the first prisoner and rely on the attendant for the rest.",
@@ -3827,7 +3827,7 @@
       "Correct. Step 40 applies to each cell and identifies the cleanliness and unauthorized-item criteria."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 4, step 40."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx042-1",
@@ -3835,7 +3835,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=1",
     "topic": "Brief detention in a facility not activated by borough court section",
     "difficulty": "Expert",
-    "prompt": "A prisoner must be lodged briefly in a detention facility that has not been activated by the borough court section concerned. The desk officer notifies the borough court section but provides only the prisoner's name and charge. Which additional information must be included in that notification under PG 210-01?",
+    "prompt": "A prisoner must be lodged briefly in a detention facility that has not been activated by the borough court section concerned. The desk officer notifies the borough court section but provides only the prisoner's name and charge. Which additional information must be included in that notification?",
     "choices": [
       "The prisoner's name, arrest number, and next court date only.",
       "The arresting officer's name, shield number, and expected overtime cost.",
@@ -3851,7 +3851,7 @@
       "Incorrect. The required notification is broader than a command name and medical history; it specifies the reason, duration, charge, and prisoner identifiers."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, step 2(a)-(c)."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx042-2",
@@ -3883,7 +3883,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=1",
     "topic": "Borough court section instructions: compliance and Command Log",
     "difficulty": "Expert",
-    "prompt": "The borough court section gives the desk officer instructions concerning a prisoner's detention and transportation. The desk officer follows the instructions but records only the prisoner's name and arrest number in the Prisoner Roster. Which additional action is required by PG 210-01?",
+    "prompt": "The borough court section gives the desk officer instructions concerning a prisoner's detention and transportation. The desk officer follows the instructions but records only the prisoner's name and arrest number in the Prisoner Roster. Which additional action is required?",
     "choices": [
       "Notify the commanding officer and wait for written approval before acting on the instructions.",
       "Make a Command Log entry of the facts and instructions received; compliance with the borough court section's directions and the Command Log entry are separate requirements.",
@@ -3899,7 +3899,7 @@
       "Incorrect. The Prisoner Roster is an additional record when detention occurs; it does not replace the Command Log entry."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, steps 3-5."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx043-2",
@@ -3923,15 +3923,15 @@
       "Incorrect. The physical inspection and the Command Log entry are separate duties; completing one does not replace the other."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 4, step 41."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx044-1",
     "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=1",
     "topic": "Prisoner detention roster: timing and record",
-    "difficulty": "Hard",
-    "prompt": "A prisoner is lodged in a command detention cell. The desk officer proposes relying on the transport dispatch and the arresting officer's Activity Log rather than making the detention roster entry. Which action does PG 210-01 require?",
+    "difficulty": "Expert",
+    "prompt": "A prisoner is lodged in a command detention cell. The desk officer proposes relying on the transport dispatch and the arresting officer's Activity Log rather than making the detention roster entry. Which action is required?",
     "choices": [
       "Have appropriate entries made on the PRISONER ROSTER (PD244-145) when the prisoner is detained.",
       "Use the Prisoner Transport Dispatch as the only detention record.",
@@ -3947,7 +3947,7 @@
       "Incorrect. The procedure requires the roster entry when the prisoner is detained, not only after court transfer."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, step 5."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx044-2",
@@ -3971,7 +3971,7 @@
       "Incorrect. Review and initials are required for each prisoner removed, not only when a discrepancy is found."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 5, steps 43-45."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx045-1",
@@ -3979,7 +3979,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=1",
     "topic": "Close monitoring of a prisoner isolated in a cell",
     "difficulty": "Expert",
-    "prompt": "A prisoner is placed alone in a cell after threatening another prisoner and causing a disruption. The desk officer believes the isolation itself resolves the security concern and schedules the next observation for the routine inspection. What must the Sergeant ensure under PG 210-01?",
+    "prompt": "A prisoner is placed alone in a cell after threatening another prisoner and causing a disruption. The desk officer believes the isolation itself resolves the security concern and schedules the next observation for the routine inspection. What must the Sergeant ensure?",
     "choices": [
       "The prisoner may remain unobserved until the next scheduled inspection because no other prisoner is present.",
       "Transfer the prisoner automatically to another command instead of monitoring.",
@@ -3995,15 +3995,15 @@
       "Correct. It states the continuing close-monitoring requirement for a prisoner isolated for the listed reasons."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, step 6(a)."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx045-2",
     "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=4",
     "topic": "Holdover prisoner escort assignment",
-    "difficulty": "Hard",
-    "prompt": "A holdover prisoner is being removed from a precinct of detention for a court appearance. The desk officer asks the attendant to arrange the transport but has not designated an escorting member. Which action is required under PG 210-01?",
+    "difficulty": "Expert",
+    "prompt": "A holdover prisoner is being removed from a precinct of detention for a court appearance. The desk officer asks the attendant to arrange the transport but has not designated an escorting member. Which action is required?",
     "choices": [
       "The desk officer must assign member(s) to escort the prisoner to court; the attendant's dispatch-preparation duty does not replace the escort assignment.",
       "The police attendant transports the prisoner alone because the prisoner is already a holdover.",
@@ -4019,15 +4019,15 @@
       "Incorrect. Escort assignment is made at the precinct of detention before transport, not after court arrival."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 5, step 42."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx046-1",
     "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=1",
     "topic": "Change-of-custody documentation",
-    "difficulty": "Hard",
-    "prompt": "A prisoner is transferred from one member's custody to another during a detention movement. The receiving member signs the transport paperwork, but the desk officer makes no Command Log entry because the movement is otherwise documented. What record does PG 210-01 expressly require for any change of custody?",
+    "difficulty": "Expert",
+    "prompt": "A prisoner is transferred from one member's custody to another during a detention movement. The receiving member signs the transport paperwork, but the desk officer makes no Command Log entry because the movement is otherwise documented. What record is expressly required for any change of custody?",
     "choices": [
       "Record the change only in the escorting officer's memo book.",
       "Record the change of custody in the Command Log.",
@@ -4043,7 +4043,7 @@
       "Incorrect. The transport dispatch documents movement but is not the specific record required for a custody change."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 1, step 7."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx046-2",
@@ -6118,8 +6118,8 @@
     "source": "PG 208-15 · effective 10/27/25 · R.O. 112 · step 1",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=224",
     "topic": "Stationhouse processing",
-    "difficulty": "Easy",
-    "prompt": "Stationhouse arrest processing is ready to begin for an adult prisoner. What location should you direct the arresting officer to use?",
+    "difficulty": "Expert",
+    "prompt": "An adult prisoner is brought to the stationhouse after the initial appearance before the desk officer. The arrest processing area is occupied, but another location in the stationhouse is available and has been specifically designated as suitable for juvenile interrogation. Where should the desk officer direct the adult arresting officer to process this prisoner?",
     "choices": [
       "The public waiting area.",
       "The cellblock.",
@@ -6135,15 +6135,15 @@
       "Incorrect. The muster room for attorney interviews is not the general arrest-processing or designated juvenile-interrogation location."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reframed as desk-officer/Sergeant direction of stationhouse processing location; verified against official current PG 208-15."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 208-15, effective 10/27/25, R.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx088-2",
     "source": "PG 208-15 · effective 10/27/25 · R.O. 112 · step 1",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=224",
     "topic": "Stationhouse processing",
-    "difficulty": "Easy",
-    "prompt": "Stationhouse arrest processing involves a juvenile who requires interrogation. Where should you direct the arresting officer?",
+    "difficulty": "Expert",
+    "prompt": "A juvenile prisoner is ready for stationhouse processing and requires interrogation. The arresting officer proposes using the general arrest processing area because it is closer to the desk. Which location must the desk officer designate for this processing?",
     "choices": [
       "To the arrest processing area or a location specifically designated as suitable for juvenile interrogation, as appropriate.",
       "To any available interview room, without regard to whether it is designated for juvenile interrogation.",
@@ -6159,15 +6159,15 @@
       "Incorrect. The cellblock is not the designated juvenile-interrogation location and is not the arrest processing area."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reframed as desk-officer/Sergeant direction of stationhouse processing location; verified against official current PG 208-15."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 208-15, effective 10/27/25, R.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx089-1",
     "source": "PG 208-15 · effective 10/27/25 · R.O. 112 · step 2",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=224",
     "topic": "Stationhouse processing",
-    "difficulty": "Easy",
-    "prompt": "As desk officer, an arrest is ready for stationhouse processing and an arrest processing officer is available. What direction must you give?",
+    "difficulty": "Expert",
+    "prompt": "The desk officer is preparing to process an arrest after the prisoner's initial appearance. An arrest processing officer is available, but the arresting officer plans to complete all paperwork alone. What direction must the desk officer give?",
     "choices": [
       "Have the borough court section supervisor take over processing.",
       "Direct the operations coordinator to complete the arrest worksheet.",
@@ -6183,15 +6183,15 @@
       "Correct. It states the desk officer's specific direction and preserves the availability condition."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant/desk-officer scenario; verified against official NYPD PG 208-15, effective 10/27/25, R.O.112."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 208-15, effective 10/27/25, R.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx089-2",
     "source": "PG 208-15 · effective 10/27/25 · R.O. 112 · desk officer steps 2, 7–8",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=225",
     "topic": "Desk officer arrest-processing supervision",
-    "difficulty": "Hard",
-    "prompt": "A prisoner is ready for stationhouse arrest processing and an arrest processing officer is available. What must the desk officer do?",
+    "difficulty": "Expert",
+    "prompt": "A prisoner is ready for stationhouse arrest processing. The arrest processing officer is available and reports to the operations coordinator. The desk officer proposes leaving the arresting officer to handle all processing independently. What must the desk officer do?",
     "choices": [
       "Assign the arrest processing officer to patrol while the arresting officer completes all processing alone.",
       "Direct the arrest processing officer to assist the arresting officer.",
@@ -6207,7 +6207,7 @@
       "Incorrect. The arrest processing officer assists; the arresting officer remains responsible for the arrest."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Confirmed desk-officer supervisory responsibility against current PG 208-15, effective 10/27/25, R.O.112."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 208-15, effective 10/27/25, R.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx090-1",
@@ -6502,8 +6502,8 @@
     "source": "PG 208-15 · effective 10/27/25 · R.O. 112 · step 9 and multiple-incident note",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=225",
     "topic": "Desk officer review",
-    "difficulty": "Medium",
-    "prompt": "The arresting officer submits the ON LINE BOOKING SYSTEM ARREST WORKSHEET. What must you do as desk officer before returning it?",
+    "difficulty": "Expert",
+    "prompt": "The arresting officer submits the On Line Booking System Arrest Worksheet. The desk officer notices that the worksheet contains no indication whether the prisoner needs an interpreter, although the prisoner has apparent difficulty understanding English. What must the desk officer require before returning or approving the worksheet?",
     "choices": [
       "Review it for completeness and accuracy, ensure contact details are accurate, sign it, and return it to the arresting officer.",
       "Complete the worksheet in place of the arresting officer and retain it at the desk.",
@@ -6519,15 +6519,15 @@
       "Incorrect. PG 208-74 governs processing persons wanted for multiple incidents; separate incidents are not automatically combined under one number."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant/desk-officer scenario; verified against official NYPD PG 208-15, effective 10/27/25, R.O.112."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 208-15, effective 10/27/25, R.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx096-2",
     "source": "PG 208-15 · effective 10/27/25 · R.O. 112 · desk officer step 16",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=226",
     "topic": "Desk officer arrest-processing supervision",
-    "difficulty": "Hard",
-    "prompt": "The arresting officer submits the completed On Line Booking System Arrest Worksheet. What is the desk officer required to do?",
+    "difficulty": "Expert",
+    "prompt": "The arresting officer submits the completed On Line Booking System Arrest Worksheet. The prisoner has apparent difficulty communicating in English, but no further investigation is planned. The officer left the interpreter caption blank because no interview is anticipated. What must be corrected?",
     "choices": [
       "Forward it directly to the District Attorney without review.",
       "Destroy it after the arrest number is generated.",
@@ -6543,7 +6543,7 @@
       "Incorrect. A Command Log entry does not replace ensuring that the Borough Court Section supervisor was notified."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Confirmed desk-officer supervisory responsibility against current PG 208-15, effective 10/27/25, R.O.112."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 208-15, effective 10/27/25, R.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx097-1",
@@ -6598,8 +6598,8 @@
     "source": "PG 208-15 · effective 10/27/25 · R.O. 112 · desk officer step 17",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=226",
     "topic": "Arrest numbering",
-    "difficulty": "Hard",
-    "prompt": "An individual in custody has multiple arrest numbers generated during processing. What must you ensure as desk officer?",
+    "difficulty": "Expert",
+    "prompt": "An individual in custody is wanted for multiple incidents and multiple arrest numbers are generated during processing. The desk officer is reviewing the paperwork and asks what must be ensured about the arrest-number references. Which requirement applies?",
     "choices": [
       "The arresting officer notified the borough court section supervisor concerned of all arrest numbers associated with the individual.",
       "The arresting officer notified only the operations coordinator of the first number.",
@@ -6615,15 +6615,15 @@
       "Correct. It states the exact threshold, recipient, and responsible role."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant/desk-officer notification scenario; verified against official NYPD PG 208-15, effective 10/27/25, R.O.112."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 208-15, effective 10/27/25, R.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx098-2",
     "source": "PG 208-15 · effective 10/27/25 · R.O. 112 · desk officer step 17",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=226",
     "topic": "Arrest numbering",
-    "difficulty": "Hard",
-    "prompt": "Arrest-number generation is delayed beyond two hours from the time of arrest. What notification must you make as desk officer?",
+    "difficulty": "Expert",
+    "prompt": "Arrest-number generation is delayed beyond two hours from the time of arrest. The desk officer is monitoring the processing and asks whether the delay can be addressed in the next tour. What notification must be made?",
     "choices": [
       "Notify the commanding officer only at the end of tour.",
       "Notify the operations coordinator only after four hours.",
@@ -6639,7 +6639,7 @@
       "Incorrect. The recipient is the Borough Court Section supervisor concerned, not the communications dispatcher."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant/desk-officer notification scenario; verified against official NYPD PG 208-15, effective 10/27/25, R.O.112."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 208-15, effective 10/27/25, R.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx099-1",
@@ -13204,8 +13204,8 @@
     "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · scope, continuous events",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Complaint jurisdiction",
-    "difficulty": "Hard",
-    "prompt": "Officer Rivera takes a robbery complaint from a victim who says the same uninterrupted incident began in Precinct A, continued through Precinct B, and ended in Precinct C. No homicide or Rape 1st Degree occurred. The victim reports the incident in Precinct C. Where should the complaint ordinarily be recorded?",
+    "difficulty": "Expert",
+    "prompt": "A robbery begins in Precinct A, continues without interruption through Precinct B, and ends in Precinct C. The same complainant is victimized throughout the event. No homicide or Rape 1st Degree occurs. The victim reports the incident in Precinct C, whose desk officer wants to record it locally because that is where the report was taken. Which precinct has jurisdiction?",
     "choices": [
       "In Precinct C, because that is where the victim reported it.",
       "In Precinct A, because the initial offense in the continuous event occurred there.",
@@ -13221,15 +13221,15 @@
       "Incorrect. Detective availability does not determine complaint jurisdiction."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from the current published PG 207-01 scope provisions; tests ordinary continuous-event jurisdiction and its exceptions."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-01, effective 05/27/26, R.O. 45. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg207-01-043",
     "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · transit incidents",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Complaint jurisdiction",
-    "difficulty": "Hard",
-    "prompt": "Officer Chen is assigned to investigate an assault committed aboard a moving subway train. The train crosses borough boundaries before stopping. The first station at which it stops is in a precinct different from the location where the victim believes the assault began. For complaint-recording purposes, which location controls?",
+    "difficulty": "Expert",
+    "prompt": "An assault occurs aboard a moving subway train. The train crosses borough boundaries before stopping at its first station, which is outside the precinct where the victim believes the assault began. The victim then continues to a precinct stationhouse to report. Which location determines the complaint's Transit jurisdiction?",
     "choices": [
       "The station where the train first stops, regardless of precinct or borough boundaries.",
       "The precinct where the victim boarded the train, even if the exact location is uncertain.",
@@ -13245,7 +13245,7 @@
       "Incorrect. The final terminal is irrelevant if the train stops earlier."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-01 transit jurisdiction provision."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-01, effective 05/27/26, R.O. 45. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg207-07-044",
@@ -13253,7 +13253,7 @@
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Complaint referral thresholds",
     "difficulty": "Expert",
-    "prompt": "Officer Danielle Price investigates a series of residential burglaries. The complainant was the victim of a similar crime four months earlier; the current burglary involved a distinctive method of entry also reported nearby; and a neighbor provides information that may identify the perpetrator. The officer has completed the initial field investigation but has not exhausted all investigative leads. Which action is most consistent with PG 207-07?",
+    "prompt": "Officer Danielle Price investigates a series of residential burglaries. The complainant was victimized in a similar crime four months earlier, the current burglary uses a distinctive method of entry reported nearby, and a neighbor provides a possible lead. Price has not exhausted the available investigative leads. The Sergeant asks whether the case may be closed because the initial field investigation is complete. Which action is most consistent with the preliminary-investigation requirements?",
     "choices": [
       "Close the complaint because the initial field investigation is complete; the detective squad becomes involved only after a suspect is positively identified.",
       "Keep the complaint at patrol level until the six-month period has elapsed, because a prior similar crime is not a referral factor while the current case remains active.",
@@ -13269,7 +13269,7 @@
       "Incorrect. The procedure identifies specific referral grounds and does not limit referral to cases independently classified as major felonies or reserve the decision exclusively to the patrol supervisor."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against current published PG 207-07, effective 08/14/26, R.O. 72. Verified step 7(a)-(b) and step 8(g)-(j) referral grounds."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-07, effective 08/14/26, R.O. 72. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg207-07-045",
@@ -13277,7 +13277,7 @@
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Complaint worksheet review and OMNIFORM sequence",
     "difficulty": "Expert",
-    "prompt": "Officer Marcus Bell completes a preliminary investigation and delivers the Complaint Report Worksheet to the desk officer. The desk officer verifies the jurisdiction code, classification, required referrals, and the most serious offenses (up to ten), then signs the worksheet and has the command clerk enter the complaint into OMNIFORM. A member enters the worksheet information but forgets to attach the scanned worksheet and an associated Department form. Before the complaint is finalized, what must occur?",
+    "prompt": "Officer Marcus Bell completes a preliminary investigation and submits the Complaint Report Worksheet. The desk officer verifies jurisdiction, classification, referrals, and offense ranking, then signs it for OMNIFORM entry. The member enters the information but fails to attach the scanned worksheet and an associated Department form. The complaint has not been finalized. What must be corrected before completion?",
     "choices": [
       "The desk officer must finalize the complaint because signing the worksheet already certifies that all supporting documents were attached.",
       "The member entering the OMNIFORM information must attach the scanned worksheet and associated Department form to the corresponding Complaint Report; the desk officer must then examine the Complaint Report, ensure the required captions and attachments are complete and accurate, take corrective action if necessary, and finalize only when accurate and complete.",
@@ -13293,7 +13293,7 @@
       "Incorrect. Missing attachments are corrected within the corresponding Complaint Report; PG 207-07 does not direct creation of a second complaint number for this omission."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against current published PG 207-07, effective 08/14/26, R.O. 72. Verified steps 11-18, including worksheet review, OMNIFORM entry, required digital attachments, final review, corrective action and sign-off."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-07, effective 08/14/26, R.O. 72. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg207-06-046",
@@ -13301,7 +13301,7 @@
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Special complaint notifications and routing",
     "difficulty": "Expert",
-    "prompt": "A desk officer receives two unrelated complaints during the same tour. In the first, a store reports suspected tampering with packaged consumer products. In the second, a victim reports that a device attached to an ATM captured the victim’s financial information. Which notification plan correctly applies PG 207-06?",
+    "prompt": "A desk officer receives two unrelated complaints during the same tour. One involves suspected tampering with consumer products; the other involves a separate matter requiring a special outside-agency notification. The desk officer proposes sending both through the Operations Unit without checking the direct-notification table. Which approach correctly applies the special-notification procedure?",
     "choices": [
       "Notify New York State Police directly for the consumer-product complaint and send the ATM complaint to the Detective Bureau Operations Desk for routing.",
       "Notify the Operations Unit directly for both complaints; it is responsible for contacting every outside agency listed in PG 207-06.",
@@ -13317,7 +13317,7 @@
       "Correct. This preserves the distinction between the Operations Unit route in step 1 and the direct Financial Crimes Task Force notification in step 2(e)."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against current published PG 207-06, effective 09/28/26, R.O. 92. Verified step 1 consumer-product tampering and step 2(e) skimmer/recording of personal financial information."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-06, effective 09/28/26, R.O. 92. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg207-09-047",
@@ -13325,7 +13325,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=96",
     "topic": "Pre-finalization information vs. complaint revision",
     "difficulty": "Expert",
-    "prompt": "Officer Alana Brooks submits a Complaint Report Worksheet. Before the desk officer signs off on the generated Complaint Report in OMNIFORM, a hospital confirms that the victim's injuries have been upgraded and a second victim is identified. A colleague begins an Omniform Complaint Revision because the worksheet was already submitted. What is the proper course?",
+    "prompt": "Officer Alana Brooks submits a Complaint Report Worksheet. Before the desk officer signs off on the generated report in OMNIFORM, the hospital confirms that the victim's injuries have been upgraded and a second victim is identified. A colleague begins an Omniform Complaint Revision because the worksheet was already submitted. Which action is correct before finalization?",
     "choices": [
       "Enter the new information on the original Complaint Report; the revision process under PG 207-09 applies to additional information received after the original report has been finalized.",
       "Complete the revision because submission of the worksheet closes the original reporting stage, even if the Complaint Report is not finalized.",
@@ -13341,7 +13341,7 @@
       "Incorrect. The procedure does not permit the member to defer known pre-finalization information and record it only in ECMS."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against current published PG 207-09, effective 11/29/23, R.O. 54. Verified step 1 precondition and note directing pre-finalization information to the original Complaint Report."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-09, effective 11/29/23, R.O. 54. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg207-09-048",
@@ -13349,7 +13349,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=96",
     "topic": "Omniform Complaint Revision eligibility",
     "difficulty": "Expert",
-    "prompt": "A finalized burglary complaint lists a laptop as stolen. During follow-up, the complainant provides the laptop's serial number, reports that a second laptop from the same incident was also stolen but omitted from the original report, and advises that a third laptop listed as stolen was actually recovered before the original report was finalized. Which approach best complies with PG 207-09?",
+    "prompt": "A finalized burglary complaint lists one stolen laptop. During follow-up, the complainant provides its serial number, reports a second laptop from the same incident that was omitted, and explains that a third laptop was recovered before the original report was finalized. Which information requires a revision, and which does not?",
     "choices": [
       "Prepare a revision for all three items because every change to property information after finalization belongs on a revision.",
       "Prepare an Omniform Complaint Revision for the newly obtained serial number and additional stolen property; do not use the revision to report information that was known before the original report was finalized, which belongs on the original report.",
@@ -13365,7 +13365,7 @@
       "Incorrect. Later additional property information does not make the original complaint improper or automatically require voiding."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against current published PG 207-09, effective 11/29/23, R.O. 54. Verified step 1(g)-(i) and note on information received before original report finalization."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-09, effective 11/29/23, R.O. 54. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg207-10-049",
@@ -13373,7 +13373,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=100",
     "topic": "Possible bias incident response and referral sequence",
     "difficulty": "Expert",
-    "prompt": "Officer Renee Carter responds to an assault with statements suggesting a possible bias motivation. The patrol supervisor responds, determines that the scene is stable without additional personnel, notifies the desk officer, and requests the commanding officer/duty captain. The commanding officer/duty captain determines that the occurrence should be referred to the Hate Crimes Task Force as a possible bias incident. Which subsequent command-level sequence is consistent with PG 207-10?",
+    "prompt": "Officer Renee Carter responds to an assault with statements suggesting a possible bias motivation. The patrol supervisor stabilizes the scene, notifies the desk officer, and requests the commanding officer/duty captain. The CO/duty captain determines that the occurrence should be referred to the Hate Crimes Task Force as a possible bias incident. Which subsequent command-level sequence is required?",
     "choices": [
       "Request detective squad personnel and ECT; notify the Operations Unit and obtain a possible bias incident log number; prepare the Unusual Occurrence Report after conferring with the precinct detective commander; forward it directly to the Chief of Detectives and Commanding Officer, Hate Crimes Task Force, with additional copies through channels.",
       "Prepare the Unusual Occurrence Report before contacting the precinct detective commander; forward it to the Operations Unit for approval; then request ECT and detective squad personnel if the Operations Unit assigns them.",
@@ -13389,7 +13389,7 @@
       "Incorrect. The procedure requires these actions upon referral as a possible bias incident; it does not wait for the Hate Crimes Task Force's final bias determination."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against current published PG 207-10, effective 08/14/26, R.O. 71. Verified steps 12-18 and associated Operations Unit notification note."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-10, effective 08/14/26, R.O. 71. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg207-10-050",
@@ -13397,7 +13397,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=100",
     "topic": "Public-official incidents and Intelligence Division consultation",
     "difficulty": "Expert",
-    "prompt": "A patrol supervisor responds to an incident in which a public official was allegedly assaulted because of the official's perceived religion. The commanding officer/duty captain is considering whether to classify the occurrence as a possible bias incident and refer it to the Hate Crimes Task Force. The detective squad has already expressed the view that the incident appears bias-related. What must occur before the commanding officer/duty captain makes that classification?",
+    "prompt": "A patrol supervisor responds to an incident in which a public official was allegedly assaulted because of the official's perceived religion. The detective squad believes it is bias-related. The CO/duty captain is considering classifying it as a possible bias incident and referring it to the Hate Crimes Task Force. What must occur before the CO/duty captain makes that determination?",
     "choices": [
       "Obtain written concurrence from the precinct detective commander; the Intelligence Division is notified only after the Hate Crimes Task Force accepts the case.",
       "Ask the patrol supervisor to make the initial bias determination and forward the supervisor's conclusion to the Operations Unit.",
@@ -13413,7 +13413,7 @@
       "Incorrect. Public-official involvement triggers consultation with the Intelligence Division; it does not eliminate the commanding officer/duty captain's classification responsibility."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against current published PG 207-10, effective 08/14/26, R.O. 71. Verified step 7 and the public-official note."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-10, effective 08/14/26, R.O. 71. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg207-10-051",
@@ -13421,7 +13421,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=100",
     "topic": "Bias-incident photographs, OMNIFORM attachment and desk-officer sign-off",
     "difficulty": "Expert",
-    "prompt": "A commanding officer/duty captain determines that a Criminal Mischief 4th Degree occurrence is a possible bias incident. The patrol supervisor directs preparation of the Complaint Report Worksheet. Officer Javier Morales takes the required digital photographs on a Department-issued smartphone and enters the worksheet into OMNIFORM, but the photographs have not yet been attached. The officer tells the desk officer that the images are saved on the phone and asks for sign-off. What is the proper handling?",
+    "prompt": "A CO/duty captain determines that a Criminal Mischief 4th Degree occurrence is a possible bias incident. The patrol supervisor directs preparation of the Complaint Report Worksheet. Officer Javier Morales takes required digital photographs on a Department-issued smartphone and enters the worksheet into OMNIFORM, but the photographs are not attached. Morales tells the desk officer the images remain saved on the phone and requests sign-off. What is the proper handling?",
     "choices": [
       "The desk officer may sign off because the photographs were taken on a Department-issued smartphone; attachment can be completed by the detective squad later.",
       "The officer must upload the photographs through the OMNIFORM Complaints menu and electronically attach them to the Complaint Report; the desk officer must ensure the photographs are uploaded into OMNIFORM before signing off the Complaint Report.",
@@ -13437,15 +13437,15 @@
       "Incorrect. The patrol supervisor directs preparation of the worksheet, but the procedure assigns photograph capture and upload to the uniformed member and verification/sign-off to the desk officer."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against current published PG 207-10, effective 08/14/26, R.O. 71. Verified steps 8-11 and specified offense list in step 9."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-10, effective 08/14/26, R.O. 71. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg207-23-052",
     "source": "PG 207-23 · effective 11/21/25 · R.O. 121 · scope, procedure steps 1-6",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Missing persons",
-    "difficulty": "Hard",
-    "prompt": "Officer Robinson responds to a report that a 72-year-old resident with dementia left home and has not returned. The family says the person has been missing for only 25 minutes and asks whether officers must wait before accepting the report. What should the officer do?",
+    "difficulty": "Expert",
+    "prompt": "Officer Robinson responds to a report that a 72-year-old resident with dementia left home and has not returned. The family says the person has been missing for only 25 minutes and asks whether officers must wait before accepting a report. What should the officer do?",
     "choices": [
       "Explain that a report cannot be accepted until the person has been missing for at least 24 hours, but conduct a welfare check in the meantime.",
       "Accept the report without a minimum waiting period, obtain the available background information, immediately search the building and immediate area, and request a patrol supervisor.",
@@ -13461,15 +13461,15 @@
       "Incorrect. Supervisor response is required, but prior approval and a search warrant are not prerequisites to accepting the report."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-23 definition, scope, and steps 1-6."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-23, effective 11/21/25, R.O. 121. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg209-07-053",
     "source": "PG 209-07 · effective 06/23/26 · R.O. 60 · definitions",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Summonses",
-    "difficulty": "Medium",
-    "prompt": "Under PG 209-07, a vehicle with no license plates has been left unattended on a public highway for more than six hours. How is it classified?",
+    "difficulty": "Expert",
+    "prompt": "A member observes an unattended vehicle on a public highway with no license plates. It has been left there for more than six hours, but there is no other indication of damage or abandonment. How is the vehicle classified under the applicable definition?",
     "choices": [
       "Derelict vehicle only.",
       "Abandoned vehicle.",
@@ -13485,15 +13485,15 @@
       "Incorrect. Missing plates do not automatically establish that the vehicle is stolen."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 209-07; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 209-07, effective 06/23/26, R.O. 60. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg209-07-054",
     "source": "PG 209-07 · effective 06/23/26 · R.O. 60 · definitions",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Summonses",
-    "difficulty": "Medium",
-    "prompt": "A vehicle remains unattended on an unrestricted public street for eight consecutive days. Under PG 209-07, what classification applies?",
+    "difficulty": "Expert",
+    "prompt": "A vehicle remains unattended on an unrestricted public street for eight consecutive days. It has valid plates and appears otherwise intact. Which definition applies based on the length of time and location?",
     "choices": [
       "Abandoned vehicle.",
       "Derelict vehicle.",
@@ -13509,15 +13509,15 @@
       "Incorrect. No evidence hold is established."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 209-07; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 209-07, effective 06/23/26, R.O. 60. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg209-07-055",
     "source": "PG 209-07 · effective 06/23/26 · R.O. 60 · definitions",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Summonses",
-    "difficulty": "Medium",
-    "prompt": "A vehicle is left unattended on another person's property without permission for 100 hours. Which PG 209-07 definition is implicated?",
+    "difficulty": "Expert",
+    "prompt": "A vehicle is left unattended on another person's property without permission for 100 hours. The property owner confirms that no permission was given. Which definition is implicated?",
     "choices": [
       "Derelict vehicle.",
       "Recovered stolen vehicle.",
@@ -13533,15 +13533,15 @@
       "Correct. PG 209-07 includes a vehicle left on another person's property without permission for more than 96 hours in its abandoned-vehicle definition."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 209-07; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 209-07, effective 06/23/26, R.O. 60. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg209-07-056",
     "source": "PG 209-07 · effective 06/23/26 · R.O. 60 · definitions",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Summonses",
-    "difficulty": "Easy",
-    "prompt": "What does PG 209-07 mean by a 'highway' for purposes of the procedure?",
+    "difficulty": "Expert",
+    "prompt": "A member issues a parking summons on a public roadway and must determine whether the location meets the procedural definition of a highway. Which locations fall within that definition?",
     "choices": [
       "Only a limited-access expressway.",
       "Only a state-maintained road.",
@@ -13557,15 +13557,15 @@
       "Incorrect. It is not limited to state-maintained roads."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 209-07; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 209-07, effective 06/23/26, R.O. 60. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg209-07-057",
     "source": "PG 209-07 · effective 06/23/26 · R.O. 60 · purpose",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Summonses",
-    "difficulty": "Medium",
-    "prompt": "A uniformed member observes an unoccupied vehicle illegally parked on a public highway. What is the subject of PG 209-07?",
+    "difficulty": "Expert",
+    "prompt": "A uniformed member observes an unoccupied vehicle on a public highway in violation of a New York City Traffic Rule. The vehicle is not occupied and no owner or operator is present. What procedure governs the preparation and processing of the parking summons?",
     "choices": [
       "The investigation of stolen vehicles only.",
       "The proper preparation of a parking summons and processing of related papers.",
@@ -13581,7 +13581,7 @@
       "Incorrect. Collision towing is outside this procedure's stated purpose."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Drafted against current published Department Manual text for PG 209-07; source and effective date checked. Sergeant-level application."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 209-07, effective 06/23/26, R.O. 60. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg211-09-058",
@@ -15388,8 +15388,8 @@
     "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · step 6",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Complaint reporting",
-    "difficulty": "Hard",
-    "prompt": "Officer Patel is preparing a complaint worksheet for an incident involving a robbery, an assault, and several related larcenies committed during one continuous occurrence. The initial review identifies more than ten offenses. Which approach is consistent with PG 207-01?",
+    "difficulty": "Expert",
+    "prompt": "A single continuous incident includes a robbery, an assault, and related larcenies. The investigation establishes twelve offenses, including several serious felonies and lower-level offenses. The reporting officer proposes listing the first ten offenses in the order witnesses mentioned them. Which method must be used to select and rank the offenses recorded?",
     "choices": [
       "Record every offense on the complaint report, even if the total exceeds ten, and leave prioritization to the desk officer.",
       "Record only the offense that prompted the initial 911 call; related offenses require separate complaints.",
@@ -15405,15 +15405,15 @@
       "Incorrect. Chronology does not replace the seriousness hierarchy."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-01 definitions and additional-data provisions."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-01, effective 05/27/26, R.O. 45. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-207-01-042",
     "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · steps 6-8",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Complaint reporting",
-    "difficulty": "Hard",
-    "prompt": "Officer Brooks responds to a report that a handgun was found inside a building. The weapon was not recovered from an arrested person, and the circumstances require an investigation. A member suggests that no complaint should be prepared unless the weapon is later connected to another crime. What is the proper reporting approach?",
+    "difficulty": "Expert",
+    "prompt": "A resident reports finding a handgun inside a building. No person has been arrested, and the weapon has not yet been connected to another crime. The desk officer suggests waiting to see whether investigators establish a separate offense before recording anything. Which reporting approach applies?",
     "choices": [
       "Record the matter on a Complaint Report because PG 207-01 includes dangerous weapons found under circumstances requiring investigation.",
       "Wait until the weapon is linked to a separate offense; until then, document it only in the Activity Log.",
@@ -15429,15 +15429,15 @@
       "Incorrect. The procedure is not limited to weapons found outside buildings."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-01 step 8."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-01, effective 05/27/26, R.O. 45. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-207-01-043",
     "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · step 14",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Complaint reporting",
-    "difficulty": "Hard",
-    "prompt": "Officer Johnson takes a missing-person complaint and completes the required initial documentation. The desk officer asks whether the Missing/Unidentified Person Report should receive a separate complaint number because it is a different form. What should the officer explain?",
+    "difficulty": "Expert",
+    "prompt": "A missing-person complaint is recorded on a Complaint Report Worksheet. The reporting officer prepares the Missing/Unidentified Person Report but proposes assigning it a second complaint number because it is a separate form. Which numbering procedure applies?",
     "choices": [
       "The two reports must have separate numbers because one is a supplemental report.",
       "Only the Missing/Unidentified Person Report receives a complaint number; the worksheet is retained locally.",
@@ -15453,15 +15453,15 @@
       "Incorrect. The complaint number is not deferred to the Missing Persons Squad."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-01 step 14."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-01, effective 05/27/26, R.O. 45. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-207-01-044",
     "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · additional data",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Complaint review and finalization",
-    "difficulty": "Hard",
-    "prompt": "A desk officer has reviewed a Complaint Report Worksheet and returned it for a correction. After the corrected report is entered into OMNIFORM, the desk officer proposes to leave it pending until the end of the next tour because the original report was taken less than 24 hours ago. Which statement is correct?",
+    "difficulty": "Expert",
+    "prompt": "A desk officer returns a Complaint Report Worksheet for correction. The member corrects it and enters the information into OMNIFORM, but the desk officer plans to leave the generated report pending until the next tour because the original report is less than 24 hours old. Which deadline and supervisory action apply?",
     "choices": [
       "The 24-hour period begins only after the desk officer first reviews the worksheet.",
       "The report must be reviewed and finalized within 24 hours of taking the report; desk officers must also transmit complaints by the conclusion of each tour.",
@@ -15477,15 +15477,15 @@
       "Incorrect. The deadline is not limited to arrest complaints."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-01 page 6 additional-data provision."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-01, effective 05/27/26, R.O. 45. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-207-01-045",
     "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · additional data",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Complaint transmission",
-    "difficulty": "Hard",
-    "prompt": "Near the end of a tour, a desk officer sees several complaints entered into OMNIFORM. Some were taken early in the tour and others only recently; none have yet been transmitted. The desk officer believes transmission can wait until the next tour as long as each report is finalized within 24 hours. Which action is required?",
+    "difficulty": "Expert",
+    "prompt": "Several complaints are entered into OMNIFORM during the tour. The desk officer intends to review and transmit them during the next tour, reasoning that each Complaint Report will still be finalized within 24 hours of being taken. Which separate transmission requirement controls?",
     "choices": [
       "Transmit all complaints by the conclusion of the current tour; the 24-hour finalization requirement is a separate requirement.",
       "Transmit only complaints that have already been finalized for 24 hours.",
@@ -15501,7 +15501,7 @@
       "Incorrect. The transmission requirement is not limited to felony complaints."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-01 page 6 additional-data provision."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-01, effective 05/27/26, R.O. 45. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-207-09-046",
@@ -15509,7 +15509,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=96",
     "topic": "Case-clearance revisions and ECMS documentation",
     "difficulty": "Expert",
-    "prompt": "A finalized robbery complaint remains open. During follow-up, Officer Malik Thompson makes several canvass attempts, interviews a possible witness, and later arrests a suspect. The investigation notes and canvass results are not themselves a change to the original offense, victim, offender, or property information. Which documentation approach correctly distinguishes the two types of follow-up information?",
+    "prompt": "A finalized robbery complaint remains active. During follow-up, Officer Malik Thompson conducts canvasses, interviews a possible witness, and later arrests a suspect. These investigative steps do not change the recorded offense, victim, offender, or property information. Which documentation method distinguishes follow-up investigative activity from a required Omniform Complaint Revision?",
     "choices": [
       "Prepare an Omniform Complaint Revision for every canvass and interview, but record the arrest only in ECMS.",
       "Enter all follow-up information only in the Activity Log because the Complaint Report has already been finalized.",
@@ -15525,7 +15525,7 @@
       "Incorrect. An arrest clearance is documented through a Complaint Revision; it does not automatically require a second original Complaint Report."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against current published PG 207-09, effective 11/29/23, R.O. 54. Verified steps 1(e), 2 and 3."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-09, effective 11/29/23, R.O. 54. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-207-09-047",
@@ -15533,7 +15533,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=96",
     "topic": "Voided vs. unfounded complaint classification",
     "difficulty": "Expert",
-    "prompt": "A complainant reports that a vehicle was stolen. The complaint is properly recorded based on the facts known at the time. Later, a tow company confirms that the vehicle had been legally towed before the complaint was made. A supervisor proposes voiding the complaint because no theft occurred. Which distinction controls under PG 207-09?",
+    "prompt": "A vehicle is reported stolen and the complaint is properly recorded based on the information then available. Later, a tow company establishes that the vehicle had been legally towed before the complaint was made. A supervisor proposes voiding the complaint because no theft occurred. Which distinction between a voided and unfounded complaint applies?",
     "choices": [
       "Void the complaint because any report later determined not to involve a crime is automatically treated as improperly prepared.",
       "Keep the case active until NYPD physically recovers the vehicle; neither unfounded nor voided is appropriate based on a tow company's information.",
@@ -15549,7 +15549,7 @@
       "Correct. The facts track the procedure's express example of an unfounded case."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against current published PG 207-09, effective 11/29/23, R.O. 54. Verified note distinguishing voided from unfounded cases and its legally towed vehicle example."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-09, effective 11/29/23, R.O. 54. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-207-09-048",
@@ -15557,7 +15557,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=96",
     "topic": "Property value reconciliation and avoiding duplicate UCR reporting",
     "difficulty": "Expert",
-    "prompt": "After a finalized larceny complaint, the assigned officer prepares an Omniform Complaint Revision adding newly reported stolen property and recording property recovered during follow-up. The original Complaint Report already contains a stolen-value total, and an earlier revision added another item's value. Before completing the new revision, what must the preparing member do?",
+    "prompt": "After a finalized larceny complaint, the assigned officer prepares an Omniform Complaint Revision to add newly reported stolen property and property recovered during follow-up. The original report already contains a stolen-value total, and an earlier revision added another item's value. What must the member do with the property values when preparing the new revision?",
     "choices": [
       "Enter only the newly reported and recovered property values in the appropriate Value Stolen and Value Recovered columns, examine the original report and prior revisions, and ensure previously reported values are not counted again.",
       "Repeat the full value of all property from the original report and prior revision in the new revision so the latest document contains a complete inventory.",
@@ -15573,7 +15573,7 @@
       "Incorrect. The member must review prior reports and ensure proper consolidation; simply leaving prior figures untouched without review does not satisfy the instruction."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against current published PG 207-09, effective 11/29/23, R.O. 54. Verified note on UCR property-value consolidation and examination of prior reports/revisions."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-09, effective 11/29/23, R.O. 54. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-207-09-049",
@@ -15581,7 +15581,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=96",
     "topic": "Jurisdictional transfer and command sign-off",
     "difficulty": "Expert",
-    "prompt": "A finalized complaint is determined to have occurred in another NYPD command. The originating command prepares the Omniform Complaint Revision and the new Complaint Report is generated under the command of jurisdiction. The originating command is ready to finalize the revision and void the original report. What must happen first, and what information must be included?",
+    "prompt": "A finalized complaint is determined to have occurred in another NYPD command. The originating command prepares an Omniform Complaint Revision and the new Complaint Report is generated under the command of jurisdiction. The originating command is ready to finalize its revision and void the original. Which prerequisite and required information must be addressed first?",
     "choices": [
       "The originating command may finalize and void immediately, then notify the receiving command of the new serial number by the end of the tour.",
       "The command of jurisdiction must be contacted so it can finalize/sign off on the new Complaint Report; the new complaint report number must be entered in the Details section of the Omniform Complaint Revision before the voided report is finalized.",
@@ -15597,15 +15597,15 @@
       "Incorrect. The note contemplates a new Complaint Report generated by the command of jurisdiction; the original serial number is not transferred."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against current published PG 207-09, effective 11/29/23, R.O. 54. Verified page 2 note on command-of-jurisdiction sign-off and new complaint number in revision Details before finalization."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-09, effective 11/29/23, R.O. 54. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-207-23-050",
     "source": "PG 207-23 · effective 11/21/25 · R.O. 121 · scope, procedure",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Missing persons",
-    "difficulty": "Hard",
-    "prompt": "Officer Flores is assigned to a missing-person complaint. During the initial investigation, the missing person is located and evidence establishes that the person was the victim of a crime. What must the investigating member do regarding the missing-person complaint and the newly discovered crime?",
+    "difficulty": "Expert",
+    "prompt": "Officer Flores is assigned to a missing-person complaint. During the initial investigation, the missing person is located and evidence establishes that the person was the victim of a crime. The member proposes simply closing the missing-person complaint without a separate crime report. What must the investigating member do?",
     "choices": [
       "Close the missing-person case in the Activity Log only and continue using the original complaint number for the crime.",
       "Notify only the Missing Persons Squad and allow that unit to prepare all subsequent reports.",
@@ -15621,15 +15621,15 @@
       "Incorrect. Locating the person does not eliminate the need to document the crime or close the missing-person case by revision."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario drafted from current published PG 207-23 scope provision."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-23, effective 11/21/25, R.O. 121. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-209-07-051",
     "source": "PG 209-07 · effective 06/23/26 · R.O. 60 · step 5 and note",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Parking summons preparation",
-    "difficulty": "Hard",
-    "prompt": "Officer Rivera prepares a parking summons but omits the vehicle's license plate type. What consequence follows?",
+    "difficulty": "Expert",
+    "prompt": "Officer Rivera prepares a parking summons but omits the vehicle's license plate type. The plate number, expiration date, make, and model are correctly entered. The member argues that the remaining identifying information is enough to sustain the summons. What consequence follows from the omission?",
     "choices": [
       "The summons remains valid if make and model are present.",
       "The omission may be corrected verbally at court.",
@@ -15645,15 +15645,15 @@
       "Incorrect. Expiration date is only one of the required vehicle-identification elements; plate number, plate type, make, and model are also required."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 209-07; effective revision checked."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 209-07, effective 06/23/26, R.O. 60. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-209-07-052",
     "source": "PG 209-07 · effective 06/23/26 · R.O. 60 · step 6",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Parking summons preparation",
-    "difficulty": "Medium",
-    "prompt": "A member observes two parking violations by the same vehicle at the same location. How many offenses may be entered on one Notice of Parking Violation?",
+    "difficulty": "Expert",
+    "prompt": "A member observes two distinct parking violations by the same vehicle at the same location on the same day. The vehicle has no prior summonses at that location. How many offenses may be entered on one Notice of Parking Violation?",
     "choices": [
       "All observed offenses must be listed on one summons.",
       "Up to three offenses may be entered on one summons.",
@@ -15669,15 +15669,15 @@
       "Correct. PG 209-07 directs members to enter only one offense on each Notice of Parking Violation."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 209-07; effective revision checked."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 209-07, effective 06/23/26, R.O. 60. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-209-07-053",
     "source": "PG 209-07 · effective 06/23/26 · R.O. 60 · step 10",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Parking summons limits",
-    "difficulty": "Hard",
-    "prompt": "A vehicle displays three parking summonses already issued at the same location. May the member issue another there?",
+    "difficulty": "Expert",
+    "prompt": "A vehicle displays three parking summonses already issued at the same location on the same day. A fourth violation is visible. The member proposes issuing another summons because it is a different violation. What should the member do?",
     "choices": [
       "No. Do not issue additional summonses to a vehicle displaying three or more summonses already issued at that location.",
       "Yes, if the new violation is different.",
@@ -15693,15 +15693,15 @@
       "Incorrect. The restriction applies based on the displayed summonses and location, not the state of plate registration."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 209-07; effective revision checked."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 209-07, effective 06/23/26, R.O. 60. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-209-07-054",
     "source": "PG 209-07 · effective 06/23/26 · R.O. 60 · steps 8-9 and note",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Parking summons limits",
-    "difficulty": "Hard",
-    "prompt": "Four violations are evident on a vehicle at the same location on the same day, and it does not already display three summonses. What should the member do?",
+    "difficulty": "Expert",
+    "prompt": "Four violations are evident on a vehicle at the same location on the same day, and it does not already display three summonses. The violations differ in seriousness. How should the member select the summonses to issue?",
     "choices": [
       "Issue all four violations on one summons.",
       "Issue summonses for the three most serious violations.",
@@ -15717,15 +15717,15 @@
       "Incorrect. The procedure directs selection of the three most serious violations, not the least serious one."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 209-07; effective revision checked."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 209-07, effective 06/23/26, R.O. 60. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-209-07-055",
     "source": "PG 209-07 · effective 06/23/26 · R.O. 60 · steps 11-15",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Parking summons processing",
-    "difficulty": "Medium",
-    "prompt": "After serving a parking summons, what must the member do with the pink copy?",
+    "difficulty": "Expert",
+    "prompt": "After serving a parking summons, the member retains the pink copy and prepares the certification card. The member proposes delivering all three copies of the Notice of Parking Violation to the command. What must the member do with the pink copy?",
     "choices": [
       "Leave the pink copy on the windshield.",
       "Give the pink copy to the vehicle owner.",
@@ -15741,7 +15741,7 @@
       "Incorrect. The procedure requires the retained pink copy to be returned with the certification card, not destroyed at the end of tour."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 209-07; effective revision checked."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 209-07, effective 06/23/26, R.O. 60. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-211-09-056",
@@ -16588,8 +16588,8 @@
     "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · scope, where recorded (missing persons)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Complaint jurisdiction and exceptions",
-    "difficulty": "Hard",
-    "prompt": "Officer Chen responds in Precinct 74 to a family reporting that their adult son, a New York City resident, has been missing for two days. The family last saw him in Precinct 74, but his legal residence is in Precinct 83. No evidence presently indicates a crime. Under the complaint-location rule, where is the missing-person complaint recorded?",
+    "difficulty": "Expert",
+    "prompt": "A family reports that their adult son, a New York City resident, has been missing for two days. They last saw him in Precinct 74, but his legal residence is in Precinct 83. No crime is presently suspected. The responding officer asks which command should record the missing-person complaint. Which location controls?",
     "choices": [
       "Precinct 74, because that is where the family reported the disappearance and last saw him.",
       "Precinct 83, because complaints of missing New York City residents are recorded at the missing person's resident precinct.",
@@ -16605,15 +16605,15 @@
       "Incorrect. The rule is not an either-command election; the resident precinct is specified."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Built from current PG 207-01 'Where Recorded' exception for missing NYC residents; scenario distinguishes reporting/last-seen location from residence."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-01, effective 05/27/26, R.O. 45. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg207-01-054",
     "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · scope, where recorded (lost property)",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Complaint jurisdiction and exceptions",
-    "difficulty": "Hard",
-    "prompt": "A complainant reports a wallet missing. He cannot identify where it was lost. He first realized it was missing while inside a store in Precinct 105, after traveling through several other precincts. Which command is the proper recording location under PG 207-01?",
+    "difficulty": "Expert",
+    "prompt": "A complainant discovers a wallet is missing while inside a store in Precinct 105, after traveling through several precincts. The complainant cannot identify where the wallet was actually lost. Which command records the lost-property complaint?",
     "choices": [
       "The precinct containing the store, because the actual place of occurrence is unknown and that is where the complainant first discovered the loss.",
       "The precinct where the complainant began the trip, because that is the earliest possible point at which the wallet could have been lost.",
@@ -16629,7 +16629,7 @@
       "Incorrect. A remembered handling location is not necessarily the place of loss and does not replace the first-discovery rule when the actual occurrence is unknown."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Tests the lost-property location exception, not merely the general precinct-of-occurrence rule."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-01, effective 05/27/26, R.O. 45. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg207-01-055",
@@ -16637,7 +16637,7 @@
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Continuous-event jurisdiction",
     "difficulty": "Expert",
-    "prompt": "An uninterrupted abduction begins in Precinct 43, continues through Precinct 44, and ends in Precinct 45. The victim is found deceased in Precinct 45. Investigators establish that the homicide occurred in Precinct 44. No other special jurisdictional rule applies. Where is the complaint recorded?",
+    "prompt": "An uninterrupted abduction begins in Precinct 43, continues through Precinct 44, and ends in Precinct 45. The victim is found deceased in Precinct 45, and investigators establish that the homicide occurred in Precinct 44. Which command records the continuous-event complaint?",
     "choices": [
       "Precinct 43, because the initial offense in a continuous event ordinarily controls.",
       "Precinct 45, because the victim was discovered there, regardless of whether the homicide location is known.",
@@ -16653,7 +16653,7 @@
       "Incorrect. The last location of the continuous event is not the governing rule; the known homicide location controls."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Integrates ordinary continuous-event jurisdiction with the homicide exception and the fallback discovery-location rule."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-01, effective 05/27/26, R.O. 45. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg207-01-056",
@@ -16661,7 +16661,7 @@
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Continuous-event jurisdiction",
     "difficulty": "Expert",
-    "prompt": "A victim is abducted in Precinct 62 and transported through Precinct 63. The victim reports a continuous event involving Rape 1st Degree, but cannot identify where the rape occurred. The location of the initial abduction is established as Precinct 62. Which precinct records the complaint?",
+    "prompt": "A victim is abducted in Precinct 62 and transported through Precinct 63. The victim reports a continuous event involving Rape 1st Degree but cannot identify where the rape occurred. The location of the initial abduction is known. Which precinct records the complaint?",
     "choices": [
       "Precinct 63, because it is the last precinct through which the victim was transported.",
       "Precinct 62, because when the location of the Rape 1st Degree is unknown but the initial offense location is known, the initial-offense precinct controls.",
@@ -16677,15 +16677,15 @@
       "Incorrect. The rule is not limited to cases that also involve homicide; Rape 1st Degree has its own location hierarchy."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Tests the layered Rape 1st Degree continuous-event exception, including the reporting-location fallback distinction."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-01, effective 05/27/26, R.O. 45. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg207-01-057",
     "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · Housing Bureau incidents",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Precinct, Transit and PSA jurisdiction",
-    "difficulty": "Hard",
-    "prompt": "A continuous assault begins inside a NYCHA development under PSA jurisdiction. The victim and offender then leave the development, and the incident concludes on a public street patrolled by a precinct. No homicide or Rape 1st Degree is involved. Which jurisdiction code applies to the complaint?",
+    "difficulty": "Expert",
+    "prompt": "An uninterrupted assault begins inside a NYCHA development under PSA jurisdiction. The victim and offender leave the development, and the event concludes on a public street patrolled by a precinct. No homicide or Rape 1st Degree occurs. Which jurisdiction code applies?",
     "choices": [
       "NYPD precinct jurisdiction (00), because the incident ended on a public street.",
       "Housing Bureau jurisdiction (02), because for a continuous event that begins on-development and ends off-development, the original starting location controls.",
@@ -16701,15 +16701,15 @@
       "Incorrect. Transit jurisdiction is unrelated to this housing-development incident."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Tests Housing/PSA jurisdiction code and the origin-location rule for cross-boundary continuous events."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-01, effective 05/27/26, R.O. 45. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg207-01-058",
     "source": "PG 207-01 · effective 05/27/26 · R.O. 45 · Transit Bureau incidents",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Precinct, Transit and PSA jurisdiction",
-    "difficulty": "Hard",
-    "prompt": "During an uninterrupted robbery, the victim is first threatened aboard a moving subway train. The train crosses borough and precinct boundaries before stopping at its first station. The victim and offender then continue the same uninterrupted event onto the street outside that station. Which jurisdictional rule governs the complaint?",
+    "difficulty": "Expert",
+    "prompt": "A robbery begins aboard a moving subway train, crosses borough and precinct boundaries, and continues without interruption onto the street outside the first station where the train stops. The victim reports the incident at a precinct outside the Transit District. Which jurisdictional rule governs?",
     "choices": [
       "Record it in the precinct where the train finally stopped because the first-stop rule applies only to the location, not Transit jurisdiction.",
       "Record it under Transit Bureau jurisdiction (01), using the first station where the moving train stops as the location of occurrence; the continuous event began on the Transit system.",
@@ -16725,7 +16725,7 @@
       "Incorrect. The reporting/call location does not displace the specified moving-train and continuous-event rules."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Combines the moving-train first-stop rule with the continuous-event rule for an incident that crosses from Transit property to street."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-01, effective 05/27/26, R.O. 45. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg207-01-059",
@@ -16733,7 +16733,7 @@
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Complaint classification and offense hierarchy",
     "difficulty": "Expert",
-    "prompt": "A single incident produces 12 reportable offenses. The facts include a robbery, a burglary, two grand larcenies, several lower-level felonies, and misdemeanors. The officer proposes listing the first ten offenses in the order they were reported by witnesses. What is the correct approach under PG 207-01?",
+    "prompt": "A single incident produces twelve offenses, including robbery, burglary, grand larceny, and lower-level felonies and misdemeanors. The reporting member proposes recording the first ten offenses in the sequence they were discovered. Which method determines the offenses and order entered on the Complaint Report?",
     "choices": [
       "List the first ten chronologically; the desk officer may reorder them only if a detective requests it.",
       "List all 12 offenses because the ten-offense limit applies only when the incident has more than ten victims.",
@@ -16749,7 +16749,7 @@
       "Incorrect. Monetary value is not the stated method for selecting and ordering the ten offenses."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Integrates the ten-offense cap, major-felony hierarchy, and fallback offense sorting sequence."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-01, effective 05/27/26, R.O. 45. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg207-01-060",
@@ -16757,7 +16757,7 @@
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Complaint classification and report structure",
     "difficulty": "Expert",
-    "prompt": "A single incident involves a robbery and a sex offense against two separate victims. During the investigation, the officer also identifies an additional assault victim whose assault was incidental to the robbery. Which reporting approach is required by PG 207-01?",
+    "prompt": "A single incident involves a robbery and a sex offense against two separate victims. An additional person is assaulted during the robbery, and that assault is incidental to the robbery. Which complaint-reporting approach is required for the separate victims and offenses?",
     "choices": [
       "Prepare one Complaint Report for the entire incident because all offenses arose from one event.",
       "Prepare a separate Complaint Report for each sex-offense victim; the incidental assault victim does not independently trigger a separate report under the listed assault exception.",
@@ -16773,7 +16773,7 @@
       "Incorrect. The rule is one report per sex-offense victim, not one collective report for all sex-offense victims."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Tests the separate-report rules and the exception for assaults incidental to robbery or sex offense."
+    "reviewNote": "Scenario rewritten for applied decision-making and checked against PG 207-01, effective 05/27/26, R.O. 45. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-10",
