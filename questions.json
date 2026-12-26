@@ -153,7 +153,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Pre-assumption inspection of arrest-processing and detention areas",
     "difficulty": "Expert",
-    "prompt": "Sgt. Elena Ruiz is about to assume desk officer duties. The cellblock is empty, the arrest-processing area appears orderly, and the Command Log contains no unresolved entry. A member suggests inspecting only the locations where prisoners are currently lodged. What must Ruiz personally inspect before assuming the desk?",
+    "prompt": "Sgt. Elena Ruiz is about to assume desk officer duties. The cellblock is empty, the arrest-processing area appears orderly, and the Command Log contains no unresolved entry. A member suggests inspecting only locations where prisoners are currently lodged. What must Ruiz personally inspect before assuming the desk?",
     "choices": [
       "Inspect only occupied cells and the front desk.",
       "Inspect the property locker and vehicle garage; arrest-processing areas are checked by the arrest processing officer.",
