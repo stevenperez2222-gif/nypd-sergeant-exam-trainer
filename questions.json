@@ -2692,8 +2692,8 @@
     "source": "PG 202-02 · effective 10/10/25 · R.O.101",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Vehicle inspection, defect reporting, and tour documentation",
-    "difficulty": "Hard",
-    "prompt": "At the start of a tour, Officer Daniels finds a defective seatbelt and a damaged ballistic window insert. The operator completes the vehicle inspection and begins the Activity Log. Which response correctly combines the applicable requirements?",
+    "difficulty": "Expert",
+    "prompt": "At the start of tour, Officer Daniels finds a defective seatbelt and a damaged ballistic window insert. The RMP remains operable, but both deficiencies affect vehicle safety. The operator must also complete the required tour inspection and Activity Log. Which response correctly combines the separate reporting and documentation duties?",
     "choices": [
       "Record both defects in the Activity Log and notify the desk officer at the end of the tour; no separate notification is required.",
       "Notify the patrol supervisor of both deficiencies, inspect the vehicle when reporting for duty, and make the required digital Activity Log entries, including inspection findings, odometer reading, and indicated fuel level.",
@@ -2710,7 +2710,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against PG 202-02, effective 10/10/25, R.O.101, paragraphs listed in the explanation; current procedure text cross-checked against the published two-page procedure."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx019-2",
@@ -2718,7 +2718,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Vehicle safety inspection and tactical exception",
     "difficulty": "Expert",
-    "prompt": "Officer Naomi Price begins a tour in an RMP and finds that a seatbelt is defective. Later, during a separate encounter, she is involved in what appears to be a dangerous tactical situation in which wearing the belt may impair her ability to take police action. Which statement correctly applies PG 202-02?",
+    "prompt": "Officer Naomi Price discovers a defective seatbelt during the vehicle inspection. Later, a dangerous tactical situation develops in which wearing a functioning belt may impair immediate police action. The Sergeant asks which part of the rule is an exception and which remains mandatory. Which statement is most accurate?",
     "choices": [
       "She reports the defect to Fleet Services only, and may remove the belt whenever responding to a radio run.",
       "She may continue using the defective belt until the next vehicle inspection; the tactical exception applies whenever she is in a high-crime area.",
@@ -2735,15 +2735,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 1 and paragraph 2 note."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx020-1",
     "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Required seatbelt configuration and passenger coverage",
-    "difficulty": "Hard",
-    "prompt": "An RMP has a functioning three-point belt for the operator and a two-point lap belt in a passenger position where no three-point belt is provided. A member argues that only the operator must wear a belt because the car is marked. Which direction is correct under PG 202-02?",
+    "difficulty": "Expert",
+    "prompt": "An RMP has a three-point belt at the operator position and only a two-point lap belt at a passenger position. A member argues that the marked vehicle's passengers are exempt from the rule. Which instruction correctly addresses both the passenger and the available belt configuration?",
     "choices": [
       "All individuals operating or riding in the Department vehicle must wear a safety belt; use the three-point belt when provided and the two-point belt when a three-point belt is not provided.",
       "Only the operator must wear the three-point belt; passengers are covered only when transporting prisoners.",
@@ -2760,7 +2760,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 2(a)-(b) and note."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx020-2",
@@ -2768,7 +2768,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Seatbelt configuration: three-point, two-point, and extender",
     "difficulty": "Expert",
-    "prompt": "An RMP has a functioning three-point belt for the operator and only a two-point belt in a passenger position. A passenger says the lap belt is unacceptable because all occupants must use three-point belts, while the operator argues that an extender may be used whenever preferred. Which direction is correct under PG 202-02?",
+    "prompt": "An RMP's passenger position has only a two-point lap belt; the operator's three-point belt is available. A passenger rejects the lap belt and asks to use an extender despite no space constraint. Which direction is correct?",
     "choices": [
       "Use the two-point lap belt even when a three-point belt is provided; extenders are prohibited.",
       "Use an extender whenever the member prefers it, and do not use a lap belt under any circumstance.",
@@ -2785,15 +2785,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 2(a)-(b) and note."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx021-1",
     "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Ballistic window insert inspection and immediate reporting",
-    "difficulty": "Hard",
-    "prompt": "At the start of a tour, Officer Luis Ortega inspects an RMP equipped with ballistic window inserts. He finds that an insert wedge is improperly installed and that the insert appears damaged. The vehicle is otherwise operational. What must occur under PG 202-02?",
+    "difficulty": "Expert",
+    "prompt": "At the beginning of the tour, Officer Luis Ortega finds a ballistic window insert that is damaged and a wedge that is improperly installed. The vehicle can still be driven. What immediate notification is required, and may the operator treat the defects as ordinary end-of-tour maintenance?",
     "choices": [
       "The operator reports the problem to the desk officer at the end of tour and removes the RMP from service automatically.",
       "The operator reports only visible damage; installation of the wedge is not part of the inspection.",
@@ -2810,15 +2810,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 3(a)."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx021-2",
     "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Seatbelt configuration when three-point belt is unavailable",
-    "difficulty": "Hard",
-    "prompt": "A member is assigned an RMP whose passenger position has no three-point belt. The member proposes borrowing a belt from another vehicle or riding without a belt. What does PG 202-02 specify?",
+    "difficulty": "Expert",
+    "prompt": "A passenger position in the assigned RMP is not equipped with a three-point belt. The operator proposes either riding without a belt or transferring a belt from another vehicle. Which option does the procedure actually authorize?",
     "choices": [
       "Wear the two-point safety belt (lap belt) when a three-point belt is not provided.",
       "Use a three-point belt taken from another vehicle.",
@@ -2835,7 +2835,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 2(a)-(b)."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx022-1",
@@ -2843,7 +2843,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Assigned driver responsibilities and radio monitoring",
     "difficulty": "Expert",
-    "prompt": "Officer Brianna Cole is assigned as driver of the ranking officer for the tour. During the tour, the ranking officer exits the RMP to handle a field matter while radio messages continue to be directed to the assigned area. Which statement correctly applies PG 202-02?",
+    "prompt": "Officer Brianna Cole is assigned as the driver of the ranking officer for the entire tour. The ranking officer exits the RMP to conduct a field investigation while radio traffic continues for the assigned area. What duty remains with Cole during the supervisor's absence?",
     "choices": [
       "The driving assignment ends when the ranking officer exits; the operator may leave the RMP and need not monitor the radio.",
       "The operator must operate the car for the entire tour and monitor radio messages directed to the assigned area while the supervisor is out of the car.",
@@ -2860,7 +2860,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraphs 4 and 4(a)."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx022-2",
@@ -2868,7 +2868,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Safety-belt extender: space-constraint trigger",
     "difficulty": "Expert",
-    "prompt": "An officer can buckle the three-point belt but finds the shoulder portion awkward while wearing ordinary equipment. There is no space constraint. The officer asks to use an extender for convenience. What does PG 202-02 permit?",
+    "prompt": "An officer can fasten the provided three-point safety belt, but finds it uncomfortable while wearing ordinary equipment. No space constraint prevents engagement. The officer requests an extender as a convenience. Which statement correctly applies the extender provision?",
     "choices": [
       "Use an extender whenever the operator prefers not to use the shoulder portion.",
       "Use an extender only when transporting a prisoner.",
@@ -2885,7 +2885,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 2(b)."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx023-1",
@@ -2893,7 +2893,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Five-block emergency response across command boundaries",
     "difficulty": "Expert",
-    "prompt": "An RMP is operating near a precinct boundary when Communications broadcasts a serious police emergency five blocks away. The message is directed to a different RMP in another precinct and borough. The assigned operator believes the unit should remain in its sector because another car was designated. What is required?",
+    "prompt": "An RMP is at the edge of its assigned sector when Communications broadcasts a serious police emergency five blocks away. The call is directed to a different RMP in another precinct and borough. The operator argues that sector boundaries and the assigned unit control. What is required?",
     "choices": [
       "Remain in the assigned sector unless Communications specifically redirects the RMP.",
       "Respond only if the other RMP acknowledges that it cannot handle the assignment.",
@@ -2910,7 +2910,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 6."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx023-2",
@@ -2918,7 +2918,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Safety belts: scope of covered occupants and vehicles",
     "difficulty": "Expert",
-    "prompt": "A civilian authorized to ride in a Department vehicle argues that the safety-belt rule applies only to uniformed operators of marked RMPs. Which statement matches the note to PG 202-02?",
+    "prompt": "A civilian authorized to ride in a Department vehicle says the seatbelt requirement applies only to uniformed members operating marked RMPs. Which response correctly applies the scope of the safety-belt rule?",
     "choices": [
       "Only uniformed members operating marked RMPs must wear belts.",
       "All individuals operating or riding in Department vehicles, marked or unmarked, and private vehicles authorized for Department use must wear safety belts.",
@@ -2935,15 +2935,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 2 note."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx024-1",
     "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Electric blasting operations and radio transmission restriction",
-    "difficulty": "Hard",
-    "prompt": "An RMP is approaching a location where an electric blasting operation is underway. A member proposes transmitting by radio while the vehicle is parked nearby and says the restriction applies only to carrying blasting caps inside the vehicle. Which statement is correct under PG 202-02?",
+    "difficulty": "Expert",
+    "prompt": "An RMP approaches an active electric blasting operation. No blasting caps are inside the vehicle, but the operator intends to transmit over the radio while within the restricted distance. Which statement correctly distinguishes the two prohibitions?",
     "choices": [
       "The member must not carry electric blasting caps in vehicles and must not transmit within 150 feet of any electric blasting operation.",
       "The member may transmit from the vehicle as long as no blasting caps are carried inside it.",
@@ -2960,7 +2960,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 7."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx024-2",
@@ -2968,7 +2968,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Safety-belt exception: dangerous tactical situation",
     "difficulty": "Expert",
-    "prompt": "An RMP operator is responding to a routine radio run in a high-crime area. The officer proposes removing the safety belt because a rapid exit may be needed. No specific dangerous tactical situation has developed and the belt does not impair police action. Is removal permitted under PG 202-02?",
+    "prompt": "An operator proposes removing the safety belt before entering a high-crime area because a rapid exit might become necessary. No dangerous tactical situation is occurring and the belt does not impair police action. Is that a permitted exception?",
     "choices": [
       "Yes. Any response to a radio run in a high-crime area permits removal.",
       "Yes. The exception applies whenever another officer is riding in the RMP.",
@@ -2985,15 +2985,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 2 note."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx025-1",
     "source": "PG 202-02 · effective 10/10/25 · R.O.101",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Ballistic equipment inspection and immediate notification",
-    "difficulty": "Hard",
-    "prompt": "An RMP is equipped with ballistic window inserts and wedges. During the tour, Officer Brooks notices that an insert is improperly installed and a wedge appears damaged. The vehicle is otherwise operable. What is the correct response?",
+    "difficulty": "Expert",
+    "prompt": "During the tour, Officer Brooks discovers a damaged ballistic window insert and an apparently intact wedge. The vehicle remains operable and no collision has occurred. What immediate step must the operator take?",
     "choices": [
       "Continue the tour and note the deficiencies in the Activity Log before signing out.",
       "Notify the desk officer at the end of the tour because only mechanical defects require immediate reporting.",
@@ -3010,15 +3010,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against PG 202-02, effective 10/10/25, R.O.101, paragraphs listed in the explanation; current procedure text cross-checked against the published two-page procedure."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx025-2",
     "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Fueling and cleaning without taking RMP out of service",
-    "difficulty": "Hard",
-    "prompt": "An RMP operator stops at a location within the assigned command to obtain fuel. A second member suggests placing the vehicle out of service and turning off the radio until fueling is complete. What does PG 202-02 require?",
+    "difficulty": "Expert",
+    "prompt": "An RMP stops for fuel at a location within its assigned command. The operator proposes turning off the radio and placing the car out of service until fueling is complete. Which action preserves the required readiness?",
     "choices": [
       "Turn the radio off and place the car out of service for every fueling stop, regardless of location.",
       "Leave the radio on only when cleaning the car; fueling requires the RMP to be placed out of service.",
@@ -3035,15 +3035,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraphs 8 and 8(a)."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx026-1",
     "source": "PG 202-02 · effective 10/10/25 · R.O.101",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Immediate reporting of ballistic insert and wedge deficiencies",
-    "difficulty": "Hard",
-    "prompt": "During a tour, Officer Flores discovers a ballistic window insert that is properly installed but damaged, while the window insert wedge appears intact. Which action is required?",
+    "difficulty": "Expert",
+    "prompt": "Officer Flores finds that a ballistic window insert is damaged although its wedge appears properly installed. The operator believes a supervisor need only be told if both the insert and wedge are defective. Which action is required?",
     "choices": [
       "Immediately report the damaged insert to the patrol supervisor; the inspection covers both proper installation and damage, and the report is required for a deficiency in either respect.",
       "Report the condition to the desk officer only if the insert becomes detached from the window.",
@@ -3060,7 +3060,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against PG 202-02, effective 10/10/25, R.O.101, paragraphs listed in the explanation; current procedure text cross-checked against the published two-page procedure."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx026-2",
@@ -3068,7 +3068,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Authorized removal from assigned sector",
     "difficulty": "Expert",
-    "prompt": "A patrol supervisor directs an RMP to leave its assigned sector for a non-emergency task. Later, the operator is asked to take the vehicle to a repair facility without first obtaining desk-officer permission. Which statement correctly distinguishes the authorized reasons for taking an RMP outside its sector?",
+    "prompt": "A competent authority directs an RMP outside its sector for a task. Later, the operator wants to take the vehicle to a repair facility without desk-officer permission. Which rule distinguishes those two departures?",
     "choices": [
       "An RMP may leave only for an emergency call; direction by competent authority and vehicle servicing are never permitted.",
       "An RMP may leave when directed by competent authority, answering an emergency call, or for required servicing, repairs, or cleaning with permission of the desk officer.",
@@ -3085,15 +3085,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 11(a)-(c)."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx027-1",
     "source": "PG 202-02 · effective 10/10/25 · R.O.101",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Assigned driver duties and radio monitoring",
-    "difficulty": "Hard",
-    "prompt": "Officer Patel is assigned as the driver of the ranking officer for the entire tour. The supervisor leaves the RMP to conduct field activity while radio messages are being broadcast to the assigned area. Which statement accurately describes the operator's continuing responsibility?",
+    "difficulty": "Expert",
+    "prompt": "Officer Patel is the assigned driver of the ranking officer for the entire tour. The ranking officer leaves the vehicle to supervise a field event, and radio messages continue to be directed to the assigned area. Which responsibility does Patel retain?",
     "choices": [
       "The operator must continue operating the car for the entire tour and monitor radio messages directed to the assigned area while the supervisor is out of the car.",
       "The operator may stop monitoring the radio because the supervisor is no longer inside the RMP.",
@@ -3110,7 +3110,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against PG 202-02, effective 10/10/25, R.O.101, paragraphs listed in the explanation; current procedure text cross-checked against the published two-page procedure."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx027-2",
@@ -3118,7 +3118,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Assigned driver of ranking officer: full-tour responsibility",
     "difficulty": "Expert",
-    "prompt": "Officer Brianna Cole is assigned as driver of the ranking officer for the tour. The ranking officer exits the RMP for a field matter, and another member offers to take over driving for the remainder of the tour. What does PG 202-02 require?",
+    "prompt": "Officer Brianna Cole is assigned as the ranking officer's driver for the entire tour. The supervisor leaves the RMP, and another qualified member offers to assume the driving assignment for the remainder of the tour. What does the assignment require?",
     "choices": [
       "The assigned driver operates the car for the entire tour; the ranking officer's temporary exit does not end the assignment.",
       "The driving assignment ends whenever the ranking officer leaves the RMP.",
@@ -3135,7 +3135,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 4."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx028-1",
@@ -3143,7 +3143,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Assigned driver radio monitoring while supervisor is out of RMP",
     "difficulty": "Expert",
-    "prompt": "The assigned driver remains in the RMP while the ranking officer exits to handle a field matter. Radio messages continue to be directed to the assigned area. Which monitoring duty applies?",
+    "prompt": "The ranking officer exits the RMP to handle a field matter. The assigned operator remains in the vehicle and begins completing paperwork while radio messages continue for the assigned area. Which specific monitoring duty has not been performed?",
     "choices": [
       "Monitor only messages addressed to the ranking officer by name.",
       "Monitor only citywide emergency broadcasts.",
@@ -3160,15 +3160,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 4(a)."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx028-2",
     "source": "PG 202-02 · effective 10/10/25 · R.O. 101",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Radio monitoring during supervisor's absence from RMP",
-    "difficulty": "Hard",
-    "prompt": "The supervisor exits the RMP to conduct field activity. The assigned operator turns attention to paperwork and says radio monitoring is unnecessary because the supervisor has the portable radio. What responsibility remains with the operator?",
+    "difficulty": "Expert",
+    "prompt": "While the ranking officer is outside the RMP, the operator says the supervisor's portable radio makes it unnecessary to monitor radio messages directed to the assigned area. Which statement correctly describes the operator's responsibility?",
     "choices": [
       "Monitor only citywide emergency broadcasts.",
       "Monitor radio messages directed to the assigned area while the supervisor is out of the car.",
@@ -3185,15 +3185,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 4(a)."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx029-1",
     "source": "PG 202-02 · effective 10/10/25 · R.O.101",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Authorized RMP occupants and related police duty",
-    "difficulty": "Hard",
-    "prompt": "During patrol, a uniformed member asks to ride in an RMP to complete a personal errand. Later, a plainclothes member asks to enter the RMP while conducting an unrelated administrative task. Which interpretation of PG 202-02 is correct?",
+    "difficulty": "Expert",
+    "prompt": "A uniformed member asks to ride in an RMP to complete a personal errand; later, a plainclothes member asks to enter while conducting unrelated administrative business. Neither is performing related police duty. Which interpretation governs who may ride in an RMP on patrol?",
     "choices": [
       "Both may ride because they are members of the service and the RMP is assigned to the command.",
       "Only the uniformed member may ride because uniformed status alone satisfies the rule.",
@@ -3210,7 +3210,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against PG 202-02, effective 10/10/25, R.O.101, paragraphs listed in the explanation; current procedure text cross-checked against the published two-page procedure."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx029-2",
@@ -3218,7 +3218,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Authorized occupants of RMP on patrol",
     "difficulty": "Expert",
-    "prompt": "A civilian employee asks for a ride in an RMP while the vehicle is on patrol. The employee is not performing a related police duty. The officer says Department employment alone authorizes the ride. What does PG 202-02 permit?",
+    "prompt": "A civilian Department employee requests a ride in an RMP while the vehicle is on patrol. The employee is not performing related police duty. The operator argues that Department employment alone is sufficient authorization. What does the rule permit?",
     "choices": [
       "Any Department employee may ride in an RMP if the driver agrees.",
       "Any civilian may ride if the desk officer is notified.",
@@ -3235,7 +3235,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 5."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx030-1",
@@ -3243,7 +3243,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Five-block serious-emergency response across boundaries",
     "difficulty": "Expert",
-    "prompt": "An RMP is patrolling near a precinct boundary when a serious police emergency is broadcast five blocks away. The message is directed to another car in a different sector and borough. The operator is not the driver of the ranking officer. Which action is required under PG 202-02?",
+    "prompt": "An RMP is patrolling near a precinct boundary when a serious police emergency is broadcast five blocks away. The call is directed to another unit in a different borough. The operator is not assigned as the ranking officer's driver. What response is required regardless of the assignment?",
     "choices": [
       "Respond only if the desk officer first changes the RMP's assignment because the call is outside its sector.",
       "Respond to the serious police emergency despite the other-car designation and the sector, precinct, and borough boundaries.",
@@ -3260,7 +3260,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against PG 202-02, effective 10/10/25, R.O.101, paragraphs listed in the explanation; current procedure text cross-checked against the published two-page procedure."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx030-2",
@@ -3268,7 +3268,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Five-block serious-emergency response across command boundaries",
     "difficulty": "Expert",
-    "prompt": "An RMP is operating near a precinct and borough boundary when Communications broadcasts a serious police emergency five blocks away. The message is directed to a different RMP in another borough. The assigned operator believes the unit must remain in its sector because another car was designated. What does PG 202-02 require?",
+    "prompt": "A serious police emergency is broadcast five blocks from an RMP operating near a precinct and borough boundary. Although the call is directed to a different car, the operator argues that the assigned sector takes precedence. Which response is required?",
     "choices": [
       "Remain in the assigned sector unless Communications specifically redirects the RMP.",
       "Respond only if the other RMP acknowledges that it cannot handle the assignment.",
@@ -3285,15 +3285,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 6."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx031-1",
     "source": "PG 202-02 · effective 10/10/25 · R.O.101",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Electric blasting operations and radio transmission restriction",
-    "difficulty": "Hard",
-    "prompt": "An RMP approaches an active electric blasting operation. The operator has no electric blasting caps in the vehicle but intends to transmit over the radio while passing nearby. Which statement accurately applies PG 202-02?",
+    "difficulty": "Expert",
+    "prompt": "The RMP is near an active electric blasting operation. The operator has no blasting caps in the car but intends to transmit while passing within the restricted area. Which statement applies?",
     "choices": [
       "The operator may transmit if the RMP is more than 50 feet away, provided no blasting caps are carried.",
       "The operator may carry electric blasting caps if the radio is turned off within 150 feet.",
@@ -3310,7 +3310,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against PG 202-02, effective 10/10/25, R.O.101, paragraphs listed in the explanation; current procedure text cross-checked against the published two-page procedure."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx031-2",
@@ -3318,7 +3318,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Electric blasting caps and radio-transmission exclusion zone",
     "difficulty": "Expert",
-    "prompt": "An RMP is approaching a location where an electric blasting operation is underway. A member proposes transmitting by radio while parked 100 feet away and says the restriction applies only to carrying blasting caps inside the vehicle. Which statement is correct under PG 202-02?",
+    "prompt": "An RMP is parked 100 feet from an active electric blasting operation. A member says radio transmissions are permitted because no electric blasting caps are being carried. Which interpretation is correct?",
     "choices": [
       "Do not carry electric blasting caps in vehicles and do not transmit within 150 feet of any electric blasting operation.",
       "Carry caps only in the trunk and avoid transmitting within 50 feet.",
@@ -3335,7 +3335,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 7."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx032-1",
@@ -3343,7 +3343,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Fueling, cleaning, radio readiness, and out-of-service status",
     "difficulty": "Expert",
-    "prompt": "An RMP operator stops at a fuel location within the assigned command. The vehicle is being supplied with fuel, and the operator considers turning off the radio and placing the car out of service to avoid being dispatched. Which course complies with PG 202-02?",
+    "prompt": "An operator stops to fuel the RMP within the assigned command. The operator wants to disable the radio and mark the vehicle out of service to avoid being assigned while fueling. Which action is required instead?",
     "choices": [
       "Leave the radio on and the car ready for instant use; do not place the RMP out of service when fuel is being obtained in the assigned command.",
       "Turn off the radio but keep the RMP in service, because only the out-of-service restriction applies during fueling.",
@@ -3360,7 +3360,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against PG 202-02, effective 10/10/25, R.O.101, paragraphs listed in the explanation; current procedure text cross-checked against the published two-page procedure."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx032-2",
@@ -3368,7 +3368,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Fueling and cleaning: radio-on and ready-for-use requirements",
     "difficulty": "Expert",
-    "prompt": "An RMP stops at a fuel location within the assigned command. The operator proposes placing the car out of service and turning off the radio until fueling is complete. What does PG 202-02 require?",
+    "prompt": "During cleaning and fueling, the RMP is still within its assigned command. The operator turns the radio off and marks the vehicle unavailable. What does the readiness rule require?",
     "choices": [
       "Turn the radio off and place the car out of service for every fueling stop, regardless of location.",
       "Leave the radio on only when cleaning the car; fueling requires the RMP to be placed out of service.",
@@ -3385,7 +3385,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraphs 8 and 8(a)."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx033-1",
@@ -3393,7 +3393,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Emergency response: due caution, siren use, and quiet approach",
     "difficulty": "Expert",
-    "prompt": "An RMP is dispatched to a reported crime. The operator proposes using the siren continuously and approaching at maximum speed to alert everyone at the scene. Which approach does PG 202-02 direct?",
+    "prompt": "An RMP is responding to a reported crime. The operator proposes continuous siren use and a high-speed approach to make the unit's arrival obvious. Which response method is required by the procedure?",
     "choices": [
       "Use the siren continuously and approach every scene at maximum speed.",
       "Proceed with due caution, avoid unnecessary siren use, and approach a reported crime scene quietly.",
@@ -3410,7 +3410,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 10."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx033-2",
@@ -3418,7 +3418,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Reported crime approach versus general emergency response",
     "difficulty": "Expert",
-    "prompt": "An RMP responds to a serious police emergency. The operator uses due caution but activates the siren continuously even after the immediate emergency phase has passed and the unit approaches a reported crime scene. What does PG 202-02 require?",
+    "prompt": "An RMP responds to an emergency, then approaches a reported crime scene after the immediate response phase. The operator continues using the siren unnecessarily. Which driving instruction applies to the approach?",
     "choices": [
       "Keep the siren on continuously until the unit reaches the scene, regardless of circumstances.",
       "Turn off all radio equipment and stop several blocks away.",
@@ -3435,7 +3435,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 10."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx034-1",
@@ -3443,7 +3443,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Taking an RMP outside its assigned sector",
     "difficulty": "Expert",
-    "prompt": "An operator proposes taking the RMP outside its assigned sector for three separate reasons during a tour: (1) the operator is directed by competent authority; (2) the operator is answering an emergency call; and (3) the vehicle requires servicing, repairing, or cleaning. Which statement correctly distinguishes the requirements?",
+    "prompt": "During a tour, the operator considers taking the RMP outside its sector for a supervisor-directed task, an emergency call, and vehicle cleaning. The operator asks whether each departure requires the same approval. Which statement correctly distinguishes the authorized grounds?",
     "choices": [
       "All three reasons require prior permission from the desk officer.",
       "Only the first two reasons permit leaving the sector; servicing or cleaning always requires a command-wide vehicle reassignment.",
@@ -3460,7 +3460,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against PG 202-02, effective 10/10/25, R.O.101, paragraphs listed in the explanation; current procedure text cross-checked against the published two-page procedure."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx034-2",
@@ -3468,7 +3468,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Authorized removal of RMP from assigned sector",
     "difficulty": "Expert",
-    "prompt": "A patrol supervisor directs an RMP to leave its assigned sector for a non-emergency task. Later, the operator is asked to take the vehicle to a repair facility without first obtaining desk-officer permission. Which statement correctly distinguishes the authorized grounds for leaving the sector?",
+    "prompt": "A supervisor directs an RMP outside its assigned sector for a non-emergency assignment. Later, the vehicle requires servicing. The operator proposes leaving again without desk-officer permission. Which statement is correct?",
     "choices": [
       "An RMP may leave when directed by competent authority, answering an emergency call, or for required servicing, repairs, or cleaning with permission of the desk officer.",
       "An RMP may leave only for an emergency call; servicing and repairs are never permitted outside the sector.",
@@ -3485,15 +3485,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 11."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx035-1",
     "source": "PG 202-02 · effective 10/10/25 · R.O.101",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Assigned-sector patrol and permitted departures",
-    "difficulty": "Hard",
-    "prompt": "A Sergeant reviews an operator's tour. The operator repeatedly remains outside the assigned sector after completing calls, despite having no further emergency assignment, direction from competent authority, or vehicle-service need. Which assessment best reflects PG 202-02?",
+    "difficulty": "Expert",
+    "prompt": "After completing a call, an operator remains outside the assigned sector for an extended period without further direction, an emergency response, or a vehicle-service need. The operator says the car is still available by radio. Which duty governs the RMP's location during the tour?",
     "choices": [
       "The operator may remain outside the sector because the RMP's assigned command, rather than its sector, controls routine patrol.",
       "The operator must constantly patrol the assigned sector; departure from the sector is limited to the circumstances listed in paragraph 11.",
@@ -3510,7 +3510,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against PG 202-02, effective 10/10/25, R.O.101, paragraphs listed in the explanation; current procedure text cross-checked against the published two-page procedure."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx035-2",
@@ -3518,7 +3518,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Constant patrol of assigned sector",
     "difficulty": "Expert",
-    "prompt": "An RMP operator remains stationary for most of the tour unless Communications transmits a specific assignment. The operator argues that patrol is unnecessary when the sector has had no recent radio runs. What does PG 202-02 require?",
+    "prompt": "An RMP operator remains parked for most of the tour, waiting for a radio assignment rather than moving through the assigned sector. The sector has had few calls. What is the operator's continuing patrol obligation?",
     "choices": [
       "Remain stationary unless a radio assignment is transmitted.",
       "Patrol only the perimeter streets and avoid the interior of the sector.",
@@ -3535,15 +3535,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 12."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx036-1",
     "source": "PG 202-02 · effective 10/10/25 · R.O.101",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Vehicle security when answering calls",
-    "difficulty": "Hard",
-    "prompt": "An operator stops the RMP to answer a call. The operator removes the keys and locks the vehicle but leaves the portable radio inside because the RMP is locked. Which assessment is correct?",
+    "difficulty": "Expert",
+    "prompt": "The operator leaves the RMP to answer a call, removes the keys, locks the vehicle, but leaves the portable radio inside because the car is secured. Which part of the vehicle-security procedure remains unmet?",
     "choices": [
       "The operator complied because locking the vehicle permits the portable radio to remain inside.",
       "The operator complied if the radio is switched off and the call is expected to be brief.",
@@ -3560,7 +3560,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against PG 202-02, effective 10/10/25, R.O.101, paragraphs listed in the explanation; current procedure text cross-checked against the published two-page procedure."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx036-2",
@@ -3568,7 +3568,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "RMP security when operator leaves vehicle to answer call",
     "difficulty": "Expert",
-    "prompt": "The operator exits an RMP to answer a call. The operator plans to leave the keys in the ignition, lock the doors, and leave the portable radio inside because the vehicle is only unattended briefly. What does PG 202-02 require?",
+    "prompt": "The operator exits the RMP to answer a call, leaving the keys in the ignition and the portable radio inside. The doors are locked and the absence is expected to be brief. What must be corrected?",
     "choices": [
       "Leave the keys in the ignition if the doors are locked and take the portable radio only when the call is outside the sector.",
       "Do not unnecessarily leave the car unattended; when answering a call, remove the keys and lock the car, and do not leave the portable radio in the vehicle.",
@@ -3585,15 +3585,15 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 13(a)-(b)."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx037-1",
     "source": "PG 202-02 · effective 10/10/25 · R.O.101",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Emergency-scene positioning and apparatus access",
-    "difficulty": "Hard",
-    "prompt": "An RMP arrives at an emergency scene where fire and EMS apparatus are still entering the area. The operator finds an open space close to the incident, but parking there would narrow the access route and could prevent an apparatus from maneuvering. What should the operator do?",
+    "difficulty": "Expert",
+    "prompt": "An RMP arrives at an emergency scene while fire and EMS apparatus are still maneuvering. A nearby parking space would place the police vehicle across the apparatus access path. Where should the operator position the RMP?",
     "choices": [
       "Use the space because proximity to the incident takes priority over access for other emergency vehicles.",
       "Park behind the first arriving apparatus so that the RMP cannot be moved by another vehicle.",
@@ -3610,7 +3610,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against PG 202-02, effective 10/10/25, R.O.101, paragraphs listed in the explanation; current procedure text cross-checked against the published two-page procedure."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx037-2",
@@ -3618,7 +3618,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=3",
     "topic": "Emergency scene RMP positioning and apparatus access",
     "difficulty": "Expert",
-    "prompt": "An RMP arrives at an emergency scene where fire and EMS apparatus must enter and maneuver. The operator parks in the only available apparatus access lane because it is closest to the incident. Which positioning rule applies under PG 202-02?",
+    "prompt": "An RMP reaches an emergency scene and parks in the only available apparatus access lane because it is closest to the incident. Fire and EMS vehicles are still arriving. Which positioning requirement controls?",
     "choices": [
       "Park at the closest curb regardless of apparatus access.",
       "Park across the only available emergency access lane to preserve a view of the scene.",
@@ -3635,7 +3635,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-02, effective 10/10/25, R.O.101, paragraph 14."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx038-1",
@@ -7870,8 +7870,8 @@
     "source": "PG 202-02 · effective 10/10/25 · R.O. 101 · steps 1–3, 17–18",
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Vehicle inspection and safety",
-    "difficulty": "Hard",
-    "prompt": "At the start of a tour, Officer Malik Johnson discovers that an RMP’s seatbelt is defective and a ballistic window insert is damaged. The vehicle is also due for inspection, and the operator is preparing the digital Activity Log. Which course of action correctly applies PG 202-02?",
+    "difficulty": "Expert",
+    "prompt": "At the start of tour, Officer Malik Johnson finds a defective seatbelt and damaged ballistic insert, and must complete the vehicle inspection and Activity Log. The desk officer is available. Which combined course of action properly addresses the defects and required tour documentation?",
     "choices": [
       "Record both defects in the Activity Log and continue operating until the next scheduled maintenance.",
       "Immediately notify the patrol supervisor of the seatbelt and ballistic insert deficiencies, comply with the vehicle inspection procedure, and enter the inspection findings, odometer reading, and fuel level in the digital Activity Log.",
@@ -7887,15 +7887,15 @@
       "Incorrect. The specified recipient is the patrol supervisor, and the procedure does not direct the operator to remove the insert or automatically place the vehicle out of service."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten to integrate two vehicle inspection requirements and Activity Log entries; verified against current PG 202-02 paragraphs 1, 3 and 17–18."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20202-02",
     "source": "PG 202-02 · effective 10/10/25 · R.O. 101 · steps 4–6",
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Ranking officer driver and emergency response",
-    "difficulty": "Hard",
-    "prompt": "Officer Rachel Green is assigned as the driver of the ranking officer for the entire tour. While the supervisor is outside the RMP, the radio broadcasts a serious police emergency five blocks away, directed to another car in a different borough. Which statement is correct?",
+    "difficulty": "Expert",
+    "prompt": "Officer Rachel Green is assigned as the ranking officer's driver for the tour. While the supervisor is outside the RMP, a serious emergency is broadcast five blocks away and assigned to a different car in another borough. Which duty applies to Green and the RMP?",
     "choices": [
       "The operator may remain with the ranking officer because the emergency is outside the assigned precinct.",
       "The operator must respond to the serious police emergency within five blocks regardless of sector, precinct, or borough boundaries, and must monitor radio messages directed to the assigned area while the supervisor is out of the car.",
@@ -7911,7 +7911,7 @@
       "Incorrect. Paragraph 6 specifically applies even when the message is directed to another car."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten to combine ranking-officer assignment with cross-boundary emergency response; verified against current PG 202-02 paragraphs 4 and 6."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20202-03",
@@ -7919,7 +7919,7 @@
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "RMP readiness and securing the vehicle",
     "difficulty": "Expert",
-    "prompt": "An RMP operator stops to obtain fuel within the assigned command, then later leaves the vehicle to answer a call. The operator leaves the keys in the ignition and the portable radio inside the locked vehicle. Which assessment is most accurate?",
+    "prompt": "An RMP operator fuels the vehicle within the assigned command, then leaves it to answer a call. The operator leaves the keys in the ignition and the portable radio inside the locked vehicle. Which assessment correctly applies both readiness and vehicle-security requirements?",
     "choices": [
       "Both actions are proper because the RMP remains within the assigned command and is locked.",
       "The operator must leave the radio on and the vehicle ready for instant use while obtaining fuel in the assigned command; when leaving the car to answer a call, the operator must remove the keys, lock the car, and not leave the portable radio in it.",
@@ -7935,15 +7935,15 @@
       "Incorrect. Paragraph 13 prohibits leaving the portable radio in the car and requires removing the keys and locking the car when answering a call, without the stated geographic exception."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten to combine vehicle readiness and unattended-vehicle security; verified against current PG 202-02 paragraphs 8 and 13."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20202-04",
     "source": "PG 202-02 · effective 10/10/25 · R.O. 101 · steps 10, 14, 20–21",
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Emergency response and safe vehicle operation",
-    "difficulty": "Hard",
-    "prompt": "A Sergeant reviews an RMP operator’s decisions during a tour. The operator used the siren continuously while approaching a reported crime, parked where the vehicle blocked arriving emergency apparatus, and drove at an excessive speed despite no exceptional circumstance or extreme emergency. Which assessment best applies PG 202-02?",
+    "difficulty": "Expert",
+    "prompt": "A Sergeant reviews an operator's tour and finds three separate issues: unnecessary siren use while approaching a reported crime, RMP placement that blocks arriving emergency apparatus, and excessive speed without exceptional circumstances or extreme emergency. Which conclusion best applies the operator's obligations?",
     "choices": [
       "The operator complied because siren use, positioning and speed are matters of individual discretion during any police response.",
       "Only the vehicle positioning was improper; the procedure requires continuous siren use when responding to a reported crime.",
@@ -7959,7 +7959,7 @@
       "Incorrect. Paragraph 14 places responsibility on the RMP operator to position the car so it does not obstruct or become blocked by emergency apparatus."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten to test linked driving and scene-arrival rules; verified against current PG 202-02 paragraphs 10, 14 and 20–21."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20203-01",
@@ -9190,7 +9190,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=19",
     "topic": "Auxiliary coordinator tour alignment and uniform duty",
     "difficulty": "Expert",
-    "prompt": "Officer Sofia Ramirez is appointed command auxiliary police coordinator. Auxiliary members conduct their patrols primarily during evening hours, but Ramirez is scheduled only for the day tour. The commanding officer asks what scheduling adjustment is contemplated by PG 202-12. Which response is correct?",
+    "prompt": "Auxiliary personnel assigned to the command primarily work evening tours, while the command auxiliary police coordinator is scheduled for days. The CO asks whether the coordinator's schedule should align with auxiliary personnel when practicable. Which response reflects the coordinator's assigned duty?",
     "choices": [
       "Remain on the day tour because the coordinator may not work the same tour as auxiliary personnel.",
       "Perform duty in civilian clothes during the hours auxiliary personnel are deployed.",
@@ -9206,7 +9206,7 @@
       "Incorrect. The coordinator's tour is tied to auxiliary personnel's tours when possible, not the commanding officer's availability."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 1, steps 1-2.",
+    "reviewNote": "Scenario strengthened and checked against PG 202-12, effective 10/24/25, R.O. 107. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-12; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -9215,7 +9215,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=19",
     "topic": "Liaison coordination for command problem-solving objectives",
     "difficulty": "Expert",
-    "prompt": "The commanding officer and special operations lieutenant are developing a plan to address recurring quality-of-life conditions and youth-related concerns. The auxiliary coordinator proposes maintaining contact only with patrol supervisors. Which liaison network does PG 202-12 identify?",
+    "prompt": "The CO and special operations lieutenant are developing a command problem-solving plan involving quality-of-life conditions, crime prevention, community outreach, and youth concerns. The coordinator proposes liaising only with patrol supervisors. Which coordination network should be included?",
     "choices": [
       "Quality of life team officers, crime prevention officer, community affairs officer, and youth coordination officer.",
       "Only the precinct detective squad and desk officer.",
@@ -9231,7 +9231,7 @@
       "Incorrect. Patrol supervisors are not the complete list; step 3 specifically names quality-of-life, crime prevention, community affairs, and youth coordination personnel."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 1, step 3.",
+    "reviewNote": "Scenario strengthened and checked against PG 202-12, effective 10/24/25, R.O. 107. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-12; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -9240,7 +9240,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=19",
     "topic": "Auxiliary Police Program applicant processing and verification",
     "difficulty": "Expert",
-    "prompt": "Officer Leah Grant is processing an Auxiliary Police Program applicant. The applicant has provided an application and verbal statements about residence, employment, and immigration status. Which combination of actions is assigned to the command auxiliary police coordinator?",
+    "prompt": "An applicant seeks to join the Auxiliary Police Program and submits incomplete information about residence, employment, and citizenship/immigration status. The coordinator proposes enrolling the applicant based on the application and verbal assurances. Which combined processing duties must be completed?",
     "choices": [
       "Accept the verbal statements and forward the application without further investigation.",
       "Approve the applicant's appointment as a uniformed police officer.",
@@ -9256,7 +9256,7 @@
       "Correct. It combines the applicant-processing functions with the broader verification duty."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 1, steps 6-7.",
+    "reviewNote": "Scenario strengthened and checked against PG 202-12, effective 10/24/25, R.O. 107. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-12; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -9265,7 +9265,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=19",
     "topic": "Foreign-national applicant: written immigration-status verification",
     "difficulty": "Expert",
-    "prompt": "An Auxiliary Police Program applicant is a foreign national. The applicant has permanent-resident status but provides only a verbal explanation and a photocopy of a non-USCIS document. The coordinator proposes accepting the application because foreign nationals are eligible. What must the coordinator verify?",
+    "prompt": "A foreign-national applicant claims eligibility based on permanent-resident status but provides no acceptable written verification of that status or a valid USCIS-issued visa. The coordinator says foreign nationals are categorically ineligible. Which statement correctly applies the eligibility and verification rules?",
     "choices": [
       "A New York City driver license and a letter from a neighborhood association.",
       "Written documentation that the applicant is a permanent resident or possesses a valid visa issued by U.S. Citizenship and Immigration Services.",
@@ -9281,7 +9281,7 @@
       "Incorrect. A passport alone does not establish permanent-resident status or a valid USCIS-issued visa."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 1, step 7(a) and note.",
+    "reviewNote": "Scenario strengthened and checked against PG 202-12, effective 10/24/25, R.O. 107. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-12; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -9290,7 +9290,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=19",
     "topic": "Quality-of-Life enforcement recommendation: training and voluntary participation",
     "difficulty": "Expert",
-    "prompt": "The special operations lieutenant requests auxiliary members to assist with a planned Quality-of-Life enforcement initiative. The coordinator identifies one experienced auxiliary member who has not completed the relevant training and another who is trained but has not volunteered. Who may be recommended under PG 202-12?",
+    "prompt": "The special operations lieutenant asks for auxiliary volunteers to support a Quality-of-Life enforcement initiative. One candidate is trained but has not volunteered; another volunteered but lacks the required training. Which candidate may the coordinator identify and recommend?",
     "choices": [
       "Both members because the special operations lieutenant requested additional personnel.",
       "The trained member even without volunteering, because training alone is sufficient.",
@@ -9306,7 +9306,7 @@
       "Incorrect. Experience or suitability alone does not replace the required training and voluntary participation."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 1, step 9.",
+    "reviewNote": "Scenario strengthened and checked against PG 202-12, effective 10/24/25, R.O. 107. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-12; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -9314,8 +9314,8 @@
     "source": "PG 202-12 · effective 10/24/25 · R.O. 107",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=19",
     "topic": "Recognition and promotion requests: routing through borough coordinator",
-    "difficulty": "Hard",
-    "prompt": "The coordinator prepares a recognition award and promotion request for an auxiliary member. The coordinator sends it directly to the Auxiliary Police Section, bypassing the borough auxiliary police coordinator. What routing does PG 202-12 require?",
+    "difficulty": "Expert",
+    "prompt": "The coordinator prepares an auxiliary member's recognition award and promotion request. The request is complete, but the coordinator plans to send it directly to the Auxiliary Police Section to save time. Which routing step must be followed?",
     "choices": [
       "Submit the request to the Auxiliary Police Section through the borough auxiliary police coordinator concerned.",
       "Submit the request directly to the precinct commanding officer only.",
@@ -9331,7 +9331,7 @@
       "Incorrect. The District Attorney is not part of the Auxiliary Police Program awards/promotion routing."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 1, step 11.",
+    "reviewNote": "Scenario strengthened and checked against PG 202-12, effective 10/24/25, R.O. 107. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-12; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -9340,7 +9340,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=20",
     "topic": "Emergency mobilization plans: development, testing, and instruction",
     "difficulty": "Expert",
-    "prompt": "The commanding officer and special operations lieutenant develop an emergency mobilization plan for auxiliary personnel. The coordinator distributes a copy only to supervisors and does not test the plan with the command. What additional steps are required?",
+    "prompt": "The CO and special operations lieutenant develop an emergency mobilization plan for auxiliary personnel. The coordinator distributes the plan to supervisors but does not arrange testing or ensure auxiliary members know its provisions. Which remaining duties are required?",
     "choices": [
       "File the plan with the borough auxiliary coordinator and wait until an emergency to brief members.",
       "Instruct only the supervisors who will command the response.",
@@ -9356,7 +9356,7 @@
       "Correct. It includes all three components: command development, testing, and instruction of all auxiliary personnel."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 2, step 15(a).",
+    "reviewNote": "Scenario strengthened and checked against PG 202-12, effective 10/24/25, R.O. 107. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-12; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -9365,7 +9365,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=20",
     "topic": "Auxiliary radio/vest inventory: serial numbers and accountability",
     "difficulty": "Expert",
-    "prompt": "During the coordinator's inspection, one portable radio is missing and one bullet-resistant vest has no visible inventory entry. The coordinator records only the number of items present. What documentation does PG 202-12 require?",
+    "prompt": "During the required inspection of auxiliary radios and bullet-resistant vests, the coordinator finds one missing radio and an unlogged vest. A simple count of items on hand would not identify which property is missing. What recordkeeping is required?",
     "choices": [
       "Record only the number of radios and vests; serial numbers are maintained by each auxiliary officer.",
       "List the serial numbers of portable radios and bullet-resistant vests assigned to the command in the Auxiliary Police Unit Command Vest/Radio Log and indicate whether all property is present and accounted for.",
@@ -9381,7 +9381,7 @@
       "Incorrect. Member names alone do not provide the serial-number and property-accountability information required by step 17(a)."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 2, step 17(a).",
+    "reviewNote": "Scenario strengthened and checked against PG 202-12, effective 10/24/25, R.O. 107. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-12; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -9390,7 +9390,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=20",
     "topic": "Secure storage of auxiliary bullet-resistant vests",
     "difficulty": "Expert",
-    "prompt": "An auxiliary police member asks to take an assigned bullet-resistant vest home between deployments. The coordinator agrees because the member will return it before the next tour. What storage rule applies under PG 202-12?",
+    "prompt": "An auxiliary member asks to keep an assigned bullet-resistant vest at home between deployments. The coordinator agrees because the vest will be returned before the next assignment. Which storage requirement prohibits this arrangement?",
     "choices": [
       "Permit the member to store the vest at home if it is returned before the next tour.",
       "Store vests in an unlocked vehicle trunk at the command.",
@@ -9406,7 +9406,7 @@
       "Incorrect. A personal locker is not the designated separate secure storage arrangement required by step 17(b)."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 2, step 17(b).",
+    "reviewNote": "Scenario strengthened and checked against PG 202-12, effective 10/24/25, R.O. 107. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-12; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -9415,7 +9415,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=20",
     "topic": "Auxiliary assignment rotation and program engagement",
     "difficulty": "Expert",
-    "prompt": "The same auxiliary members have remained on identical assignments for an extended period. The coordinator argues that rotation is unnecessary because the members prefer their current posts. Which direction does PG 202-12 give?",
+    "prompt": "The same auxiliary members have held the same assignments for several months and prefer not to rotate. The coordinator believes rotation is unnecessary because no member has complained. Which duty applies?",
     "choices": [
       "Rotate assignments of auxiliary personnel.",
       "Allow each auxiliary member to select and retain one assignment indefinitely.",
@@ -9431,7 +9431,7 @@
       "Incorrect. The duty is an ongoing program responsibility and is not triggered only by a complaint."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-12, effective 10/24/25, R.O.107, page 2, step 19.",
+    "reviewNote": "Scenario strengthened and checked against PG 202-12, effective 10/24/25, R.O. 107. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-12; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -10592,7 +10592,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=23",
     "topic": "Police attendant search and removal of dangerous property",
     "difficulty": "Expert",
-    "prompt": "A prisoner is brought to the cellblock after an initial field search. The police attendant assumes control of the search and finds a glass item, a belt, and a drawstring that could be used to cause injury or facilitate escape. The attendant says only weapons and Department property may be removed. What does PG 202-15 require?",
+    "prompt": "A prisoner arrives at the cellblock after an initial search. The attendant assumes control of the search and finds a glass object, belt, and drawstring that could cause injury, facilitate escape, or be used for self-harm. What must the attendant do with these items?",
     "choices": [
       "Remove only firearms and knives; clothing items remain with the prisoner.",
       "Remove only property the prisoner voluntarily surrenders.",
@@ -10608,7 +10608,7 @@
       "Incorrect. The rule applies to dangerous or potentially misused property regardless of ownership."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 1, step 1(a).",
+    "reviewNote": "Scenario strengthened and checked against PG 202-15, effective 12/19/22, I.O. 123. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-15; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -10617,7 +10617,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=23",
     "topic": "Occupied-cell door checks during shift and relief",
     "difficulty": "Expert",
-    "prompt": "A police attendant checks the occupied cells at the beginning of the tour. During relief, the outgoing attendant tells the replacement that all doors were locked earlier and no further check is necessary. What must the relieving personnel do under PG 202-15?",
+    "prompt": "At relief, the outgoing attendant tells the incoming attendant that all occupied cell doors were checked earlier. The incoming attendant plans to rely on that assurance and proceed to other duties. What must relief personnel do?",
     "choices": [
       "Examine doors of all occupied cells to ensure they are locked; relief personnel must also ascertain that occupied-cell doors are locked during relief.",
       "Check only the cells nearest the desk.",
@@ -10633,7 +10633,7 @@
       "Incorrect. The door check is not limited to prisoner transport; it is an ongoing cellblock responsibility."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 1, steps 2 and 4(a).",
+    "reviewNote": "Scenario strengthened and checked against PG 202-15, effective 12/19/22, I.O. 123. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-15; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -10642,7 +10642,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=23",
     "topic": "Initial prisoner inspection: roster entry and immediate desk-officer notification",
     "difficulty": "Expert",
-    "prompt": "A police attendant reports for duty and inspects prisoners already confined in the cellblock. The attendant records the inspection on the PRISONER ROSTER (PD244-145) but waits until the end of tour to advise the desk officer of the results. What does PG 202-15 require?",
+    "prompt": "An attendant reports for duty, inspects prisoners already confined, and enters the results on the Prisoner Roster. The attendant delays telling the desk officer about the inspection results until the end of tour. Which immediate reporting step is required?",
     "choices": [
       "Enter the inspection only in the Command Log and notify the desk officer at the end of tour.",
       "Notify the desk officer immediately but do not make a roster entry until the next thirty-minute interval.",
@@ -10658,7 +10658,7 @@
       "Correct. It includes the required roster and the immediate notification timing."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 1, step 3.",
+    "reviewNote": "Scenario strengthened and checked against PG 202-15, effective 12/19/22, I.O. 123. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-15; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -10667,7 +10667,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=23",
     "topic": "Police attendant remains in cellblock while prisoners are confined",
     "difficulty": "Expert",
-    "prompt": "Prisoners are confined in the cellblock. The police attendant leaves to deliver paperwork elsewhere in the command, believing the locked cell doors provide sufficient security. What does PG 202-15 require?",
+    "prompt": "Prisoners remain confined in the cellblock while the attendant leaves to deliver paperwork elsewhere in the command. The attendant believes locked cell doors alone satisfy the security requirement. Which duty is being violated?",
     "choices": [
       "Remain inside only during meal periods and prisoner movement.",
       "Remain inside the cellblock at all times while prisoners are confined and remain alert to their conditions and needs.",
@@ -10683,7 +10683,7 @@
       "Incorrect. The requirement applies to the cellblock whenever prisoners are confined, regardless of gender."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 1, step 4.",
+    "reviewNote": "Scenario strengthened and checked against PG 202-15, effective 12/19/22, I.O. 123. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-15; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -10692,7 +10692,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=23",
     "topic": "Thirty-minute prisoner inspection and roster documentation",
     "difficulty": "Expert",
-    "prompt": "A police attendant performs prisoner checks every thirty minutes but records only the first and last checks of the tour. The attendant says the desk officer can verify the intervening inspections by observing the cellblock. What does PG 202-15 require?",
+    "prompt": "An attendant conducts the required prisoner inspections every thirty minutes but records only the first and last inspections on the roster. The attendant argues that the desk officer can independently observe the prisoners between checks. What documentation is required?",
     "choices": [
       "Enter only the number of prisoners at the start and end of tour.",
       "Record inspections every hour unless a prisoner is injured.",
@@ -10708,7 +10708,7 @@
       "Incorrect. The roster entry requirement applies to inspections at the thirty-minute interval, not only cell transfers."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 1, step 5.",
+    "reviewNote": "Scenario strengthened and checked against PG 202-15, effective 12/19/22, I.O. 123. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-15; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -10717,7 +10717,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=23",
     "topic": "Reporting prisoner condition and detention-area repairs",
     "difficulty": "Expert",
-    "prompt": "During the tour, the attendant notices a prisoner with an unusual physical condition and a damaged fixture in the detention area. The attendant tells the desk officer only about the prisoner and plans to report the fixture at the end of tour. What does PG 202-15 require?",
+    "prompt": "During a tour, the attendant observes an unusual physical condition in a prisoner and a damaged fixture in the detention area. The attendant tells the desk officer about the prisoner but postpones reporting the repair need. Which duties apply to both observations?",
     "choices": [
       "Report the prisoner's physical condition or unusual need to the desk officer and report necessary command/detention-area repairs to the desk officer or appropriate supervisor.",
       "Report both matters only to the commanding officer in writing at the end of tour.",
@@ -10733,7 +10733,7 @@
       "Incorrect. The PRISONER ROSTER is used for prisoner inspection entries; it does not replace the required notifications about conditions and repairs."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 1 step 6 and page 2 step 10.",
+    "reviewNote": "Scenario strengthened and checked against PG 202-15, effective 12/19/22, I.O. 123. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-15; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -11543,7 +11543,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=23",
     "topic": "Prisoner personal needs and menstrual hygiene product documentation",
     "difficulty": "Expert",
-    "prompt": "A female prisoner requests menstrual hygiene products. The attendant provides the product but does not note the issuance on the PRISONER ROSTER or notify the desk officer. Which additional actions are required under PG 202-15?",
+    "prompt": "A female prisoner requests menstrual hygiene products. The attendant provides them but neither records the issuance in the roster's Remarks section nor notifies the desk officer. What additional actions are required?",
     "choices": [
       "Record the issuance only in the Command Log at the end of tour.",
       "Require a court order before providing the product.",
@@ -11559,7 +11559,7 @@
       "Correct. It identifies both additional documentation/notification steps tied to issuing the product."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 1, step 7 and 7(a).",
+    "reviewNote": "Scenario strengthened and checked against PG 202-15, effective 12/19/22, I.O. 123. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-15; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -11568,7 +11568,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=24",
     "topic": "Male attendant access to female detention area",
     "difficulty": "Expert",
-    "prompt": "A male police attendant needs to enter the female detention cell area. The cells are occupied, no emergency exists, and no female member is available to accompany the attendant. What does PG 202-15 permit?",
+    "prompt": "A male attendant needs to enter the female detention-cell area. The cells are occupied, no emergency exists, and no female member is available to accompany him. What access is permitted in these circumstances?",
     "choices": [
       "Enter because the attendant is assigned to the cellblock.",
       "Do not enter under these facts; access is permitted when accompanied by a female member with permission of the supervisory officer, for daily cleaning of unoccupied female cells, or in an emergency.",
@@ -11584,7 +11584,7 @@
       "Incorrect. Possession of a key and locked doors are not listed as independent grounds for entry."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 1, step 9.",
+    "reviewNote": "Scenario strengthened and checked against PG 202-15, effective 12/19/22, I.O. 123. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-15; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -11593,7 +11593,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=24",
     "topic": "Daily cell cleaning and emergency alarm testing",
     "difficulty": "Expert",
-    "prompt": "After prisoners have been taken to court, the attendant washes the cells but postpones testing the cellblock emergency alarms until the weekly maintenance visit. What does PG 202-15 require?",
+    "prompt": "After prisoners have been taken to court, the attendant thoroughly washes the cells but postpones testing the cellblock emergency alarms until the next scheduled maintenance visit. What is required?",
     "choices": [
       "Wash cells daily but test alarms only once a week.",
       "Test alarms only after a prisoner damages a cell or reports a malfunction.",
@@ -11609,7 +11609,7 @@
       "Incorrect. Monthly maintenance does not satisfy the daily cleaning and alarm-testing requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 2, step 11.",
+    "reviewNote": "Scenario strengthened and checked against PG 202-15, effective 12/19/22, I.O. 123. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-15; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -11618,7 +11618,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=24",
     "topic": "Firearm safeguarding before detention-area entry and civilian attendant cell entry",
     "difficulty": "Expert",
-    "prompt": "A uniformed member is about to enter a detention cell area. A civilian police attendant is also preparing to enter an occupied cell to address a medical emergency. Which combined direction is consistent with PG 202-15?",
+    "prompt": "A uniformed member is about to enter a detention cell area, while a civilian attendant is asked to enter an occupied cell during a medical emergency. Which combined requirements govern safeguarding the uniformed member's firearm and the civilian attendant's entry?",
     "choices": [
       "The uniformed member removes and safeguards the firearm before entering the detention area; the civilian attendant immediately requests assistance and enters the occupied cell only when accompanied by a uniformed member, absent an extraordinary or life-threatening emergency.",
       "The uniformed member may retain the firearm if secured in the holster; the civilian attendant may enter alone if the desk officer is notified.",
@@ -11634,7 +11634,7 @@
       "Incorrect. Firearm safeguarding occurs before entry, and a medical emergency requires an immediate assistance request rather than waiting for a routine inspection."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-15, effective 12/19/22, I.O.123, page 2, steps 12-13 and 15.",
+    "reviewNote": "Scenario strengthened and checked against PG 202-15, effective 12/19/22, I.O. 123. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-15; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -16972,8 +16972,8 @@
     "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, para. 2 and note",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Vehicle safety and tactical exceptions",
-    "difficulty": "Hard",
-    "prompt": "During a routine patrol, Officer Malik removes his safety belt because he wants to exit the RMP more quickly if a call comes in. Later, while involved in what appears to be a dangerous tactical situation, he determines that the belt may impair his ability to take police action. Which statement most accurately applies PG 202-02?",
+    "difficulty": "Expert",
+    "prompt": "During routine patrol, Officer Malik removes the safety belt because he wants to exit more quickly if dispatched. Later, a dangerous tactical situation develops in which the belt may impair police action. Which statement distinguishes the prohibited convenience-based removal from the narrow safety exception?",
     "choices": [
       "Both decisions are permitted because an RMP operator may remove the belt whenever rapid deployment could be useful.",
       "The routine decision is not authorized; the narrow exception applies only when the member is involved in what appears to be a dangerous tactical situation and the belt may impair police action.",
@@ -16989,15 +16989,15 @@
       "Incorrect. The cited exception is based on the tactical circumstances and potential impairment, not a stated prior-permission requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current official NYPD Patrol Guide Part 1, PG 202-02, effective 10/10/25, paragraph 2 and accompanying note."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20202-s02",
     "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, paras. 4 and 6",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Emergency response and assigned driver duties",
-    "difficulty": "Hard",
-    "prompt": "Officer Chen is assigned as the driver of the ranking officer for the entire tour. While the supervisor is outside the RMP, the radio broadcasts a serious police emergency five blocks away. The message is directed to a different car in another precinct. What is the operator required to do?",
+    "difficulty": "Expert",
+    "prompt": "Officer Chen is assigned as the ranking officer's driver for the entire tour. While the supervisor is outside the RMP, Communications broadcasts a serious emergency five blocks away to another unit in a different precinct. What is Chen required to do?",
     "choices": [
       "Remain with the assigned supervisor because the emergency message was directed to another car.",
       "Respond only if the emergency is within the operator's assigned sector and precinct.",
@@ -17013,15 +17013,15 @@
       "Incorrect. The procedure does not condition the five-block response on prior reassignment by the desk officer."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current official NYPD Patrol Guide Part 1, PG 202-02, effective 10/10/25, paragraphs 4 and 6."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20202-s03",
     "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, paras. 8 and 11(c)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "RMP availability and sector assignments",
-    "difficulty": "Hard",
-    "prompt": "An RMP operator is in the assigned command and needs fuel. Later in the tour, the vehicle requires servicing that cannot be completed in the sector. Which course of action is consistent with PG 202-02?",
+    "difficulty": "Expert",
+    "prompt": "An RMP needs fuel within the assigned command and later requires servicing outside the sector. The operator wants to mark the vehicle out of service for both stops. Which action correctly applies the different rules for fueling and vehicle servicing?",
     "choices": [
       "Place the RMP out of service for fuel, but leave the sector for servicing without notifying the desk officer.",
       "Keep the radio on and the car ready for instant use while obtaining fuel in the assigned command; leave the assigned sector for servicing only with the desk officer's permission.",
@@ -17037,15 +17037,15 @@
       "Incorrect. Paragraph 11(c) identifies desk officer permission for servicing, repairing, or cleaning; it does not limit this situation to direction by competent authority."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current official NYPD Patrol Guide Part 1, PG 202-02, effective 10/10/25, paragraphs 8 and 11(c)."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20202-s04",
     "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, paras. 10 and 14",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Emergency scene response",
-    "difficulty": "Medium",
-    "prompt": "An RMP is dispatched to a reported crime at a location where emergency apparatus is already responding. The operator is approaching the scene. Which action best complies with PG 202-02?",
+    "difficulty": "Expert",
+    "prompt": "An RMP is dispatched to a reported crime where fire and EMS units are also responding. The operator is tempted to use the siren continuously and park in the closest available space, which would obstruct apparatus. Which approach is required?",
     "choices": [
       "Use the siren continuously to alert the public, then park wherever the first available space is located.",
       "Approach with due caution, avoid unnecessary siren use and approach the reported-crime scene quietly, then position the RMP so it does not obstruct or become blocked by emergency apparatus.",
@@ -17061,15 +17061,15 @@
       "Incorrect. The procedure requires due caution and proper positioning; it does not authorize unnecessary speed or obstructive parking."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current official NYPD Patrol Guide Part 1, PG 202-02, effective 10/10/25, paragraphs 10 and 14."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20202-s05",
     "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, paras. 12 and 13(a)-(b)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "RMP security and sector patrol",
-    "difficulty": "Medium",
-    "prompt": "An RMP operator stops to answer a call. The operator leaves the vehicle, takes the portable radio, but leaves the keys in the ignition and the vehicle unlocked. Which assessment is correct?",
+    "difficulty": "Expert",
+    "prompt": "An operator stops to answer a call, takes the portable radio, but leaves the keys in the ignition and does not lock the RMP. The operator expects to return within minutes. Which vehicle-security steps remain required?",
     "choices": [
       "The operator complied because taking the portable radio is the only required precaution when answering a call.",
       "The operator complied if the stop is brief and the vehicle remains within the assigned sector.",
@@ -17085,15 +17085,15 @@
       "Incorrect. Paragraph 13(a) applies when answering a call; it is not limited to leaving the assigned sector."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current official NYPD Patrol Guide Part 1, PG 202-02, effective 10/10/25, paragraphs 12 and 13."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20202-s06",
     "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 2, paras. 16-19",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "RMP tour documentation and vehicle defects",
-    "difficulty": "Hard",
-    "prompt": "At the start of the tour, Officer Rivera inspects the RMP and discovers a defect requiring repair. The operator is also assigned to perform recorder duties because no recorder has been assigned. Which statement correctly describes the operator's responsibilities under PG 202-02?",
+    "difficulty": "Expert",
+    "prompt": "At the start of tour, Officer Rivera inspects the RMP, discovers a defect requiring repair, and learns no recorder has been assigned. Which combined operator duties apply to the defect, the recorder function, and tour documentation?",
     "choices": [
       "Record the vehicle defect only in the Activity Log and notify the patrol supervisor; the operator does not perform recorder duties when no recorder is assigned.",
       "Perform recorder duties when none is assigned, make the required digital Activity Log entries including inspection findings, odometer reading and fuel level, and notify the desk officer when repairs or replacement of parts or accessories are required.",
@@ -17109,15 +17109,15 @@
       "Incorrect. Paragraph 18 requires the specified entries in addition to all other required entries; paragraph 19 covers more than speedometer defects."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current official NYPD Patrol Guide Part 1, PG 202-02, effective 10/10/25, page 2, paragraphs 16-19."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20202-s07",
     "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 2, para. 28 and note",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "RMP towing restrictions and exception",
-    "difficulty": "Hard",
-    "prompt": "A standard precinct RMP encounters a disabled vehicle obstructing an active traffic lane. A nearby Highway District vehicle is equipped with protective bumper guards. Which statement accurately reflects PG 202-02?",
+    "difficulty": "Expert",
+    "prompt": "A standard precinct RMP encounters a disabled vehicle obstructing an active traffic lane. A Highway District vehicle with protective bumper guards is also present. Which statement correctly distinguishes the general towing/pushing prohibition from the narrow Highway District allowance?",
     "choices": [
       "Both vehicles may push the disabled vehicle to a repair shop if traffic is obstructed.",
       "Neither vehicle may push the disabled vehicle under any circumstances because paragraph 28 contains no exception.",
@@ -17133,15 +17133,15 @@
       "Correct. It preserves the general prohibition and accurately states the narrow Highway District exception and its destination limits."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current official NYPD Patrol Guide Part 1, PG 202-02, effective 10/10/25, page 2, paragraph 28 and accompanying note."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20202-s08",
     "source": "PG 202-02, Radio Motor Patrol Operator · effective 10/10/25 · R.O. 101 · page 1, paras. 3-5",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "RMP equipment and authorized passengers",
-    "difficulty": "Medium",
-    "prompt": "An RMP is equipped with ballistic window inserts and wedges. During the tour, the operator notices a damaged insert and a plainclothes employee who is not performing a related police duty asks to ride along. Which response is required by PG 202-02?",
+    "difficulty": "Expert",
+    "prompt": "An operator discovers a damaged ballistic insert during the tour and is asked to transport a plainclothes employee who is not performing related police duty. Which response addresses both the equipment deficiency and passenger restriction?",
     "choices": [
       "Report the ballistic equipment deficiency immediately to the patrol supervisor and permit only uniformed members of the service performing related police duty to enter or ride in an RMP on patrol.",
       "Record the ballistic equipment damage at the end of the tour and permit any Department employee to ride if the operator approves.",
@@ -17157,7 +17157,7 @@
       "Incorrect. The procedure does not authorize unilateral removal without notification or create a one-sector exception to the passenger restriction."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Checked against current official NYPD Patrol Guide Part 1, PG 202-02, effective 10/10/25, page 1, paragraphs 3-5."
+    "reviewNote": "Scenario strengthened and checked against PG 202-02, effective 10/10/25, R.O. 101. Independent machine-extracted text: https://finestcommand.com/manual/procedures/202-02; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20203-s01",
