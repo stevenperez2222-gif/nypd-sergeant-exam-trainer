@@ -12797,7 +12797,7 @@
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Career development",
     "difficulty": "Expert",
-    "prompt": "A lieutenant begins the career-path application and prepares the required transfer form. The lieutenant signs it at home, then asks a supervisor to witness the signature afterward. Which form and signature procedure apply?",
+    "prompt": "A lieutenant begins the career-path application for assignment to a covered specialized bureau. Which specific form must the lieutenant prepare?",
     "choices": [
       "PERSONNEL CHANGE REPORT (PD407-150).",
       "CAREER PROGRAM APPLICATION FOR TRANSFER OF SERGEANT/LIEUTENANT (PD406-1416).",
@@ -15365,7 +15365,7 @@
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Protected reporting",
     "difficulty": "Expert",
-    "prompt": "A member reports suspected corruption involving an equal employment opportunity issue and later alleges retaliation. The member first contacts the IAB Command Center. Which additional referral rule applies to the EEO-related allegation?",
+    "prompt": "A member voluntarily reports suspected wrongdoing within the Department. Which type of report falls within the Whistleblowers Law description in the Administrative Guide?",
     "choices": [
       "A schedule preference with no allegation of wrongdoing.",
       "A vacation change request based solely on seniority.",
