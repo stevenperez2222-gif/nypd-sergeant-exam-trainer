@@ -9680,7 +9680,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Supervisor of Neighborhood Safety Team",
     "difficulty": "Expert",
-    "prompt": "An NST supervisor receives operational direction from the precinct CO and special operations lieutenant. The supervisor asks which officer is the designated reporting line for the assignment. To whom does the supervisor report?",
+    "prompt": "The NST supervisor changes the team's deployment location during the tour. The team is working in a developing crime pattern, and the desk officer needs to know where the members are operating so uniformed patrol personnel can be informed. What must the NST supervisor do?",
     "choices": [
       "Report team locations only to the special operations lieutenant at the end of the tour.",
       "Enter locations only in the team members’ Activity Logs.",
@@ -9704,7 +9704,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Supervisor of Neighborhood Safety Team",
     "difficulty": "Expert",
-    "prompt": "The NST supervisor plans to move the team to a developing crime pattern but does not advise the desk officer of the team's locations. The supervisor believes only command staff need to know the deployment. Why must the desk officer be informed?",
+    "prompt": "The desk officer is informed of an important incident occurring within the command during the tour. The desk officer must ensure command executives are made aware of matters requiring their attention. Which notification duty applies?",
     "choices": [
       "Notify the platoon commander only if an arrest results.",
       "Notify the commanding officer of all incidents of importance occurring during the tour within the command.",
