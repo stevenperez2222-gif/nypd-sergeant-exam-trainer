@@ -5,7 +5,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Roll call, radio acknowledgment, and emergency response",
     "difficulty": "Expert",
-    "prompt": "At the start of the tour, Sgt. Elena Ruiz is preparing to conduct roll call. A sector officer has not acknowledged a radio message directed to that post. Before the issue is resolved, Communications broadcasts a burglary in the command. Which course of action most accurately satisfies the Patrol Supervisor's separate responsibilities under PG 202-19?",
+    "prompt": "At the start of tour, Sgt. Elena Ruiz is preparing roll call. A sector officer has not acknowledged a radio message directed to that post. Before the issue is resolved, Communications broadcasts a burglary in the command. Which course satisfies the patrol supervisor's radio, emergency-response, and supervisory obligations?",
     "choices": [
       "Conduct roll call five minutes after the tour begins; ensure the directed message is acknowledged; immediately respond to and direct activities at the burglary, making appropriate digital Activity Log entries.",
       "Conduct roll call immediately upon reporting; have the desk officer acknowledge the message for the sector officer; respond to the burglary only after the lieutenant assigns a supervisor.",
@@ -21,7 +21,7 @@
       "Incorrect: It reverses the roll-call timing and substitutes a Command Log entry for the required supervisory actions."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as an expert-level multi-fact Sergeant scenario; checked against PG 202-19 effective 06/02/26, R.O. 48. Source text is machine-extracted from the public manual and should be checked against the authoritative PDF when available."
+    "reviewNote": "Scenario deepened and checked against PG 202-19, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20219-02",
@@ -29,7 +29,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Weapons runs and unavailable command-of-occurrence supervisor",
     "difficulty": "Expert",
-    "prompt": "Sgt. Marcus Lee is directing officers at a serious assault when a second radio run reports a knife-related incident in an adjoining sector. The patrol supervisor assigned to the command where the second incident occurred is unavailable. Which statement correctly describes the required response under PG 202-19?",
+    "prompt": "Sgt. Marcus Lee is directing officers at a serious assault when a second radio run reports a knife-related incident in an adjoining sector. The patrol supervisor assigned to the command where the second incident occurred is unavailable. Which response and command-notification sequence applies?",
     "choices": [
       "The first supervisor must finish the serious assault before addressing the knife run because the adjoining-command provision applies only when the original incident involves a firearm.",
       "Communications Section must immediately dispatch a patrol supervisor from an adjoining command when the patrol supervisor of the command of occurrence is unavailable; the weapons-related run requires immediate supervisory response and direction.",
@@ -45,7 +45,7 @@
       "Incorrect: The trigger is a radio run involving a weapon, not confirmation or recovery of the weapon."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as an expert-level multi-fact Sergeant scenario; checked against PG 202-19 effective 06/02/26, R.O. 48. Source text is machine-extracted from the public manual and should be checked against the authoritative PDF when available."
+    "reviewNote": "Scenario deepened and checked against PG 202-19, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20219-03",
@@ -53,7 +53,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Irregular post visits and digital documentation",
     "difficulty": "Expert",
-    "prompt": "During one tour, Sgt. Aisha Bennett checks several foot posts and RMP units. She also visits an officer assigned to a hospital post and a member assigned to a special post. Which documentation and frequency standard is required by PG 202-19?",
+    "prompt": "During one tour, Sgt. Aisha Bennett checks several foot posts and RMP units. She also visits an officer assigned to a hospital post and a member assigned to a special post. Which visit frequency, documentation, and Activity Log requirements apply?",
     "choices": [
       "Visit foot and RMP members at least once at a fixed time, and visit hospital and special posts only when a complaint is received; document only deficiencies.",
       "Visit every post at least twice during the tour, and make one consolidated Command Log entry signed by the desk officer.",
@@ -69,7 +69,7 @@
       "Incorrect: It omits frequent irregular RMP visits and changes the hospital/special-post minimum from each tour to each platoon."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as an expert-level multi-fact Sergeant scenario; checked against PG 202-19 effective 06/02/26, R.O. 48. Source text is machine-extracted from the public manual and should be checked against the authoritative PDF when available."
+    "reviewNote": "Scenario deepened and checked against PG 202-19, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20219-04",
@@ -77,7 +77,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "AVL malfunction and vehicle status",
     "difficulty": "Expert",
-    "prompt": "While monitoring RMP locations in DAS, Sgt. Daniel Okafor discovers that the AVL feature is not functioning for one assigned Department vehicle. No direction has been received from IAB or Fleet Services Division to remove the vehicle from service. What is the most accurate response?",
+    "prompt": "While monitoring RMP locations in DAS, Sgt. Daniel Okafor discovers that the AVL feature is not functioning for one assigned Department vehicle. The vehicle remains mechanically safe, and no direction has been received from IAB or Fleet Services Division. What is the correct response?",
     "choices": [
       "Notify the desk officer that AVL is not functioning and keep the vehicle in service unless IAB or Fleet Services Division directs otherwise.",
       "Notify the lieutenant platoon commander and immediately remove the vehicle from service until AVL is restored, regardless of any direction from IAB or Fleet Services Division.",
@@ -93,7 +93,7 @@
       "Incorrect: Salesforce is assigned to assist quality-of-life operations; it does not replace AVL or the desk-officer notification."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as an expert-level multi-fact Sergeant scenario; checked against PG 202-19 effective 06/02/26, R.O. 48. Source text is machine-extracted from the public manual and should be checked against the authoritative PDF when available."
+    "reviewNote": "Scenario deepened and checked against PG 202-19, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20227-01",
@@ -153,7 +153,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Pre-assumption inspection of arrest-processing and detention areas",
     "difficulty": "Expert",
-    "prompt": "Sgt. Elena Ruiz is about to assume desk officer duties. The cellblock is empty and the arrest-processing area appears orderly. A member suggests inspecting only areas where prisoners are currently lodged. What action is required before the Sergeant assumes desk duties?",
+    "prompt": "Sgt. Elena Ruiz is about to assume desk officer duties. The cellblock is empty, the arrest-processing area appears orderly, and the Command Log contains no unresolved entry. A member suggests inspecting only the locations where prisoners are currently lodged. What must Ruiz personally inspect before assuming the desk?",
     "choices": [
       "Inspect only occupied cells and the front desk.",
       "Inspect the property locker and vehicle garage; arrest-processing areas are checked by the arrest processing officer.",
@@ -169,7 +169,7 @@
       "Incorrect. The inspection is a pre-assumption requirement and is not triggered only by a new prisoner."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20228-02",
@@ -177,7 +177,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Command Log accountability when assuming and leaving the desk",
     "difficulty": "Expert",
-    "prompt": "Sgt. Marcus Lee signs the Command Log when assuming the desk, then leaves the desk area to handle a matter elsewhere in the stationhouse. The desk officer returns without signing out, reasoning that the command building was never exited. What action is required?",
+    "prompt": "Sgt. Marcus Lee signs the Command Log when assuming the desk, then leaves the desk area to handle a matter elsewhere in the stationhouse. He returns without signing out, reasoning that he never exited the building and remained available by radio. What is required?",
     "choices": [
       "Sign the member's name and time in the Command Log when assuming desk duties and sign out whenever leaving the desk area for any reason.",
       "Sign out only when leaving the stationhouse building, not when leaving the desk area.",
@@ -193,7 +193,7 @@
       "Incorrect. The desk officer is responsible for making the entries; the Operations Coordinator does not substitute for that duty."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg21320-01",
@@ -609,7 +609,7 @@
       "Incorrect: Documentation does not replace the required notifications and reporting."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as an expert-level multi-fact Sergeant scenario; checked against PG 202-19 effective 06/02/26, R.O. 48. Source text is machine-extracted from the public manual and should be checked against the authoritative PDF when available."
+    "reviewNote": "Scenario deepened and checked against PG 202-19, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20219-06",
@@ -617,7 +617,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Seatbelt misuse and inspection supervision",
     "difficulty": "Expert",
-    "prompt": "During an inspection, Sgt. Noah Williams observes that an officer's seatbelt is buckled behind the officer's body rather than being worn properly. The belt is not visibly damaged. Which action best reflects the supervisor's responsibility under PG 202-19?",
+    "prompt": "During an inspection, Sgt. Noah Williams observes that an officer's seatbelt is buckled behind the officer's body rather than being worn properly. The belt is not visibly damaged. What corrective action and supervisory reporting are required?",
     "choices": [
       "Treat the condition as ordinary wear unless the seatbelt has been physically cut, and address it only during the next scheduled inspection.",
       "Report the condition to IAB as vandalism because any improper seatbelt use is automatically classified as vandalism.",
@@ -633,7 +633,7 @@
       "Incorrect: It invents an automatic vehicle-removal rule and confuses seatbelt misuse with AVL malfunction."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as an expert-level multi-fact Sergeant scenario; checked against PG 202-19 effective 06/02/26, R.O. 48. Source text is machine-extracted from the public manual and should be checked against the authoritative PDF when available."
+    "reviewNote": "Scenario deepened and checked against PG 202-19, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20219-07",
@@ -641,7 +641,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "School Safety Division arrests and felony reassignment",
     "difficulty": "Expert",
-    "prompt": "A School Safety Agent makes an on-duty felony arrest. Sgt. Camille Foster responds. The agent has collected physical evidence, interviewed a witness, and identified a nearby business employee who may have relevant information. What must the supervisor ensure?",
+    "prompt": "A School Safety Agent makes an on-duty felony arrest. Sgt. Camille Foster responds. The agent has collected physical evidence, interviewed a witness, and identified a nearby business employee who may have relevant information. What must Foster ensure before the arrest investigation proceeds?",
     "choices": [
       "Allow the agent to remain the assigned arresting officer and forward only the physical evidence to the detective squad.",
       "Reassign the felony arrest to a uniformed member of the service, direct the agent to confer with that officer about the circumstances, and ensure the evidence, interviews, and points of contact are identified, preserved, and forwarded to the assigned arresting officer.",
@@ -657,7 +657,7 @@
       "Incorrect: It substitutes a detective/prosecutor route not stated in this procedure and omits the required conference with the assigned uniformed officer."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as an expert-level multi-fact Sergeant scenario; checked against PG 202-19 effective 06/02/26, R.O. 48. Source text is machine-extracted from the public manual and should be checked against the authoritative PDF when available."
+    "reviewNote": "Scenario deepened and checked against PG 202-19, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-01",
@@ -1481,7 +1481,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Officer Profile Reports and monthly deadline",
     "difficulty": "Expert",
-    "prompt": "On March 3, Sgt. Luis Romero is completing Officer Profile Reports for the preceding month. He has reviewed and signed the reports but plans to deliver them to the lieutenant platoon commander on March 6 because the fifth falls on a weekend. Which statement is most accurate under PG 202-19?",
+    "prompt": "On March 3, Sgt. Luis Romero is completing Officer Profile Reports for the preceding month. He has reviewed and signed the reports but plans to deliver them to the lieutenant platoon commander on March 6 because the fifth falls on a weekend. Which deadline applies?",
     "choices": [
       "The supervisor must review and sign the reports monthly, make required entries, and deliver the completed reports to the platoon commander for review by the fifth day for the previous month; the procedure states the fifth-day deadline without the proposed weekend extension.",
       "The supervisor may deliver the reports by the tenth day because the fifth-day deadline applies only to the commanding officer's final review.",
@@ -1497,7 +1497,7 @@
       "Incorrect: Delivery is expressly required; it is not conditioned on whether deficiencies are present."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as an expert-level multi-fact Sergeant scenario; checked against PG 202-19 effective 06/02/26, R.O. 48. Source text is machine-extracted from the public manual and should be checked against the authoritative PDF when available."
+    "reviewNote": "Scenario deepened and checked against PG 202-19, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20219-09",
@@ -4147,7 +4147,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=6",
     "topic": "LEP/Deaf prisoner interpretation and Command Log documentation",
     "difficulty": "Expert",
-    "prompt": "A prisoner appears unable to understand questions in English and also appears to have a hearing impairment. The command uses a bilingual employee to interpret. The desk officer argues that no documentation is needed because the interpreter is a Department employee. Which response is correct under PG 210-01?",
+    "prompt": "A prisoner appears unable to understand questions in English and also appears to have a hearing impairment. The command uses a bilingual employee to interpret. The desk officer argues that no documentation or additional accommodation is needed because the interpreter is a Department employee. Which response is correct?",
     "choices": [
       "Use the appropriate interaction procedures for LEP and Deaf/hard-of-hearing persons; a bilingual employee or Language Initiative Program member is the preferential interpretation method, and make an appropriate Command Log entry whenever interpretation services are used.",
       "Use any available member to interpret, but make a Command Log entry only if the prisoner refuses to answer.",
@@ -4163,7 +4163,7 @@
       "Incorrect. Certified Language Initiative Program members are recommended for custodial interrogations, and the Command Log entry is required when interpretation services are used."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 6, Additional Data, LEP/Deaf or hard-of-hearing prisoners."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx049-1",
@@ -4171,7 +4171,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
     "topic": "Attorney interview: complete Arrest Report Supplement details",
     "difficulty": "Expert",
-    "prompt": "An attorney interviews a prisoner at the precinct. The desk officer records the attorney's name and telephone number but omits the person who retained the attorney, whether the prisoner was actually interviewed, and the attorney's departure time. What must be corrected under PG 210-01?",
+    "prompt": "An attorney interviews a prisoner at the precinct. The desk officer records the attorney's name and telephone number but omits the person who retained the attorney, whether the prisoner was actually interviewed, and the attorney's departure time. Which record must be completed and what details are missing?",
     "choices": [
       "Record only the attorney's name and bar number in the Command Log; the other information is confidential.",
       "Record the attorney's contact information on the Prisoner Roster and the interview result in the escort dispatch.",
@@ -4187,7 +4187,7 @@
       "Correct. It includes all required categories and identifies the exact form and caption."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 9(a)-(d)."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx049-2",
@@ -4219,7 +4219,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
     "topic": "Parent or guardian visit: age, duration, location, and eligibility",
     "difficulty": "Expert",
-    "prompt": "A 20-year-old prisoner has been in custody for five hours. A parent requests a visit. The prisoner is not eligible for a summons, and the visit can occur without interfering with police business. The desk officer proposes a 30-minute visit in the cellblock. What must the Sergeant direct under PG 210-01?",
+    "prompt": "A 20-year-old prisoner has been in custody for five hours. A parent requests a visit. The prisoner is not eligible for a summons, and the visit can occur without interfering with police business. The desk officer proposes a 30-minute visit in the cellblock. Which supervisory direction is correct?",
     "choices": [
       "Permit up to thirty minutes in the cellblock if the parent presents identification.",
       "Deny the visit because the procedure applies only to prisoners under eighteen.",
@@ -4235,7 +4235,7 @@
       "Incorrect. More than four hours is only one condition; it does not remove the fifteen-minute limit or other requirements."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 10(a)-(e)."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx050-2",
@@ -4243,7 +4243,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
     "topic": "Parent or guardian visit consultation at a different command",
     "difficulty": "Expert",
-    "prompt": "A parent requests a visit with a 19-year-old prisoner at a command other than the precinct of arrest. The prisoner has been detained more than four hours, is not eligible for a summons, and the visit will not interfere with police business. The visiting command desk officer plans to consult only the local patrol supervisor. Whom does PG 210-01 identify for consultation in this circumstance?",
+    "prompt": "A parent requests a visit with a 19-year-old prisoner at a command other than the precinct of arrest. The prisoner has been detained more than four hours, is not eligible for a summons, and the visit will not interfere with police business. The visiting command desk officer plans to consult only the local patrol supervisor. Who must be consulted?",
     "choices": [
       "Only the desk officer at the location of the visit.",
       "The desk officer of the precinct of arrest; the visit must also occur in the presence of the desk officer or borough court section supervisor.",
@@ -4259,7 +4259,7 @@
       "Incorrect. The presence requirement names the desk officer or borough court section supervisor, but the consultation point in this scenario is the desk officer of the precinct of arrest."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 10(a)-(b)."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx051-1",
@@ -4267,7 +4267,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
     "topic": "Parent or guardian visit: consultation and supervisory presence",
     "difficulty": "Expert",
-    "prompt": "A parent requests to visit a 19-year-old prisoner at a command other than the precinct of arrest. The prisoner has been detained more than four hours and is not eligible for a summons. The visiting command desk officer is willing to approve the request without contacting the precinct of arrest. Which action is required before the visit proceeds?",
+    "prompt": "A parent requests to visit a 19-year-old prisoner at a command other than the precinct of arrest. The prisoner has been detained more than four hours and is not eligible for a summons. The visiting command desk officer is willing to approve the request without contacting the precinct of arrest. What must occur before the visit proceeds?",
     "choices": [
       "Consult the detective squad commander or arresting officer, or, because the visit is outside the precinct of arrest, the desk officer of the precinct of arrest; the visit must occur in the presence of the desk officer or borough court section supervisor.",
       "Obtain approval only from the desk officer at the visiting command; no other consultation or presence is required.",
@@ -4283,7 +4283,7 @@
       "Incorrect. The procedure permits the visit in the muster room and specifies how consultation is handled when it occurs outside the precinct of arrest."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 10(a)-(b)."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx051-2",
@@ -4315,7 +4315,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
     "topic": "Recording prisoner visits and handling visits away from precinct of arrest",
     "difficulty": "Expert",
-    "prompt": "A legal guardian visits a 20-year-old prisoner at a command other than the precinct of arrest. The visit is properly authorized and supervised. Which documentation and follow-up are required under PG 210-01?",
+    "prompt": "A legal guardian visits a 20-year-old prisoner at a command other than the precinct of arrest. The visit is properly authorized and supervised. Which documentation and follow-up are required?",
     "choices": [
       "Enter only the visitor's name in the Command Log; no further action is required because the visit was supervised.",
       "Have the visitor complete a Prisoner Roster entry at the visiting command; the precinct of arrest does not receive notification.",
@@ -4331,7 +4331,7 @@
       "Correct. It includes all three required visitor details and the additional telephone notification and recording step for a visit at another location."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, steps 11 and 11(a)."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx052-2",
@@ -4339,7 +4339,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
     "topic": "Attorney interview at another command: notification and report routing",
     "difficulty": "Expert",
-    "prompt": "An attorney interviews a prisoner at a command other than the precinct of arrest or borough court section. The visiting command completes its local paperwork but does not notify the precinct of arrest. What additional step does PG 210-01 require?",
+    "prompt": "An attorney interviews a prisoner at a command other than the precinct of arrest or borough court section. The visiting command completes its local paperwork but does not notify the precinct of arrest. Which additional notification is required?",
     "choices": [
       "Send the attorney to the borough court section to make a new prisoner roster entry.",
       "Have the attorney email the Operations Coordinator, who will update the Arrest Report - Supplement.",
@@ -4355,15 +4355,15 @@
       "Incorrect. Proper identification and interview completion do not eliminate the additional notification and report-routing requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 11(a)."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx053-1",
     "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
     "topic": "Advising prisoners of clergy availability",
-    "difficulty": "Hard",
-    "prompt": "During a detention-cell check, Officer Naomi Price observes that a prisoner appears confused and despondent but has not requested clergy. The desk officer believes no action is necessary unless the prisoner specifically asks. What does PG 210-01 require?",
+    "difficulty": "Expert",
+    "prompt": "During a detention-cell check, Officer Naomi Price observes that a prisoner appears confused and despondent but has not requested clergy. The desk officer believes no action is necessary unless the prisoner specifically asks. What must the desk officer do?",
     "choices": [
       "Wait for the prisoner to request clergy, because the procedure only permits a visit upon request.",
       "Advise the prisoner of the availability of clergy because the listed observable indicators are present; the duty is not conditioned on a request.",
@@ -4379,7 +4379,7 @@
       "Incorrect. Family notification is not the prerequisite stated in step 12."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, steps 8(h) and 12."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx053-2",
@@ -4387,7 +4387,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=7",
     "topic": "Attorney-accompanied surrender: supervisor review before authorizing no handcuffs",
     "difficulty": "Expert",
-    "prompt": "A prisoner voluntarily surrenders at a law enforcement facility accompanied by an attorney. The member requests authorization not to use handcuffs. The supervisor is told that the prisoner's attorney is present and that the prisoner has been cooperative. What must the supervisor and member evaluate before the supervisor decides whether to authorize no handcuffs under PG 210-01?",
+    "prompt": "A prisoner voluntarily surrenders at a law enforcement facility accompanied by an attorney. The member requests authorization not to use handcuffs. The supervisor is told that the prisoner has been cooperative and counsel is present. What must be evaluated before the supervisor authorizes any exception?",
     "choices": [
       "Only whether the attorney agrees to the request and whether the prisoner has a felony charge.",
       "Only the prisoner's cooperation and whether the interview will occur in a private room.",
@@ -4403,15 +4403,15 @@
       "Incorrect. Prior handcuffing history is not the stated test, and the procedure calls for a search in all circumstances."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 7, Additional Data, Handcuffing Protocol."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx054-1",
     "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
     "topic": "Later use of telephone privileges previously declined",
-    "difficulty": "Hard",
-    "prompt": "A prisoner declined telephone privileges during arrest processing. Several hours later, while still in Department custody, the prisoner asks to make a telephone call. A member says the earlier refusal permanently waived the privilege. Which response is consistent with PG 210-01?",
+    "difficulty": "Expert",
+    "prompt": "A prisoner declined telephone privileges during arrest processing. Several hours later, while still in Department custody, the prisoner asks to make a telephone call. A member says the earlier refusal permanently waived the privilege. Which response is correct?",
     "choices": [
       "Deny the request unless the prisoner has first been arraigned.",
       "Require written approval from the arresting officer before allowing any later call.",
@@ -4427,7 +4427,7 @@
       "Incorrect. The procedure expressly contemplates later use despite the earlier refusal."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 13."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx054-2",
@@ -4459,7 +4459,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
     "topic": "Female prisoner with nursing baby: cell prohibition and guard assignment",
     "difficulty": "Expert",
-    "prompt": "A female prisoner arrives at a precinct with a nursing baby. The cellblock is otherwise secure, but no female police attendant is currently available. A member proposes placing the mother and baby in a cell until a female attendant reports. What does PG 210-01 require?",
+    "prompt": "A female prisoner arrives at a precinct with a nursing baby. The cellblock is otherwise secure, but no female police attendant is currently available. A member proposes placing the mother and baby in a cell until a female attendant reports. What must the desk officer arrange?",
     "choices": [
       "Permit cell confinement temporarily if a male uniformed member maintains constant observation.",
       "Place the baby in a separate cell and confine the mother alone.",
@@ -4475,7 +4475,7 @@
       "Correct. It preserves the absolute cell-confinement prohibition and the conditional guard assignment."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 14(a)."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx055-2",
@@ -4506,8 +4506,8 @@
     "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=2",
     "topic": "Care arrangements when a detained mother cannot care for her child",
-    "difficulty": "Hard",
-    "prompt": "A mother is taken into custody with her child. After assessing the situation, the desk officer determines that the mother is unable to provide care for the child. Which arrangement does PG 210-01 direct?",
+    "difficulty": "Expert",
+    "prompt": "A mother is taken into custody with her child. After assessing the situation, the desk officer determines that the mother is unable to provide care for the child. Which arrangement is required?",
     "choices": [
       "Keep the child in the cellblock until the mother is released.",
       "Have the child delivered to a responsible member of the family or to a hospital.",
@@ -4523,7 +4523,7 @@
       "Incorrect. The required arrangement is made when the mother is unable to provide care, not deferred to the next tour."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 2, step 15."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx056-2",
@@ -4554,8 +4554,8 @@
     "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
     "topic": "Escort assignment responsibility and prisoner movement",
-    "difficulty": "Hard",
-    "prompt": "Three prisoners are ready to be moved from a command to a detention facility. The arresting officer begins selecting escort personnel and tells the desk officer that the escort assignment is already handled. Under PG 210-01, who is responsible for assigning the escort officer(s)?",
+    "difficulty": "Expert",
+    "prompt": "Three prisoners are ready to be moved from a command to a detention facility. The arresting officer begins selecting escort personnel and tells the desk officer that the escort assignment is already handled. Who is responsible for assigning escort officers?",
     "choices": [
       "The arresting officer, in every case, without desk-officer involvement.",
       "The police attendant who prepares the transport dispatch.",
@@ -4571,7 +4571,7 @@
       "Incorrect. Escort personnel must be assigned before the transport, not after arrival."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, step 16."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx057-2",
@@ -4603,7 +4603,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
     "topic": "Change-of-tour escort assignment and overtime",
     "difficulty": "Expert",
-    "prompt": "At change of tour, a prisoner must be transported to a detention facility. Assigning a separate escort from the incoming platoon would result in overtime. The outgoing platoon still has a member available. What assignment does PG 210-01 specifically provide for this circumstance?",
+    "prompt": "At change of tour, a prisoner must be transported to a detention facility. Assigning a separate escort from the incoming platoon would result in overtime. The outgoing platoon still has a member available. Which assignment rule applies?",
     "choices": [
       "Assign a member of the outgoing platoon to guard and transport the prisoner when a separate escort assignment would result in overtime.",
       "Keep the prisoner in the cell until the next tour begins.",
@@ -4619,7 +4619,7 @@
       "Incorrect. The attendant does not replace the assigned escorting member."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, step 16(a)."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx058-2",
@@ -4651,7 +4651,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
     "topic": "Separate escort officers for prisoners with different destinations",
     "difficulty": "Expert",
-    "prompt": "A desk officer is arranging transport for three prisoners. Two are going to the same detention facility, while the third must be taken to a hospital. The desk officer proposes assigning one escort to all three because they were arrested in the same command. What does PG 210-01 require?",
+    "prompt": "A desk officer is arranging transport for three prisoners. Two are going to the same detention facility, while the third must be taken to a hospital. The desk officer proposes assigning one escort to all three because they were arrested in the same command. What does the procedure require?",
     "choices": [
       "One escort may handle all three because common arrest location controls the assignment.",
       "Separate escorts are required only if the prisoners have different charges.",
@@ -4667,7 +4667,7 @@
       "Correct. It applies the express separate-escort requirement to the hospital destination."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, step 16(b)."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx059-2",
@@ -4699,7 +4699,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
     "topic": "Additional escort staffing: multiple independent triggers",
     "difficulty": "Expert",
-    "prompt": "A Sergeant reviews a proposed transport plan involving ten prisoners secured on transport chains, two separate detention stops, and one prisoner previously designated a high-risk escape threat. The desk officer argues that additional escorts are unnecessary because transport chains are being used. Which statement correctly applies PG 210-01?",
+    "prompt": "A Sergeant reviews a proposed transport plan involving ten prisoners secured on transport chains, two separate detention stops, and one prisoner previously designated a high-risk escape threat. The desk officer argues that transport chains eliminate the need for additional escorts. Which rule applies?",
     "choices": [
       "Additional escort officers are required only when more than nine prisoners are transported without chains.",
       "Additional escort officers must be assigned when any listed trigger applies, including more than nine prisoners on chains, several detention stops, different destinations, or a high-risk escape designation.",
@@ -4715,7 +4715,7 @@
       "Incorrect. The procedure establishes objective operational triggers rather than leaving the decision solely to arresting-officer preference."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, step 17(a)-(e)."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx060-2",
@@ -4723,7 +4723,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
     "topic": "Desk officer restraint verification: chains, rear handcuffs, and personal inspection",
     "difficulty": "Expert",
-    "prompt": "Three prisoners are being removed from a precinct. The attendant reports that all three are secured, but the desk officer has not checked them. The escorting officer proposes using rear handcuffs for all three because the transport is short. Which supervisory action and restraint rule apply under PG 210-01?",
+    "prompt": "Three prisoners are being removed from a precinct. The attendant reports that all three are secured, but the desk officer has not checked them. The escorting officer proposes using rear handcuffs for all three because the trip is short. Which supervisory action and restraint rule apply?",
     "choices": [
       "Accept the attendant's verbal assurance and permit rear handcuffs for any number of prisoners if the trip is short.",
       "Use chains only when more than nine prisoners are transported; the desk officer may verify restraints after departure.",
@@ -4739,7 +4739,7 @@
       "Incorrect. The personal check applies to all prisoners being removed, not just a sample, and is performed before departure."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, steps 21(a)-(b) and 22."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx061-1",
@@ -4747,7 +4747,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
     "topic": "Leg restraints: escape-risk assessment and mandatory circumstances",
     "difficulty": "Expert",
-    "prompt": "Before transport, the desk officer confers with the arresting officer and determines that a prisoner presents a potential escape risk. A second prisoner has refused fingerprinting, and a third is being transported to a hospital for medical treatment. Which instruction correctly applies PG 210-01?",
+    "prompt": "Before transport, the desk officer confers with the arresting officer and determines that a prisoner presents a potential escape risk. A second prisoner has refused fingerprinting, and a third is being transported to a hospital for medical treatment. Which instruction correctly applies the separate transport requirements?",
     "choices": [
       "Leg restraints are used only for the prisoner designated a potential escape risk; fingerprint refusal and hospital transport are discretionary.",
       "Leg restraints replace rear handcuffs for all three prisoners and may be used as punishment for disruptive conduct.",
@@ -4763,7 +4763,7 @@
       "Incorrect. The desk officer makes the escape-risk determination after conferring with the arresting officer; the listed mandatory circumstances do not depend on a request."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, steps 20 and Additional Data, Use of Leg Restraints, page 5."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx061-2",
@@ -4771,7 +4771,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
     "topic": "Leg-restraint exception and Command Log documentation",
     "difficulty": "Expert",
-    "prompt": "A prisoner refused fingerprinting and is being removed for transport. The desk officer determines that documented extenuating circumstances preclude using leg restraints. An escorting officer says a notation in the transport dispatch is sufficient. What must the desk officer do under PG 210-01?",
+    "prompt": "A prisoner refused fingerprinting and is being removed for transport. The desk officer determines that documented extenuating circumstances preclude using leg restraints. An escorting officer says a notation in the transport dispatch is sufficient. What must the desk officer do?",
     "choices": [
       "Omit all restraints because the procedure permits an undocumented exception whenever the desk officer has concerns.",
       "Obtain written approval from the Operations Coordinator and enter the reason only on the Arrest Report - Supplement.",
@@ -4787,7 +4787,7 @@
       "Incorrect. The procedure assigns the documentation to the Command Log, not solely to a personal memo book."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, Additional Data, Use of Leg Restraints, page 5."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx062-1",
@@ -4818,8 +4818,8 @@
     "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
     "topic": "Desk officer supervision of prisoner removal",
-    "difficulty": "Hard",
-    "prompt": "A desk officer has assigned escorts and confirmed the transport dispatch. As the prisoners are being removed from the precinct, the desk officer remains behind the desk because the escorting officers are present. Which supervisory requirement is being overlooked?",
+    "difficulty": "Expert",
+    "prompt": "A desk officer has assigned escorts and confirmed the transport dispatch. As prisoners are removed from the precinct, the desk officer remains behind the desk because the escorting officers are present. Which supervisory requirement is being overlooked?",
     "choices": [
       "The desk officer must closely supervise the removal of all prisoners from the precinct, not only high-risk prisoners or transports involving multiple prisoners.",
       "The desk officer must supervise removal only when transport chains are unavailable.",
@@ -4835,7 +4835,7 @@
       "Incorrect. The procedure requires close supervision, not that the desk officer personally serve as an escort for every prisoner."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, step 19."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx063-1",
@@ -4867,7 +4867,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
     "topic": "Transport chains, handcuff alternatives, and double-lock verification",
     "difficulty": "Expert",
-    "prompt": "A command is preparing to transport three prisoners together. Transport chains are available. The desk officer suggests using rear handcuffs because the trip is short, and says double-locking is unnecessary if a supervisor is present. Which direction is correct under PG 210-01?",
+    "prompt": "A command is preparing to transport three prisoners together. Transport chains are available. The desk officer suggests using rear handcuffs because the trip is short, and says double-locking is unnecessary if a supervisor is present. Which direction is correct?",
     "choices": [
       "Rear handcuffs may be used for any number of prisoners if the trip is short and a supervisor is present.",
       "Transport chains are required only for more than nine prisoners; double-locking is optional for fewer than five.",
@@ -4883,7 +4883,7 @@
       "Correct. It applies the more-than-two threshold and the separate double-lock requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, steps 21(a)-(b)."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx064-1",
@@ -4915,7 +4915,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
     "topic": "Personal verification of prisoner restraints during removal",
     "difficulty": "Expert",
-    "prompt": "As prisoners are removed from the cellblock, the attendant reports that all restraints have been secured. The desk officer plans to rely on that verbal assurance and remain at the desk. What does PG 210-01 require the desk officer or borough court section supervisor to do?",
+    "prompt": "As prisoners are removed from the cellblock, the attendant reports that all restraints have been secured. The desk officer plans to rely on that verbal assurance and remain at the desk. What must the desk officer or borough court section supervisor do?",
     "choices": [
       "Accept the attendant's verbal confirmation unless a prisoner is designated high risk.",
       "Step from behind the desk and personally check that all prisoners are secured to transport chains or rear-handcuffed, as appropriate, while they are being removed.",
@@ -4931,7 +4931,7 @@
       "Incorrect. The check must occur during removal, before departure, not after the patrolwagon leaves."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, step 22."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx065-1",
@@ -4962,8 +4962,8 @@
     "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
     "topic": "Available command personnel assisting prisoner loading",
-    "difficulty": "Hard",
-    "prompt": "Several prisoners are ready for removal. The attendant and escorting officers are managing the loading process, and other command personnel are available. The desk officer believes those additional members should remain at their posts because the attendant and escorts have primary responsibility. What does PG 210-01 direct?",
+    "difficulty": "Expert",
+    "prompt": "Several prisoners are ready for removal. The attendant and escorting officers are managing the loading process, and other command personnel are available. The desk officer believes those additional members should remain at their posts because the attendant and escorts have primary responsibility. What does the procedure direct?",
     "choices": [
       "Assign available command personnel only if a prisoner resists or attempts escape.",
       "Have the operations coordinator take over the loading process while the attendant remains at the desk.",
@@ -4979,7 +4979,7 @@
       "Incorrect. The procedure expressly contemplates available command personnel assisting with loading."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, step 23."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx066-1",
@@ -5010,7 +5010,7 @@
     "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=3",
     "topic": "Member positioning and escape prevention during prisoner removal",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "During a planned prisoner removal, the desk officer has assigned escorts, verified restraints, and arranged loading assistance. A Sergeant notices that available members are not alert or properly positioned to prevent an escape during the movement. Which supervisory direction is required?",
     "choices": [
       "Ensure members are alert and properly positioned to prevent escape during the prisoner-removal operation.",
@@ -5027,7 +5027,7 @@
       "Incorrect. Documentation does not substitute for ensuring members are properly positioned to prevent escape."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 3, step 24."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx067-1",
@@ -5035,7 +5035,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Police attendant cellblock coverage while prisoners are lodged",
     "difficulty": "Expert",
-    "prompt": "Prisoners are lodged in the command cellblock. The desk officer assigns the police attendant to deliver paperwork to another floor, reasoning that the attendant can return between prisoner checks. What restriction must the desk officer enforce ?",
+    "prompt": "Prisoners are lodged in the command cellblock. The desk officer assigns the police attendant to deliver paperwork to another floor, reasoning that the attendant can return between prisoner checks. Which restriction must the desk officer enforce while prisoners remain confined?",
     "choices": [
       "Permit the attendant to leave whenever another member can occasionally look into the cellblock.",
       "Assign the attendant to outside duties if the desk officer remains at the front desk.",
@@ -5051,7 +5051,7 @@
       "Correct. It states the express restriction and the condition that activates it: prisoners are lodged in the cellblock."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx067-2",
@@ -5059,7 +5059,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=4",
     "topic": "Detention-cell activation: desk officer notification and supervisory inspection",
     "difficulty": "Expert",
-    "prompt": "The desk officer is informed that the command's detention cells have been activated. The desk officer immediately assigns the attendant to lodge prisoners but makes no Command Log entry and does not notify a supervisor because the cells were inspected during the prior tour. What is required now under PG 210-01?",
+    "prompt": "The desk officer is informed that the command's detention cells have been activated. The desk officer immediately assigns the attendant to lodge prisoners but makes no Command Log entry and does not notify a supervisor because the cells were inspected during the prior tour. What must occur now?",
     "choices": [
       "Rely on the prior tour's inspection and make a Prisoner Roster entry only after the first prisoner is lodged.",
       "Make a Command Log entry and notify an available supervisory officer to inspect the cellblock when informed that the command's cells are activated.",
@@ -5075,7 +5075,7 @@
       "Incorrect. The desk officer must make the entry and notification when informed; the requirement is not deferred to a later tour."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 4, step 37."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx068-1",
@@ -5083,7 +5083,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=4",
     "topic": "Periodic prisoner inspection and Prisoner Roster documentation",
     "difficulty": "Expert",
-    "prompt": "During a tour, the desk officer personally inspects a prisoner in a detention cell and observes no injury or complaint. The desk officer records only the inspection time in the Command Log. What additional documentation is required by PG 210-01?",
+    "prompt": "During a tour, the desk officer personally inspects a prisoner in a detention cell and observes no injury or complaint. The desk officer records only the inspection time in the Command Log. What additional documentation is required?",
     "choices": [
       "No additional entry is required unless the prisoner reports an injury.",
       "Enter the inspection only on the Prisoner Transport Dispatch.",
@@ -5099,15 +5099,15 @@
       "Incorrect. The procedure assigns the inspection and documentation to the desk officer/supervisor and specifies the Prisoner Roster."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 4, step 33."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx068-2",
     "source": "PG 210-01 · effective 05/10/22 · I.O. 49",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=4",
     "topic": "Security of inactive detention cells and cellblock access",
-    "difficulty": "Hard",
-    "prompt": "A command's detention cells are not activated for the current tour. A member proposes leaving the cell doors locked but propping open the other doors leading into the cellblock area for convenience. What must the desk officer ensure under PG 210-01?",
+    "difficulty": "Expert",
+    "prompt": "A command's detention cells are not activated for the current tour. A member proposes leaving the cell doors locked but propping open the other doors leading into the cellblock area for convenience. What must the desk officer ensure?",
     "choices": [
       "All cell doors and other doors leading into the cellblock area remain locked while the cells are not activated.",
       "Only occupied cells must remain locked; access doors may be left open.",
@@ -5123,7 +5123,7 @@
       "Incorrect. Routine inspection does not create an exception to the requirement that the doors remain locked while the cells are inactive."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 210-01, effective 05/10/22, I.O.49, page 4, step 36."
+    "reviewNote": "Scenario deepened and checked against PG 210-01, effective 05/10/22, I.O. 49. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx069-1",
@@ -6215,7 +6215,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Communications update when command resources change",
     "difficulty": "Expert",
-    "prompt": "After roll call, the desk officer provides Communications with the complete CPR resource rundown. Later, a sector unit is reassigned and an additional unit is added. The desk officer updates CPR System Roll Call but does not notify the communications dispatcher. What action is required?",
+    "prompt": "After roll call, the desk officer provides Communications with the complete CPR resource rundown. Later, a sector unit is reassigned and an additional unit is added. The desk officer updates CPR System Roll Call but does not notify the dispatcher. What further action is required?",
     "choices": [
       "Wait until tour end and provide one revised rundown.",
       "Notify the communications dispatcher of resource changes throughout the tour as they occur; updating CPR System Roll Call alone does not replace the dispatcher notification.",
@@ -6231,7 +6231,7 @@
       "Incorrect. The procedure assigns the notification responsibility to the desk officer."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx090-2",
@@ -6239,7 +6239,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "ICAD disposition review and Domestic Incident Report verification",
     "difficulty": "Expert",
-    "prompt": "Sgt. Priya Shah finds an ICAD job with a 10-92J disposition but cannot locate a New York State Domestic Incident Report. The desk officer says the report is unnecessary because no arrest was made. What must the Sergeant ensure ?",
+    "prompt": "Sgt. Priya Shah finds an ICAD job with a 10-92J disposition but cannot locate a New York State Domestic Incident Report. The desk officer says the report is unnecessary because no arrest was made and plans to stop reviewing ICAD history after the initial tour check. What must Shah ensure?",
     "choices": [
       "Accept the ICAD disposition as the completed Domestic Incident Report.",
       "Require a report only if an arrest resulted from the job.",
@@ -6255,7 +6255,7 @@
       "Incorrect. The desk officer's verification duty is ongoing and is not deferred to the next tour."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx091-1",
@@ -6263,7 +6263,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Frequency of ICAD history review",
     "difficulty": "Expert",
-    "prompt": "Sgt. Noah Williams reviews ICAD history at the start of tour and finds no missing Domestic Incident Reports. The desk officer then stops checking ICAD for the remainder of the tour. What action is required?",
+    "prompt": "Sgt. Noah Williams reviews ICAD history at the start of tour and finds no missing Domestic Incident Reports. Later, multiple calls receive dispositions requiring a report. The desk officer stops reviewing ICAD because the initial check was clear. What must be done throughout the tour?",
     "choices": [
       "Review ICAD history frequently throughout the tour and ensure reports are prepared for assignments with the listed dispositions.",
       "Review ICAD only once at the start of tour unless a patrol supervisor requests another review.",
@@ -6279,7 +6279,7 @@
       "Incorrect. The review is proactive and is not triggered only by a complaint."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx091-2",
@@ -6287,7 +6287,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Domestic Incident Report verification for enumerated ICAD dispositions",
     "difficulty": "Expert",
-    "prompt": "Sgt. Camille Foster reviews ICAD and finds a dispatched job with a 10-93F disposition. The job is closed, and no Domestic Incident Report is attached. Which action is required?",
+    "prompt": "Sgt. Camille Foster reviews ICAD and finds a dispatched job with a 10-93F disposition. The job is closed, and no New York State Domestic Incident Report is attached. The desk officer assumes closure means no further action is required. Which action is required?",
     "choices": [
       "Treat the closed ICAD job as sufficient documentation and take no further action.",
       "Require a report only if the job also has a 10-90 disposition.",
@@ -6303,7 +6303,7 @@
       "Correct. It identifies 10-93F as a trigger and states the required report check."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx092-1",
@@ -7127,7 +7127,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Base radio and command responsibility",
     "difficulty": "Expert",
-    "prompt": "Sgt. Luis Romero is handling prisoner processing when the base radio broadcasts a developing incident. The Sergeant assumes the patrol supervisor is monitoring the radio and continues paperwork. An unusual arrest is then reported, requiring the CO's personal attention. Which statement best identifies the desk officer's separate obligations?",
+    "prompt": "Sgt. Luis Romero is handling prisoner processing when the base radio broadcasts a developing incident. The Sergeant assumes the patrol supervisor is monitoring the radio and continues paperwork. An unusual arrest is then reported that requires the CO's personal attention. Which separate desk-officer duties must Romero perform?",
     "choices": [
       "Remain responsible for command police operations, operate and monitor the base radio, and notify the CO of the unusual arrest or other important matter requiring personal attention.",
       "Delegate radio monitoring to the arrest processing officer and notify the CO only if the patrol supervisor requests it.",
@@ -7143,7 +7143,7 @@
       "Incorrect. The procedure does not transfer overall desk-officer responsibility to the Operations Coordinator or substitute dispatcher notification for CO notification."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20228-04",
@@ -7151,7 +7151,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Post-roll-call command resource rundown and in-tour updates",
     "difficulty": "Expert",
-    "prompt": "After roll call, the desk officer gives Communications a rundown of the command's resources. Later, one sector unit is reassigned and an additional unit is added. The desk officer plans to wait until the next roll call to update Communications. What action is required?",
+    "prompt": "After roll call, the desk officer gives Communications a rundown of the command's resources. Later, one sector unit is reassigned and an additional unit is added. The desk officer updates CPR System Roll Call but waits until the next roll call to notify Communications. What must be corrected?",
     "choices": [
       "Provide only the number of available RMPs after roll call; all later changes are entered in the Command Log at tour end.",
       "Provide the rundown to the patrol supervisor, who decides whether Communications needs an update.",
@@ -7167,7 +7167,7 @@
       "Incorrect. The procedure assigns the responsibility to the desk officer throughout the tour."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20228-05",
@@ -7175,7 +7175,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Unaccounted-for member and escalation",
     "difficulty": "Expert",
-    "prompt": "At the start of the tour, Officer Bennett is not at the assigned post and cannot be located during initial checks. The desk officer records the absence but decides to wait two hours before taking further action because A.G. 324-17 may apply. What is the correct response?",
+    "prompt": "At the start of tour, Officer Bennett is not at the assigned post and cannot be located during initial checks. The desk officer records the absence but decides to wait two hours before taking further action because the AWOL procedure may apply after that period. What immediate investigation is required?",
     "choices": [
       "Wait two hours before beginning an investigation, then notify the CO only if the member has not called.",
       "Begin an immediate investigation to locate the member; if the member remains unaccounted for after two hours, comply with A.G. 324-17.",
@@ -7191,7 +7191,7 @@
       "Incorrect. The procedure calls for immediate investigation first and only directs compliance with A.G. 324-17 if the member remains unaccounted for after two hours."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20228-06",
@@ -7199,7 +7199,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "DAS command-resource entry fields",
     "difficulty": "Expert",
-    "prompt": "Sgt. Mei Chen logs into DAS to enter command resources. The desk officer enters each member's name and shield number but omits the resource tax number, tour assignment, and assigned vehicle. What information does the applicable procedure require?",
+    "prompt": "Sgt. Mei Chen logs into DAS to enter command resources. The desk officer enters each member's name and shield number but omits the resource tax number, tour assignment, and assigned vehicle. What complete resource information must be entered?",
     "choices": [
       "Enter only the member's name and shield number; DAS obtains all other information automatically.",
       "Enter the member's home address, overtime hours, and current assignment history.",
@@ -7215,7 +7215,7 @@
       "Incorrect. The procedure directs the desk officer to enter these fields in DAS; CPR System Roll Call does not replace the DAS entry."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20227-07",
@@ -7295,7 +7295,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "ICAD history review and Domestic Incident Report dispositions",
     "difficulty": "Expert",
-    "prompt": "During the tour, the desk officer reviews ICAD history and identifies a dispatched job with a 10-92J disposition. The report packet contains no New York State Domestic Incident Report. The desk officer plans to review ICAD only once at the start of the next tour. What action is required?",
+    "prompt": "During the tour, the desk officer reviews ICAD history and identifies a dispatched job with a 10-92J disposition. The report packet contains no New York State Domestic Incident Report. The desk officer plans to review ICAD only once at the start of the next tour. What must occur now and throughout the tour?",
     "choices": [
       "Review ICAD history frequently throughout the tour and ensure a New York State Domestic Incident Report has been prepared for every assignment with one of the specified dispositions, including 10-92J.",
       "Review ICAD only at the start of tour and require a Domestic Incident Report only when an arrest was made.",
@@ -7311,7 +7311,7 @@
       "Incorrect. The desk officer's review and report verification are ongoing duties and are not deferred to the next tour."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20228-08",
@@ -7319,7 +7319,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Non-local law enforcement access behind the desk and to non-public areas",
     "difficulty": "Expert",
-    "prompt": "A federal agent presents identification and requests access to a non-public command area behind the desk. There is no judicial warrant, cooperative agreement, legal requirement, Department/public-safety purpose, or exigent circumstance. What must the desk officer do ?",
+    "prompt": "A federal agent presents identification and requests access to a non-public command area behind the desk. There is no judicial warrant, cooperative agreement, legal requirement, Department/public-safety purpose, or exigent circumstance. The agent says the request is part of an official investigation. What must the desk officer do?",
     "choices": [
       "Permit access because federal law enforcement personnel are listed among persons who may enter the command area.",
       "Permit access if the arresting officer verbally confirms the agent's identity.",
@@ -7335,7 +7335,7 @@
       "Correct. It applies the non-public-area restriction and recognizes that none of the listed exceptions is present."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20228-09",
@@ -7343,7 +7343,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Arrest processing officer supervision",
     "difficulty": "Expert",
-    "prompt": "The arrest processing area is busy, and the Operations Coordinator tells the desk officer that the arrest processing officer is already being supervised. The desk officer observes several prisoners waiting, some for an extended period. What must the desk officer do?",
+    "prompt": "The arrest-processing area is busy, and the Operations Coordinator tells the desk officer that the arrest processing officer is already being supervised. The desk officer observes several prisoners waiting, some for an extended period. Which independent desk-officer duty remains?",
     "choices": [
       "Leave all oversight to the Operations Coordinator and review completed arrest paperwork at tour end.",
       "Inspect the area only when a prisoner complains or the Operations Coordinator requests assistance.",
@@ -7359,7 +7359,7 @@
       "Incorrect. The procedure does not transfer supervision to the patrol supervisor, and the check includes length of time in command, not just a total count."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20228-10",
@@ -7367,7 +7367,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Daily Vehicle Assignment Sheet: tour preparation and monthly retention",
     "difficulty": "Expert",
-    "prompt": "Sgt. Fatima Ali prepares the DAILY VEHICLE ASSIGNMENT SHEET (PD120-141) for the morning tour but skips the next tour because no vehicles changed. The completed sheets from the prior month remain on the clipboard. Which procedure is required?",
+    "prompt": "Sgt. Fatima Ali prepares the DAILY VEHICLE ASSIGNMENT SHEET (PD120-141) for the morning tour but skips the next tour because no vehicles changed. The completed sheets from the prior month remain on the clipboard. What schedule, verification, and filing requirements apply?",
     "choices": [
       "Prepare one sheet per calendar day, verify it only when a vehicle is reassigned, and discard it after each tour.",
       "Prepare a sheet only when an RMP is out of service and retain it until the end of the year.",
@@ -7383,7 +7383,7 @@
       "Incorrect. Current-month sheets are maintained on the clipboard and completed sheets are filed after each month, not immediately after each tour."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20228-11",
@@ -7391,7 +7391,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Privacy inspection of restrooms and locker rooms",
     "difficulty": "Expert",
-    "prompt": "During the required command-facility walkthrough, the desk officer notices a structural gap that allows people outside a restroom to see into a private area. The desk officer records the defect but takes no corrective action because no complaint has been received. What action is required?",
+    "prompt": "During the required command-facility walkthrough, the desk officer notices a structural gap that allows people outside a restroom to see into a private area. The desk officer records the defect but takes no corrective action because no complaint has been received. What must be done?",
     "choices": [
       "Personally check all restrooms and locker rooms for structural defects permitting outside visual access and take immediate corrective action to rectify such a condition when circumstances dictate.",
       "Inspect only if a member or civilian files a complaint and then notify the Operations Coordinator.",
@@ -7407,7 +7407,7 @@
       "Incorrect. The procedure requires immediate corrective action when circumstances dictate; a Command Log entry alone is not enough."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20228-12",
@@ -7415,7 +7415,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Parking, public-access routes, ADA access, and Command Log documentation",
     "difficulty": "Expert",
-    "prompt": "During a command-facility inspection, the desk officer finds a Department vehicle illegally parked across an ADA ramp, an obstructed pedestrian path, and clutter in the visitor waiting area. The desk officer moves the vehicle but does not inspect other parking areas or document the inspection. What action is required?",
+    "prompt": "During a command-facility inspection, the desk officer finds a Department vehicle illegally parked across an ADA ramp, an obstructed pedestrian path, and clutter in the visitor waiting area. The desk officer moves the vehicle but does not inspect other parking areas or document the inspection. Which duties remain?",
     "choices": [
       "Inspect only the specific ADA ramp where the violation was found and make a report only if the vehicle is not moved.",
       "Inspect only Department vehicles inside the garage; public-access routes are the responsibility of building maintenance.",
@@ -7431,7 +7431,7 @@
       "Correct. It combines the broad parking/sidewalk inspection, public-access and ADA checks, corrective action, and Command Log documentation."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20228-13",
@@ -7439,7 +7439,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Department computer systems, command email, FINEST messages, and directives",
     "difficulty": "Expert",
-    "prompt": "Sgt. Darius Green checks command email at the start of tour but does not check it again during the fourth hour. The desk officer also relies on forwarded FINEST messages rather than monitoring them and does not review Department directives. Which routine is required ?",
+    "prompt": "Sgt. Darius Green checks command email at the start of tour but not again during the fourth hour. The desk officer also relies on forwarded FINEST messages rather than monitoring them and does not review Department directives. Which routine must Green follow?",
     "choices": [
       "Check command email only once at the beginning of tour and review FINEST messages at the end of the week.",
       "Check Department computer systems frequently throughout the tour; check command email immediately at start and again during the fourth hour, record those checks in the Command Log, monitor FINEST messages affecting the command or its members, and monitor/disseminate relevant Department directives.",
@@ -7455,7 +7455,7 @@
       "Incorrect. The procedure assigns the monitoring responsibility to the desk officer, not solely to the communications dispatcher."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20228-14",
@@ -7463,7 +7463,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Important information handoff before relief",
     "difficulty": "Expert",
-    "prompt": "Before being relieved, the desk officer identifies a developing condition that affects the next platoon's deployment and an actionable matter requiring another command member's attention. The desk officer records both in personal notes but does not tell anyone. What must occur ?",
+    "prompt": "Before being relieved, the desk officer identifies a developing condition that affects the next platoon's deployment and an actionable matter requiring another command member's attention. The desk officer records both in personal notes but does not notify the outgoing or incoming platoon. What must occur?",
     "choices": [
       "Leave the notes at the desk; the incoming desk officer is responsible for discovering all conditions.",
       "Notify only the communications dispatcher, regardless of the nature of the information.",
@@ -7479,7 +7479,7 @@
       "Incorrect. Important or actionable information must be passed on when identified, not withheld until the next tour confirms it."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20228-15",
@@ -7487,7 +7487,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Non-functioning AVL device: ITB, Telephone Record, and supervisor notification",
     "difficulty": "Expert",
-    "prompt": "Sgt. Victor Chen discovers that an RMP's Automatic Vehicle Location device is not functioning. The desk officer radios the patrol supervisor but does not contact ITB or document the notification. Which additional actions are required ?",
+    "prompt": "Sgt. Victor Chen discovers that an RMP's Automatic Vehicle Location device is not functioning. The desk officer radios the patrol supervisor but does not contact ITB or make the required Telephone Record entry. Which additional actions are required?",
     "choices": [
       "Notify the ITB Service Desk and follow its instructions, make an entry in the Telephone Record regarding the notification, and inform the patrol supervisor.",
       "Notify Fleet Services only and place the RMP out of service without further instructions.",
@@ -7503,7 +7503,7 @@
       "Incorrect. The ITB notification is specifically required for AVL malfunction; radio failure is not a prerequisite."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20228-16",
@@ -7511,7 +7511,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Criminal Intelligence Section notification threshold",
     "difficulty": "Expert",
-    "prompt": "A major incident occurs in the precinct. The desk officer believes every major incident must automatically be reported to the Intelligence Division's Criminal Intelligence Section, regardless of command direction. Which statement best reflects the required procedure?",
+    "prompt": "A major incident occurs in the precinct. The desk officer believes every major incident must automatically be reported to the Intelligence Division's Criminal Intelligence Section, regardless of the CO's direction or command circumstances. Which statement correctly applies the notification rule?",
     "choices": [
       "Notify the Criminal Intelligence Section after every arrest, regardless of the nature of the incident.",
       "Notify only after the District Attorney requests intelligence support.",
@@ -7527,7 +7527,7 @@
       "Correct. It states the recipient, incident types, and command authorities whose appropriateness determination controls."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20228-17",
@@ -7535,7 +7535,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Certification of Command Log entries concerning vouchered property",
     "difficulty": "Expert",
-    "prompt": "During a review, the desk officer notices that a Command Log entry concerning vouchered property contains an incorrect invoice number and an incomplete description. The member who made the entry has signed it. What must the desk officer do ?",
+    "prompt": "During a review, the desk officer notices that a Command Log entry concerning vouchered property contains an incorrect invoice number and an incomplete description. The member who made the entry has signed it. What must the desk officer do to certify the log's accuracy?",
     "choices": [
       "Certify only that an entry exists; accuracy and completeness remain solely the property clerk's responsibility.",
       "Forward the entry to the Operations Coordinator without reviewing it.",
@@ -7551,7 +7551,7 @@
       "Incorrect. The step requires certification, not deletion or a separate page for every item."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20228-18",
@@ -7559,7 +7559,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Telephone Dispatch Log certification timing",
     "difficulty": "Expert",
-    "prompt": "Sgt. Leah Thompson signs the TELEPHONE DISPATCH LOG (PD112-143) at the end of tour but misses the required mid-tour certification. The desk officer believes one signature is enough because the log is continuous. What action is required?",
+    "prompt": "Sgt. Leah Thompson signs the TELEPHONE DISPATCH LOG (PD112-143) at the end of tour but misses the required mid-tour certification. The desk officer believes one signature is enough because the log is continuous. What must be corrected?",
     "choices": [
       "Certify entries by signing the log after the fourth hour and again at the end of tour.",
       "Sign only at the start of tour and whenever a complaint is received.",
@@ -7575,7 +7575,7 @@
       "Incorrect. The requirement is tour-based and includes a fourth-hour certification, not only a calendar-day signature."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20228-19",
@@ -7583,7 +7583,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Desk officer conference with command leadership",
     "difficulty": "Expert",
-    "prompt": "Sgt. Malik Johnson observes a recurring pattern of incidents and an operational issue affecting command resources. The desk officer plans to discuss the trend only with the patrol supervisor. Which conference does the applicable procedure specifically identify?",
+    "prompt": "Sgt. Malik Johnson observes a recurring pattern of incidents and an operational issue affecting command resources. The desk officer plans to discuss the trend only with the patrol supervisor, not with command executives or the operations coordinator. Which conference is required?",
     "choices": [
       "Confer only with the patrol supervisor and communications dispatcher.",
       "Confer only with the commanding officer after a formal investigation is opened.",
@@ -7599,7 +7599,7 @@
       "Correct. It names all three command-level conferees and the subject matter of the discussion."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20228-20",
@@ -7607,7 +7607,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "End-of-tour Command Log: operational handoff content",
     "difficulty": "Expert",
-    "prompt": "Sgt. Grace Kim is preparing to be relieved. During the tour, there was a confirmed shots-fired job, a 10-13 run, an open missing-person case, a hospitalized prisoner, a fixed post requiring relief, and several reports pending sign-off. The desk officer plans to write only 'No unusual conditions.' What must the Sergeant ensure?",
+    "prompt": "Sgt. Grace Kim is preparing to be relieved. During the tour, there was a confirmed shots-fired job, a 10-13 run, an open missing-person case, a hospitalized prisoner, a fixed post requiring relief, and several reports pending sign-off. The desk officer plans to write only 'No unusual conditions.' What information must the final Command Log entry contain?",
     "choices": [
       "Enter only the number of arrests and summonses; the relieving desk officer can retrieve the other details from CAD.",
       "Make the required end-of-tour Command Log entry before relief, including the applicable incident locations/times, missing-person identity/age/residence, hospitalized prisoner's location, fixed post needing relief, and counts of pending specified reports.",
@@ -7623,7 +7623,7 @@
       "Incorrect. The required entry includes all listed categories, not only major radio events."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
+    "reviewNote": "Scenario deepened and checked against PG 202-18, effective 06/02/26, R.O. 48. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20228-21",
@@ -16252,8 +16252,8 @@
     "source": "PG 216-01 · effective 09/29/25 · R.O. 88 · definition",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Aided cases",
-    "difficulty": "Medium",
-    "prompt": "A uniformed member encounters a deceased person whose death did not result from a vehicle or bicycle collision. Is this included?",
+    "difficulty": "Expert",
+    "prompt": "A uniformed member encounters a deceased person whose death did not result from a vehicle or bicycle collision. The person is not in police custody, and no crime is suspected. Which classification applies under the aided-case definition?",
     "choices": [
       "Yes. A deceased person is included, except when the death results from a vehicle or bicycle collision.",
       "No. Deceased persons are never included.",
@@ -16269,15 +16269,15 @@
       "Incorrect. The procedure does not limit this inclusion to deaths occurring inside a hospital."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 216-01; effective revision checked."
+    "reviewNote": "Scenario deepened and checked against PG 216-01, effective 09/29/25, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-216-01-078",
     "source": "PG 216-01 · effective 09/29/25 · R.O. 88 · note: routine sick in nursing homes",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Nursing-home response",
-    "difficulty": "Hard",
-    "prompt": "A nursing home reports a routine sick case. What does PG 216-01 direct?",
+    "difficulty": "Expert",
+    "prompt": "A nursing home reports a routine sick case involving a resident who is conscious and has no injury. A supervisor proposes sending a uniformed member to the facility to prepare an AIDED REPORT. What does the procedure direct?",
     "choices": [
       "Respond and prepare an AIDED REPORT for every routine sick case.",
       "Uniformed members will not respond to routine sick cases in nursing homes.",
@@ -16293,15 +16293,15 @@
       "Incorrect. The procedure does not direct a patrol supervisor to respond to every routine nursing-home sick case."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 216-01; effective revision checked."
+    "reviewNote": "Scenario deepened and checked against PG 216-01, effective 09/29/25, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-216-01-079",
     "source": "PG 216-01 · effective 09/29/25 · R.O. 88 · note: routine sick in nursing homes",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Nursing-home response",
-    "difficulty": "Hard",
-    "prompt": "A nursing home reports a non-routine sick case, such as an injury, cardiac emergency, or DOA. What is required?",
+    "difficulty": "Expert",
+    "prompt": "A nursing home reports a non-routine sick case involving an injury and possible cardiac emergency. The desk officer says uniformed members never respond to nursing homes. Which distinction controls?",
     "choices": [
       "No police response is permitted for any nursing-home incident.",
       "Only the desk officer completes an Activity Log entry.",
@@ -16317,15 +16317,15 @@
       "Incorrect. A nursing-home medical incident is not automatically a prisoner-transport matter."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 216-01; effective revision checked."
+    "reviewNote": "Scenario deepened and checked against PG 216-01, effective 09/29/25, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-216-01-080",
     "source": "PG 216-01 · effective 09/29/25 · R.O. 88 · routine sick at home note",
     "sourceUrl": "https://www.nyc.gov/site/nypd/about/about-nypd/manual.page",
     "topic": "Routine sick at home",
-    "difficulty": "Medium",
-    "prompt": "A member responds to a routine sick-at-home case meeting all Activity Log-only conditions. What should the member ascertain before resuming patrol?",
+    "difficulty": "Expert",
+    "prompt": "A member responds to a routine sick-at-home case meeting all Activity Log-only conditions. The ambulance is en route. What must the member ascertain before resuming patrol?",
     "choices": [
       "That the patient has been transported by police vehicle.",
       "That a supervisor prepared a complaint report.",
@@ -16341,7 +16341,7 @@
       "Correct. Before resuming patrol in the specified routine sick-at-home circumstance, the member must ascertain that an ambulance is responding."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Sergeant-level scenario based on current published Department Manual text for PG 216-01; effective revision checked."
+    "reviewNote": "Scenario deepened and checked against PG 216-01, effective 09/29/25, R.O. 88. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "extra-pg-217-01-081",
