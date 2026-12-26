@@ -7967,7 +7967,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=5",
     "topic": "Non-member transport: dispatcher notifications, search, and trip log",
     "difficulty": "Expert",
-    "prompt": "Officer Victor Alvarez is the RMP recorder. A witness enters the vehicle for transport to a hospital. At pickup, the recorder tells the dispatcher only the witness's name and destination. On arrival, the recorder radios the ending mileage but omits the exit time, then leaves to assist hospital staff without searching the passenger area. Which correction identifies the complete required sequence?",
+    "prompt": "Officer Victor Alvarez is the RMP recorder. A witness enters the vehicle for transport to a hospital. At pickup, Alvarez tells the dispatcher only the witness's name and destination. On arrival, he radios the ending mileage but omits the exit time, then leaves to assist hospital staff without searching the passenger area. Which correction identifies the complete required sequence?",
     "choices": [
       "Notify the dispatcher of the non-member's presence, entry time, gender, and beginning mileage; upon arrival notify the dispatcher of exit time and ending mileage; immediately search the passenger area after the trip; and enter the prescribed trip details and inspection results in the digital Activity Log.",
       "Notify the desk officer of the person's identity and beginning mileage; search the passenger area before arrival; and enter only the destination and purpose in the Activity Log.",
@@ -7984,7 +7984,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against official NYPD PG 202-03, effective 05/27/21, I.O.27, paragraph 3(a)-(c)."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20203-02",
@@ -8009,7 +8009,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against official NYPD PG 202-03, effective 05/27/21, I.O.27, paragraphs 5, 5(a), and 6."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20203-03",
@@ -8034,7 +8034,7 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against official NYPD PG 202-03, effective 05/27/21, I.O.27, paragraphs 6(a)-(b)."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20203-04",
@@ -8042,7 +8042,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=5",
     "topic": "Recorder notification recipients, vehicle status, and tour-long accountability",
     "difficulty": "Expert",
-    "prompt": "During one tour, the recorder encounters an undue delay responding to a radio message, discovers that the radio has become inoperative, is asked to place the RMP out of service for minor repairs, and receives a pickup assignment that did not originate from the Communications Section. Which plan correctly applies PG 202-03?",
+    "prompt": "During one tour, the recorder encounters an undue delay responding to a radio message, discovers that the radio has become inoperative, is asked to place the RMP out of service for minor repairs, and receives a pickup assignment that did not originate from the Communications Section. Which plan correctly applies the recorder's duties?",
     "choices": [
       "Notify the desk officer of the undue delay and radio failure, obtain desk officer permission for minor repairs, and notify the radio dispatcher only if the pickup assignment results in an arrest.",
       "Notify the radio dispatcher of the undue delay; notify the desk officer if the radio becomes inoperative; obtain radio dispatcher permission before placing the RMP out of service for minor repairs; notify the radio dispatcher of the pickup assignment with its location and nature; and carry duplicate keys throughout the tour.",
@@ -8059,14 +8059,14 @@
     ],
     "rationaleStyle": "official-PG-wording",
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against official NYPD PG 202-03, effective 05/27/21, I.O.27, paragraphs 7, 9-12."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20204-01",
     "source": "PG 202-04 · effective 09/10/21 · I.O. 81 · steps 4–7",
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Road hazards and assignment fitness",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "Officer Emily Carter arrives at a scooter post and immediately logs the road conditions. She then encounters truck spillout and construction debris, followed by rain that makes the surface slippery. The scooter operator has not ridden a Department scooter for seven months and is being considered for reassignment. Which action set is correct?",
     "choices": [
       "Continue at reduced speed because the initial Activity Log entry satisfies the safety requirements; refresher training is optional.",
@@ -8083,15 +8083,15 @@
       "Incorrect. The procedure requires a reassignment request when the assignment is hazardous and sets a six-month refresher trigger when the member is being considered for scooter duty."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as a multi-factor safety and qualification scenario; verified against current PG 202-04 steps 4–7."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-04, effective 09/10/21, I.O. 81. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20204-02",
     "source": "PG 202-04 · effective 09/10/21 · I.O. 81 · steps 1–3, 8–15",
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Operational limits and equipment",
-    "difficulty": "Hard",
-    "prompt": "A Sergeant reviews a proposed scooter deployment. Officer Jamal Reed is qualified and assigned to a three-wheel scooter during moderate rain. The plan calls for a 25 M.P.H. patrol speed, no reflective vest after dark because the scooter has roof lights, and immediate response to all radio runs. Which corrections are required under PG 202-04?",
+    "difficulty": "Expert",
+    "prompt": "A Sergeant reviews a proposed scooter deployment. Officer Jamal Reed is qualified and assigned to a three-wheel scooter during moderate rain. The plan calls for a 25 M.P.H. patrol speed, no reflective vest after dark because the scooter has roof lights, and immediate response to all radio runs. Which corrections are required?",
     "choices": [
       "Limit speed to 20 M.P.H.; wear a reflective traffic safety vest during darkness; and do not respond to radio runs unless specifically directed by the radio dispatcher. Moderate rain alone is permitted for a three-wheel scooter.",
       "The plan is acceptable because three-wheel scooters are exempt from speed, visibility, and radio-run restrictions.",
@@ -8107,15 +8107,15 @@
       "Incorrect. The procedure expressly permits three-wheel scooters in moderate rain and fog, while step 15 still requires specific dispatcher direction for radio runs."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten to combine vehicle-specific limit, visibility requirement, weather exception and dispatch restriction; verified against current PG 202-04 steps 1, 6, 12 and 15."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-04, effective 09/10/21, I.O. 81. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20204-03",
     "source": "PG 202-04 · effective 09/10/21 · I.O. 81 · p.1 step 6(a)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
     "topic": "Motor scooter operations",
-    "difficulty": "Medium",
-    "prompt": "Officer Jamal Reed is assigned a two-wheel scooter. Rain has made the ground slippery. May he continue scooter duty?",
+    "difficulty": "Expert",
+    "prompt": "Officer Jamal Reed is assigned a two-wheel scooter. Rain has made the ground slippery. The radio dispatcher has not directed Reed to respond to a nearby call. May the officer continue scooter duty or respond to the call?",
     "choices": [
       "Yes, if the headlight is on.",
       "Yes. All scooters may operate in moderate rain.",
@@ -8131,16 +8131,16 @@
       "Correct. PG 202-04, p.1 step 6(a): “Rain, snow, sleet, heavy fog, or any precipitation causes ground to become slippery. Three-wheel scooters may be used in moderate rain and fog.”"
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Operative language checked against the NYPD-hosted public Patrol Guide PDF."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-04, effective 09/10/21, I.O. 81. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20204-04",
     "source": "PG 202-04 · effective 09/10/21 · I.O. 81 · p.1 step 6(d)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
     "topic": "Motor scooter operations",
-    "difficulty": "Medium",
-    "prompt": "Officer Leah Morgan is assigned a two-wheel scooter and the temperature falls to 30 degrees Fahrenheit. What does the procedure require?",
+    "difficulty": "Expert",
+    "prompt": "Officer Leah Morgan is assigned a two-wheel scooter and the temperature falls to 30 degrees Fahrenheit. The roadway is dry and there are no remaining patches of ice. What does the procedure require?",
     "choices": [
       "Do not perform scooter duty when the temperature falls below 32°F.",
       "Continue if wearing insulated gloves.",
@@ -8156,16 +8156,16 @@
       "Incorrect. PG 202-04, p.1 step 6(d): “Temperature falls below 32 degrees Fahrenheit, 0 degrees Celsius (except three-wheel scooter).” This option conflicts with the stated rule: “Continue only during daylight.”."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Operative language checked against the NYPD-hosted public Patrol Guide PDF."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-04, effective 09/10/21, I.O. 81. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20204-05",
     "source": "PG 202-04 · effective 09/10/21 · I.O. 81 · p.1 step 7",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
     "topic": "Motor scooter operations",
-    "difficulty": "Medium",
-    "prompt": "Officer Ryan Scott has not operated a Department scooter for seven months and is being considered for another scooter assignment. What training is required?",
+    "difficulty": "Expert",
+    "prompt": "Officer Ryan Scott has not operated a Department scooter for seven months and is being considered for another scooter assignment. Scott previously completed the required initial qualification. What training is required before reassignment?",
     "choices": [
       "No training unless he has been in a collision.",
       "Only a written examination.",
@@ -8181,16 +8181,16 @@
       "Incorrect. PG 202-04, p.1 step 7: “Receive refresher training in motor scooter operation when member has not operated a Department scooter within six months period and is being considered for assignment to operate scooters.” This option conflicts with the stated rule: “Training only after completing one full year of scooter duty.”."
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Operative language checked against the NYPD-hosted public Patrol Guide PDF."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-04, effective 09/10/21, I.O. 81. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20204-06",
     "source": "PG 202-04 · effective 09/10/21 · I.O. 81 · p.1 steps 9–10",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
     "topic": "Motor scooter operations",
-    "difficulty": "Medium",
-    "prompt": "Officer Zoe Bennett is asked to operate a Department scooter, but she is not designated as a qualified Department Scooter Operator. What should she do?",
+    "difficulty": "Expert",
+    "prompt": "Officer Zoe Bennett is asked to operate a Department scooter, but she is not designated as a qualified Department Scooter Operator. The supervisor says her ordinary driver's license is sufficient. What should Bennett do?",
     "choices": [
       "Operate it only for a short distance.",
       "Operate it if another officer is present.",
@@ -8206,8 +8206,8 @@
       "Correct. PG 202-04, p.1 steps 9–10: “Operate scooter only when assigned, properly licensed and designated as qualified Department Scooter Operator.”"
     ],
     "rationaleStyle": "official-PG-wording",
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Operative language checked against the NYPD-hosted public Patrol Guide PDF."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-04, effective 09/10/21, I.O. 81. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20205-01",
@@ -8751,8 +8751,8 @@
     "source": "PG 202-38 · effective 04/23/26 · R.O.31 · step 4(a)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=69",
     "topic": "Quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "No designated supervisor is available to supervise the quality-of-life team for the tour. Where should the quality-of-life officer report to receive an assignment?",
+    "difficulty": "Expert",
+    "prompt": "A quality-of-life officer reports for tour, but no designated supervisor is available to supervise the team. The officer plans to begin patrol based on the previous tour's assignments. Where must the officer report to receive an assignment?",
     "choices": [
       "The operations coordinator.",
       "The patrol borough traffic safety coordinator.",
@@ -8767,8 +8767,8 @@
       "Correct. PG 202-38 step 4(a) directs the quality-of-life officer to report to the desk officer for assignment when no designated supervisor is available.",
       "Incorrect. The detective squad commander is not the fallback supervisor for quality-of-life assignment."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Reframed to test the Sergeant/desk officer’s fallback assignment role; verified against official current NYPD PG 202-38. Other Quality of Life Officer-only tasks remain held."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-38, effective 04/23/26, R.O. 31. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20238-06",
@@ -8823,8 +8823,8 @@
     "source": "PG 202-38 · effective 04/23/26 · R.O.31 · step 8",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=69",
     "topic": "Quality of life officer",
-    "difficulty": "Medium",
-    "prompt": "A quality-of-life officer asks you, as the supervising Sergeant, to attend a community council meeting with them. Under PG 202-38, when may the officer participate in community council meetings or other public forums?",
+    "difficulty": "Expert",
+    "prompt": "A quality-of-life officer asks the supervising Sergeant to attend a community council meeting. The officer has not been directed to attend by the commanding officer. When may the officer participate in community council meetings or other public forums?",
     "choices": [
       "Whenever the operations coordinator requests it.",
       "At the direction of the commanding officer.",
@@ -8839,8 +8839,8 @@
       "Incorrect. The procedure names the command CO’s direction, not a patrol borough commander written order.",
       "Incorrect. Desk-officer approval is not the specified authority."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Reframed as Sergeant supervisory direction/approval scenario; verified against official current NYPD PG 202-38. Other QOL Officer-only duties remain held."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-38, effective 04/23/26, R.O. 31. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20206-05",
@@ -9039,8 +9039,8 @@
     "source": "PG 202-10 · effective 02/02/26 · R.O. 15 · p.1 step 2",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=16",
     "topic": "Community affairs",
-    "difficulty": "Medium",
-    "prompt": "Officer Olivia Bennett is the command community affairs officer. To whom must she forward the monthly report of council meeting programs and operations?",
+    "difficulty": "Expert",
+    "prompt": "The Community Affairs Officer prepares the monthly report of community council meeting programs and operations. The CO asks the officer to send it directly to the Deputy Commissioner, Community Affairs Bureau, bypassing borough and division channels to save time. Which routing sequence is required?",
     "choices": [
       "Only to the patrol supervisor.",
       "Only to the precinct detective squad.",
@@ -9055,8 +9055,8 @@
       "Incorrect. PG 202-10, p.1 step 2: “Forward monthly report of council meeting programs and operations to Deputy Commissioner, Community Affairs Bureau through borough community affairs coordinator and Commanding Officer, Community Outreach Division and Chief of Crime Control Strategies, Crime Prevention Section.” This option does not accurately state the responsibility: “Directly to the property clerk.”.",
       "Correct. PG 202-10, p.1 step 2: “Forward monthly report of council meeting programs and operations to Deputy Commissioner, Community Affairs Bureau through borough community affairs coordinator and Commanding Officer, Community Outreach Division and Chief of Crime Control Strategies, Crime Prevention Section.”"
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against PG 202-10, effective 02/02/26, R.O.15, in NYPD-hosted public manual.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-10, effective 02/02/26, R.O. 15. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -9064,8 +9064,8 @@
     "source": "PG 202-10 · effective 02/02/26 · R.O. 15 · p.1 step 5",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=16",
     "topic": "Community affairs",
-    "difficulty": "Medium",
-    "prompt": "Officer Nathan Cole is assigned as the community affairs officer. What role does he serve between the Community Council Executive Board and the commanding officer?",
+    "difficulty": "Expert",
+    "prompt": "A Community Council Executive Board member asks the Community Affairs Officer to approve a new council initiative without involving the commanding officer. The officer explains that the position has a specific liaison function. Which relationship must the officer maintain?",
     "choices": [
       "Assign patrol posts for council events.",
       "Supervise the precinct detective squad.",
@@ -9080,8 +9080,8 @@
       "Incorrect. PG 202-10, p.1 step 5: “Act as liaison between the Community Council Executive Board and the commanding officer.” This option does not accurately state the responsibility: “Approve all council expenditures.”.",
       "Correct. PG 202-10, p.1 step 5: “Act as liaison between the Community Council Executive Board and the commanding officer.”"
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against PG 202-10, effective 02/02/26, R.O.15, in NYPD-hosted public manual.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-10, effective 02/02/26, R.O. 15. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -9089,8 +9089,8 @@
     "source": "PG 202-10 · effective 02/02/26 · R.O. 15 · p.1 step 9",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=16",
     "topic": "Community affairs",
-    "difficulty": "Medium",
-    "prompt": "Officer Grace Lin is the community affairs officer. How often must she maintain contact with the special operations lieutenant to coordinate attention to sensitive complaints and residents’ needs?",
+    "difficulty": "Expert",
+    "prompt": "A precinct experiences recurring sensitive complaints. The Community Affairs Officer has been meeting with community leaders but has not coordinated regularly with the special operations lieutenant. Which contact frequency and purpose apply?",
     "choices": [
       "Only after a major incident.",
       "Weekly.",
@@ -9105,8 +9105,8 @@
       "Incorrect. PG 202-10, p.1 step 9: “Maintain daily contact with the special operations lieutenant to combine efforts for attention to areas of sensitive complaints and the needs of the residents.” This option does not accurately state the responsibility: “Monthly.”.",
       "Correct. PG 202-10, p.1 step 9: “Maintain daily contact with the special operations lieutenant to combine efforts for attention to areas of sensitive complaints and the needs of the residents.”"
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against PG 202-10, effective 02/02/26, R.O.15, in NYPD-hosted public manual.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-10, effective 02/02/26, R.O. 15. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -9114,8 +9114,8 @@
     "source": "PG 202-10 · effective 02/02/26 · R.O. 15 · p.1 step 10",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=16",
     "topic": "Community affairs",
-    "difficulty": "Medium",
-    "prompt": "Officer Ethan Rivera is visiting a school as the community affairs officer. With whom should he confer about delinquency and other youth-related problems?",
+    "difficulty": "Expert",
+    "prompt": "A school principal reports an emerging delinquency problem involving students from several schools. The Community Affairs Officer plans to visit but proposes speaking only with students and not school leadership. With whom should the officer confer about these youth-related problems?",
     "choices": [
       "Only the radio dispatcher.",
       "Only the patrol borough traffic safety coordinator.",
@@ -9130,8 +9130,8 @@
       "Incorrect. PG 202-10, p.1 step 10: “Visit schools, houses of worship, hospitals and similar public institutions frequently. Confer with principals, clergy, administrators, etc., on delinquency and other youth related problems.” This option does not accurately state the responsibility: “Only the precinct property clerk.”.",
       "Correct. PG 202-10, p.1 step 10: “Visit schools, houses of worship, hospitals and similar public institutions frequently. Confer with principals, clergy, administrators, etc., on delinquency and other youth related problems.”"
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against PG 202-10, effective 02/02/26, R.O.15, in NYPD-hosted public manual.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-10, effective 02/02/26, R.O. 15. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -9139,8 +9139,8 @@
     "source": "PG 202-10 · effective 02/02/26 · R.O. 15 · p.1 step 11",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=16",
     "topic": "Community affairs",
-    "difficulty": "Medium",
-    "prompt": "Officer Aiden Brooks learns of a demonstration that may result in large groups gathering on the street. Which responsibility applies to the community affairs officer?",
+    "difficulty": "Expert",
+    "prompt": "A large demonstration and an unusual community event are planned. The Community Affairs Officer learns of both but believes only the event organizer and patrol supervisor need to be informed. Which command and borough notifications are required?",
     "choices": [
       "Refer all such conditions to the vehicle maintenance unit.",
       "Wait until an arrest occurs before notifying anyone.",
@@ -9155,8 +9155,8 @@
       "Correct. PG 202-10, p.1 step 11: “Investigate incidents and conditions that may lead to intra/inter group community unrest. Respond to disorders, demonstrations, racial conflicts or other unusual conditions resulting in large groups on the street, as directed by the commanding officer or other ranking officer in charge.”",
       "Incorrect. PG 202-10, p.1 step 11: “Investigate incidents and conditions that may lead to intra/inter group community unrest. Respond to disorders, demonstrations, racial conflicts or other unusual conditions resulting in large groups on the street, as directed by the commanding officer or other ranking officer in charge.” This option does not accurately state the responsibility: “Limit involvement to traffic summonses.”."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against PG 202-10, effective 02/02/26, R.O.15, in NYPD-hosted public manual.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-10, effective 02/02/26, R.O. 15. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -9164,8 +9164,8 @@
     "source": "PG 202-10 · effective 02/02/26 · R.O. 15 · p.1 step 14",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=16",
     "topic": "Community affairs",
-    "difficulty": "Medium",
-    "prompt": "Officer Maya Singh is coordinating community outreach. Which officers should the community affairs officer maintain liaison with to ensure mutual cooperation and support?",
+    "difficulty": "Expert",
+    "prompt": "A Community Affairs Officer coordinates a community outreach initiative but does not maintain liaison with the crime prevention officer, quality-of-life team officers, or youth coordination officer. Which coordination responsibility remains?",
     "choices": [
       "Only the patrol borough traffic safety coordinator.",
       "Only the desk officer and property clerk.",
@@ -9180,8 +9180,8 @@
       "Incorrect. PG 202-10, p.1 step 14: “Maintain liaison with crime prevention officer, quality of life team officers, and youth coordination officer to ensure mutual cooperation and support.” This option does not accurately state the responsibility: “Only the radio dispatcher.”.",
       "Correct. PG 202-10, p.1 step 14: “Maintain liaison with crime prevention officer, quality of life team officers, and youth coordination officer to ensure mutual cooperation and support.”"
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against PG 202-10, effective 02/02/26, R.O.15, in NYPD-hosted public manual.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-10, effective 02/02/26, R.O. 15. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -9535,8 +9535,8 @@
     "source": "PG 202-09 · effective 05/27/21 · I.O. 37 · Additional Data",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=16",
     "topic": "Prisoner supervision",
-    "difficulty": "Medium",
-    "prompt": "You are the desk officer and learn that the arrest processing officer is alone with a prisoner while the arresting officer is absent. The processing officer needs to leave to complete another task. What must be arranged before the officer leaves?",
+    "difficulty": "Expert",
+    "prompt": "You are the desk officer and learn that the arrest processing officer is alone with a prisoner while the arresting officer is absent. The processing officer needs to leave to complete another task. The prisoner has not yet been relieved by another member. What must be arranged before the processing officer leaves?",
     "choices": [
       "Permission from the operations coordinator to leave the prisoner unattended.",
       "A locked cell door, even if no member remains with the prisoner.",
@@ -9551,8 +9551,8 @@
       "Incorrect. The note requires a member of the service, not a civilian employee.",
       "Correct. The PG 202-09 note requires appropriate relief before the processing officer leaves; a member of the service must be with the prisoner at all times."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Rewritten as desk-officer oversight scenario; verified against official NYPD PG 202-09 note, effective 05/27/21, I.O.37."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-09, effective 05/27/21, I.O. 37. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20238-09",
@@ -10255,8 +10255,8 @@
     "source": "PG 202-16 · current official public text · step 4",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Field intelligence officer",
-    "difficulty": "Medium",
-    "prompt": "You are the ranking patrol supervisor at an incident when the command field intelligence sergeant is absent and an FIO responds to assist. What should you expect the FIO to do?",
+    "difficulty": "Expert",
+    "prompt": "You are the ranking patrol supervisor at an incident when the command field intelligence sergeant is absent and an FIO responds to assist. The FIO begins gathering information but has not yet identified themselves to you or the investigator at the scene. What should you expect the FIO to do?",
     "choices": [
       "Report only to the operations coordinator and avoid contact with the investigator.",
       "Identify themselves to you and the investigator, assist in gathering information, and confer with the command FIO sergeant regularly.",
@@ -10271,8 +10271,8 @@
       "Incorrect. The FIO gathers intelligence and does not assume command of patrol operations.",
       "Incorrect. The FIO may respond to assist when the FIS is absent."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Reframed to test the Sergeant/patrol-supervisor or desk-officer notification interface with an FIO; other FIO-only duties remain held."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-16, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20216-04",
@@ -10399,8 +10399,8 @@
     "source": "PG 202-16 · current official public text · steps 16–17(a)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Field intelligence officer",
-    "difficulty": "Medium",
-    "prompt": "An FIO tells you that intelligence was forwarded to an investigative unit. What supervisory notification and follow-up should occur under PG 202-16?",
+    "difficulty": "Expert",
+    "prompt": "An FIO tells you that intelligence was forwarded to an investigative unit. The FIO has not updated you on the information received or documented the intelligence in ECMS. What supervisory notification and follow-up should occur?",
     "choices": [
       "The FIO forwards information directly to the press office without an ECMS entry.",
       "The FIO reports only to the operations coordinator and waits for the investigative unit to request more information.",
@@ -10415,16 +10415,16 @@
       "Incorrect. The command FIO sergeant must be notified and follow-up remains required.",
       "Correct. Steps 16–17 require the FIO to document intelligence forwarded to investigative/enforcement units in ECMS, report the forwarding to the command field intelligence sergeant, and follow up on actionable intelligence under that sergeant’s supervision."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Reframed to test the Sergeant’s notification/supervisory role; verified against official NYPD PG 202-16. Other FIO-only tasks remain held."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-16, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20216-10",
     "source": "PG 202-16 · current official public text · step 18",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Field intelligence officer",
-    "difficulty": "Medium",
-    "prompt": "You are the desk officer when an FIO advises that an urgent field operation is needed but the command FIO sergeant is absent. Which notifications must the FIO make to arrange supervision?",
+    "difficulty": "Expert",
+    "prompt": "You are the desk officer when an FIO advises that an urgent field operation is needed but the command FIO sergeant is absent. The FIO proposes acting independently because the operation is time-sensitive. Which notifications and supervision arrangements are required?",
     "choices": [
       "Notify the Intelligence Division and the desk officer.",
       "Notify only the operations coordinator.",
@@ -10439,8 +10439,8 @@
       "Incorrect. Notification is required before arranging the operation, not after completion.",
       "Incorrect. The borough court section supervisor is not involved in this intelligence operation."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Reframed to test the Sergeant/patrol-supervisor or desk-officer notification interface with an FIO; other FIO-only duties remain held."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-16, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20216-11",
@@ -10543,8 +10543,8 @@
     "source": "PG 202-16 · current official public text · step 27",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Field intelligence officer",
-    "difficulty": "Medium",
-    "prompt": "As the command field intelligence sergeant, which events must your FIOs report to you and the Intelligence Division?",
+    "difficulty": "Expert",
+    "prompt": "As the command field intelligence sergeant, you are reviewing an FIO's activity. The FIO has received intelligence from patrol, a community meeting, and an outside investigative unit. Which information must be reported to you and documented or shared with the Intelligence Division?",
     "choices": [
       "Only events that receive media coverage.",
       "Unusual incidents and significant occurrences.",
@@ -10559,8 +10559,8 @@
       "Incorrect. The requirement is not limited to confidential-informant matters.",
       "Incorrect. The trigger is broader than felony arrests."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Reframed to test the Sergeant’s notification/supervisory role; verified against official NYPD PG 202-16. Other FIO-only tasks remain held."
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-16, effective 10/24/25, R.O. 107. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20216-16",
@@ -10741,8 +10741,8 @@
     "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 step 1",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Telephone identification and required greeting",
-    "difficulty": "Hard",
-    "prompt": "A caller reaches the command and the switchboard operator answers, “Good afternoon,  precinct desk. This is Officer Jordan Miles. What can I do for you?” The operator has identified the command and surname, but has not stated a rank or title or used the prescribed closing phrase. Which assessment is most accurate?",
+    "difficulty": "Expert",
+    "prompt": "A caller reaches the command and the switchboard operator answers, “Good afternoon, precinct desk. This is Officer Jordan Miles. What can I do for you?” The operator has identified the command and surname, but has not stated a rank or title or used the prescribed closing phrase. Which assessment is most accurate?",
     "choices": [
       "The greeting is complete because the command and surname are sufficient.",
       "The operator must promptly and courteously state the command, rank or title, surname, and “May I help you?”",
@@ -10758,7 +10758,7 @@
       "Incorrect. Step 1 does not create an exception based on whether the caller reached the correct command."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, step 1.",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-14, effective 11/16/22, I.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -10766,8 +10766,8 @@
     "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 steps 2–4",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Service requests, important conditions and roll-call coordination",
-    "difficulty": "Hard",
-    "prompt": "A switchboard operator receives (1) a request for police service, (2) information about a condition requiring prompt command attention, and (3) notice that roll-call assignments may have changed. Which response best follows PG 202-14?",
+    "difficulty": "Expert",
+    "prompt": "A switchboard operator receives (1) a request for police service, (2) information about a condition requiring prompt command attention, and (3) notice that roll-call assignments may have changed. Which response best follows the operator's duties?",
     "choices": [
       "Process the service request, bring the important condition to the desk officer’s attention, and confer with the desk officer to ascertain roll-call assignment changes.",
       "Refer the service request to the desk officer without processing it, notify the patrol supervisor about the condition, and independently revise roll call.",
@@ -10783,7 +10783,7 @@
       "Incorrect. Step 3 is not limited to matters resulting in arrest, and step 4 calls for conferring with the desk officer rather than independently changing assignments."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, steps 2–4.",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-14, effective 11/16/22, I.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -10791,7 +10791,7 @@
     "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 step 5(a)–(d)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Required switchboard records",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "During a supervisory review, Sgt. Elena Ruiz finds that the switchboard operator maintains the Telephone Dispatch Log, Highway Condition Record and Outgoing Toll Calls record, but cannot produce the CPR System Roll Call printout. The operator argues that the other three records satisfy the procedure. Which conclusion is correct?",
     "choices": [
       "The operator is compliant because the CPR System Roll Call is maintained by the desk officer only.",
@@ -10808,7 +10808,7 @@
       "Incorrect. Step 5 does not condition maintenance of the CPR printout on a member's failure to signal."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, step 5(a)–(d).",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-14, effective 11/16/22, I.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -10816,8 +10816,8 @@
     "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 steps 6–8 and note",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Signal compliance, visitor interviews and staffing preference",
-    "difficulty": "Hard",
-    "prompt": "A command is deciding how to handle switchboard coverage. A member who is required to signal has not done so within a reasonable time; visitors are entering the command; and a civilian operator is available. Which statement correctly applies PG 202-14?",
+    "difficulty": "Expert",
+    "prompt": "A command is deciding how to handle switchboard coverage. A member who is required to signal has not done so within a reasonable time; visitors are entering the command; and a civilian operator is available. Which statement correctly applies the operator's duties and staffing rule?",
     "choices": [
       "The operator must notify the desk officer about the missed signal, interview visitors entering the command, and assign a civilian operator when feasible.",
       "The operator must notify the commanding officer after exactly 15 minutes, search all visitors, and use a civilian operator in every circumstance.",
@@ -10833,7 +10833,7 @@
       "Incorrect. The operator must notify the desk officer within the procedure's reasonable-time standard; visitor interviews are assigned to the switchboard operator."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, steps 6–8 and staffing note.",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-14, effective 11/16/22, I.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -10841,8 +10841,8 @@
     "source": "PG 202-17 · effective 11/16/22 · I.O. 112 · p.1 step 1(a)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Patrolwagon operator",
-    "difficulty": "Medium",
-    "prompt": "At the beginning of tour, from whom does the patrolwagon operator obtain the assignment and meal period?",
+    "difficulty": "Expert",
+    "prompt": "At the beginning of tour, a patrolwagon operator receives a vehicle and begins the pre-trip inspection. The operator intends to ask the desk officer for a meal period later when workload decreases. From whom must the operator obtain the assignment and meal period at the start of tour?",
     "choices": [
       "The desk officer’s civilian assistant.",
       "The borough court section clerk only.",
@@ -10857,8 +10857,8 @@
       "Correct. PG 202-17, p.1 step 1(a): “Obtain assignment and meal period from supervisor concerned at beginning of tour.”",
       "Incorrect. PG 202-17, p.1 step 1(a): “Obtain assignment and meal period from supervisor concerned at beginning of tour.” This option conflicts with the written procedure: “The radio dispatcher.”."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 11/16/22, I.O.112.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-17, effective 11/16/22, I.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -10866,8 +10866,8 @@
     "source": "PG 202-17 · effective 11/16/22 · I.O. 112 · p.1 step 4",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Patrolwagon operator",
-    "difficulty": "Medium",
-    "prompt": "What must the patrolwagon operator record regarding assignments?",
+    "difficulty": "Expert",
+    "prompt": "A patrolwagon operator transports prisoners to court and makes several stops, but records only the total time away from the command. The operator argues that the borough Court Section can reconstruct the route. What must the operator record?",
     "choices": [
       "Only the total mileage at the end of tour.",
       "Only the time arriving at court.",
@@ -10882,8 +10882,8 @@
       "Correct. PG 202-17, p.1 step 4: “Make entry of time leaving command on assignment, all stops made and time of return.”",
       "Incorrect. PG 202-17, p.1 step 4: “Make entry of time leaving command on assignment, all stops made and time of return.” This option conflicts with the written procedure: “Only the prisoner’s name.”."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 11/16/22, I.O.112.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-17, effective 11/16/22, I.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -10891,8 +10891,8 @@
     "source": "PG 202-17 · effective 11/16/22 · I.O. 112 · p.1 step 7",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Patrolwagon operator",
-    "difficulty": "Medium",
-    "prompt": "What must the patrolwagon operator check before and after loading prisoners?",
+    "difficulty": "Expert",
+    "prompt": "Before loading prisoners, the patrolwagon operator checks the rear doors but not the compartment doors. After delivery, the operator checks the compartment door only. Which inspection requirement has not been satisfied?",
     "choices": [
       "Only the vehicle’s exterior lights.",
       "The serviceability and security of the rear and compartment doors.",
@@ -10907,8 +10907,8 @@
       "Incorrect. PG 202-17, p.1 step 7: “Check rear and compartment doors for serviceability and security before and after loading prisoners.” This option conflicts with the written procedure: “Only the fuel gauge.”.",
       "Incorrect. PG 202-17, p.1 step 7: “Check rear and compartment doors for serviceability and security before and after loading prisoners.” This option conflicts with the written procedure: “Only the front passenger seatbelt.”."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 11/16/22, I.O.112.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-17, effective 11/16/22, I.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -10916,8 +10916,8 @@
     "source": "PG 202-17 · effective 11/16/22 · I.O. 112 · p.1 step 9(a)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Patrolwagon operator",
-    "difficulty": "Medium",
-    "prompt": "The patrolwagon operator arrives to pick up prisoners, but they are not ready within what time must the borough court section be notified?",
+    "difficulty": "Expert",
+    "prompt": "A patrolwagon operator arrives at a location to pick up prisoners. The prisoners are still being processed and are not ready for transport. At what point must the operator notify the borough Court Section?",
     "choices": [
       "Twenty minutes after arrival.",
       "Ten minutes after arrival.",
@@ -10932,8 +10932,8 @@
       "Incorrect. PG 202-17, p.1 step 9(a): “Notify borough court section concerned if prisoners are not ready to be transported within twenty minutes after arrival at location where prisoners are to be picked up.” This option conflicts with the written procedure: “Forty-five minutes after arrival.”.",
       "Incorrect. PG 202-17, p.1 step 9(a): “Notify borough court section concerned if prisoners are not ready to be transported within twenty minutes after arrival at location where prisoners are to be picked up.” This option conflicts with the written procedure: “Thirty minutes after arrival.”."
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 11/16/22, I.O.112.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-17, effective 11/16/22, I.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -10941,8 +10941,8 @@
     "source": "PG 202-17 · effective 11/16/22 · I.O. 112 · p.1 step 10",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Patrolwagon operator",
-    "difficulty": "Medium",
-    "prompt": "After delivering prisoners to court, Officer Samuel Ortiz searches the patrolwagon and discovers contraband. What must he do?",
+    "difficulty": "Expert",
+    "prompt": "After delivering prisoners to court, Officer Samuel Ortiz searches the patrolwagon and discovers contraband. The officer plans to return to the command and notify the desk officer. What immediate notification is required?",
     "choices": [
       "Wait until the end of tour to notify the desk officer.",
       "Place the item in the command property locker without notifying anyone.",
@@ -10957,8 +10957,8 @@
       "Incorrect. PG 202-17, p.1 step 10: “Search interior of patrolwagon for weapons or other contraband after delivering prisoners to court or other destination, and immediately notify ranking officer at the facility if contraband is discovered.” This option conflicts with the written procedure: “Leave the item in the vehicle for the next operator.”.",
       "Correct. PG 202-17, p.1 step 10: “Search interior of patrolwagon for weapons or other contraband after delivering prisoners to court or other destination, and immediately notify ranking officer at the facility if contraband is discovered.”"
     ],
-    "reviewStatus": "wording-reviewed",
-    "reviewNote": "Checked against NYPD-hosted public Patrol Guide, effective 11/16/22, I.O.112.",
+    "reviewStatus": "source-reviewed",
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-17, effective 11/16/22, I.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording"
   },
   {
@@ -17164,7 +17164,7 @@
     "source": "PG 202-03, Radio Motor Patrol Recorder · effective 05/27/21 · I.O. 27 · page 1, paras. 1-2",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Recorder responsibilities and vehicle safety",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "At the start of the tour, the RMP recorder notices a frayed seatbelt. The operator asks what the recorder must do. Later, the recorder is assigned to the front passenger seat while the RMP transports a prisoner in a vehicle without a fiberglass partition. Which statement is correct?",
     "choices": [
       "Inform the operator of the deficiency, record the finding in the recorder's digital Activity Log, ensure the deficiency is reported to the patrol supervisor, and recognize the stated front-seat exception for the prisoner transport.",
@@ -17181,14 +17181,14 @@
       "Incorrect. The recorder must inform the operator, and the front-seat rule is subject to the specific transport exception."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Compared against current publicly posted NYPD Patrol Guide Part 1, PG 202-03, effective 05/27/21, paragraphs 1-2 and note."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20203-s02",
     "source": "PG 202-03, Radio Motor Patrol Recorder · effective 05/27/21 · I.O. 27 · page 1, para. 3(a)-(c)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Transporting non-members and post-trip inspection",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "An RMP recorder transports a complainant to a hospital. The recorder notified the dispatcher when the complainant entered the vehicle but, upon arrival, immediately exits to assist medical personnel and forgets the remaining recorder duties. Which combination identifies the required actions upon arrival and after the trip?",
     "choices": [
       "Notify the desk officer of the exit time and ending mileage, then search the trunk before entering the hospital.",
@@ -17205,15 +17205,15 @@
       "Incorrect. The search is required immediately upon conclusion of the trip, and the dispatcher notification is due upon arrival, not deferred until end of tour."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Compared against current publicly posted NYPD Patrol Guide Part 1, PG 202-03, effective 05/27/21, paragraph 3(a)-(c)."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20203-s03",
     "source": "PG 202-03, Radio Motor Patrol Recorder · effective 05/27/21 · I.O. 27 · page 1, paras. 4-6",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Radio operation and call disposition",
-    "difficulty": "Hard",
-    "prompt": "The recorder receives a radio assignment, records the message in the digital Activity Log, and completes the assignment at the scene. The operator suggests leaving immediately and entering the disposition later. Which response is consistent with PG 202-03?",
+    "difficulty": "Expert",
+    "prompt": "The recorder receives a radio assignment, records the message in the digital Activity Log, and completes the assignment at the scene. The operator suggests leaving immediately and entering the disposition later. Which response is consistent with the recorder's responsibilities?",
     "choices": [
       "Leave the scene and transmit the disposition when back in the command, provided the Activity Log is complete.",
       "Transmit the disposition to the desk officer before leaving the scene; the radio dispatcher needs to be notified only if the assignment originated outside the command.",
@@ -17229,14 +17229,14 @@
       "Incorrect. The recorder transmits a disposition or interim disposition as applicable; the procedure does not assign final disposition transmission to the desk officer."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Compared against current publicly posted NYPD Patrol Guide Part 1, PG 202-03, effective 05/27/21, paragraphs 4-6."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20203-s04",
     "source": "PG 202-03, Radio Motor Patrol Recorder · effective 05/27/21 · I.O. 27 · page 1, para. 6(a)-(b)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Interim dispositions and desk officer notifications",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "An RMP recorder completes the first part of an assignment and must proceed to a second location in connection with the same assignment. Separately, the recorder completes an assignment originating from the command that is considered unusual and important. Which notification plan is correct?",
     "choices": [
       "Transmit the interim disposition only to the desk officer, and notify the patrol supervisor of the unusual assignment.",
@@ -17253,15 +17253,15 @@
       "Correct. It distinguishes the radio dispatcher interim-disposition requirement from the desk officer notification for command-originated or unusual important assignments."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Compared against current publicly posted NYPD Patrol Guide Part 1, PG 202-03, effective 05/27/21, paragraph 6(a)-(b)."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20203-s05",
     "source": "PG 202-03, Radio Motor Patrol Recorder · effective 05/27/21 · I.O. 27 · page 2, paras. 7-9",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Delays and radio failures",
-    "difficulty": "Medium",
-    "prompt": "An RMP recorder experiences an undue delay responding to a radio message. Later, the RMP radio becomes inoperative. Which notifications are required by PG 202-03?",
+    "difficulty": "Expert",
+    "prompt": "An RMP recorder experiences an undue delay responding to a radio message. Later, the RMP radio becomes inoperative. Which notifications are required?",
     "choices": [
       "Notify the radio dispatcher if undue delay is encountered, and notify the desk officer if the radio becomes inoperative.",
       "Notify the desk officer of the delay and the patrol supervisor of the inoperative radio.",
@@ -17277,14 +17277,14 @@
       "Incorrect. The required notifications are not deferred until the end of the tour."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Compared against current publicly posted NYPD Patrol Guide Part 1, PG 202-03, effective 05/27/21, paragraphs 7-9."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20203-s06",
     "source": "PG 202-03, Radio Motor Patrol Recorder · effective 05/27/21 · I.O. 27 · page 2, paras. 8-12",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Recorder duties and vehicle status",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "During a tour, the recorder and operator jointly take police action requiring reports. The RMP then needs minor repairs, and the recorder is asked to take an assignment that did not originate from the Communications Section. Which statement correctly describes the recorder's obligations?",
     "choices": [
       "Prepare reports independently of the operator; obtain desk officer permission for minor repairs; and notify the desk officer only if the assignment is a pickup.",
@@ -17301,14 +17301,14 @@
       "Incorrect. The permission recipient is the radio dispatcher, and both the location and nature of the outside assignment must be given."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Compared against current publicly posted NYPD Patrol Guide Part 1, PG 202-03, effective 05/27/21, paragraphs 8-12."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20203-s07",
     "source": "PG 202-03, Radio Motor Patrol Recorder · effective 05/27/21 · I.O. 27 · page 1, paras. 3-6",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Multiple recorder duties",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "Which of the following statements concerning an RMP recorder are CORRECT? I. The recorder operates the radio. II. The recorder records radio messages directed to the car in the digital Activity Log, including the time, location, and type of case. III. The recorder enters the disposition of each call and the time of completion. IV. The recorder may leave the scene before transmitting the disposition if the Activity Log has been updated.",
     "choices": [
       "I and II only.",
@@ -17325,15 +17325,15 @@
       "Incorrect. Statement IV is false because the disposition must be transmitted before leaving the scene."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Compared against current publicly posted NYPD Patrol Guide Part 1, PG 202-03, effective 05/27/21, paragraphs 4-6."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20203-s08",
     "source": "PG 202-03, Radio Motor Patrol Recorder · effective 05/27/21 · I.O. 27 · page 1, paras. 3-6",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Recorder accountability and trip documentation",
-    "difficulty": "Hard",
-    "prompt": "A recorder transports a witness, logs the radio assignment, and completes the trip. A supervisor later reviews the Activity Log and asks whether the record contains the required trip and call information. Which item below is NOT required by PG 202-03?",
+    "difficulty": "Expert",
+    "prompt": "A recorder transports a witness, logs the radio assignment, and completes the trip. A supervisor later reviews the Activity Log and asks whether the record contains the required trip and call information. Which item below is NOT required?",
     "choices": [
       "The identity of the person transported and the purpose of the trip.",
       "The beginning and ending locations of the trip and the results of the vehicle inspection.",
@@ -17349,15 +17349,15 @@
       "Correct. These two details are not identified as required entries by the cited PG 202-03 provisions."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Compared against current publicly posted NYPD Patrol Guide Part 1, PG 202-03, effective 05/27/21, paragraphs 3(c) and 5."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20204-s01",
     "source": "PG 202-04, Motor Scooter Operator · effective 09/10/21 · I.O. 81 · paras. 1-3",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Scooter operation and assignment restrictions",
-    "difficulty": "Hard",
-    "prompt": "Officer Jordan is assigned to a two-wheel Department scooter post. A supervisor asks Jordan to assist with a motor-vehicle pursuit on a nearby parkway. The officer argues that the scooter is capable of keeping pace with traffic. Which response is consistent with PG 202-04?",
+    "difficulty": "Expert",
+    "prompt": "Officer Jordan is assigned to a two-wheel Department scooter post. A supervisor asks Jordan to assist with a motor-vehicle pursuit on a nearby parkway. The officer argues that the scooter is capable of keeping pace with traffic. Which response is consistent with the operator's restrictions?",
     "choices": [
       "Do not use the scooter to pursue motor vehicles and do not assign the scooter operator to expressways or parkways; the headlight must remain on at all times.",
       "Proceed only if the portable radio dispatcher approves the pursuit and the scooter's headlight is on.",
@@ -17373,14 +17373,14 @@
       "Incorrect. Assignment, licensing and qualification are required, but they do not authorize prohibited pursuits or expressway/parkway assignments."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-04, effective 09/10/21, paragraphs 1-3."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-04, effective 09/10/21, I.O. 81. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20204-s02",
     "source": "PG 202-04, Motor Scooter Operator · effective 09/10/21 · I.O. 81 · paras. 4-6",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Post inspection and hazardous conditions",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "Officer Priya Shah arrives at a scooter post where a recent truck spill has left a slick surface. She checks only the immediate intersection, enters the Activity Log, and begins patrol. A nearby three-wheel scooter is operating in moderate rain. Which assessment is correct?",
     "choices": [
       "Shah complied because only the immediate intersection must be checked; the three-wheel scooter must stop in all rain.",
@@ -17397,14 +17397,14 @@
       "Incorrect. The procedure does not make desk-officer approval a substitute for reassignment, and the exception is not extended to all scooter types."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-04, effective 09/10/21, paragraphs 4-6."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-04, effective 09/10/21, I.O. 81. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20204-s03",
     "source": "PG 202-04, Motor Scooter Operator · effective 09/10/21 · I.O. 81 · para. 6",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Weather restrictions and three-wheel exception",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "A qualified scooter operator is assigned during a tour when the temperature is 30°F. The roadway is dry, but patches of ice remain from an earlier storm and high winds are interfering with control. The vehicle is a three-wheel scooter. May the officer perform scooter duty?",
     "choices": [
       "Yes. Three-wheel scooters are exempt from every weather restriction in paragraph 6.",
@@ -17421,15 +17421,15 @@
       "Incorrect. Three-wheel scooters are expressly excepted from the below-32°F restriction."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-04, effective 09/10/21, paragraph 6(a)-(d)."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-04, effective 09/10/21, I.O. 81. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20204-s04",
     "source": "PG 202-04, Motor Scooter Operator · effective 09/10/21 · I.O. 81 · para. 7",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Refresher training triggers",
-    "difficulty": "Hard",
-    "prompt": "Three officers are being considered for scooter assignments. Officer Lewis was involved in a scooter collision; Officer Patel has not operated a Department scooter for seven months; Officer Brooks has performed scooter duty for 13 months without attending a refresher course. Which officers must receive refresher training under PG 202-04?",
+    "difficulty": "Expert",
+    "prompt": "Three officers are being considered for scooter assignments. Officer Lewis was involved in a scooter collision; Officer Patel has not operated a Department scooter for seven months; Officer Brooks has performed scooter duty for 13 months without attending a refresher course. Which officers must receive refresher training?",
     "choices": [
       "Lewis and Patel only.",
       "Patel and Brooks only.",
@@ -17445,15 +17445,15 @@
       "Correct. Each officer meets a separate trigger listed in paragraph 7."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-04, effective 09/10/21, paragraph 7(a)-(c)."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-04, effective 09/10/21, I.O. 81. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20204-s05",
     "source": "PG 202-04, Motor Scooter Operator · effective 09/10/21 · I.O. 81 · paras. 8-10",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Inspection, qualification and radio monitoring",
-    "difficulty": "Medium",
-    "prompt": "A member is properly licensed and previously qualified as a Department Scooter Operator, but has not been assigned a scooter for the current tour. The member takes a scooter, checks its condition and begins monitoring the portable radio. Which requirement has not been satisfied?",
+    "difficulty": "Expert",
+    "prompt": "A member is properly licensed and previously qualified as a Department Scooter Operator, but has not been assigned a scooter for the current tour. The member takes a scooter, checks its condition, and begins monitoring the portable radio. Which requirement has not been satisfied?",
     "choices": [
       "The member may not operate because the procedure requires all three conditions: assignment, proper license, and designation as a qualified Department Scooter Operator.",
       "The member may operate because license and prior qualification are sufficient if the portable radio is monitored.",
@@ -17469,14 +17469,14 @@
       "Incorrect. The procedure requires the member to be assigned; it does not create a post-tour or retroactive assignment mechanism."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-04, effective 09/10/21, paragraphs 8-10."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-04, effective 09/10/21, I.O. 81. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20204-s06",
     "source": "PG 202-04, Motor Scooter Operator · effective 09/10/21 · I.O. 81 · paras. 11-12",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Protective equipment and three-wheel scooter exception",
-    "difficulty": "Medium",
+    "difficulty": "Expert",
     "prompt": "During hours of darkness, Officer Martinez operates a three-wheel Department scooter. The officer wears the required helmet but leaves the face shield raised and does not wear a reflective traffic safety vest. Which statement is correct?",
     "choices": [
       "Both choices are permitted because the face-shield and vest exceptions apply to three-wheel scooters.",
@@ -17493,14 +17493,14 @@
       "Incorrect. The vest requirement is based on hours of darkness, not command boundaries; the headlight does not eliminate it."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-04, effective 09/10/21, paragraphs 11-12."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-04, effective 09/10/21, I.O. 81. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20204-s07",
     "source": "PG 202-04, Motor Scooter Operator · effective 09/10/21 · I.O. 81 · paras. 13-15",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Traffic controls and radio runs",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "A scooter operator hears a radio run while approaching an intersection. The scooter is equipped with siren and roof lights. The officer activates the equipment, disregards a traffic control device, and responds without a specific direction from the radio dispatcher. Which statement best describes the violations?",
     "choices": [
       "Only the failure to use extreme caution at the intersection; the emergency equipment authorizes the other actions.",
@@ -17517,15 +17517,15 @@
       "Incorrect. Qualification does not waive these operational restrictions."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-04, effective 09/10/21, paragraphs 13-15."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-04, effective 09/10/21, I.O. 81. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20204-s08",
     "source": "PG 202-04, Motor Scooter Operator · effective 09/10/21 · I.O. 81 · paras. 4-9, 13-15",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Integrated scooter assignment decision",
-    "difficulty": "Hard",
-    "prompt": "A Sergeant is reviewing whether Officer Nia Williams may be deployed on a three-wheel scooter. Williams is assigned and properly licensed, but has not operated a Department scooter for seven months and is being considered for the assignment. The post has a hazardous construction spill, the roadway is dry, and the temperature is 29°F. Which supervisory decision best follows PG 202-04?",
+    "difficulty": "Expert",
+    "prompt": "A Sergeant is reviewing whether Officer Nia Williams may be deployed on a three-wheel scooter. Williams is assigned and properly licensed, but has not operated a Department scooter for seven months and is being considered for the assignment. The post has a hazardous construction spill, the roadway is dry, and the temperature is 29°F. Which supervisory decision best follows the procedure?",
     "choices": [
       "Authorize the assignment because three-wheel scooters may operate below 32°F and the roadway is currently dry.",
       "Authorize the assignment after Williams enters the road conditions in the Activity Log; refresher training is not required if the member was previously qualified.",
@@ -17541,7 +17541,7 @@
       "Correct. It applies the separate training and reassignment provisions while recognizing the narrow temperature exception."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against official NYPD Patrol Guide Part 1, PG 202-04, effective 09/10/21, paragraphs 4-9 and 15."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-04, effective 09/10/21, I.O. 81. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20205-s01",
@@ -18700,7 +18700,7 @@
     "source": "PG 202-03 · effective 05/27/21 · I.O. 27 · p.1 steps 1–2 and notes",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
     "topic": "Recorder seatbelt duties and riding position",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "Sgt. Morgan reviews an RMP recorder's actions after the recorder identifies a defective passenger seatbelt. The recorder tells the operator, records the defect in the digital Activity Log, and reports it to the patrol supervisor. Later, the recorder rides in the front seat while the RMP transports an emotionally disturbed person in a vehicle equipped with a fiberglass partition. Which assessment is correct?",
     "choices": [
       "The recorder completed the required defect notifications, but the front-seat exception applies only when the vehicle lacks a fiberglass partition.",
@@ -18717,15 +18717,15 @@
       "Incorrect. PG 202-03 does not direct the recorder to report directly to Fleet Services or to sit in the rear seat for every transport of an emotionally disturbed person."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Compared with the NYPD-hosted current public Patrol Guide Part 1, PG 202-03, effective 05/27/21, paragraphs 1–2 and associated notes."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20203-s10",
     "source": "PG 202-03 · effective 05/27/21 · I.O. 27 · p.1 step 2 and note",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
     "topic": "Safety-belt requirements and tactical exception",
-    "difficulty": "Hard",
-    "prompt": "During a routine patrol, an officer argues that the recorder may remove a safety belt whenever the recorder anticipates needing to exit the RMP quickly. The officer cites the tactical exception in PG 202-03. Which statement best describes the rule?",
+    "difficulty": "Expert",
+    "prompt": "During routine patrol, an officer argues that the recorder may remove a safety belt whenever the recorder anticipates needing to exit the RMP quickly. The officer cites the tactical exception. Which statement best describes the rule?",
     "choices": [
       "Safety belts are required, and may be removed only when the member is involved in what appears to be a dangerous tactical situation and wearing the belt may impair the member's ability to take police action.",
       "Safety belts are optional for the recorder whenever the RMP is responding to an emergency.",
@@ -18741,14 +18741,14 @@
       "Incorrect. The note applies to all individuals operating or riding in Department vehicles or authorized private vehicles, not just operators."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Compared with the NYPD-hosted current public Patrol Guide Part 1, PG 202-03, paragraph 2 and its safety-belt note."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20203-s11",
     "source": "PG 202-03 · effective 05/27/21 · I.O. 27 · p.1 steps 3(a)–(c)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
     "topic": "Transport notification, search and Activity Log sequence",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "Officer Nia Brooks transports a complainant to a hospital. At pickup, she notifies the dispatcher of the person's presence, entry time, gender, and beginning mileage. At the destination, the complainant exits. Which sequence completes the recorder's specific transport duties?",
     "choices": [
       "Notify the desk officer of the exit time, search the passenger area before the person exits, and enter only the destination in the Activity Log.",
@@ -18765,14 +18765,14 @@
       "Incorrect. The notification is required regardless of whether contraband is found, and the Activity Log requires more than the person's name and destination."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Compared with the NYPD-hosted current public Patrol Guide Part 1, PG 202-03, paragraph 3(a)–(c)."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20203-s12",
     "source": "PG 202-03 · effective 05/27/21 · I.O. 27 · p.1 steps 5–6",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
     "topic": "Activity Log entries and scene disposition timing",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "An RMP recorder completes a radio assignment and updates the digital Activity Log with the call's time, location, type, disposition, and completion time. The operator proposes leaving the scene and transmitting the disposition after clearing the next radio run. What should the recorder do?",
     "choices": [
       "Leave the scene because the Activity Log entry substitutes for a radio transmission.",
@@ -18789,14 +18789,14 @@
       "Correct. It states the correct recipient, timing, and the alternative disposition type when applicable."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Compared with the NYPD-hosted current public Patrol Guide Part 1, PG 202-03, paragraphs 5–6."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20203-s13",
     "source": "PG 202-03 · effective 05/27/21 · I.O. 27 · p.1 step 6(b); p.2 steps 7–10",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
     "topic": "Notification recipients and RMP out-of-service authorization",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "During one tour, an RMP recorder encounters an undue delay responding to a radio message, later discovers that the radio is inoperative, and then learns that the vehicle needs minor repairs. Which allocation of notifications and permission is correct?",
     "choices": [
       "Notify the desk officer of the delay, the radio dispatcher of the inoperative radio, and obtain desk officer permission for minor repairs.",
@@ -18813,14 +18813,14 @@
       "Incorrect. The desk officer is notified if the radio becomes inoperative, but the radio dispatcher grants permission for minor-repair out-of-service status."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Compared with the NYPD-hosted current public Patrol Guide Part 1, PG 202-03, paragraphs 7, 9–10; cross-checked the page 2 text."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20203-s14",
     "source": "PG 202-03 · effective 05/27/21 · I.O. 27 · p.1 steps 6(b), 11–12",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=48",
     "topic": "Outside assignments, unusual dispositions and vehicle keys",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "An RMP recorder receives a pickup assignment that did not originate from the Communications Section. Later, the car completes an unusual assignment originating from the command. During the same tour, the recorder is relieved briefly but remains assigned to the same vehicle. Which statement is correct?",
     "choices": [
       "Notify the radio dispatcher of the non-Communications pickup assignment and give its location and nature; notify the desk officer of the disposition of the unusual command-originated assignment; and carry the duplicate vehicle keys throughout the tour.",
@@ -18837,14 +18837,14 @@
       "Incorrect. The procedure specifies the radio dispatcher and desk officer for these separate notifications and does not limit duplicate keys to transports."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Compared with the NYPD-hosted current public Patrol Guide Part 1, PG 202-03, paragraphs 6(b), 11–12."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20203-s15",
     "source": "PG 202-03 · effective 05/27/21 · I.O. 27 · p.1 steps 3(c), 5(a), 8",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
     "topic": "Distinguishing trip records, call records and joint reports",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "Sgt. Patel reviews an RMP recorder's paperwork after a tour involving a transported witness, several radio assignments, and joint police action with the operator. Which set of responsibilities is correctly assigned to the recorder?",
     "choices": [
       "Record only the witness's identity and destination; the operator enters all call dispositions and prepares every report independently.",
@@ -18861,7 +18861,7 @@
       "Incorrect. The procedure does not limit report preparation to arrests or assign all trip and radio Activity Log entries to the desk officer."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Compared with the NYPD-hosted current public Patrol Guide Part 1, PG 202-03, paragraphs 3(c), 5(a), and 8."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20203-s16",
@@ -18885,15 +18885,15 @@
       "Incorrect. Statement IV is incorrect because the radio dispatcher grants permission for minor-repair out-of-service status."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Compared with the NYPD-hosted current public Patrol Guide Part 1, PG 202-03, paragraphs 1(a) and note, 6, 9–10."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-03, effective 05/27/21, I.O. 27. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20214-05",
     "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 step 4",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=22",
     "topic": "Roll-call assignment changes and authority",
-    "difficulty": "Hard",
-    "prompt": "Officer Marcus Lee tells the telephone switchboard operator that two members have exchanged assignments and asks the operator to update the roll-call information immediately. The desk officer is temporarily occupied. What is the operator's proper course under PG 202-14?",
+    "difficulty": "Expert",
+    "prompt": "Officer Marcus Lee tells the telephone switchboard operator that two members have exchanged assignments and asks the operator to update the roll-call information immediately. The desk officer is temporarily occupied. What is the operator's proper course?",
     "choices": [
       "Make the change based on the members' representation and notify the desk officer afterward.",
       "Refuse to process any other telephone calls until the desk officer personally enters the change.",
@@ -18909,15 +18909,15 @@
       "Incorrect. Step 4 identifies the desk officer as the person with whom the operator confers; it does not require routing the matter to the CO."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, step 4."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-14, effective 11/16/22, I.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20214-06",
     "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 step 5(b)–(d)",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=22",
     "topic": "Distinguishing switchboard record types",
-    "difficulty": "Hard",
-    "prompt": "Which assignment correctly matches each record to the switchboard operator's maintenance responsibility under PG 202-14?",
+    "difficulty": "Expert",
+    "prompt": "The desk officer audits switchboard records after a busy tour. The operator maintained the CPR System Roll Call and Telephone Dispatch Log, but omitted the Highway Condition Record and Outgoing Toll Calls. Which records must the operator maintain?",
     "choices": [
       "Telephone Dispatch Log—PD112-143; Highway Condition Record—PD311-151 with related notifications; Outgoing Toll Calls—PD112-142.",
       "Telephone Dispatch Log—PD112-142; Highway Condition Record—PD112-143; Outgoing Toll Calls—PD311-151.",
@@ -18933,14 +18933,14 @@
       "Incorrect. The Telephone Dispatch Log is correct, but PD311-151 belongs to the Highway Condition Record and PD112-142 belongs to Outgoing Toll Calls."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, step 5(b)–(d)."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-14, effective 11/16/22, I.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20214-07",
     "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 step 6",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=22",
     "topic": "Failure to signal and reasonable-time notification",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "A member assigned to signal the command does not comply. The switchboard operator has no specific time interval in the procedure and is unsure whether the member's delay has become unreasonable. Which action is expressly required once the member has failed to signal within a reasonable time?",
     "choices": [
       "Notify the commanding officer and Patrol Borough command simultaneously.",
@@ -18957,14 +18957,14 @@
       "Incorrect. Step 6 requires notifying the desk officer; it does not make a separate dispatch/search action a prerequisite."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, step 6."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-14, effective 11/16/22, I.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20214-08",
     "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 steps 2–3",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=22",
     "topic": "Processing service requests and escalation",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "A caller requests police service and, during the same call, reports a separate condition that may require command attention. The operator records the service request but decides not to mention the separate condition because the call has already been processed. Which assessment is correct?",
     "choices": [
       "The operator has completed the procedure because processing a request for service replaces any separate notification.",
@@ -18981,7 +18981,7 @@
       "Incorrect. Step 3 requires bringing the matter to the desk officer's attention; it does not authorize deferral until the end of the tour."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, steps 2–3."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-14, effective 11/16/22, I.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20214-09",
@@ -19005,7 +19005,7 @@
       "Correct. Each of the four listed records and the related Highway Condition Record notifications is included in step 5."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, step 5(a)–(d)."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-14, effective 11/16/22, I.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20214-10",
@@ -19013,7 +19013,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=22",
     "topic": "Integrated switchboard duties",
     "difficulty": "Expert",
-    "prompt": "Which member of service is responsible for promptly answering command telephone calls with the prescribed identification, processing requests for service, bringing important conditions to the desk officer, maintaining the listed switchboard records, notifying the desk officer of a member's failure to signal within a reasonable time, maintaining the Frequent Telephone Inquiries copy, and interviewing visitors entering the command?",
+    "prompt": "A supervisor is reviewing the full range of switchboard operator duties, including telephone etiquette, service requests, command notifications, roll-call changes, records, signal failures, reference material, and visitors. Which member is responsible for performing this complete set of duties?",
     "choices": [
       "Desk officer.",
       "Telephone switchboard operator.",
@@ -19029,7 +19029,7 @@
       "Incorrect. The command clerk is not assigned these telephone, recordkeeping, signal-notification, and visitor-interview responsibilities by PG 202-14."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, steps 1–8 and note."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-14, effective 11/16/22, I.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20214-11",
@@ -19053,15 +19053,15 @@
       "Incorrect. It assigns roll-call changes to the wrong person, delays the signal notification, and transfers the visitor interview duty to the command clerk."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, I.O. 112, steps 3–4, 6, and 8."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-14, effective 11/16/22, I.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20214-12",
     "source": "PG 202-14 · effective 11/16/22 · I.O. 112 · p.1 note",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=22",
     "topic": "Civilian switchboard staffing qualification",
-    "difficulty": "Hard",
-    "prompt": "A command has a civilian member available to perform telephone switchboard duties. A supervisor states that PG 202-14 requires a civilian operator without exception, regardless of feasibility or command circumstances. Which interpretation is correct?",
+    "difficulty": "Expert",
+    "prompt": "A command has a civilian member available to perform telephone switchboard duties. A supervisor states that the procedure requires a civilian operator without exception, regardless of feasibility or command circumstances. Which interpretation is correct?",
     "choices": [
       "The procedure establishes an absolute requirement that only a civilian may serve as operator.",
       "The procedure requires a uniformed member to serve as operator whenever a civilian is available.",
@@ -19077,7 +19077,7 @@
       "Correct. It preserves the exact qualification in the staffing note without turning it into an unconditional requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 202-14, effective 11/16/22, staffing note."
+    "reviewNote": "Scenario revised for multi-step application and checked against PG 202-14, effective 11/16/22, I.O. 112. Independent machine-extracted convenience text; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20803-05",
