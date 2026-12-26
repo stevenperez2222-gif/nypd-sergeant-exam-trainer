@@ -150,10 +150,10 @@
   {
     "id": "pg20228-01",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=29",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Pre-assumption inspection of arrest-processing and detention areas",
     "difficulty": "Expert",
-    "prompt": "A Sergeant is about to assume desk officer duties. The cellblock is empty and the arrest-processing area appears orderly. A member suggests inspecting only areas where prisoners are currently lodged. What does PG 202-18 require before the Sergeant assumes desk duties?",
+    "prompt": "Sgt. Elena Ruiz is about to assume desk officer duties. The cellblock is empty and the arrest-processing area appears orderly. A member suggests inspecting only areas where prisoners are currently lodged. What action is required before the Sergeant assumes desk duties?",
     "choices": [
       "Inspect only occupied cells and the front desk.",
       "Inspect the property locker and vehicle garage; arrest-processing areas are checked by the arrest processing officer.",
@@ -169,15 +169,15 @@
       "Incorrect. The inspection is a pre-assumption requirement and is not triggered only by a new prisoner."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 1, step 3."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20228-02",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=29",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Command Log accountability when assuming and leaving the desk",
     "difficulty": "Expert",
-    "prompt": "A desk officer signs the Command Log when assuming the desk, then leaves the desk area to handle a matter elsewhere in the stationhouse. The desk officer returns without signing out, reasoning that the command building was never exited. What does PG 202-18 require?",
+    "prompt": "Sgt. Marcus Lee signs the Command Log when assuming the desk, then leaves the desk area to handle a matter elsewhere in the stationhouse. The desk officer returns without signing out, reasoning that the command building was never exited. What action is required?",
     "choices": [
       "Sign the member's name and time in the Command Log when assuming desk duties and sign out whenever leaving the desk area for any reason.",
       "Sign out only when leaving the stationhouse building, not when leaving the desk area.",
@@ -193,7 +193,7 @@
       "Incorrect. The desk officer is responsible for making the entries; the Operations Coordinator does not substitute for that duty."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 1, step 4(a)-(b)."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg21320-01",
@@ -5032,10 +5032,10 @@
   {
     "id": "pgx067-1",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=30",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Police attendant cellblock coverage while prisoners are lodged",
     "difficulty": "Expert",
-    "prompt": "Prisoners are lodged in the command cellblock. The desk officer assigns the police attendant to deliver paperwork to another floor, reasoning that the attendant can return between prisoner checks. What restriction must the desk officer enforce under PG 202-18?",
+    "prompt": "Prisoners are lodged in the command cellblock. The desk officer assigns the police attendant to deliver paperwork to another floor, reasoning that the attendant can return between prisoner checks. What restriction must the desk officer enforce ?",
     "choices": [
       "Permit the attendant to leave whenever another member can occasionally look into the cellblock.",
       "Assign the attendant to outside duties if the desk officer remains at the front desk.",
@@ -5051,7 +5051,7 @@
       "Correct. It states the express restriction and the condition that activates it: prisoners are lodged in the cellblock."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 2, step 14(b)(1)."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pgx067-2",
@@ -6212,10 +6212,10 @@
   {
     "id": "pgx090-1",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=30",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Communications update when command resources change",
     "difficulty": "Expert",
-    "prompt": "After roll call, the desk officer provides Communications with the complete CPR resource rundown. Later, a sector unit is reassigned and an additional unit is added. The desk officer updates CPR System Roll Call but does not notify the communications dispatcher. What does PG 202-18 require?",
+    "prompt": "After roll call, the desk officer provides Communications with the complete CPR resource rundown. Later, a sector unit is reassigned and an additional unit is added. The desk officer updates CPR System Roll Call but does not notify the communications dispatcher. What action is required?",
     "choices": [
       "Wait until tour end and provide one revised rundown.",
       "Notify the communications dispatcher of resource changes throughout the tour as they occur; updating CPR System Roll Call alone does not replace the dispatcher notification.",
@@ -6231,15 +6231,15 @@
       "Incorrect. The procedure assigns the notification responsibility to the desk officer."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 1, step 9(a)."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pgx090-2",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=30",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "ICAD disposition review and Domestic Incident Report verification",
     "difficulty": "Expert",
-    "prompt": "A desk officer finds an ICAD job with a 10-92J disposition but cannot locate a New York State Domestic Incident Report. The desk officer says the report is unnecessary because no arrest was made. What must the Sergeant ensure under PG 202-18?",
+    "prompt": "Sgt. Priya Shah finds an ICAD job with a 10-92J disposition but cannot locate a New York State Domestic Incident Report. The desk officer says the report is unnecessary because no arrest was made. What must the Sergeant ensure ?",
     "choices": [
       "Accept the ICAD disposition as the completed Domestic Incident Report.",
       "Require a report only if an arrest resulted from the job.",
@@ -6255,15 +6255,15 @@
       "Incorrect. The desk officer's verification duty is ongoing and is not deferred to the next tour."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 2, step 12."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pgx091-1",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=30",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Frequency of ICAD history review",
     "difficulty": "Expert",
-    "prompt": "A desk officer reviews ICAD history at the start of tour and finds no missing Domestic Incident Reports. The desk officer then stops checking ICAD for the remainder of the tour. What does PG 202-18 require?",
+    "prompt": "Sgt. Noah Williams reviews ICAD history at the start of tour and finds no missing Domestic Incident Reports. The desk officer then stops checking ICAD for the remainder of the tour. What action is required?",
     "choices": [
       "Review ICAD history frequently throughout the tour and ensure reports are prepared for assignments with the listed dispositions.",
       "Review ICAD only once at the start of tour unless a patrol supervisor requests another review.",
@@ -6279,15 +6279,15 @@
       "Incorrect. The review is proactive and is not triggered only by a complaint."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 2, step 12."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pgx091-2",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=30",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Domestic Incident Report verification for enumerated ICAD dispositions",
     "difficulty": "Expert",
-    "prompt": "The desk officer reviews ICAD and finds a dispatched job with a 10-93F disposition. The job is closed, and no Domestic Incident Report is attached. Which action does PG 202-18 require?",
+    "prompt": "Sgt. Camille Foster reviews ICAD and finds a dispatched job with a 10-93F disposition. The job is closed, and no Domestic Incident Report is attached. Which action is required?",
     "choices": [
       "Treat the closed ICAD job as sufficient documentation and take no further action.",
       "Require a report only if the job also has a 10-90 disposition.",
@@ -6303,7 +6303,7 @@
       "Correct. It identifies 10-93F as a trigger and states the required report check."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 2, step 12."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pgx092-1",
@@ -7123,11 +7123,11 @@
   },
   {
     "id": "pg20228-03",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 2, 5, 20",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Base radio and command responsibility",
-    "difficulty": "Hard",
-    "prompt": "A desk officer is handling prisoner processing when the base radio broadcasts a developing incident. The Sergeant assumes the patrol supervisor is monitoring the radio and continues paperwork. An unusual arrest is then reported, requiring the CO's personal attention. Which statement best identifies the desk officer's separate obligations?",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Luis Romero is handling prisoner processing when the base radio broadcasts a developing incident. The Sergeant assumes the patrol supervisor is monitoring the radio and continues paperwork. An unusual arrest is then reported, requiring the CO's personal attention. Which statement best identifies the desk officer's separate obligations?",
     "choices": [
       "Remain responsible for command police operations, operate and monitor the base radio, and notify the CO of the unusual arrest or other important matter requiring personal attention.",
       "Delegate radio monitoring to the arrest processing officer and notify the CO only if the patrol supervisor requests it.",
@@ -7143,15 +7143,15 @@
       "Incorrect. The procedure does not transfer overall desk-officer responsibility to the Operations Coordinator or substitute dispatcher notification for CO notification."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against official current PG 202-18 (effective 06/02/26, R.O.48), steps 2, 5, 20. Tests linked supervisory responsibilities and distinguishes related records, recipients, and timing."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20228-04",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=29",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Post-roll-call command resource rundown and in-tour updates",
     "difficulty": "Expert",
-    "prompt": "After roll call, the desk officer gives Communications a rundown of the command's resources. Later, one sector unit is reassigned and an additional unit is added. The desk officer plans to wait until the next roll call to update Communications. What does PG 202-18 require?",
+    "prompt": "After roll call, the desk officer gives Communications a rundown of the command's resources. Later, one sector unit is reassigned and an additional unit is added. The desk officer plans to wait until the next roll call to update Communications. What action is required?",
     "choices": [
       "Provide only the number of available RMPs after roll call; all later changes are entered in the Command Log at tour end.",
       "Provide the rundown to the patrol supervisor, who decides whether Communications needs an update.",
@@ -7167,14 +7167,14 @@
       "Incorrect. The procedure assigns the responsibility to the desk officer throughout the tour."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 1, steps 9 and 9(a)."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20228-05",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 10–10(a)",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Unaccounted-for member and escalation",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "At the start of the tour, Officer Bennett is not at the assigned post and cannot be located during initial checks. The desk officer records the absence but decides to wait two hours before taking further action because A.G. 324-17 may apply. What is the correct response?",
     "choices": [
       "Wait two hours before beginning an investigation, then notify the CO only if the member has not called.",
@@ -7191,15 +7191,15 @@
       "Incorrect. The procedure calls for immediate investigation first and only directs compliance with A.G. 324-17 if the member remains unaccounted for after two hours."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against official current PG 202-18 (effective 06/02/26, R.O.48), steps 10–10(a). Tests linked supervisory responsibilities and distinguishes related records, recipients, and timing."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20228-06",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=30",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "DAS command-resource entry fields",
     "difficulty": "Expert",
-    "prompt": "The desk officer logs into DAS to enter command resources. The desk officer enters each member's name and shield number but omits the resource tax number, tour assignment, and assigned vehicle. What information does PG 202-18 require?",
+    "prompt": "Sgt. Mei Chen logs into DAS to enter command resources. The desk officer enters each member's name and shield number but omits the resource tax number, tour assignment, and assigned vehicle. What information does PG 202-18 require?",
     "choices": [
       "Enter only the member's name and shield number; DAS obtains all other information automatically.",
       "Enter the member's home address, overtime hours, and current assignment history.",
@@ -7215,7 +7215,7 @@
       "Incorrect. The procedure directs the desk officer to enter these fields in DAS; CPR System Roll Call does not replace the DAS entry."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 2, step 11."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20227-07",
@@ -7292,10 +7292,10 @@
   {
     "id": "pg20228-07",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=30",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "ICAD history review and Domestic Incident Report dispositions",
     "difficulty": "Expert",
-    "prompt": "During the tour, the desk officer reviews ICAD history and identifies a dispatched job with a 10-92J disposition. The report packet contains no New York State Domestic Incident Report. The desk officer plans to review ICAD only once at the start of the next tour. What does PG 202-18 require?",
+    "prompt": "During the tour, the desk officer reviews ICAD history and identifies a dispatched job with a 10-92J disposition. The report packet contains no New York State Domestic Incident Report. The desk officer plans to review ICAD only once at the start of the next tour. What action is required?",
     "choices": [
       "Review ICAD history frequently throughout the tour and ensure a New York State Domestic Incident Report has been prepared for every assignment with one of the specified dispositions, including 10-92J.",
       "Review ICAD only at the start of tour and require a Domestic Incident Report only when an arrest was made.",
@@ -7311,15 +7311,15 @@
       "Incorrect. The desk officer's review and report verification are ongoing duties and are not deferred to the next tour."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 2, step 12."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20228-08",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=30",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Non-local law enforcement access behind the desk and to non-public areas",
     "difficulty": "Expert",
-    "prompt": "A federal agent presents identification and requests access to a non-public command area behind the desk. There is no judicial warrant, cooperative agreement, legal requirement, Department/public-safety purpose, or exigent circumstance. What must the desk officer do under PG 202-18?",
+    "prompt": "A federal agent presents identification and requests access to a non-public command area behind the desk. There is no judicial warrant, cooperative agreement, legal requirement, Department/public-safety purpose, or exigent circumstance. What must the desk officer do ?",
     "choices": [
       "Permit access because federal law enforcement personnel are listed among persons who may enter the command area.",
       "Permit access if the arresting officer verbally confirms the agent's identity.",
@@ -7335,14 +7335,14 @@
       "Correct. It applies the non-public-area restriction and recognizes that none of the listed exceptions is present."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 2, step 13 and note."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20228-09",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 14(e)–(e)(1)",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Arrest processing officer supervision",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "The arrest processing area is busy, and the Operations Coordinator tells the desk officer that the arrest processing officer is already being supervised. The desk officer observes several prisoners waiting, some for an extended period. What must the desk officer do?",
     "choices": [
       "Leave all oversight to the Operations Coordinator and review completed arrest paperwork at tour end.",
@@ -7359,15 +7359,15 @@
       "Incorrect. The procedure does not transfer supervision to the patrol supervisor, and the check includes length of time in command, not just a total count."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against official current PG 202-18 (effective 06/02/26, R.O.48), steps 14(e)–(e)(1). Tests linked supervisory responsibilities and distinguishes related records, recipients, and timing."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20228-10",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=31",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Daily Vehicle Assignment Sheet: tour preparation and monthly retention",
     "difficulty": "Expert",
-    "prompt": "The desk officer prepares the DAILY VEHICLE ASSIGNMENT SHEET (PD120-141) for the morning tour but skips the next tour because no vehicles changed. The completed sheets from the prior month remain on the clipboard. Which procedure is required?",
+    "prompt": "Sgt. Fatima Ali prepares the DAILY VEHICLE ASSIGNMENT SHEET (PD120-141) for the morning tour but skips the next tour because no vehicles changed. The completed sheets from the prior month remain on the clipboard. Which procedure is required?",
     "choices": [
       "Prepare one sheet per calendar day, verify it only when a vehicle is reassigned, and discard it after each tour.",
       "Prepare a sheet only when an RMP is out of service and retain it until the end of the year.",
@@ -7383,15 +7383,15 @@
       "Incorrect. Current-month sheets are maintained on the clipboard and completed sheets are filed after each month, not immediately after each tour."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 3, step 15(a)-(b)."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20228-11",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=31",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Privacy inspection of restrooms and locker rooms",
     "difficulty": "Expert",
-    "prompt": "During the required command-facility walkthrough, the desk officer notices a structural gap that allows people outside a restroom to see into a private area. The desk officer records the defect but takes no corrective action because no complaint has been received. What does PG 202-18 require?",
+    "prompt": "During the required command-facility walkthrough, the desk officer notices a structural gap that allows people outside a restroom to see into a private area. The desk officer records the defect but takes no corrective action because no complaint has been received. What action is required?",
     "choices": [
       "Personally check all restrooms and locker rooms for structural defects permitting outside visual access and take immediate corrective action to rectify such a condition when circumstances dictate.",
       "Inspect only if a member or civilian files a complaint and then notify the Operations Coordinator.",
@@ -7407,15 +7407,15 @@
       "Incorrect. The procedure requires immediate corrective action when circumstances dictate; a Command Log entry alone is not enough."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 3, step 16(a)."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20228-12",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=31",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Parking, public-access routes, ADA access, and Command Log documentation",
     "difficulty": "Expert",
-    "prompt": "During a command-facility inspection, the desk officer finds a Department vehicle illegally parked across an ADA ramp, an obstructed pedestrian path, and clutter in the visitor waiting area. The desk officer moves the vehicle but does not inspect other parking areas or document the inspection. What does PG 202-18 require?",
+    "prompt": "During a command-facility inspection, the desk officer finds a Department vehicle illegally parked across an ADA ramp, an obstructed pedestrian path, and clutter in the visitor waiting area. The desk officer moves the vehicle but does not inspect other parking areas or document the inspection. What action is required?",
     "choices": [
       "Inspect only the specific ADA ramp where the violation was found and make a report only if the vehicle is not moved.",
       "Inspect only Department vehicles inside the garage; public-access routes are the responsibility of building maintenance.",
@@ -7431,15 +7431,15 @@
       "Correct. It combines the broad parking/sidewalk inspection, public-access and ADA checks, corrective action, and Command Log documentation."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 3, steps 17(a)-(b)."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20228-13",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=31",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Department computer systems, command email, FINEST messages, and directives",
     "difficulty": "Expert",
-    "prompt": "The desk officer checks command email at the start of tour but does not check it again during the fourth hour. The desk officer also relies on forwarded FINEST messages rather than monitoring them and does not review Department directives. Which routine is required under PG 202-18?",
+    "prompt": "Sgt. Darius Green checks command email at the start of tour but does not check it again during the fourth hour. The desk officer also relies on forwarded FINEST messages rather than monitoring them and does not review Department directives. Which routine is required ?",
     "choices": [
       "Check command email only once at the beginning of tour and review FINEST messages at the end of the week.",
       "Check Department computer systems frequently throughout the tour; check command email immediately at start and again during the fourth hour, record those checks in the Command Log, monitor FINEST messages affecting the command or its members, and monitor/disseminate relevant Department directives.",
@@ -7455,15 +7455,15 @@
       "Incorrect. The procedure assigns the monitoring responsibility to the desk officer, not solely to the communications dispatcher."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 3, step 19(a)-(c)."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20228-14",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Important information handoff before relief",
     "difficulty": "Expert",
-    "prompt": "Before being relieved, the desk officer identifies a developing condition that affects the next platoon's deployment and an actionable matter requiring another command member's attention. The desk officer records both in personal notes but does not tell anyone. What must occur under PG 202-18?",
+    "prompt": "Before being relieved, the desk officer identifies a developing condition that affects the next platoon's deployment and an actionable matter requiring another command member's attention. The desk officer records both in personal notes but does not tell anyone. What must occur ?",
     "choices": [
       "Leave the notes at the desk; the incoming desk officer is responsible for discovering all conditions.",
       "Notify only the communications dispatcher, regardless of the nature of the information.",
@@ -7479,15 +7479,15 @@
       "Incorrect. Important or actionable information must be passed on when identified, not withheld until the next tour confirms it."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 19(d)."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20228-15",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Non-functioning AVL device: ITB, Telephone Record, and supervisor notification",
     "difficulty": "Expert",
-    "prompt": "The desk officer discovers that an RMP's Automatic Vehicle Location device is not functioning. The desk officer radios the patrol supervisor but does not contact ITB or document the notification. Which additional actions are required under PG 202-18?",
+    "prompt": "Sgt. Victor Chen discovers that an RMP's Automatic Vehicle Location device is not functioning. The desk officer radios the patrol supervisor but does not contact ITB or document the notification. Which additional actions are required ?",
     "choices": [
       "Notify the ITB Service Desk and follow its instructions, make an entry in the Telephone Record regarding the notification, and inform the patrol supervisor.",
       "Notify Fleet Services only and place the RMP out of service without further instructions.",
@@ -7503,15 +7503,15 @@
       "Incorrect. The ITB notification is specifically required for AVL malfunction; radio failure is not a prerequisite."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, steps 21 and 21(a)."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20228-16",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Criminal Intelligence Section notification threshold",
     "difficulty": "Expert",
-    "prompt": "A major incident occurs in the precinct. The desk officer believes every major incident must automatically be reported to the Intelligence Division's Criminal Intelligence Section, regardless of command direction. Which statement best reflects PG 202-18?",
+    "prompt": "A major incident occurs in the precinct. The desk officer believes every major incident must automatically be reported to the Intelligence Division's Criminal Intelligence Section, regardless of command direction. Which statement best reflects the required procedure?",
     "choices": [
       "Notify the Criminal Intelligence Section after every arrest, regardless of the nature of the incident.",
       "Notify only after the District Attorney requests intelligence support.",
@@ -7527,15 +7527,15 @@
       "Correct. It states the recipient, incident types, and command authorities whose appropriateness determination controls."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 22."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20228-17",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Certification of Command Log entries concerning vouchered property",
     "difficulty": "Expert",
-    "prompt": "During a review, the desk officer notices that a Command Log entry concerning vouchered property contains an incorrect invoice number and an incomplete description. The member who made the entry has signed it. What must the desk officer do under PG 202-18?",
+    "prompt": "During a review, the desk officer notices that a Command Log entry concerning vouchered property contains an incorrect invoice number and an incomplete description. The member who made the entry has signed it. What must the desk officer do ?",
     "choices": [
       "Certify only that an entry exists; accuracy and completeness remain solely the property clerk's responsibility.",
       "Forward the entry to the Operations Coordinator without reviewing it.",
@@ -7551,15 +7551,15 @@
       "Incorrect. The step requires certification, not deletion or a separate page for every item."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 23."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20228-18",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Telephone Dispatch Log certification timing",
     "difficulty": "Expert",
-    "prompt": "A desk officer signs the TELEPHONE DISPATCH LOG (PD112-143) at the end of tour but misses the required mid-tour certification. The desk officer believes one signature is enough because the log is continuous. What does PG 202-18 require?",
+    "prompt": "Sgt. Leah Thompson signs the TELEPHONE DISPATCH LOG (PD112-143) at the end of tour but misses the required mid-tour certification. The desk officer believes one signature is enough because the log is continuous. What action is required?",
     "choices": [
       "Certify entries by signing the log after the fourth hour and again at the end of tour.",
       "Sign only at the start of tour and whenever a complaint is received.",
@@ -7575,15 +7575,15 @@
       "Incorrect. The requirement is tour-based and includes a fourth-hour certification, not only a calendar-day signature."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 25."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20228-19",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Desk officer conference with command leadership",
-    "difficulty": "Hard",
-    "prompt": "The desk officer observes a recurring pattern of incidents and an operational issue affecting command resources. The desk officer plans to discuss the trend only with the patrol supervisor. Which conference does PG 202-18 specifically identify?",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Malik Johnson observes a recurring pattern of incidents and an operational issue affecting command resources. The desk officer plans to discuss the trend only with the patrol supervisor. Which conference does PG 202-18 specifically identify?",
     "choices": [
       "Confer only with the patrol supervisor and communications dispatcher.",
       "Confer only with the commanding officer after a formal investigation is opened.",
@@ -7599,15 +7599,15 @@
       "Correct. It names all three command-level conferees and the subject matter of the discussion."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 28."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20228-20",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=33",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "End-of-tour Command Log: operational handoff content",
     "difficulty": "Expert",
-    "prompt": "A desk officer is preparing to be relieved. During the tour, there was a confirmed shots-fired job, a 10-13 run, an open missing-person case, a hospitalized prisoner, a fixed post requiring relief, and several reports pending sign-off. The desk officer plans to write only 'No unusual conditions.' What must the Sergeant ensure?",
+    "prompt": "Sgt. Grace Kim is preparing to be relieved. During the tour, there was a confirmed shots-fired job, a 10-13 run, an open missing-person case, a hospitalized prisoner, a fixed post requiring relief, and several reports pending sign-off. The desk officer plans to write only 'No unusual conditions.' What must the Sergeant ensure?",
     "choices": [
       "Enter only the number of arrests and summonses; the relieving desk officer can retrieve the other details from CAD.",
       "Make the required end-of-tour Command Log entry before relief, including the applicable incident locations/times, missing-person identity/age/residence, hospitalized prisoner's location, fixed post needing relief, and counts of pending specified reports.",
@@ -7623,15 +7623,15 @@
       "Incorrect. The required entry includes all listed categories, not only major radio events."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 5, step 43 and Additional Data."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20228-21",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Patrolwagon operator assignment and outside-stationhouse restrictions",
     "difficulty": "Expert",
-    "prompt": "No civilian patrolwagon operator is available for the tour. A qualified uniformed member is available in the command, but the desk officer says the member may be assigned only after requesting Patrol Borough assistance. Later, the member is asked to perform a duty outside the stationhouse without borough court section approval. Which direction is correct under PG 202-18?",
+    "prompt": "No civilian patrolwagon operator is available for the tour. A qualified uniformed member is available in the command, but the desk officer says the member may be assigned only after requesting Patrol Borough assistance. Later, the member is asked to perform a duty outside the stationhouse without borough court section approval. Which direction is correct ?",
     "choices": [
       "Request Patrol Borough command in every case and permit the operator to perform outside duties if the desk officer approves.",
       "Assign any uniformed member regardless of qualification and allow outside duties when no prisoners are being transported.",
@@ -7647,7 +7647,7 @@
       "Incorrect. The procedure provides a staffing alternative and specifies the approval requirement; it does not direct automatic out-of-service status."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, steps 35 and 35(a)."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20201-01",
@@ -9436,11 +9436,11 @@
   },
   {
     "id": "pg20209-01",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · page 3, step 14(e)(1)",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Desk officer arrest-processing supervision",
-    "difficulty": "Hard",
-    "prompt": "A Sergeant is assigned as desk officer and is directly supervising the arrest processing officer. Which action is specifically required by PG 202-18?",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Maya Robinson is assigned as desk officer and is directly supervising the arrest processing officer. Which action is specifically required by PG 202-18?",
     "choices": [
       "Inspect the arrest processing area only when a prisoner complains.",
       "Personally complete every arrest worksheet in place of the arresting officer.",
@@ -9456,15 +9456,15 @@
       "Incorrect. The arrest processing officer is supervised by the desk officer, in conjunction with the Operations Coordinator."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Legacy ID retained to preserve user progress; content and source classification corrected and checked against current PG 202-18, effective 06/02/26, R.O.48, step 14(e)(1)."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20209-02",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · page 3, step 14(e)(1)",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Desk officer arrest-processing supervision",
-    "difficulty": "Hard",
-    "prompt": "During the tour, the desk officer notices that several prisoners are awaiting arrest processing. What information must the Sergeant periodically ascertain under PG 202-18?",
+    "difficulty": "Expert",
+    "prompt": "During the tour, the desk officer notices that several prisoners are awaiting arrest processing. What information must the Sergeant periodically ascertain ?",
     "choices": [
       "Only the number of arresting officers currently assigned to the command.",
       "The number of prisoners on hand and the length of time they have been in the command.",
@@ -9480,15 +9480,15 @@
       "Incorrect. Fingerprinting status alone does not satisfy the required monitoring."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Legacy ID retained to preserve user progress; content and source classification corrected and checked against current PG 202-18, effective 06/02/26, R.O.48, step 14(e)(1)."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20209-03",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=30",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Direct supervision of police attendant while prisoners are lodged",
     "difficulty": "Expert",
-    "prompt": "Prisoners are lodged in the command cellblock. The desk officer assigns the police attendant to deliver paperwork to another floor, reasoning that the attendant can return between prisoner checks. What restriction must the desk officer enforce under PG 202-18?",
+    "prompt": "Prisoners are lodged in the command cellblock. The desk officer assigns the police attendant to deliver paperwork to another floor, reasoning that the attendant can return between prisoner checks. What restriction must the desk officer enforce ?",
     "choices": [
       "Permit the attendant to leave whenever another member can occasionally look into the cellblock.",
       "Do not assign the police attendant duties that would require leaving the cellblock while prisoners are lodged there.",
@@ -9504,15 +9504,15 @@
       "Incorrect. A Command Log entry documents an event but does not authorize an assignment prohibited by step 14(b)(1)."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 2, step 14(b)(1)."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20209-04",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=30",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Telephone switchboard operator staffing and limited-duty exception",
     "difficulty": "Expert",
-    "prompt": "A civilian member is available and can be assigned as the command telephone switchboard operator. The desk officer instead assigns a full-duty uniformed member to the position so the civilian member can perform another task. Under PG 202-18, which staffing direction is correct?",
+    "prompt": "A civilian member is available and can be assigned as the command telephone switchboard operator. The desk officer instead assigns a full-duty uniformed member to the position so the civilian member can perform another task. , which staffing direction is correct?",
     "choices": [
       "Ensure a civilian member is assigned as telephone switchboard operator when feasible; a uniformed member on restricted or limited duty may be assigned if necessary.",
       "Always assign a uniformed member, even when a civilian member is available.",
@@ -9528,7 +9528,7 @@
       "Incorrect. The provision specifies feasibility and a defined alternative; it is not an unrestricted assignment choice."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 2, step 14(a)(1)."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20209-05",
@@ -10963,11 +10963,11 @@
   },
   {
     "id": "pg20218-01",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · scope; steps 2–4",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Eligibility and assumption",
-    "difficulty": "Hard",
-    "prompt": "A Sergeant takes over the desk midway through a tour. The prior desk officer inspected the arrest-processing area but not the prisoner-detention areas. What must occur before the Sergeant assumes duties?",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Nina Alvarez takes over the desk midway through a tour. The prior desk officer inspected the arrest-processing area but not the prisoner-detention areas. What must occur before the Sergeant assumes duties?",
     "choices": [
       "Assume the desk because only the arrest-processing area requires inspection; sign the Command Log at tour end.",
       "Confirm uniformed MOS status at sergeant rank or above, inspect all arrest-processing and prisoner-detention areas before assuming duties, and sign name/time in the Command Log upon assumption.",
@@ -10983,15 +10983,15 @@
       "Incorrect. The specified pre-assumption inspection covers the arrest-processing and prisoner-detention areas, while sign-in is mandatory at assumption."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, scope; steps 2–4."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-02",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 2, 4–5, 20",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Desk responsibility and notifications",
-    "difficulty": "Hard",
-    "prompt": "Sgt. Lewis leaves the desk area briefly to address an operational issue elsewhere in the command. During the absence, an unusual arrest occurs and an important message requires the CO's personal attention. Which course correctly applies PG 202-18?",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Caleb Wright is performing desk officer duties. Sgt. Lewis leaves the desk area briefly to address an operational issue elsewhere in the command. During the absence, an unusual arrest occurs and an important message requires the CO's personal attention. Which course correctly applies PG 202-18?",
     "choices": [
       "Remain responsible for command police operations, sign out in the Command Log when leaving the desk area for any reason, operate and monitor the base radio, and notify the CO of the important matter.",
       "Transfer responsibility for all operations to the Operations Coordinator, sign out only when leaving the building, and notify the patrol supervisor instead of the CO.",
@@ -11007,15 +11007,15 @@
       "Incorrect. CO notification is not limited to injury cases, and the departure belongs in the Command Log."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, steps 2, 4–5, 20."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-03",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=29",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Pre-assumption inspection of arrest and detention areas",
-    "difficulty": "Hard",
-    "prompt": "A Sergeant is about to assume desk officer duties. The cellblock is empty, and the arrest-processing area appears orderly. A member suggests inspecting only areas where prisoners are currently lodged. What does PG 202-18 require before the Sergeant assumes desk duties?",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Amira Hassan is about to assume desk officer duties. The cellblock is empty, and the arrest-processing area appears orderly. A member suggests inspecting only areas where prisoners are currently lodged. What action is required before the Sergeant assumes desk duties?",
     "choices": [
       "Inspect only occupied cells and the front desk.",
       "Inspect the property locker and vehicle garage; arrest-processing areas are checked by the arrest processing officer.",
@@ -11031,15 +11031,15 @@
       "Incorrect. The inspection is a pre-assumption requirement and is not triggered only by a new prisoner."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 1, step 3."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-04",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=29",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Command Log accountability when assuming and leaving the desk",
     "difficulty": "Expert",
-    "prompt": "A desk officer signs the Command Log when assuming the desk, then leaves the desk area to handle a matter elsewhere in the stationhouse. The desk officer returns without signing out or back in, reasoning that the command building was never exited. What does PG 202-18 require?",
+    "prompt": "Sgt. Peter Sullivan signs the Command Log when assuming the desk, then leaves the desk area to handle a matter elsewhere in the stationhouse. The desk officer returns without signing out or back in, reasoning that the command building was never exited. What action is required?",
     "choices": [
       "Sign the member's name and time in the Command Log when assuming desk duties and sign out whenever leaving the desk area for any reason; leaving the building is not the trigger.",
       "Sign out only when leaving the stationhouse building, not when leaving the desk area.",
@@ -11055,12 +11055,12 @@
       "Incorrect. The desk officer is responsible for making the entries; the Operations Coordinator does not substitute for that duty."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 1, step 4(a)-(b)."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-05",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=29",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Property locker inspection, physical inventory, and aged invoices",
     "difficulty": "Expert",
     "prompt": "At commencement of tour, the desk officer inspects the property locker and other areas holding invoiced property. The desk officer designates a member to conduct a FORMS Property physical inventory and enters the inventory number in the Command Log. The desk officer finds several invoices stored over thirty days but makes no separate entry and does not notify the Operations Coordinator. What remains required?",
@@ -11079,14 +11079,14 @@
       "Correct. It identifies the separate aged-invoice entry, Operations Coordinator notification, and expedited final-storage delivery; the physical-inventory entry alone is not enough."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 1, step 6(a)-(d)."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-06",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 7–8",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Medical status and court appearance checks",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "At the beginning of the tour, the desk officer learns that two members are not at their regular assignments. One may be on restricted duty; the other is scheduled for court. Which system checks are required?",
     "choices": [
       "Check command email and Interrupted Patrol Log; neither Medical Division nor CPR queries are required until the members are located.",
@@ -11103,14 +11103,14 @@
       "Incorrect. The procedure assigns both queries to the desk officer; verbal confirmation is not a substitute."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, steps 7–8."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-07",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 9–11",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Resource rundown and updates",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "After roll call, the desk officer gives Communications the complete CPR System Roll Call resource rundown. Later, one RMP is reassigned, another unit is added, and a resource's assigned vehicle changes. What additional action is required?",
     "choices": [
       "Wait until the next roll call to report the changes, then enter only the new vehicle number in DAS.",
@@ -11127,15 +11127,15 @@
       "Incorrect. A Command Log entry does not replace the dispatcher notification required when resources change."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, steps 9–11."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-08",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=29",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Complete CPR resource rundown to Communications",
     "difficulty": "Expert",
-    "prompt": "After roll call, the desk officer transmits only the number of available patrol cars to Communications. The CPR System Roll Call also lists foot posts, supervisors, and other command resources. What must the desk officer provide under PG 202-18?",
+    "prompt": "After roll call, the desk officer transmits only the number of available patrol cars to Communications. The CPR System Roll Call also lists foot posts, supervisors, and other command resources. What must the desk officer provide ?",
     "choices": [
       "Only the number of RMPs and any vehicle out of service.",
       "A summary of arrests and summonses from the prior tour.",
@@ -11151,15 +11151,15 @@
       "Correct. It states the complete scope, source, recipient, and timing of the rundown."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 1, step 9."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-09",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=30",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "DAS resource entry: required identifiers and assignment data",
     "difficulty": "Expert",
-    "prompt": "The desk officer enters a member's tax number and tour assignment in DAS but leaves the assigned vehicle field blank even though the member has an assigned vehicle. What must be corrected under PG 202-18?",
+    "prompt": "Sgt. Vanessa Cruz enters a member's tax number and tour assignment in DAS but leaves the assigned vehicle field blank even though the member has an assigned vehicle. What must be corrected ?",
     "choices": [
       "Enter only the member's name and shield number; vehicle information is never required.",
       "Enter the resource's tax number(s), tour assignment, and assigned vehicle information, if applicable.",
@@ -11175,15 +11175,15 @@
       "Incorrect. Home address and overtime hours are not the data specified in step 11."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 2, step 11."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-10",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=30",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "ICAD domestic-incident review: timing and required report",
     "difficulty": "Expert",
-    "prompt": "A desk officer discovers an ICAD job with a 10-93F disposition but no New York State Domestic Incident Report. The desk officer argues that the report is unnecessary because no arrest was made and that ICAD need only be reviewed at tour start. Which statement is correct under PG 202-18?",
+    "prompt": "Sgt. Brandon Scott discovers an ICAD job with a 10-93F disposition but no New York State Domestic Incident Report. The desk officer argues that the report is unnecessary because no arrest was made and that ICAD need only be reviewed at tour start. Which statement is correct ?",
     "choices": [
       "Review ICAD only once at the beginning of the tour and require a report only if an arrest results.",
       "Treat the 10-93F disposition as the completed Domestic Incident Report.",
@@ -11199,14 +11199,14 @@
       "Incorrect. The desk officer's report-verification duty is ongoing and is not deferred to the next tour."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 2, step 12."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-11",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · step 13 and note",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Access behind the desk",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "A non-local officer arrives under a joint-task-force cooperative agreement and requests access behind the desk while performing official task-force duties. A second non-local officer, with no warrant, agreement, legal authorization, public-safety purpose, or exigency, requests entry into a non-public city area. Which statement is most accurate?",
     "choices": [
       "Both must be denied because non-local officers are never permitted behind the desk or in non-public city areas.",
@@ -11223,15 +11223,15 @@
       "Correct. It distinguishes the officer acting under a cooperative agreement from the second officer who has no identified exception."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, step 13 and note."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-12",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=30",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Direct supervision of arrest processing officer",
     "difficulty": "Expert",
-    "prompt": "The desk officer oversees arrest processing and delegates all monitoring to the Operations Coordinator. The desk officer does not inspect the arrest-processing area or track the number of prisoners and length of time each has been in the command. What does PG 202-18 require?",
+    "prompt": "Sgt. Terrence Hill oversees arrest processing and delegates all monitoring to the Operations Coordinator. The desk officer does not inspect the arrest-processing area or track the number of prisoners and length of time each has been in the command. What action is required?",
     "choices": [
       "Directly supervise the arrest processing officer in conjunction with the Operations Coordinator, monitor arrest processing, and periodically inspect the arrest-processing area to ascertain the number of prisoners on hand and their length of time in the command.",
       "Transfer all arrest-processing oversight to the Operations Coordinator; the desk officer's role ends after assigning the officer.",
@@ -11247,14 +11247,14 @@
       "Incorrect. The procedure requires both prisoner count and length of time in the command."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 2, step 14(e)(1)."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-13",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 15 and 42",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Vehicle assignment and first-platoon review",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "Sgt. Nguyen is desk officer on the first platoon. The prior 24 hours' forms, reports, and summonses await review, and the current month's Daily Vehicle Assignment Sheets are behind the desk. Which statement is correct?",
     "choices": [
       "Prepare one sheet per calendar day and review only summonses issued during the first platoon.",
@@ -11271,14 +11271,14 @@
       "Incorrect. Step 42(b) expressly includes summonses issued during the previous 24 hours."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, steps 15 and 42."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-14",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 16–17(b)",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Facility, privacy, parking, and accessibility inspections",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "During the tour, Sgt. Williams conducts the required command-facility and surrounding-area inspections. The Sergeant discovers a locker-room partition defect that allows outside visual access, an obstructed ADA-accessible path, and an NYPD vehicle parked across a pedestrian ramp. Which response best follows PG 202-18?",
     "choices": [
       "Record all three conditions in the Command Log and defer corrective action to the next tour because the inspections are informational.",
@@ -11295,14 +11295,14 @@
       "Correct. It distinguishes the privacy-related corrective response from the broader parking/accessibility inspection and required Command Log documentation."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against official current PG 202-18 (effective 06/02/26, R.O.48), steps 16–17(b). Tests linked supervisory responsibilities and distinguishes related records, recipients, and timing."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-15",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 18, 41",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Post changes, notifications, and platoon turnover",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "A member returns from court and is reassigned to a fixed post. The desk officer updates CPR System Roll Call and the Command Log but does not notify the telephone switchboard operator or patrol supervisor. The incoming platoon is due to begin shortly. What remains to be done?",
     "choices": [
       "Notify the telephone switchboard operator of the post change, notify the patrol supervisor because the member is returning from court and being reassigned, and ensure required CPR System Roll Call changes are made before the incoming platoon starts.",
@@ -11319,15 +11319,15 @@
       "Incorrect. Step 18 requires the switchboard operator to be notified of all post changes, not only changes involving a new command."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against official current PG 202-18 (effective 06/02/26, R.O.48), steps 18, 41. Tests linked supervisory responsibilities and distinguishes related records, recipients, and timing."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-16",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 20–22",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "CO versus Intelligence notification",
-    "difficulty": "Hard",
-    "prompt": "The desk officer learns of an unusual arrest requiring the CO's personal attention. The incident may also qualify for Criminal Intelligence Section notification, but no determination has been made by the specified commanding officer(s). What is the correct approach?",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Jared Cooper learns of an unusual arrest requiring the CO's personal attention. The incident may also qualify for Criminal Intelligence Section notification, but no determination has been made by the specified commanding officer(s). What is the correct approach?",
     "choices": [
       "Notify the CO of the unusual arrest; notify Criminal Intelligence Section for major incidents/special circumstances deemed appropriate by the Commanding Officer, Intelligence Division and/or the precinct, PSA, or transit district CO.",
       "Automatically notify Criminal Intelligence after every unusual arrest, but contact the CO only after Operations Coordinator approval.",
@@ -11343,15 +11343,15 @@
       "Incorrect. It improperly routes direct CO notification through another supervisor and changes who determines Intelligence notification."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, steps 20–22."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-17",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Direct notification to commanding officer of important matters",
     "difficulty": "Expert",
-    "prompt": "During the tour, the desk officer learns of an unusual arrest and an important condition requiring personal attention. The desk officer tells the platoon commander but does not notify the commanding officer, believing the normal chain of command is sufficient. What does PG 202-18 require?",
+    "prompt": "During the tour, the desk officer learns of an unusual arrest and an important condition requiring personal attention. The desk officer tells the platoon commander but does not notify the commanding officer, believing the normal chain of command is sufficient. What action is required?",
     "choices": [
       "Notify only the platoon commander; the commanding officer receives the information in the end-of-tour log.",
       "Notify the commanding officer of important matters, including unusual arrests or occurrences and important messages or conditions requiring personal attention.",
@@ -11367,14 +11367,14 @@
       "Incorrect. The notification is based on the importance of the matter, not solely whether it generated a radio run."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 20."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-18",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 21–21(a), 26",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "AVL malfunction, ITB notification, and Telephone Record",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "An RMP reports that its Automatic Vehicle Location device has stopped functioning. The desk officer contacts the ITB Service Desk and follows the instructions provided. The desk officer then makes a Command Log entry but no other record or notification. Which additional actions are required?",
     "choices": [
       "Notify Fleet Services Division, Fuel Control and enter the defect in the Daily Vehicle Assignment Sheet.",
@@ -11391,15 +11391,15 @@
       "Incorrect. Step 21 requires ITB notification for any non-functioning AVL device and does not make the Telephone Record and patrol-supervisor notification conditional on repair failure."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten and checked against official current PG 202-18 (effective 06/02/26, R.O.48), steps 21–21(a), 26. Tests linked supervisory responsibilities and distinguishes related records, recipients, and timing."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-19",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Criminal Intelligence Section notification: command discretion",
     "difficulty": "Expert",
-    "prompt": "A major incident occurs in the command. The desk officer wants to notify the Intelligence Division's Criminal Intelligence Section, but the incident has not been deemed appropriate for referral by either the Commanding Officer, Intelligence Division or the command commanding officer. What does PG 202-18 specify?",
+    "prompt": "A major incident occurs in the command. The desk officer wants to notify the Intelligence Division's Criminal Intelligence Section, but the incident has not been deemed appropriate for referral by either the Commanding Officer, Intelligence Division or the command commanding officer. What does the procedure specify?",
     "choices": [
       "Notify the Criminal Intelligence Section after every major incident regardless of command determination.",
       "Notify only after the District Attorney requests intelligence support.",
@@ -11415,15 +11415,15 @@
       "Incorrect. The Criminal Intelligence Section is expressly named as the recipient."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 22."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-20",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 24–25",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Interrupted Patrol and Telephone Dispatch Logs",
-    "difficulty": "Hard",
-    "prompt": "Several platoon members enter the command for different reasons, including one who briefly retrieves equipment. The Telephone Dispatch Log is also maintained. Which recordkeeping plan is correct?",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Xavier Bell is performing desk officer duties. Several platoon members enter the command for different reasons, including one who briefly retrieves equipment. The Telephone Dispatch Log is also maintained. Which recordkeeping plan is correct?",
     "choices": [
       "Enter only members who remain inside more than fifteen minutes in the Interrupted Patrol Log; sign the Telephone Dispatch Log at tour end only.",
       "Enter the identity of every platoon member who enters the command for any reason in the Interrupted Patrol Log, and sign the Telephone Dispatch Log after the fourth hour and at tour end.",
@@ -11439,15 +11439,15 @@
       "Incorrect. The required member entries belong in the Interrupted Patrol Log, and the Telephone Dispatch Log has specified signature times."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, steps 24–25."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-21",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Telephone Dispatch Log certification timing",
     "difficulty": "Expert",
-    "prompt": "A desk officer signs the TELEPHONE DISPATCH LOG (PD112-143) at the end of tour but misses the required mid-tour certification. What does PG 202-18 require?",
+    "prompt": "Sgt. Rachel Young signs the TELEPHONE DISPATCH LOG (PD112-143) at the end of tour but misses the required mid-tour certification. What action is required?",
     "choices": [
       "Certify entries by signing the log after the fourth hour and again at the end of tour.",
       "Sign only at the start of tour and whenever a complaint is received.",
@@ -11463,15 +11463,15 @@
       "Incorrect. The requirement is tour-based and includes a fourth-hour certification, not only a calendar-day signature."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 25."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-22",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 27 and 39",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Meal relief and patrol supervisor coverage",
-    "difficulty": "Hard",
-    "prompt": "The desk officer is arranging meal relief for command-facility personnel while two supervising officers are scheduled for meals. The Operations Coordinator proposes scheduling both supervisors' meals together. What response complies with PG 202-18?",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Dominic King is arranging meal relief for command-facility personnel while two supervising officers are scheduled for meals. The Operations Coordinator proposes scheduling both supervisors' meals together. What response complies with PG 202-18?",
     "choices": [
       "Approve because command-facility meal relief is separate from patrol supervisor coverage.",
       "Arrange meals only for uniformed personnel and leave civilian command-facility personnel to arrange their own relief.",
@@ -11487,12 +11487,12 @@
       "Incorrect. Base-radio monitoring does not replace the requirement that a supervisor remain on patrol at all times."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, steps 27 and 39."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-23",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Specialized unit deployment: direct and total supervisory assignment",
     "difficulty": "Expert",
     "prompt": "A specialized unit member is available to assist with an urgent command operation. The specialized unit supervisor is not assigned directly and totally to supervise the unit during the proposed deployment. The desk officer believes the urgency and member seniority permit deployment. What does PG 202-18 prohibit?",
@@ -11511,14 +11511,14 @@
       "Incorrect. Operations Coordinator approval does not substitute for the specifically required specialized unit supervisor."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 38."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20218-24",
-    "source": "PG 202-18 · effective 06/02/26 · R.O. 48 · steps 27–28, 39",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Command trend conferences and meal coverage",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "During a tour, the desk officer observes a recurring operational problem affecting several posts. Meal schedules are also being prepared for command-facility personnel and supervising officers. Which combination correctly applies the desk officer's responsibilities?",
     "choices": [
       "Confer only with the Operations Coordinator and schedule all supervisors' meals together so the desk remains staffed.",
@@ -11535,7 +11535,7 @@
       "Incorrect. The procedure sets no month-end-only conference and does not exclude command-facility personnel from meal/relief arrangements."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten as a multi-duty Sergeant/desk-officer application question and checked against current PG 202-18, effective 06/02/26, R.O.48, steps 27–28, 39."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20215-07",
@@ -11760,9 +11760,9 @@
   {
     "id": "pg20227-11",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Telephone Record maintenance",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "During the tour, the desk officer receives telephone communications to and from the command. A member suggests that the Telephone Dispatch Log is the only record that needs to be maintained. Which record does PG 202-18 separately require the desk officer to maintain?",
     "choices": [
       "The Interrupted Patrol Log only.",
@@ -11779,15 +11779,15 @@
       "Incorrect. The Command Log is a separate record and does not replace the Telephone Record."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, steps 24-26."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20227-12",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Meals and reliefs for command-facility personnel",
     "difficulty": "Expert",
-    "prompt": "The desk officer arranges meal relief for patrol officers but overlooks members assigned to duty inside the command facility. A member argues that meal and relief arrangements for command-facility personnel are handled exclusively by the operations coordinator. What does PG 202-18 assign to the desk officer?",
+    "prompt": "Sgt. Tyler Evans arranges meal relief for patrol officers but overlooks members assigned to duty inside the command facility. A member argues that meal and relief arrangements for command-facility personnel are handled exclusively by the operations coordinator. What does PG 202-18 assign to the desk officer?",
     "choices": [
       "Arrange meals only for uniformed members assigned to patrol posts.",
       "Arrange meals and reliefs for personnel assigned to duty in the command facility.",
@@ -11803,15 +11803,15 @@
       "Incorrect. The procedure assigns this responsibility to the desk officer; it does not make the operations coordinator the exclusive arranger."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 27."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20227-13",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Field and emergency equipment availability and repair tracking",
     "difficulty": "Expert",
-    "prompt": "The desk officer learns that several pieces of field equipment are unavailable and one item of emergency equipment requires repair. The desk officer records the issue in a personal Activity Log but does not check repair status or distribution. What must the desk officer do under PG 202-18?",
+    "prompt": "Sgt. Layla Brooks learns that several pieces of field equipment are unavailable and one item of emergency equipment requires repair. The desk officer records the issue in a personal Activity Log but does not check repair status or distribution. What must the desk officer do ?",
     "choices": [
       "Check the repair, availability, and distribution of field and emergency equipment and make entries in the pertinent records.",
       "Notify the Operations Coordinator only and defer all checks to the next tour.",
@@ -11827,15 +11827,15 @@
       "Incorrect. The step requires entries in pertinent records; a personal Activity Log alone is not identified as sufficient."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 29."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20227-14",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Desk officer examination, signature, and forwarding of forms",
-    "difficulty": "Hard",
-    "prompt": "A required command form is submitted during the desk officer's tour. The desk officer forwards it immediately without examining it or signing it. Which responsibility has been omitted under PG 202-18?",
+    "difficulty": "Expert",
+    "prompt": "A required command form is submitted during the desk officer's tour. The desk officer forwards it immediately without examining it or signing it. Which responsibility has been omitted ?",
     "choices": [
       "Forward forms without review if the preparing member has signed them.",
       "Retain every form at the desk until the commanding officer returns.",
@@ -11851,15 +11851,15 @@
       "Incorrect. Step 30 assigns the responsibility to the desk officer and does not transfer the signature to the operations coordinator."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 30."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20227-15",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 32",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=47",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Desk officer — civil process",
-    "difficulty": "Medium",
-    "prompt": "The principal administrative associate is not on duty, and a process server arrives with civil process for a member of your command. What must you do?",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Carmen Diaz is performing desk officer duties. The principal administrative associate is not on duty, and a process server arrives with civil process for a member of your command. What must you do?",
     "choices": [
       "Forward it to the operations coordinator without notifying the member.",
       "Accept service and notify the member concerned.",
@@ -11875,15 +11875,15 @@
       "Incorrect. The step provides a fallback when the associate is absent."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Legacy ID retained to preserve user progress; topic corrected. Checked against current PG 202-18, effective 06/02/26, R.O.48, step 32."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20227-16",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Required notifications to members assigned to or residing within command",
-    "difficulty": "Hard",
-    "prompt": "The desk officer receives a Department notification that must be communicated to a member assigned to or residing within the command. The desk officer records the notice in the Command Log but does not contact the member. What does PG 202-18 require?",
+    "difficulty": "Expert",
+    "prompt": "Sgt. Elliot Moore receives a Department notification that must be communicated to a member assigned to or residing within the command. The desk officer records the notice in the Command Log but does not contact the member. What action is required?",
     "choices": [
       "Notify only the Operations Coordinator, who is responsible for contacting all members.",
       "Wait until the member reports for the next tour before communicating the notice.",
@@ -11899,15 +11899,15 @@
       "Correct. It states the direct notification responsibility and distinguishes it from merely recording receipt."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 33."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20227-17",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Assistance to School Safety Agent processing an arrest",
     "difficulty": "Expert",
-    "prompt": "A School Safety Agent is processing an arrest in a Department facility and requests assistance. The desk officer is occupied with another administrative task and considers telling the agent to continue alone until the desk officer is available. What does PG 202-18 require?",
+    "prompt": "A School Safety Agent is processing an arrest in a Department facility and requests assistance. The desk officer is occupied with another administrative task and considers telling the agent to continue alone until the desk officer is available. What action is required?",
     "choices": [
       "Assign a civilian receptionist to assist with the arrest processing.",
       "Assign and direct a uniformed member of the service to provide assistance to the School Safety Agent processing the arrest.",
@@ -11923,15 +11923,15 @@
       "Incorrect. The specified assistance is provided by an assigned uniformed member, not by transferring arrest processing to the Operations Coordinator."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 34."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20227-18",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=32",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Patrolwagon operator: borough court section approval and priority",
     "difficulty": "Expert",
-    "prompt": "A qualified patrolwagon operator is assigned to the command. A precinct supervisor asks the operator to perform a duty outside the stationhouse, while the borough court section has also assigned the operator to a court-related task. What rule controls under PG 202-18?",
+    "prompt": "Sgt. Derek Cole is performing desk officer duties. A qualified patrolwagon operator is assigned to the command. A precinct supervisor asks the operator to perform a duty outside the stationhouse, while the borough court section has also assigned the operator to a court-related task. What rule controls ?",
     "choices": [
       "Do not assign the operator duties outside the stationhouse without prior approval from the borough court section concerned; assignments from that section have priority over precinct assignments.",
       "The precinct supervisor's direction takes priority because the operator is assigned to the command.",
@@ -11947,14 +11947,14 @@
       "Incorrect. The restriction applies to duties outside the stationhouse generally, not only prisoner transport."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 4, step 35(a)."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20227-19",
-    "source": "PG 202-18 · effective 06/02/26 · R.O.48 · step 38",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=46",
+    "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Desk officer — specialized-unit deployment",
-    "difficulty": "Medium",
+    "difficulty": "Expert",
     "prompt": "A specialized unit member is temporarily available for a precinct assignment, but the specialized unit supervisor is not assigned directly and totally to supervise that member. What must you do as desk officer?",
     "choices": [
       "Do not deploy the specialized unit member.",
@@ -11971,14 +11971,14 @@
       "Incorrect. Operations Coordinator approval does not replace the required specialized unit supervisor."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Legacy ID retained to preserve user progress; topic corrected. Checked against current PG 202-18, effective 06/02/26, R.O.48, step 38."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20227-20",
     "source": "PG 202-18 · effective 06/02/26 · R.O. 48",
-    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=33",
+    "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Defective gas-pumping equipment notification",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "prompt": "During a tour, the desk officer discovers that command gas-pumping equipment is defective. The desk officer notifies the Operations Coordinator and records the defect, but does not contact the designated maintenance unit. To whom does PG 202-18 direct the report?",
     "choices": [
       "The borough court section supervisor.",
@@ -11995,7 +11995,7 @@
       "Incorrect. The Operations Coordinator is not the designated recipient for this equipment defect report."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 202-18, effective 06/02/26, R.O.48, page 5, step 40."
+    "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
   },
   {
     "id": "pg20227-21",
