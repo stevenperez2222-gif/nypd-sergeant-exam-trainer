@@ -465,7 +465,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf?inline=1#page=116",
     "topic": "Level 3 stop initiation, dispatcher notification and reporting",
     "difficulty": "Expert",
-    "prompt": "Officer Jordan Ellis develops individualized reasonable suspicion that two people committed a Penal Law misdemeanor and detains both for an expeditious investigation. The officer has an assigned BWC and seeks consent to search. Which combination of activation, consent, and documentation requirements applies?",
+    "prompt": "Officer Jordan Ellis develops individualized reasonable suspicion that two people committed a Penal Law misdemeanor and detains both for an expeditious investigation. The officer has an assigned BWC. Which combination of BWC activation, radio notification, and stop-documentation requirements applies?",
     "choices": [
       "Activate the BWC only if force is used; notify the desk officer after the investigation; prepare one combined STOP REPORT for both people.",
       "Notify the radio dispatcher only if additional units are needed; prepare a STOP REPORT only if an arrest results.",
@@ -18317,7 +18317,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "DAS resources and domestic-incident review",
     "difficulty": "Expert",
-    "prompt": "At the beginning of the tour, Sgt. Patel learns that two officers have been reassigned and one is operating a different Department vehicle. Later, an ICAD-dispatched domestic job closes with a 10-92J disposition. Which combination of actions is required of the desk officer?",
+    "prompt": "At the start of tour, the desk officer logs into DAS and must enter the resource tax number, tour assignment, and assigned vehicle information for each applicable member. Later, an ICAD history review identifies a 10-92J disposition without a New York State Domestic Incident Report. Which combination of duties must the desk officer complete?",
     "choices": [
       "Update only the CPR System Roll Call; the DAS entry is required only when a member is absent, and the domestic report is checked at end of tour.",
       "Notify the Operations Coordinator of the vehicle change and assume the responding officer is responsible for verifying the domestic report.",
