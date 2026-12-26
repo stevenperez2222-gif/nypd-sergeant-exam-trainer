@@ -101,7 +101,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Patrol supervisor performance evaluation",
     "difficulty": "Expert",
-    "prompt": "During a tour, Sgt. Amara Lewis reviews a member's activity and discovers that the officer can recite post orders but cannot identify a recurring robbery condition affecting the command. The officer's arrest totals are otherwise strong. Which supervisory response most closely satisfies PG 202-19?",
+    "prompt": "During a tour, Sgt. Amara Lewis reviews a member's activity and discovers that the officer can recite post orders but cannot identify a recurring robbery condition affecting the command. The officer's arrest totals are otherwise strong. Which supervisory response most closely satisfies the applicable procedure?",
     "choices": [
       "Treat the strong arrest totals and knowledge of post orders as sufficient, and defer any further evaluation until the monthly performance review.",
       "Continue supervising the member's performance, test the member's knowledge of conditions within the command, and closely evaluate the member's activity rather than relying on arrest totals alone.",
@@ -1505,7 +1505,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Command conditions, notifications, and coordination",
     "difficulty": "Expert",
-    "prompt": "Sgt. Renee Carter identifies a developing robbery pattern affecting several sectors. Officers assigned to those sectors are not aware of the pattern, and the Sergeant has information that may be useful to other command supervisors. Which course best follows PG 202-19?",
+    "prompt": "Sgt. Renee Carter identifies a developing robbery pattern affecting several sectors. Officers assigned to those sectors are not aware of the pattern, and the Sergeant has information that may be useful to other command supervisors. Which course best follows the applicable procedure?",
     "choices": [
       "Keep the information within the patrol supervisor's own notes until an arrest is made, then notify the commanding officer.",
       "Use DAS AVL as the only required response because location monitoring replaces officer instruction and supervisor conferences.",
@@ -1649,7 +1649,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "RMP release from assignments and supervisory notification",
     "difficulty": "Expert",
-    "prompt": "Sgt. Elena Vasquez responds with an RMP to a burglary scene. After the necessary police service is completed, the detective requests that the RMP remain nearby simply in case another task develops. At the same time, the Sergeant has an unresolved matter of importance that has not yet been brought to the attention of command supervision. Which course best follows PG 202-19?",
+    "prompt": "Sgt. Elena Vasquez responds with an RMP to a burglary scene. After the necessary police service is completed, the detective requests that the RMP remain nearby simply in case another task develops. At the same time, the Sergeant has an unresolved matter of importance that has not yet been brought to the attention of command supervision. Which course best follows the applicable procedure?",
     "choices": [
       "Keep the RMP at the scene until the detective affirmatively releases it, and notify the commanding officer only at the end of the tour.",
       "Direct the RMP to resume patrol once its services are no longer required, and keep the lieutenant platoon commander or desk officer informed of current matters of importance.",
@@ -1697,7 +1697,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Salesforce use in quality-of-life supervision",
     "difficulty": "Expert",
-    "prompt": "Sgt. Kelsey Reed is coordinating a quality-of-life operation involving recurring conditions at several locations. Another Sergeant recommends using the Domain Awareness System because DAS is also used for monitoring RMP locations. Which application does PG 202-19 identify for assisting supervisors with supervising and conducting quality-of-life operations?",
+    "prompt": "Sgt. Kelsey Reed is coordinating a quality-of-life operation involving recurring conditions at several locations. Another Sergeant recommends using the Domain Awareness System because DAS is also used for monitoring RMP locations. Which application does the applicable procedure identify for assisting supervisors with supervising and conducting quality-of-life operations?",
     "choices": [
       "Salesforce Application; DAS is separately identified for AVL monitoring of RMP locations.",
       "Domain Awareness System for both quality-of-life operations and all supervisory activity; Salesforce is used only for arrest processing.",
@@ -1721,7 +1721,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "AVL monitoring purpose and Sergeant oversight",
     "difficulty": "Expert",
-    "prompt": "Sgt. Darnell Scott is supervising the tour. Sgt. Priya Nair reviews the command's RMP deployment and proposes using the AVL feature in DAS only to confirm whether vehicles are physically present in their assigned sectors. She says member safety and the delivery of police services are unrelated to the monitoring requirement. Which direction is consistent with PG 202-19?",
+    "prompt": "Sgt. Darnell Scott is supervising the tour. Sgt. Priya Nair reviews the command's RMP deployment and proposes using the AVL feature in DAS only to confirm whether vehicles are physically present in their assigned sectors. She says member safety and the delivery of police services are unrelated to the monitoring requirement. Which direction is consistent with the applicable procedure?",
     "choices": [
       "Use AVL only to determine whether an RMP has exceeded its authorized mileage.",
       "Use AVL in DAS to monitor RMP locations for both member safety and proper delivery of police services.",
@@ -1769,7 +1769,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "AVL malfunction: prohibition on removing an RMP from service",
     "difficulty": "Expert",
-    "prompt": "Sgt. Aisha Grant discovers that an RMP's AVL is inoperable. She notifies the desk officer as required, but then directs the operator to take the vehicle out of service solely because its location can no longer be monitored through DAS. No direction has been received from IAB or Fleet Services Division. Which assessment follows PG 202-19?",
+    "prompt": "Sgt. Aisha Grant discovers that an RMP's AVL is inoperable. She notifies the desk officer as required, but then directs the operator to take the vehicle out of service solely because its location can no longer be monitored through DAS. No direction has been received from IAB or Fleet Services Division. Which assessment follows the applicable procedure?",
     "choices": [
       "The Sergeant may remove the RMP from service whenever AVL is inoperable, provided the desk officer is notified first.",
       "The Sergeant may remove the RMP from service if the lieutenant platoon commander agrees, even without direction from IAB or Fleet Services Division.",
@@ -7031,7 +7031,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Written recommendations to the commanding officer",
     "difficulty": "Expert",
-    "prompt": "Sgt. Marisol Vega believes two members may be suitable for special assignments. The Sergeant discusses the matter with a colleague, who offers to make a verbal recommendation to the Personnel Bureau. The Sergeant also wants to recommend a detective designation for one member. What action follows PG 202-19?",
+    "prompt": "Sgt. Marisol Vega believes two members may be suitable for special assignments. The Sergeant discusses the matter with a colleague, who offers to make a verbal recommendation to the Personnel Bureau. The Sergeant also wants to recommend a detective designation for one member. What action follows the applicable procedure?",
     "choices": [
       "Submit one verbal recommendation to the Personnel Bureau covering both members and the detective designation.",
       "Enter the recommendations in the Command Log for the desk officer to forward if the CO requests them.",
@@ -7055,7 +7055,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Unannounced supervisory visits to assigned locations",
     "difficulty": "Expert",
-    "prompt": "During the first platoon, a patrol supervisor plans to verify that uniformed members are performing duty at assigned locations. The Sergeant proposes visiting the same three posts at the same time each day and relying on radio checks for all remaining locations. Which adjustment is required by PG 202-19?",
+    "prompt": "During the first platoon, a patrol supervisor plans to verify that uniformed members are performing duty at assigned locations. The Sergeant proposes visiting the same three posts at the same time each day and relying on radio checks for all remaining locations. Which adjustment is required by the applicable procedure?",
     "choices": [
       "Keep the fixed schedule, because the procedure requires each post to be visited at one predictable time.",
       "Visit various locations within the command at different times during the first platoon; radio checks alone and a fixed daily route do not meet that direction.",
@@ -7079,7 +7079,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Monthly Officer Profile Report deadline",
     "difficulty": "Expert",
-    "prompt": "On the fourth day of the month, a patrol supervisor finishes the Officer Profile Reports for the preceding month. The Sergeant plans to deliver them on the sixth day because the reports are complete and the fifth day falls during a busy tour. Which correction is required by PG 202-19?",
+    "prompt": "On the fourth day of the month, a patrol supervisor finishes the Officer Profile Reports for the preceding month. The Sergeant plans to deliver them on the sixth day because the reports are complete and the fifth day falls during a busy tour. Which correction is required by the applicable procedure?",
     "choices": [
       "Deliver the completed reports to the platoon commander by the fifth day of the month; completion before the deadline does not authorize late delivery.",
       "Hold the reports until the tenth day because the fifth day applies only to reports covering the current month.",
@@ -7199,7 +7199,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "DAS command-resource entry fields",
     "difficulty": "Expert",
-    "prompt": "Sgt. Mei Chen logs into DAS to enter command resources. The desk officer enters each member's name and shield number but omits the resource tax number, tour assignment, and assigned vehicle. What information does PG 202-18 require?",
+    "prompt": "Sgt. Mei Chen logs into DAS to enter command resources. The desk officer enters each member's name and shield number but omits the resource tax number, tour assignment, and assigned vehicle. What information does the applicable procedure require?",
     "choices": [
       "Enter only the member's name and shield number; DAS obtains all other information automatically.",
       "Enter the member's home address, overtime hours, and current assignment history.",
@@ -7271,7 +7271,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Dangerous scooter conditions and reassignment routing",
     "difficulty": "Expert",
-    "prompt": "During a tour, Sgt. Fatima Ali receives reports that weather and road conditions have made scooter operation dangerous. The scooter officers ask whether they should report directly to the commanding officer for new assignments. Which direction is specified by PG 202-19?",
+    "prompt": "During a tour, Sgt. Fatima Ali receives reports that weather and road conditions have made scooter operation dangerous. The scooter officers ask whether they should report directly to the commanding officer for new assignments. Which direction is specified by the applicable procedure?",
     "choices": [
       "Direct the uniformed members assigned to scooter duty to report to the lieutenant platoon commander or desk officer for reassignment.",
       "Direct the members to continue operating until the commanding officer personally suspends scooter deployment.",
@@ -7583,7 +7583,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Desk officer conference with command leadership",
     "difficulty": "Expert",
-    "prompt": "Sgt. Malik Johnson observes a recurring pattern of incidents and an operational issue affecting command resources. The desk officer plans to discuss the trend only with the patrol supervisor. Which conference does PG 202-18 specifically identify?",
+    "prompt": "Sgt. Malik Johnson observes a recurring pattern of incidents and an operational issue affecting command resources. The desk officer plans to discuss the trend only with the patrol supervisor. Which conference does the applicable procedure specifically identify?",
     "choices": [
       "Confer only with the patrol supervisor and communications dispatcher.",
       "Confer only with the commanding officer after a formal investigation is opened.",
@@ -8680,7 +8680,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "DAS AVL purpose and operational monitoring",
     "difficulty": "Expert",
-    "prompt": "Sgt. Natalie Cruz is supervising the tour. During a tour, Sgt. Andre Jackson is reviewing the location of RMP units. He explains that the purpose is not merely to account for vehicles, but to support member safety and proper delivery of police services. Which feature and system does PG 202-19 specify?",
+    "prompt": "During the tour, Sgt. Andre Jackson is reviewing the location of RMP units. He explains that the purpose is not merely to account for vehicles, but to support member safety and proper delivery of police services. Which feature and system does the applicable procedure specify?",
     "choices": [
       "The AVL feature in the Domain Awareness System (DAS).",
       "The Salesforce Application, which is the designated RMP location-tracking tool.",
@@ -9440,7 +9440,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Desk officer arrest-processing supervision",
     "difficulty": "Expert",
-    "prompt": "Sgt. Maya Robinson is assigned as desk officer and is directly supervising the arrest processing officer. Which action is specifically required by PG 202-18?",
+    "prompt": "Sgt. Maya Robinson is assigned as desk officer and is directly supervising the arrest processing officer. Which action is specifically required by the applicable procedure?",
     "choices": [
       "Inspect the arrest processing area only when a prisoner complains.",
       "Personally complete every arrest worksheet in place of the arresting officer.",
@@ -10280,7 +10280,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Current matters: notification to lieutenant platoon commander or desk officer",
     "difficulty": "Expert",
-    "prompt": "Sgt. Ethan Brooks learns during the tour of an operational condition that may affect deployment in the command. The Sergeant plans to wait until the end of the tour to mention it to the commanding officer, reasoning that the desk officer is already aware of routine activity. Which action is required by PG 202-19?",
+    "prompt": "Sgt. Ethan Brooks learns during the tour of an operational condition that may affect deployment in the command. The Sergeant plans to wait until the end of the tour to mention it to the commanding officer, reasoning that the desk officer is already aware of routine activity. Which action is required by the applicable procedure?",
     "choices": [
       "Keep the lieutenant platoon commander or desk officer notified of current matters of importance during the tour.",
       "Notify only the commanding officer at the end of the tour because current matters are not reported through the tour-level chain.",
@@ -10991,7 +10991,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Desk responsibility and notifications",
     "difficulty": "Expert",
-    "prompt": "Sgt. Caleb Wright is performing desk officer duties. Sgt. Lewis leaves the desk area briefly to address an operational issue elsewhere in the command. During the absence, an unusual arrest occurs and an important message requires the CO's personal attention. Which course correctly applies PG 202-18?",
+    "prompt": "Sgt. Caleb Wright is performing desk officer duties. Sgt. Lewis leaves the desk area briefly to address an operational issue elsewhere in the command. During the absence, an unusual arrest occurs and an important message requires the CO's personal attention. Which course correctly applies the applicable procedure?",
     "choices": [
       "Remain responsible for command police operations, sign out in the Command Log when leaving the desk area for any reason, operate and monitor the base radio, and notify the CO of the important matter.",
       "Transfer responsibility for all operations to the Operations Coordinator, sign out only when leaving the building, and notify the patrol supervisor instead of the CO.",
@@ -11279,7 +11279,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Facility, privacy, parking, and accessibility inspections",
     "difficulty": "Expert",
-    "prompt": "During the tour, Sgt. Williams conducts the required command-facility and surrounding-area inspections. The Sergeant discovers a locker-room partition defect that allows outside visual access, an obstructed ADA-accessible path, and an NYPD vehicle parked across a pedestrian ramp. Which response best follows PG 202-18?",
+    "prompt": "During the tour, Sgt. Williams conducts the required command-facility and surrounding-area inspections. The Sergeant discovers a locker-room partition defect that allows outside visual access, an obstructed ADA-accessible path, and an NYPD vehicle parked across a pedestrian ramp. Which response best follows the applicable procedure?",
     "choices": [
       "Record all three conditions in the Command Log and defer corrective action to the next tour because the inspections are informational.",
       "Notify only the CO; the desk officer is not responsible for corrective action or parking issues.",
@@ -11471,7 +11471,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Meal relief and patrol supervisor coverage",
     "difficulty": "Expert",
-    "prompt": "Sgt. Dominic King is arranging meal relief for command-facility personnel while two supervising officers are scheduled for meals. The Operations Coordinator proposes scheduling both supervisors' meals together. What response complies with PG 202-18?",
+    "prompt": "Sgt. Dominic King is arranging meal relief for command-facility personnel while two supervising officers are scheduled for meals. The Operations Coordinator proposes scheduling both supervisors' meals together. What response complies with the applicable procedure?",
     "choices": [
       "Approve because command-facility meal relief is separate from patrol supervisor coverage.",
       "Arrange meals only for uniformed personnel and leave civilian command-facility personnel to arrange their own relief.",
@@ -11495,7 +11495,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Specialized unit deployment: direct and total supervisory assignment",
     "difficulty": "Expert",
-    "prompt": "A specialized unit member is available to assist with an urgent command operation. The specialized unit supervisor is not assigned directly and totally to supervise the unit during the proposed deployment. The desk officer believes the urgency and member seniority permit deployment. What does PG 202-18 prohibit?",
+    "prompt": "A specialized unit member is available to assist with an urgent command operation. The specialized unit supervisor is not assigned directly and totally to supervise the unit during the proposed deployment. The desk officer believes the urgency and member seniority permit deployment. What does the applicable procedure prohibit?",
     "choices": [
       "Do not deploy specialized unit personnel unless a specialized unit supervisor is assigned directly and totally to their supervision.",
       "Deploy the personnel if the desk officer personally monitors them by radio.",
@@ -11739,7 +11739,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Meal location notification and designated relief",
     "difficulty": "Expert",
-    "prompt": "Sgt. Rafael Ortiz is designated to relieve the desk officer for a meal. Before leaving, he selects a location and tells the desk officer he will remain reachable. What additional step is specifically required by PG 202-19?",
+    "prompt": "Sgt. Rafael Ortiz is designated to relieve the desk officer for a meal. Before leaving, he selects a location and tells the desk officer he will remain reachable. What additional step is specifically required by the applicable procedure?",
     "choices": [
       "Notify the switchboard operator of the location where the meal will be taken; the procedure also directs the patrol supervisor to relieve the lieutenant platoon commander or desk officer for a meal when designated.",
       "Notify only the desk officer because telling the person being relieved replaces any switchboard notification.",
@@ -11763,7 +11763,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Telephone Record maintenance",
     "difficulty": "Expert",
-    "prompt": "During the tour, the desk officer receives telephone communications to and from the command. A member suggests that the Telephone Dispatch Log is the only record that needs to be maintained. Which record does PG 202-18 separately require the desk officer to maintain?",
+    "prompt": "During the tour, the desk officer receives telephone communications to and from the command. A member suggests that the Telephone Dispatch Log is the only record that needs to be maintained. Which record does the applicable procedure separately require the desk officer to maintain?",
     "choices": [
       "The Interrupted Patrol Log only.",
       "The Telephone Dispatch Log only.",
@@ -11787,7 +11787,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Meals and reliefs for command-facility personnel",
     "difficulty": "Expert",
-    "prompt": "Sgt. Tyler Evans arranges meal relief for patrol officers but overlooks members assigned to duty inside the command facility. A member argues that meal and relief arrangements for command-facility personnel are handled exclusively by the operations coordinator. What does PG 202-18 assign to the desk officer?",
+    "prompt": "Sgt. Tyler Evans arranges meal relief for patrol officers but overlooks members assigned to duty inside the command facility. A member argues that meal and relief arrangements for command-facility personnel are handled exclusively by the operations coordinator. What does the applicable procedure assign to the desk officer?",
     "choices": [
       "Arrange meals only for uniformed members assigned to patrol posts.",
       "Arrange meals and reliefs for personnel assigned to duty in the command facility.",
@@ -11979,7 +11979,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Defective gas-pumping equipment notification",
     "difficulty": "Expert",
-    "prompt": "During a tour, the desk officer discovers that command gas-pumping equipment is defective. The desk officer notifies the Operations Coordinator and records the defect, but does not contact the designated maintenance unit. To whom does PG 202-18 direct the report?",
+    "prompt": "During a tour, the desk officer discovers that command gas-pumping equipment is defective. The desk officer notifies the Operations Coordinator and records the defect, but does not contact the designated maintenance unit. To whom does the applicable procedure direct the report?",
     "choices": [
       "The borough court section supervisor.",
       "The patrol borough traffic safety coordinator.",
@@ -18125,7 +18125,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Direct notifications and property accountability",
     "difficulty": "Expert",
-    "prompt": "Sergeant Morales is performing desk officer duties. During the opening property inspection, she finds three PROPERTY CLERK INVOICES stored for more than 30 days. Later, an unusual arrest occurs that requires the Commanding Officer’s personal attention. Which notification plan complies with PG 202-18?",
+    "prompt": "Sergeant Morales is performing desk officer duties. During the opening property inspection, she finds three PROPERTY CLERK INVOICES stored for more than 30 days. Later, an unusual arrest occurs that requires the Commanding Officer’s personal attention. Which notification plan complies with the applicable procedure?",
     "choices": [
       "Make the separate Command Log entry for the overdue invoices, notify the Operations Coordinator of their number and expedite final storage; separately notify the Commanding Officer of the unusual arrest.",
       "Notify the Commanding Officer about the overdue invoices and the unusual arrest; no Operations Coordinator notification is required.",
@@ -18197,7 +18197,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Command facility inspections",
     "difficulty": "Expert",
-    "prompt": "During the required command-facility visit, Sgt. Brooks notices a gap in a locker-room partition that permits someone outside the room to see inside. The Sergeant also finds an obstructed ADA-accessible path and an illegally parked Department vehicle blocking a pedestrian ramp. Which response best follows PG 202-18?",
+    "prompt": "During the required command-facility visit, Sgt. Brooks notices a gap in a locker-room partition that permits someone outside the room to see inside. The Sergeant also finds an obstructed ADA-accessible path and an illegally parked Department vehicle blocking a pedestrian ramp. Which response best follows the applicable procedure?",
     "choices": [
       "Document all three conditions at the end of the tour; immediate action is required only for the vehicle.",
       "Refer the privacy defect to the building manager and record only the vehicle violation in the Command Log.",
@@ -18293,7 +18293,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Deployment restrictions and supervisory coverage",
     "difficulty": "Expert",
-    "prompt": "A specialized unit’s supervisor is assigned directly and totally to supervise the unit. The desk officer is considering deploying the unit while the only patrol supervisor on duty is scheduled for a meal. Which action complies with PG 202-18?",
+    "prompt": "A specialized unit’s supervisor is assigned directly and totally to supervise the unit. The desk officer is considering deploying the unit while the only patrol supervisor on duty is scheduled for a meal. Which action complies with the applicable procedure?",
     "choices": [
       "Do not deploy the specialized unit unless a specialized unit supervisor is assigned directly and totally to supervise it; separately schedule supervising officers’ meals so a supervisor is on patrol at all times, and recognize that meal relief for the desk officer is not considered an emergency.",
       "Deploy the specialized unit and allow the patrol supervisor to take the scheduled meal because step 38 is satisfied.",
@@ -18341,7 +18341,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Access behind the desk",
     "difficulty": "Expert",
-    "prompt": "A uniformed member of a non-local law enforcement agency arrives at the command and requests access behind the desk to assist with a matter related to a joint task force. A second non-local officer arrives without a warrant, cooperative agreement, legal authorization or exigent circumstance and asks to enter a non-public area of city property. Which statement most accurately applies PG 202-18?",
+    "prompt": "A uniformed member of a non-local law enforcement agency arrives at the command and requests access behind the desk to assist with a matter related to a joint task force. A second non-local officer arrives without a warrant, cooperative agreement, legal authorization or exigent circumstance and asks to enter a non-public area of city property. Which statement most accurately applies the applicable procedure?",
     "choices": [
       "Both officers may enter because all non-local law enforcement personnel are permitted behind the desk.",
       "Neither officer may enter because non-local law enforcement personnel are categorically prohibited from entering any non-public city property.",
@@ -18437,7 +18437,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Facility staffing and equipment readiness",
     "difficulty": "Expert",
-    "prompt": "During a tour, the desk officer observes a recurring shortage of emergency equipment and a developing pattern affecting command operations. Several command-facility personnel also need meal relief. Which approach best reflects PG 202-18?",
+    "prompt": "During a tour, the desk officer observes a recurring shortage of emergency equipment and a developing pattern affecting command operations. Several command-facility personnel also need meal relief. Which approach best reflects the applicable procedure?",
     "choices": [
       "Arrange meals and reliefs for personnel assigned to the command facility, confer with the CO, XO and Operations Coordinator about trends or important matters, and check repair, availability and distribution of field/emergency equipment with entries in pertinent records.",
       "Refer meal relief to the patrol supervisor, discuss trends only with the CO, and record equipment shortages solely in the Command Log.",
@@ -18509,7 +18509,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Field supervision, command trends and QOL operations",
     "difficulty": "Expert",
-    "prompt": "During a tour, Sgt. Lewis observes a recurring pattern of robberies and quality-of-life complaints affecting several sectors. Officers are unaware of recent conditions in their posts, and the Sergeant has information relevant to other command supervisors. Which supervisory approach best follows PG 202-19?",
+    "prompt": "During a tour, Sgt. Lewis observes a recurring pattern of robberies and quality-of-life complaints affecting several sectors. Officers are unaware of recent conditions in their posts, and the Sergeant has information relevant to other command supervisors. Which supervisory approach best follows the applicable procedure?",
     "choices": [
       "Refer all quality-of-life activity to the desk officer and discuss trends only with the CO at the end of the month.",
       "Use DAS AVL as the sole quality-of-life tool and instruct officers only after a complaint is formally filed.",
@@ -18653,7 +18653,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Tour accountability and field patrol supervision",
     "difficulty": "Expert",
-    "prompt": "Sgt. Aiden Murphy reports for duty, then receives information that an RMP unit has completed a radio run and is remaining at the location despite no further police service being required. Which actions are consistent with PG 202-19?",
+    "prompt": "Sgt. Aiden Murphy reports for duty, then receives information that an RMP unit has completed a radio run and is remaining at the location despite no further police service being required. Which actions are consistent with the applicable procedure?",
     "choices": [
       "Remain at the command desk, allow the RMP unit to remain until the next roll call, and update attendance only at end of tour.",
       "Direct the RMP unit to resume patrol only after the CO personally approves, and supervise only the sector assigned to the Sergeant.",
@@ -18677,7 +18677,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Irregular post checks and first-platoon location visits",
     "difficulty": "Expert",
-    "prompt": "Sgt. Sierra Flores is preparing the first-platoon deployment plan. The Sergeant intends to visit each sector location at the same time every day and to visit hospital posts only when a complaint is received. Which correction is required by PG 202-19?",
+    "prompt": "Sgt. Sierra Flores is preparing the first-platoon deployment plan. The Sergeant intends to visit each sector location at the same time every day and to visit hospital posts only when a complaint is received. Which correction is required by the applicable procedure?",
     "choices": [
       "Visit foot and RMP members frequently at irregular intervals; visit hospital and special posts at least once each tour; and during the first platoon visit various command locations at different times to ascertain members are performing duty.",
       "Visit every post once at a fixed time and hospital posts once per week; first-platoon location checks are optional.",
