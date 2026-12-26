@@ -489,7 +489,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Immediate post-arrest search and scene-area search",
     "difficulty": "Expert",
-    "prompt": "Officer Amira Patel arrests and handcuffs a suspect after a street encounter. The prisoner is cooperative, the RMP is waiting nearby, and the desk officer plans to conduct a thorough search at the stationhouse. Before the prisoner is moved, what must Patel do at the scene?",
+    "prompt": "Officer Amira Patel arrests and handcuffs a suspect after a street encounter. The prisoner is cooperative, the RMP is waiting, and the desk officer plans to conduct a thorough search at the stationhouse. Patel argues that the later facility search makes a separate immediate field search unnecessary. What must the Sergeant require before the prisoner is moved?",
     "choices": [
       "Immediately field search/frisk the prisoner and search the adjacent vicinity for weapons, evidence, and/or contraband.",
       "Search the prisoner only if the arrest involved a weapon or felony.",
@@ -505,7 +505,7 @@
       "Incorrect. A stationhouse search does not replace the immediate field search/frisk and adjacent-vicinity search."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -515,7 +515,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Juvenile custody notifications and interrogation safeguards",
     "difficulty": "Expert",
-    "prompt": "A 16-year-old is arrested, handcuffed, and brought to the command. The arresting officer immediately notifies the Juvenile Strategies Unit and the parent, who arrives at the stationhouse. The officer wants to begin questioning before activating the recording device because the parent is present. What must the supervisor require?",
+    "prompt": "A 16-year-old is arrested and brought to the command. The arresting officer immediately notifies the Juvenile Strategies Unit and parent, who arrives. The officer proposes questioning before activating the required recording device, reasoning that the parent is present and can observe. What must the supervisor require before questioning?",
     "choices": [
       "Permit questioning because immediate parent notification satisfies the juvenile safeguards.",
       "Permit questioning if the juvenile verbally agrees, even if the required recording device is not activated.",
@@ -531,7 +531,7 @@
       "Incorrect. The parent does not separately waive Miranda rights; the procedure requires the parent to be advised, and recording is not optional."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -541,7 +541,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Desk officer escape-risk assessment and escort staffing",
     "difficulty": "Expert",
-    "prompt": "Two prisoners arrive for processing. One faces a serious charge but cooperated, identified himself, and made no threats; the other faces a less serious charge but forcibly resisted, threatened escape, and has a documented prior escape attempt. What individualized assessment and staffing decision must the desk officer make?",
+    "prompt": "Two prisoners arrive for processing. One faces a serious charge but cooperated and made no threats; the other faces a less serious charge but forcibly resisted, threatened escape, and has a documented prior escape attempt. The desk officer says charge severity alone controls the high-risk decision. What individualized assessment and escort arrangement are required?",
     "choices": [
       "Allow the arresting officer to decide whether either prisoner is high risk, with no further desk officer review.",
       "Automatically designate Prisoner A high risk because the seriousness of the charge controls.",
@@ -557,7 +557,7 @@
       "Correct. It applies the case-by-case assessment and the mandatory two-member escort once a prisoner is designated high risk."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -567,7 +567,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Preferred-name booking and respectful address",
     "difficulty": "Expert",
-    "prompt": "During booking, the arrestee's government identification displays one name, but the arrestee requests a different preferred name. The officer says the identification controls the booking and the desk officer says the preferred name can be added only as an informal note. Which procedure should be followed?",
+    "prompt": "During booking, the arrestee's government identification displays one name, but the arrestee requests a different preferred name. The officer agrees to use the preferred name conversationally but proposes omitting it from booking and movement records because the identification document controls. Which procedure should be followed?",
     "choices": [
       "Use the photo ID name in all records and refuse to use the preferred name until arraignment.",
       "Use the preferred name only in the Command Log; do not include it on the Prisoner Pedigree Card or Arrest Worksheet.",
@@ -583,7 +583,7 @@
       "Correct. It distinguishes the formal booking pedigree from the preferred-name entries and the required manner of address."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -713,7 +713,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer review: seller determination in arrest worksheet",
     "difficulty": "Expert",
-    "prompt": "A prisoner is charged with criminal possession of a controlled substance with intent to sell. The arrest worksheet lists the charge but omits whether the prisoner is a seller and the facts supporting that conclusion. The desk officer is preparing to approve the packet. What must be ensured?",
+    "prompt": "A prisoner is charged with criminal possession of a controlled substance with intent to sell. The arrest worksheet lists the charge but omits whether the prisoner is a seller and the factual basis. The arresting officer says the desk officer can infer seller status from the charge title. What must the desk officer ensure before approving the packet?",
     "choices": [
       "The Complaint Report lists the quantity recovered, which replaces any seller determination in the worksheet.",
       "The ON-LINE BOOKING SYSTEM ARREST WORKSHEET narrative states that the prisoner is a seller and includes the reasons for that conclusion.",
@@ -729,7 +729,7 @@
       "Incorrect. The required entry is in the worksheet narrative, not merely a Command Log entry."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-04",
@@ -737,7 +737,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer review: complete arrestee contact information",
     "difficulty": "Expert",
-    "prompt": "The arrest worksheet contains the prisoner's residence address but omits a preferred mailing address, telephone numbers, and email address. The desk officer considers the packet complete because the residence address is present. What information must be ensured on the appropriate forms?",
+    "prompt": "The arrest worksheet contains the prisoner's residence address but omits a preferred mailing address, telephone numbers, and email address. The desk officer considers the entry complete because the residence address is present. What information must be ensured on the appropriate forms?",
     "choices": [
       "Contact information, including residence address, preferred mailing address, available cell/home/work numbers, and email address, is entered on all appropriate forms.",
       "Only the address appearing on the arrestee's government identification is required.",
@@ -753,7 +753,7 @@
       "Incorrect. The procedure says all appropriate forms, not only the Complaint Report."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-05",
@@ -761,7 +761,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer review: witness contact information and report location",
     "difficulty": "Expert",
-    "prompt": "Two civilian witnesses are identified during the arrest investigation. Their names and telephone numbers appear in the Activity Log, but their addresses are absent from the Complaint Report. What must the desk officer ensure before approving the paperwork?",
+    "prompt": "Two civilian witnesses are identified during the arrest investigation. Their names and telephone numbers appear in the Activity Log, but their addresses are absent from the Complaint Report. The arresting officer says the Activity Log is enough. What must the desk officer ensure?",
     "choices": [
       "Enter each witness's name, address, and telephone number on the COMPLAINT REPORT or the OMNIFORM COMPLAINT REVISION, if one is prepared.",
       "Enter only the witnesses' names in the Command Log because the Activity Log already contains their telephone numbers.",
@@ -777,7 +777,7 @@
       "Incorrect. The requirement concerns documenting witness contact details, not whether an interview has already occurred."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-06",
@@ -785,7 +785,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer review: valuable marked property and SPIU notification",
     "difficulty": "Expert",
-    "prompt": "A valuable watch bearing identifying marks is vouchered as property. SPIU was contacted, but the Property Clerk Invoice says only 'SPIU notified' and does not identify the person contacted. Which missing information must be entered?",
+    "prompt": "A valuable watch bearing identifying marks is vouchered as property. SPIU was contacted, but the Property Clerk Invoice says only 'SPIU notified' and omits the person's name and rank/title. Which information must be entered?",
     "choices": [
       "A statement that the property was photographed and that the arresting officer approved the invoice.",
       "The SPIU telephone number only, without identifying the person contacted or describing the property.",
@@ -801,7 +801,7 @@
       "Correct. It includes all three required property/notification details and the identity and rank/title of the SPIU contact."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-07",
@@ -825,7 +825,7 @@
       "Incorrect. The procedure requires more than a cancellation time and expressly includes the operator's name on the specified documents."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-08",
@@ -849,7 +849,7 @@
       "Incorrect. The desk officer must ensure the entry during arrest processing; it is not deferred to the District Attorney."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-09",
@@ -873,7 +873,7 @@
       "Incorrect. The procedure identifies the Complaint Report, Omniform Complaint Revision, or Property Clerk Invoice, not only the Command Log."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-10",
@@ -897,7 +897,7 @@
       "Correct. It identifies the required event and the designated record."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg212129-11",
@@ -1049,7 +1049,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer review: completeness and accuracy of arrest packet",
     "difficulty": "Expert",
-    "prompt": "The arresting officer submits a complete-looking arrest packet and checklist. The desk officer proposes forwarding the packet without reviewing it because the arresting officer has signed each document. What independent review is required?",
+    "prompt": "The arresting officer submits a complete-looking arrest packet and checklist. The desk officer proposes forwarding it without reviewing the forms because the arresting officer has signed each document and the borough Court Section will conduct another review. What independent review is required at the command?",
     "choices": [
       "Forward the packet if the arresting officer signed every form; desk-officer review is optional.",
       "Examine all documents and forms for completeness and accuracy and sign all documents/forms as required; the arresting officer's signatures do not replace this review.",
@@ -1065,7 +1065,7 @@
       "Incorrect. Step 27 applies to all documents/forms, not only the Arrest Checklist."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg21320-06",
@@ -1073,7 +1073,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer review: Arrest Checklist routing",
     "difficulty": "Expert",
-    "prompt": "The desk officer reviews the ARREST CHECKLIST and confirms that every form prepared in connection with the arrest is listed and physically available. The checklist is complete. What must the desk officer do with it next?",
+    "prompt": "The desk officer reviews the ARREST CHECKLIST and confirms that every form prepared in connection with the arrest is listed and physically available. The packet is ready for court processing. What must the desk officer do with the checklist next?",
     "choices": [
       "Return it to the arresting officer for delivery to the District Attorney or Corporation Counsel in the Complaint Room, or deliver it in accordance with borough guidelines.",
       "Retain it at the desk until the next tour so the incoming desk officer can forward it.",
@@ -1089,7 +1089,7 @@
       "Incorrect. The checklist is a required processing document and must be delivered as directed."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg21320-07",
@@ -1097,7 +1097,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer verification of related procedure compliance",
     "difficulty": "Expert",
-    "prompt": "The circumstances indicate that the arrest may fall under the Cases for Legal Action Program. The arresting officer has checked the applicable procedure, but the desk officer plans to omit any independent review of compliance. What does the desk officer have to ensure?",
+    "prompt": "The circumstances indicate that the arrest may fall under the Cases for Legal Action Program. The arresting officer has checked the applicable procedure, but the desk officer plans to omit any independent review because the arresting officer prepared the paperwork. What must the desk officer ensure?",
     "choices": [
       "Ensure that the arresting officer has complied with PG 214-07, if applicable.",
       "Automatically forward every arrest to the Housing Bureau, regardless of whether PG 214-07 applies.",
@@ -1113,7 +1113,7 @@
       "Incorrect. The desk officer's verification occurs during arrest processing and is not deferred until a prosecutor requests the file."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg21320-08",
@@ -1121,7 +1121,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=194",
     "topic": "Desk officer Command Log: notification details for specified prisoners",
     "difficulty": "Expert",
-    "prompt": "A prisoner under nineteen is admitted to a hospital. A relative is successfully notified, but the Command Log entry states only that notification occurred. What details must the desk officer ensure are documented?",
+    "prompt": "A prisoner under nineteen is admitted to a hospital. A relative is successfully notified, but the Command Log entry states only that notification occurred. The desk officer argues the hospital record will contain the remaining information. What details must be documented in the Command Log?",
     "choices": [
       "Enter the name of the arresting officer and the prisoner's arrest number only.",
       "No additional information is required once the fact of notification is recorded.",
@@ -1137,7 +1137,7 @@
       "Correct. It includes the three required details and applies the step to the under-19 and hospital-admission triggers."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg21320-09",
@@ -5147,7 +5147,7 @@
       "Incorrect. The procedure does not make the officer the source of the preferred name or defer its use until arraignment."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5157,7 +5157,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=197",
     "topic": "Preferred name: booking documentation and forms",
     "difficulty": "Expert",
-    "prompt": "The arrestee's identification document displays a legal name, while the arrestee requests a preferred name. The desk officer is checking the booking package and asks where the preferred name must appear. Which set of records is required?",
+    "prompt": "The arrestee's identification document displays a legal name, while the arrestee requests a preferred name. The desk officer is checking the booking package and movement slip, and the arresting officer says one informal notation is sufficient. Which records must reflect the preferred name and in what manner?",
     "choices": [
       "Enter the preferred name in the Preferred Name section of the Prisoner Pedigree Card, next to the defendant's name on the Prisoner Movement Slip prefaced by 'Preferred Name:', and in the specified nickname/alias section of the On-Line Booking System Arrest Worksheet prefaced by 'P-.'",
       "Record the preferred name only in the Command Log; all booking documents must use the ID name without notation.",
@@ -5173,7 +5173,7 @@
       "Incorrect. The procedure expressly requires preferred-name entries on the identified booking documents."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5183,7 +5183,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=186",
     "topic": "Immediate field search and adjacent-vicinity search after arrest",
     "difficulty": "Expert",
-    "prompt": "Officer Maya Ellis handcuffs a prisoner after an arrest and begins moving the prisoner to the RMP. Ellis plans to rely on the desk officer's later search at the stationhouse. What immediate post-arrest action has been omitted?",
+    "prompt": "Officer Maya Ellis handcuffs a prisoner after an arrest and begins moving the prisoner to the RMP. Ellis plans to rely on the desk officer's later thorough search at the stationhouse and has not examined the immediate surrounding area. What immediate post-arrest action has been omitted?",
     "choices": [
       "The arresting officer must immediately field search/frisk the prisoner and search the adjacent vicinity for weapons, evidence, and/or contraband; a later stationhouse search does not replace this step.",
       "The desk officer must first interview the prisoner to determine escape risk, after which the arresting officer may search the prisoner.",
@@ -5199,7 +5199,7 @@
       "Incorrect. The requirement is immediate after arrest and handcuffing; continued restraint does not create a deferral exception."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5209,7 +5209,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=186",
     "topic": "Scope of post-arrest field search",
     "difficulty": "Expert",
-    "prompt": "The arresting officer conducts an immediate frisk of the handcuffed prisoner but does not search the surrounding area, believing the frisk satisfies the entire requirement. Which statement correctly identifies the remaining duty?",
+    "prompt": "The arresting officer conducts an immediate frisk of the handcuffed prisoner but does not search the surrounding area, believing the frisk satisfies the entire requirement. Which statement correctly identifies the separate field-search obligations?",
     "choices": [
       "The adjacent vicinity is searched only by the desk officer after the prisoner arrives at the command.",
       "The frisk satisfies the procedure unless the arresting officer sees property fall to the ground.",
@@ -5225,7 +5225,7 @@
       "Correct. It preserves both distinct search duties and the immediate timing."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5251,7 +5251,7 @@
       "Incorrect. The procedure requires advisement before questioning; it does not authorize postponing it until after an interview."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5261,7 +5261,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Rights advisement before custodial questioning",
     "difficulty": "Expert",
-    "prompt": "An adult prisoner has not made any incriminating statement and has not been questioned. The arresting officer argues that rights advisement can wait until the prisoner asks for an attorney. What does the procedure require before questioning?",
+    "prompt": "An adult prisoner has not made an incriminating statement and has not been questioned. The arresting officer argues that rights advisement can wait until the prisoner asks for an attorney. What does the procedure require before questioning?",
     "choices": [
       "Question the prisoner first and provide rights only if an incriminating statement is made.",
       "Obtain desk-officer permission to question; rights advisement is optional if the prisoner is cooperative.",
@@ -5277,7 +5277,7 @@
       "Incorrect. The juvenile warnings form is specifically for juvenile interrogations, not every prisoner."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5287,7 +5287,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=186",
     "topic": "Juvenile custody: immediate notifications",
     "difficulty": "Expert",
-    "prompt": "Officer Kiara Davis takes a juvenile into custody, notifies the parent immediately, and plans to contact the Juvenile Strategies Unit only if an interview becomes necessary. Which notification is required regardless of whether questioning is planned?",
+    "prompt": "Officer Kiara Davis takes a juvenile into custody, notifies the parent immediately, and plans to contact the Juvenile Strategies Unit only if an interview becomes necessary. The juvenile is not yet being questioned. Which notification is required regardless of whether questioning is planned?",
     "choices": [
       "Notify only the desk officer; the Juvenile Strategies Unit and parent/guardian are notified after arrest processing.",
       "Immediately notify both the Juvenile Strategies Unit, which is available 24 hours a day/seven days a week, and the parent or guardian when the juvenile is taken into custody.",
@@ -5303,7 +5303,7 @@
       "Incorrect. Parent/guardian notification is also immediate at the time the juvenile is taken into custody."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5329,7 +5329,7 @@
       "Incorrect. Notification to the Juvenile Strategies Unit is triggered by juvenile custody, not by a later decision to question."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5355,7 +5355,7 @@
       "Incorrect. The parent does not separately waive Miranda, and recording is not optional merely because the parent is present."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5365,7 +5365,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Juvenile questioning: recording and prescribed Miranda warnings",
     "difficulty": "Expert",
-    "prompt": "A juvenile is in custody. The officer intends to read the juvenile Miranda form while the parent is present, but plans to activate the recording device only after the advisement. What is the correct sequence?",
+    "prompt": "A juvenile is in custody. The officer intends to read the juvenile Miranda form while the parent is present, but plans to activate the recording device only after the advisement. What is the correct sequence before questioning?",
     "choices": [
       "Read the juvenile Miranda warnings first; recording is required only if force is used.",
       "Obtain a separate Miranda waiver from the parent/guardian; the juvenile need not waive personally.",
@@ -5381,7 +5381,7 @@
       "Correct. It includes the recording and juvenile-specific warnings requirements and the parent-presence note."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5407,7 +5407,7 @@
       "Incorrect. Although the parent need not separately waive Miranda, the parent may object; the note expressly bars questioning in that circumstance."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5417,7 +5417,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Parent/guardian objection to juvenile questioning",
     "difficulty": "Expert",
-    "prompt": "The juvenile is advised of Miranda in the presence of the parent/guardian and indicates willingness to answer. The parent objects to questioning and requests an attorney. Which person's objection controls the decision to proceed?",
+    "prompt": "The juvenile is advised of Miranda in the presence of the parent/guardian and indicates willingness to answer. The parent objects to questioning and requests an attorney. Which person's objection controls whether questioning may proceed?",
     "choices": [
       "Proceed only with non-accusatory questions until an attorney arrives.",
       "Ask the desk officer to decide whether the parent has authority to object.",
@@ -5433,7 +5433,7 @@
       "Correct. It applies the explicit prohibition on questioning after a parent/guardian objection or request for counsel."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5443,7 +5443,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=186",
     "topic": "Truancy: general rule and permitted safety measures",
     "difficulty": "Expert",
-    "prompt": "A juvenile is encountered for truancy alone. The officer proposes making an arrest because truancy appears in the Education Law. Which statement correctly describes the normal arrest rule?",
+    "prompt": "A juvenile is encountered for truancy alone. The officer proposes making an arrest because truancy appears in the Education Law and says the charge can be resolved during normal arrest processing. Which statement correctly describes the normal arrest rule?",
     "choices": [
       "Truancy may be charged only as a top charge, and handcuffing is mandatory in every truancy encounter.",
       "Juveniles will not normally be arrested for truancy; truants may be frisked or scanned with a metal detector in all cases, and may be handcuffed if safety dictates.",
@@ -5459,7 +5459,7 @@
       "Incorrect. It reverses the general rule and improperly limits the frisk/scan authority."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5485,7 +5485,7 @@
       "Incorrect. The procedure does not make Juvenile Strategies Unit approval the condition for an arrest for truancy."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5495,7 +5495,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=186",
     "topic": "Truancy as a secondary charge",
     "difficulty": "Expert",
-    "prompt": "A juvenile is initially arrested on an unrelated criminal charge. During processing, the officer also establishes a truancy violation. How may the truancy matter be handled?",
+    "prompt": "A juvenile is initially arrested on an unrelated criminal charge. During processing, the officer also establishes a truancy violation. The officer asks whether truancy can be the original basis for the arrest or only an additional charge. How may the truancy matter be handled?",
     "choices": [
       "Truancy cannot be recorded under any circumstances when another charge is present.",
       "Truancy may be added as a second charge, if appropriate, when the juvenile was initially arrested on another charge.",
@@ -5511,7 +5511,7 @@
       "Incorrect. The cited provision does not impose a separate-warrant requirement for adding truancy as a second charge."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5537,7 +5537,7 @@
       "Incorrect. The procedure identifies truancy as a possible second charge, not a replacement top charge."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5563,7 +5563,7 @@
       "Incorrect. The procedure does not condition frisking or scanning on a separate felony charge and does not categorically prohibit handcuffing."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5589,7 +5589,7 @@
       "Correct. It preserves the distinct standards for frisking/scanning and handcuffing."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5615,7 +5615,7 @@
       "Incorrect. The procedure directs compliance with the applicable communication procedures; it does not treat an informal family interpretation as a substitute."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5641,7 +5641,7 @@
       "Correct. It applies the cross-referenced communication procedures to either the prisoner or the juvenile's parent/guardian."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5651,7 +5651,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Desk officer high-escape-risk determination and method",
     "difficulty": "Expert",
-    "prompt": "A prisoner arrives at the command after arrest. The arresting officer reports that the prisoner was cooperative, but the desk officer learns that the prisoner refused to identify himself and made an escape threat. Who must assess the escape risk and what must be considered?",
+    "prompt": "A prisoner arrives at the command after arrest. The arresting officer reports that the prisoner was cooperative, but the desk officer learns that the prisoner refused to identify himself and made an escape threat. Who must assess the escape risk, and which information may be considered?",
     "choices": [
       "The patrol supervisor may defer the decision until the prisoner is transported to court.",
       "The desk officer must immediately determine whether the prisoner presents a high risk of escape through an interview and a comprehensive background investigation.",
@@ -5667,7 +5667,7 @@
       "Incorrect. The procedure assigns the immediate determination to the desk officer and requires an interview and comprehensive background investigation."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5693,7 +5693,7 @@
       "Incorrect. The procedure specifically requires a comprehensive background investigation in addition to an interview."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5719,7 +5719,7 @@
       "Incorrect. The procedure specifically identifies warrant and criminal-history check results as factors to consider."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Scenario rewritten for application and checked against PG 208-03, effective 06/17/26, R.O. 58. Independent machine-extracted text: https://finestcommand.com/manual/procedures/208-03; NYPD Department Manual remains authoritative.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5729,7 +5729,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Escape-risk assessment: background checks and DAS information",
     "difficulty": "Expert",
-    "prompt": "During the desk officer's escape-risk assessment, the prisoner has no prior escape conviction, but the background check reveals prior police contacts, threats of violence, and weapons possession. A supervisor suggests that only convictions may be considered. What does PG 208-03 permit the desk officer to consider?",
+    "prompt": "During the desk officer's escape-risk assessment, the prisoner has no prior escape conviction, but the background check reveals prior police contacts, threats of violence, and weapons possession. A supervisor suggests that only convictions may be considered. What may the desk officer consider?",
     "choices": [
       "Only the seriousness of the current offense; background-check results are not part of the procedure.",
       "Only information provided by the arresting officer, without reviewing warrant or criminal-history checks.",
@@ -5745,7 +5745,7 @@
       "Correct. It includes the computer-check/DAS information and the additional listed risk factors."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5755,7 +5755,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "High-risk prisoner escort staffing",
     "difficulty": "Expert",
-    "prompt": "A prisoner is designated high risk after the desk officer's assessment. The desk officer assigns one uniformed member to escort the prisoner and plans to have a second member meet the transport at the destination. What does PG 208-03 require?",
+    "prompt": "A prisoner is designated high risk after the desk officer's assessment. The desk officer assigns one uniformed member to escort the prisoner and plans to have a second member meet the transport at the destination. What staffing is required during the escort?",
     "choices": [
       "Assign two members only during the initial movement from the cellblock; one member may escort thereafter.",
       "Assign two uniformed members of the service to escort the prisoner at all times while the prisoner is designated high risk.",
@@ -5771,7 +5771,7 @@
       "Incorrect. Both members must be assigned to escort throughout; a member waiting at the destination does not satisfy the requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5781,7 +5781,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "High-risk escort staffing: continuity of two-member assignment",
     "difficulty": "Expert",
-    "prompt": "A prisoner designated high risk is transported from the precinct to a hospital. One uniformed member escorts the prisoner inside while a second member remains with the vehicle. The desk officer argues that two members were assigned to the overall transport. Which statement best applies PG 208-03?",
+    "prompt": "A prisoner designated high risk is transported from the precinct to a hospital. One uniformed member escorts the prisoner inside while a second member remains with the vehicle. The desk officer argues that two members were assigned to the overall transport. Which statement applies?",
     "choices": [
       "Two uniformed members must be assigned to escort the high-risk prisoner at all times; both must remain part of the escort, not merely be assigned somewhere in the transport operation.",
       "The requirement is satisfied whenever two members are assigned to the same tour, even if only one escorts the prisoner.",
@@ -5797,7 +5797,7 @@
       "Incorrect. The procedure does not create a hospital-transport exception to the high-risk escort requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5807,7 +5807,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Mandatory criminal-history check offenses",
     "difficulty": "Expert",
-    "prompt": "The desk officer is reviewing arrests for criminal-history-check compliance. Which set of top charges triggers the specific criminal-history check requirement in PG 208-03?",
+    "prompt": "The desk officer is reviewing arrests for criminal-history-check compliance. A prisoner was arrested for one of the enumerated assault or resisting offenses, but the arresting officer reports no known prior convictions. What must the desk officer ensure?",
     "choices": [
       "Resisting Arrest (PL 205.30); Assault 2nd Degree under PL 120.05(3); Assault on a Peace Officer, Police Officer, Fireman, or EMS Professional (PL 120.08); and Aggravated Assault Upon a Police Officer or Peace Officer (PL 120.11).",
       "Any felony assault, any misdemeanor resisting arrest, and any offense involving a weapon.",
@@ -5823,7 +5823,7 @@
       "Incorrect. The rule is tied to the enumerated offenses, not every arrest involving a police officer."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5833,7 +5833,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Criminal-history check and recidivist screening",
     "difficulty": "Expert",
-    "prompt": "A prisoner is arrested for Assault 2nd Degree under PL 120.05(3). The desk officer assumes a criminal-history check is unnecessary because the prisoner has no known prior convictions. What must the desk officer ensure under PG 208-03?",
+    "prompt": "A prisoner is arrested for Assault 2nd Degree under Penal Law §120.05(3). The desk officer assumes a criminal-history check is unnecessary because the prisoner has no known prior convictions. What must be completed?",
     "choices": [
       "A criminal-history check is required only after the prisoner is formally designated a Resisting Recidivist.",
       "No check is required unless the prisoner is also charged with Resisting Arrest.",
@@ -5849,7 +5849,7 @@
       "Correct. It applies the mandatory check to every prisoner arrested for the listed offense, regardless of known history."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5859,7 +5859,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Resisting Recidivist: qualifying arrests and five-year threshold",
     "difficulty": "Expert",
-    "prompt": "A prisoner is arrested for Resisting Arrest (PL 205.30). The criminal-history check shows two qualifying arrests within the past five years: one prior Resisting Arrest and one prior Assault 2nd Degree under PL 120.05(3). How must the prisoner be classified under PG 208-03?",
+    "prompt": "A prisoner is arrested for Resisting Arrest (PL 205.30). The criminal-history check shows two qualifying arrests within the past five years: one prior Resisting Arrest and one prior Assault 2nd Degree under PL 120.05(3). How must the prisoner be classified?",
     "choices": [
       "A Resisting Recidivist only if there are three or more prior arrests within the past five years.",
       "A Resisting Recidivist, because the prisoner has been arrested for one or more of the listed qualifying offenses two or more times within the past five years.",
@@ -5875,7 +5875,7 @@
       "Incorrect. The procedure uses arrests, not convictions, and does not require the same offense twice."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5885,7 +5885,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Resisting Recidivist: required detective and prosecutor follow-up",
     "difficulty": "Expert",
-    "prompt": "The desk officer confirms that a prisoner arrested for Assault on a Police Officer (PL 120.08) has two qualifying arrests within the past five years. A member says the designation is only for statistical purposes and no additional case action is required. What must occur under PG 208-03?",
+    "prompt": "The desk officer confirms that a prisoner arrested for Assault on a Police Officer (PL 120.08) has two qualifying arrests within the past five years. A member says the designation is only for statistics and no additional case action is required. What must occur?",
     "choices": [
       "Ensure the arrest is enhanced by the precinct detective squad and that the District Attorney's Office puts forth all efforts toward a successful prosecution.",
       "Refer the matter to the precinct detective squad only if the prisoner admits the prior arrests.",
@@ -5901,7 +5901,7 @@
       "Incorrect. A Command Log entry does not replace the required investigative and prosecutorial enhancement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5911,7 +5911,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Resisting Recidivist: detective squad and DA enhancement",
     "difficulty": "Expert",
-    "prompt": "A prisoner is classified as a Resisting Recidivist after the required criminal-history review. The desk officer enters the designation in the Command Log but does not notify or refer the case for further enhancement. What follow-up does PG 208-03 require?",
+    "prompt": "A prisoner is classified as a Resisting Recidivist after the required criminal-history review. The desk officer enters the designation in the Command Log but does not notify or refer the case for further enhancement. What follow-up is required?",
     "choices": [
       "The designation is for statistical purposes only; no investigative or prosecutorial follow-up is required.",
       "Refer the case to the precinct detective squad only if the prisoner admits the prior qualifying arrests.",
@@ -5927,7 +5927,7 @@
       "Correct. It includes both required components: precinct detective squad enhancement and DA prosecution efforts."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5937,7 +5937,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Resisting Recidivist: responsibility for enhancement and prosecution",
     "difficulty": "Expert",
-    "prompt": "A prisoner meets the Resisting Recidivist definition. The desk officer believes the District Attorney's Office alone is responsible for follow-up, while the arresting officer believes the precinct detective squad alone is responsible. Which statement accurately reflects PG 208-03?",
+    "prompt": "A prisoner meets the Resisting Recidivist definition. The desk officer believes the District Attorney's Office alone is responsible for follow-up, while the arresting officer believes the precinct detective squad alone is responsible. Which statement accurately describes the required follow-up?",
     "choices": [
       "Only the DA's Office is involved; detective squad enhancement is optional.",
       "The desk officer closes the matter after the criminal-history check because the designation itself completes the procedure.",
@@ -5953,7 +5953,7 @@
       "Incorrect. The procedure requires both detective squad enhancement and DA prosecution efforts."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5963,7 +5963,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Disability accommodations: auxiliary aids for communication",
     "difficulty": "Expert",
-    "prompt": "A prisoner appears to have a disability affecting speech and mobility. The desk officer argues that auxiliary aids are unnecessary because the prisoner can answer some questions verbally. What does PG 208-03 direct?",
+    "prompt": "A prisoner appears to have a disability affecting speech and mobility. The desk officer argues that auxiliary aids are unnecessary because the prisoner can answer some questions verbally. What does the procedure direct?",
     "choices": [
       "Wait until the prisoner requests an accommodation in writing.",
       "Use auxiliary aids only for prisoners who are Deaf or hard of hearing.",
@@ -5979,7 +5979,7 @@
       "Incorrect. The procedure is not limited to a total inability to speak; it applies when a listed disability may affect communication."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -5989,7 +5989,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Disability accommodations: scope of qualifying conditions",
     "difficulty": "Expert",
-    "prompt": "A prisoner has a mental disability that may affect communication but is not Deaf or hard of hearing. The member assumes PG 208-03's auxiliary-aid requirement does not apply. Which statement is correct?",
+    "prompt": "A prisoner has a mental disability that may affect communication but is not Deaf or hard of hearing. The member assumes the auxiliary-aid requirement does not apply because the disability is not sensory. Which statement is correct?",
     "choices": [
       "The requirement applies only to prisoners with a diagnosed hearing disability.",
       "The requirement applies when a prisoner appears to have a disability affecting mobility, speech, hearing, or mental ability; hearing impairment is not the only trigger.",
@@ -6005,7 +6005,7 @@
       "Incorrect. The procedure uses an appearance-based trigger and does not impose a written-diagnosis prerequisite."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -6015,7 +6015,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Disability accommodations: reasonable relative/friend notification attempt",
     "difficulty": "Expert",
-    "prompt": "A prisoner appears to have a disability that affects communication. The member arranges appropriate auxiliary aids but decides not to contact any relative or friend because the prisoner has not requested it. What additional action does PG 208-03 require?",
+    "prompt": "A prisoner appears to have a disability that affects communication. The member arranges appropriate auxiliary aids but decides not to contact any relative or friend because the prisoner has not requested it. What additional action is required?",
     "choices": [
       "No notification attempt is required once auxiliary aids have been provided.",
       "Notify a relative or friend only if the prisoner signs a written request.",
@@ -6031,7 +6031,7 @@
       "Correct. It includes both the reasonable-attempt duty and the assigned documentation responsibility."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -6041,7 +6041,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Disability accommodations: documenting unsuccessful notification attempts",
     "difficulty": "Expert",
-    "prompt": "An arresting officer makes two unsuccessful attempts to notify a relative of a prisoner who appears to have a disability. The officer says no Command Log or Activity Log notation is necessary because no one answered. What does PG 208-03 require?",
+    "prompt": "An arresting officer makes two unsuccessful attempts to notify a relative of a prisoner who appears to have a disability. The officer says no documentation is necessary because no one answered. What must be documented?",
     "choices": [
       "Have the desk officer document the attempts only if a relative later complains.",
       "Record the attempts only if the prisoner is transported to a hospital.",
@@ -6057,7 +6057,7 @@
       "Incorrect. The procedure requires documentation of all attempts, not only successful contacts."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -6067,7 +6067,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Safeguarding a prisoner's vehicle or conveyance not held as evidence",
     "difficulty": "Expert",
-    "prompt": "A prisoner is arrested while operating a vehicle. The vehicle is not required as evidence. The desk officer is deciding whether the arrest-processing procedure addresses the vehicle. What does PG 208-03 direct?",
+    "prompt": "A prisoner is arrested while operating a vehicle. The vehicle is not required as evidence. The desk officer is deciding whether the arrest-processing procedure requires the vehicle to be secured. What action is directed?",
     "choices": [
       "Release the vehicle to the first person who requests it without considering whether safeguarding is appropriate.",
       "Hold the vehicle as evidence until arraignment, even when it is not required as evidence.",
@@ -6083,7 +6083,7 @@
       "Incorrect. The procedure does not direct automatic evidentiary seizure of every vehicle."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -6093,7 +6093,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Safeguarding a conveyance: evidence distinction and discretion",
     "difficulty": "Expert",
-    "prompt": "A prisoner is arrested after a traffic-related incident. Investigators confirm that the vehicle is not required as evidence, but it cannot safely remain where it is parked. A member argues that PG 208-03 requires the vehicle to be seized as evidence. Which direction is correct?",
+    "prompt": "A prisoner is arrested after a traffic-related incident. Investigators confirm that the vehicle is not required as evidence, but it cannot safely remain where it is parked. A member argues that it must be seized as evidence. Which direction is correct?",
     "choices": [
       "Seize the vehicle as evidence in every case involving an arrest, even when investigators say it is not needed.",
       "Have the vehicle or other conveyance safeguarded, if appropriate, because it is not required as evidence; safeguarding is distinct from treating it as evidentiary property.",
@@ -6109,7 +6109,7 @@
       "Incorrect. The step does not impose an automatic hold until arraignment or require a Property Clerk transfer."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch.",
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative.",
     "rationaleStyle": "official-PG-wording",
     "distractorStyle": "role-and-condition-traps"
   },
@@ -6311,7 +6311,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
     "topic": "Desk officer inquiry into force used during arrest",
     "difficulty": "Expert",
-    "prompt": "A prisoner arrives at the command. The arresting officer completes the arrest paperwork but does not volunteer whether force was used. What must the desk officer do under PG 208-03?",
+    "prompt": "A prisoner arrives at the command. The arresting officer completes the arrest paperwork but does not volunteer whether force was used. The desk officer proposes to accept the packet without inquiry because there is no visible injury. What must the desk officer do?",
     "choices": [
       "Defer any inquiry until the commanding officer reviews the arrest.",
       "Assume no force was used unless the prisoner files a complaint.",
@@ -6327,7 +6327,7 @@
       "Correct. It states the desk officer's specific inquiry and preserves the 'if applicable' condition."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx092-2",
@@ -6335,7 +6335,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
     "topic": "Force inquiry: desk officer responsibility",
     "difficulty": "Expert",
-    "prompt": "An arresting officer reports that a prisoner was physically restrained during the arrest but says no force report was prepared. The desk officer intends to accept the arresting officer's paperwork without further inquiry. Which action is required by PG 208-03?",
+    "prompt": "An arresting officer reports that a prisoner was physically restrained during the arrest but says no force report was prepared. The desk officer intends to accept the arresting officer's paperwork without further inquiry. Which action is required?",
     "choices": [
       "Notify the commanding officer and stop processing until a written force report is submitted.",
       "Make a Command Log entry stating no force was used without asking the arresting officer.",
@@ -6351,7 +6351,7 @@
       "Incorrect. The step directs questioning of the arresting officer, not only the prisoner after a complaint."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx093-1",
@@ -6359,7 +6359,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
     "topic": "Prisoner condition observation and Command Log",
     "difficulty": "Expert",
-    "prompt": "Several prisoners enter the command during one tour. The desk officer observes each prisoner but records only the names and arrest numbers in the Command Log. Which additional entry is required under PG 208-03?",
+    "prompt": "Several prisoners enter the command during one tour. The desk officer observes each prisoner but records only names and arrest numbers in the Command Log. Which additional information about each prisoner's condition must be recorded?",
     "choices": [
       "Record only the condition of prisoners designated high risk for escape.",
       "Enter the condition in the Prisoner Roster instead of the Command Log.",
@@ -6375,7 +6375,7 @@
       "Incorrect. The observation and log entry apply to all prisoners, not only those with visible injuries or requests for care."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx093-2",
@@ -6383,7 +6383,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
     "topic": "Medical/psychiatric attention for ill, injured, or emotionally disturbed prisoners",
     "difficulty": "Expert",
-    "prompt": "A prisoner enters the command with no visible injury but appears emotionally disturbed and disoriented. The desk officer records the prisoner's condition but plans to wait for the prisoner to request assistance. What must the desk officer ensure under PG 208-03?",
+    "prompt": "A prisoner enters the command with no visible injury but appears emotionally disturbed and disoriented. The desk officer records the prisoner's condition but plans to wait for the prisoner to request assistance. What must the desk officer ensure?",
     "choices": [
       "Wait for a written request from the prisoner before arranging medical or psychiatric attention.",
       "Ensure that a prisoner who appears ill, injured, or emotionally disturbed obtains appropriate medical or psychiatric attention, in accordance with PG 210-04.",
@@ -6399,7 +6399,7 @@
       "Incorrect. Escape-risk designation is unrelated to the medical/psychiatric attention requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx094-1",
@@ -6407,7 +6407,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
     "topic": "Off-duty MOS arrest: command notification and verification",
     "difficulty": "Expert",
-    "prompt": "An off-duty uniformed member effects an arrest and brings the prisoner to the stationhouse. The desk officer accepts the prisoner but does not notify the commanding officer or duty captain because the arresting member is an NYPD MOS. What is required under PG 208-03?",
+    "prompt": "An off-duty uniformed member effects an arrest and brings the prisoner to the stationhouse. The desk officer accepts the prisoner but does not notify the commanding officer or duty captain because the arresting member is an NYPD MOS. What is required?",
     "choices": [
       "Make a Command Log entry and allow the off-duty member to verify the arrest personally.",
       "Notify the Operations Coordinator only; no command-level verification is required for an NYPD member.",
@@ -6423,7 +6423,7 @@
       "Correct. It states the desk officer's notification and the commanding officer/duty captain's required response and verification."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx094-2",
@@ -6431,7 +6431,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
     "topic": "Arrest by another police agency versus off-duty NYPD MOS",
     "difficulty": "Expert",
-    "prompt": "The desk officer receives two separate arrests: one effected by an off-duty NYPD uniformed member and another effected by a member of a different police agency. Which notification sequence correctly applies PG 208-03?",
+    "prompt": "The desk officer receives two separate arrests: one effected by an off-duty NYPD uniformed member and another effected by a member of a different police agency. Which notification sequence correctly applies?",
     "choices": [
       "For the off-duty NYPD MOS arrest, notify the precinct detective squad; for the other-agency arrest, notify the Operations Coordinator.",
       "For the other-agency arrest, notify the commanding officer/duty captain to verify; for the off-duty NYPD MOS arrest, notify the other agency.",
@@ -6447,7 +6447,7 @@
       "Incorrect. The procedure specifically directs notification to the other police agency when its member effects the arrest."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx095-1",
@@ -6455,7 +6455,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
     "topic": "Hospital transport: HHC police or hospital security notification",
     "difficulty": "Expert",
-    "prompt": "A prisoner is brought to a hospital for medical treatment. The hospital has no HHC police assigned. The desk officer directs the arresting officer to notify the precinct desk officer only. What notification does PG 208-03 require?",
+    "prompt": "A prisoner is brought to a hospital for medical treatment. The hospital has no HHC police assigned. The desk officer directs the arresting officer to notify only the precinct desk officer. What additional notification is required?",
     "choices": [
       "Notify the District Attorney's Office and the borough court section only.",
       "Notify hospital security only if the prisoner is admitted overnight.",
@@ -6471,7 +6471,7 @@
       "Incorrect. The procedure expressly provides hospital security as the alternative when HHC police are not assigned."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx095-2",
@@ -6479,7 +6479,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
     "topic": "Hospital escape: immediate notification to HHC police or security",
     "difficulty": "Expert",
-    "prompt": "A prisoner escapes from custody while at a hospital. No HHC police are assigned to the facility. The arresting officer plans to notify hospital security after returning to the command. What must the desk officer direct under PG 208-03?",
+    "prompt": "A prisoner escapes from custody while at a hospital. No HHC police are assigned to the facility. The arresting officer plans to notify hospital security after returning to the command. What must occur immediately?",
     "choices": [
       "Notify hospital security at the end of tour, after the desk officer completes the Command Log.",
       "Immediately notify hospital security personnel because no HHC police are assigned; the procedure requires immediate notification when a prisoner escapes from custody at the hospital.",
@@ -6495,7 +6495,7 @@
       "Incorrect. The procedure does not require waiting for prosecutor instructions before notifying the hospital's designated security recipient."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx096-1",
@@ -6551,7 +6551,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
     "topic": "Stationhouse prisoner search: desk officer presence and PG 208-05",
     "difficulty": "Expert",
-    "prompt": "A prisoner was field-searched after arrest and is now being processed at the stationhouse. The desk officer tells the arresting officer to complete the paperwork but does not direct another search. What must the desk officer require under PG 208-03?",
+    "prompt": "A prisoner was field-searched after arrest and is now being processed at the stationhouse. The desk officer tells the arresting officer to complete the paperwork but does not direct another search. What must the desk officer require at the facility?",
     "choices": [
       "Direct the arresting officer to search the prisoner only if property is missing.",
       "Rely on the earlier field search because a second search is unnecessary once the prisoner is handcuffed.",
@@ -6567,7 +6567,7 @@
       "Correct. It identifies the responsible searching member, the desk officer's presence, and the cross-reference to PG 208-05."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx097-2",
@@ -6575,7 +6575,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
     "topic": "Stationhouse search versus immediate field search",
     "difficulty": "Expert",
-    "prompt": "An arresting officer documents that the prisoner and adjacent vicinity were searched immediately after arrest. At the command, the officer argues that the desk officer does not need to witness another search. Which statement correctly applies PG 208-03?",
+    "prompt": "An arresting officer documents that the prisoner and adjacent vicinity were searched immediately after arrest. At the command, the officer argues that the desk officer does not need to witness another search. Which statement correctly applies the separate facility-search requirement?",
     "choices": [
       "The desk officer may accept the Activity Log entry as proof that no additional search is needed.",
       "A second search is required only when the prisoner is being strip-searched.",
@@ -6591,7 +6591,7 @@
       "Incorrect. The procedure does not make the stationhouse search conditional on a medical request; it is a separate processing requirement."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Cross-checked against current PG 208-03, effective 06/17/26, R.O.58. Answer position and explanation alignment revalidated in this batch."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx098-1",
@@ -6647,7 +6647,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
     "topic": "Strip search: Command Log details and negative-result documentation",
     "difficulty": "Expert",
-    "prompt": "A strip search is authorized during stationhouse processing. The desk officer enters the basis for the search and the prisoner's name in the Command Log but omits the authorizing supervisor, searching member, and the result because nothing was found. What must be added under PG 208-03?",
+    "prompt": "A strip search is authorized during stationhouse processing. The desk officer enters the basis and prisoner's name in the Command Log but omits the authorizing supervisor, searching member, and result because nothing was found. What must be documented?",
     "choices": [
       "Only the basis and prisoner's name are required if the search is negative.",
       "Record the searching member's name in the Activity Log; no additional Command Log details are required.",
@@ -6663,7 +6663,7 @@
       "Correct. It lists each required Command Log element and recognizes that negative results must also be recorded."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 3, desk officer step 10(b)(1)."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx099-2",
@@ -6671,7 +6671,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=188",
     "topic": "Strip search: cross-reference in arrest worksheet or supplement",
     "difficulty": "Expert",
-    "prompt": "After authorizing a strip search, the supervisor ensures that the required Command Log entry is complete. The supervisor does not record the command and Command Log page number in the arrest paperwork, reasoning that the Command Log is the official record. What additional documentation is required by PG 208-03?",
+    "prompt": "After authorizing a strip search, the supervisor ensures that the Command Log entry is complete. The supervisor does not record the command and Command Log page number in the arrest paperwork, reasoning that the Command Log is the official record. What additional documentation is required?",
     "choices": [
       "No additional entry is required once the Command Log entry is complete.",
       "The authorizing supervisor must ensure the command and Command Log page number are documented in the Narrative section of the ON-LINE BOOKING SYSTEM ARREST WORKSHEET or the ARREST REPORT - SUPPLEMENT.",
@@ -6687,7 +6687,7 @@
       "Incorrect. The procedure requires a reference to the Command Log page, not attachment of the entire log to a property invoice."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Rewritten against official NYPD PG 208-03, effective 06/17/26, R.O.58, page 3, desk officer step 10(b)(2)."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pgx100-1",
@@ -19085,7 +19085,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Resisting Recidivist threshold and detective-squad enhancement",
     "difficulty": "Expert",
-    "prompt": "A prisoner is arrested for Resisting Arrest. A records check shows one prior arrest for Assault 2nd degree under Penal Law §120.05(3), four years ago, and one prior arrest for Assault on a Peace Officer under Penal Law §120.08, six years ago. The desk officer is deciding whether the current arrest meets PG 208-03's definition of a Resisting Recidivist. Which conclusion is correct?",
+    "prompt": "A prisoner is arrested for Resisting Arrest. The records check shows one prior qualifying arrest four years ago and another six years ago. The desk officer counts both as qualifying because both occurred before the current arrest. Which conclusion correctly applies the five-year lookback?",
     "choices": [
       "No. The procedure requires two or more prior arrests within the past five years for one of the listed offenses; only one of these prior arrests falls within that period.",
       "Yes. Any two prior arrests for any listed offense, regardless of when they occurred, qualify.",
@@ -19101,7 +19101,7 @@
       "Incorrect. The text defines the category by arrests, not convictions."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 208-03, effective 06/17/26, R.O.58, Desk Officer step 3(c)(1)–(2), page 2."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20803-06",
@@ -19109,7 +19109,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Resisting Recidivist supervisory follow-through",
     "difficulty": "Expert",
-    "prompt": "A desk officer's criminal-history review confirms that a prisoner arrested for Assault 2nd degree under Penal Law §120.05(3) was arrested for the same listed offense twice within the past five years. What additional action does PG 208-03 require once the prisoner is deemed a Resisting Recidivist?",
+    "prompt": "A desk officer's criminal-history review confirms that a prisoner arrested for an enumerated assault offense was arrested for qualifying offenses twice within the past five years. The Sergeant says the classification ends with the database notation. What additional case action is required?",
     "choices": [
       "Ensure the precinct detective squad enhances all arrests involving the Resisting Recidivist and that the District Attorney's Office puts forth all efforts toward successful prosecution.",
       "Automatically classify the prisoner as high risk and assign two escorts, without conducting an escape-risk assessment.",
@@ -19125,15 +19125,15 @@
       "Incorrect. The procedure uses prior arrests to define the category; it does not convert them into convictions or direct an additional charge."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 208-03, effective 06/17/26, R.O.58, Desk Officer step 3(c)(1)–(2), page 2."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20803-07",
     "source": "PG 208-03 · effective 06/17/26 · R.O.58 · Desk Officer step 3(d)",
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=187",
     "topic": "Disability accommodations and notification attempts",
-    "difficulty": "Hard",
-    "prompt": "A prisoner appears to have a disability affecting hearing and speech. The desk officer believes the prisoner can understand basic questions and proposes proceeding without any auxiliary aid. Which direction is required by PG 208-03?",
+    "difficulty": "Expert",
+    "prompt": "A prisoner appears to have a disability affecting hearing and speech. The desk officer believes the prisoner can answer basic questions and proposes proceeding without auxiliary aids. Which direction is required?",
     "choices": [
       "Proceed without an aid unless the prisoner specifically requests one in writing.",
       "Use appropriate auxiliary aids to facilitate communication and make a reasonable attempt to notify a relative or friend; document all such attempts.",
@@ -19149,7 +19149,7 @@
       "Incorrect. The procedure calls for auxiliary aids and a reasonable notification attempt; it does not impose a blanket hold pending a relative's arrival."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 208-03, effective 06/17/26, R.O.58, Desk Officer step 3(d), page 2."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20803-08",
@@ -19157,7 +19157,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=190",
     "topic": "Prisoner telephone-call entitlement and exceptions",
     "difficulty": "Expert",
-    "prompt": "A 24-year-old prisoner asks to make three telephone calls. The arresting officer says all three calls must be within New York City. The prisoner also asks to call a family member in New Jersey. Which statement correctly applies PG 208-03?",
+    "prompt": "A 24-year-old prisoner asks to make three telephone calls, including one to a relative in New Jersey and two to local contacts. The arresting officer says all calls must be within New York City. Which statement correctly applies the geographic limits?",
     "choices": [
       "All three calls may be placed anywhere in the United States or Puerto Rico.",
       "One of the three calls may be placed anywhere within the United States or Puerto Rico; the remaining calls may be placed anywhere within New York City, subject to the stated grounds for denying or terminating calls.",
@@ -19173,7 +19173,7 @@
       "Incorrect. The procedure does not limit the calls to the borough of arrest."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 208-03, effective 06/17/26, R.O.58, Arresting Officer step 18(a)–(b), page 5."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20803-09",
@@ -19181,7 +19181,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=191",
     "topic": "Cellular phone contact retrieval and limits of consent",
     "difficulty": "Expert",
-    "prompt": "A prisoner signs the Cellular Phone Information Consent Form and provides the passcode so the arresting officer can retrieve contact information for pre-arraignment processing. The officer proposes also reviewing text messages and photographs to identify possible witnesses. What is permitted under PG 208-03?",
+    "prompt": "A prisoner signs the Cellular Phone Information Consent Form and provides the passcode so the arresting officer can retrieve contact information for pre-arraignment processing. The officer proposes also reviewing messages and photographs to identify possible witnesses. What is permitted?",
     "choices": [
       "The signed form authorizes a general search of the phone because the prisoner provided the passcode.",
       "The officer may review messages but not photographs, because messages may contain contact information.",
@@ -19197,7 +19197,7 @@
       "Incorrect. The procedure limits retrieval to the specified information and up to three phone numbers, not all contacts or call history."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 208-03, effective 06/17/26, R.O.58, Arresting Officer step 18(f)(1)–(5) and note, page 6."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20803-10",
@@ -19205,7 +19205,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=191",
     "topic": "Consent refusal and documentation sequence",
     "difficulty": "Expert",
-    "prompt": "A prisoner agrees to provide the passcode and permits retrieval of the limited contact information, but refuses to sign the Cellular Phone Information Consent Form. What must the arresting officer do under PG 208-03?",
+    "prompt": "A prisoner agrees to provide the passcode and permits retrieval of the limited contact information, but refuses to sign the Cellular Phone Information Consent Form. The officer proposes accessing the phone anyway because the prisoner verbally consented. What must the officer do?",
     "choices": [
       "Stop all retrieval because refusal to sign is treated as refusal to consent, regardless of the prisoner's expressed consent.",
       "Write “REFUSED” on the form and retrieve the entire phone contents because the prisoner gave the passcode.",
@@ -19221,7 +19221,7 @@
       "Incorrect. The procedure specifies the documentation and scope; it does not substitute desk officer approval or permit unrestricted access."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 208-03, effective 06/17/26, R.O.58, Arresting Officer step 18(f)(2)–(4), page 6."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20803-11",
@@ -19229,7 +19229,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=190",
     "topic": "Property safeguarding, receipts and phone-call documentation",
     "difficulty": "Expert",
-    "prompt": "During arrest processing, a prisoner has personal property that is not being held in police custody, asks to have other property safeguarded, and later refuses to make any telephone calls. Which set of actions is correct?",
+    "prompt": "During arrest processing, a prisoner has personal property that is not being held in police custody, asks to have other property safeguarded, and later refuses to make any telephone calls. Which documentation and receipt obligations apply?",
     "choices": [
       "Place all property in the property locker without asking the prisoner, and record only completed telephone calls.",
       "Provide a receipt only for property invoiced as evidence, and do not make a Command Log entry when the prisoner declines safekeeping.",
@@ -19245,7 +19245,7 @@
       "Correct. It combines the receipt, safekeeping question and Command Log alternatives with the separate phone-call/refusal documentation."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 208-03, effective 06/17/26, R.O.58, Desk Officer steps 13–14 and 29(m), and Arresting Officer step 18."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20803-12",
@@ -19253,7 +19253,7 @@
     "sourceUrl": "https://home4.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf#page=197",
     "topic": "Prosecutorial disclosure and exculpatory evidence",
     "difficulty": "Expert",
-    "prompt": "After an arrest package has been forwarded, Officer Daniel Brooks discovers additional video that may support the defendant's innocence. He plans to hold it until the next scheduled court appearance because the original discovery package was already submitted. What should the Sergeant direct?",
+    "prompt": "After an arrest package has been forwarded, Officer Daniel Brooks discovers additional video that may support the defendant's innocence. He plans to hold it until the next court appearance because the original discovery package was already submitted. What should the Sergeant direct?",
     "choices": [
       "Hold the video unless the prosecutor specifically requests it.",
       "Send the video only to the precinct detective squad and wait for a court order before disclosing it.",
@@ -19269,7 +19269,7 @@
       "Correct. It follows the immediate/whenever-discovered disclosure requirement and identifies the authorized Department-system approach."
     ],
     "reviewStatus": "source-reviewed",
-    "reviewNote": "Verified against NYPD public Patrol Guide Part 1, PG 208-03, effective 06/17/26, R.O.58, Arresting Officer steps 46–47 and exculpatory-evidence note, page 12."
+    "reviewNote": "Reworked as a multi-factor scenario and cross-checked against current PG 208-03 (effective 06/17/26, R.O. 58) and, where applicable, PG 208-05 (effective 08/23/21, I.O. 75). Independent machine-extracted text is a convenience copy; NYPD Department Manual remains authoritative."
   },
   {
     "id": "pg20201-18",
