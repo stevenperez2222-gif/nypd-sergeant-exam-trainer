@@ -8239,7 +8239,7 @@
     "sourceUrl": "https://www.bers.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "NST eligibility and operational restrictions",
     "difficulty": "Expert",
-    "prompt": "A newly assigned NST officer has not attended Department NST training. The officer proposes working in plainclothes as a decoy, identifying as police only after an enforcement stop, and omitting the daily Activity Log because the team uses intelligence reports. Which combination of requirements applies?",
+    "prompt": "A newly assigned NST officer has not attended Department NST training. The officer proposes working in plainclothes as a decoy, identifying as police only after an enforcement stop, and omitting the daily Activity Log because the team uses intelligence reports. Which statements correctly describe the officer's requirements? I. Wear the prescribed uniform. II. Identify as a police officer prior to enforcement action. III. Maintain a daily digital Activity Log. IV. Attend Department NST training before performing NST duty.",
     "choices": [
       "I and II only.",
       "I, II and III only.",
@@ -17645,7 +17645,7 @@
     "sourceUrl": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide1.pdf",
     "topic": "Integrated NST operational restrictions",
     "difficulty": "Expert",
-    "prompt": "A supervisor reviews an NST officer's proposed tour plan. The officer intends to maintain an Activity Log and notify the dispatcher when responding to incidents, but also proposes conducting an unapproved photo array and working before completing required NST training. Which statements are correct?",
+    "prompt": "A supervisor reviews an NST officer's proposed tour plan. The officer intends to maintain an Activity Log and notify the dispatcher when responding to incidents, but proposes conducting a photo display based on a prisoner debriefing without obtaining the required supervisory permission and working before completing required NST training. Which statements are correct? I. Maintain a daily Activity Log. II. Notify the radio dispatcher when responding to an incident. III. Conduct the photo display without prior permission from a detective squad supervisor or qualified investigating-unit supervisor. IV. Perform NST duty before attending Department NST training.",
     "choices": [
       "I and II only.",
       "I, II and III only.",
