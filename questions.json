@@ -11113,18 +11113,18 @@
     "difficulty": "Expert",
     "prompt": "After roll call, the desk officer gives Communications the complete CPR System Roll Call resource rundown. Later, one RMP is reassigned, another unit is added, and a resource's assigned vehicle changes. What additional action is required?",
     "choices": [
-      "Wait until the next roll call to report the changes, then enter only the new vehicle number in DAS.",
-      "Notify the communications dispatcher of resource changes as they occur, and enter applicable tax number(s), tour assignment, and assigned vehicle information in DAS.",
-      "Notify only the patrol supervisor; DAS is used solely for the command's total number of vehicles.",
-      "Revise the original rundown in the Command Log but do not contact Communications again unless a unit becomes unavailable."
+      "Wait until the next roll call, then update only the vehicle number in DAS; the communications rundown remains valid until the next tour.",
+      "Update CPR System Roll Call, record adjustments and post changes in the Command Log, notify the switchboard operator/Communications of post changes, and enter applicable resource tax number(s), tour assignment, and assigned vehicle information in DAS.",
+      "Notify only the patrol supervisor of the new vehicle assignment; DAS is used solely for the command's total number of vehicles and no CPR changes are needed.",
+      "Revise the original rundown in the Command Log but do not contact Communications again unless a unit becomes unavailable; the desk officer does not enter vehicle details in DAS."
     ],
     "correct": 1,
     "explanation": "Step 9 requires a complete resource rundown after roll call and step 9(a) requires updates to Communications as changes occur. Step 11 separately requires DAS entry of resource tax number(s), tour assignment, and assigned vehicle information, if applicable.",
     "why": [
-      "Incorrect. Changes are reported as they occur, not deferred until the next roll call.",
-      "Correct. It distinguishes real-time dispatcher updates from the separate resource data entered in DAS.",
-      "Incorrect. Communications must be notified, and DAS requires the listed resource-specific fields.",
-      "Incorrect. A Command Log entry does not replace the dispatcher notification required when resources change."
+      "Incorrect. Resource and post changes are not deferred until the next roll call; the CPR, Command Log, switchboard notification, and DAS entries must be maintained as applicable.",
+      "Correct. This combines the required CPR System Roll Call adjustments, Command Log entries, switchboard notification of post changes, and DAS resource/vehicle entries.",
+      "Incorrect. The procedure requires updates to CPR and DAS; notifying only the patrol supervisor does not satisfy the desk officer's duties.",
+      "Incorrect. The desk officer must notify Communications/switchboard of post changes and enter applicable resource and vehicle information in DAS."
     ],
     "reviewStatus": "source-reviewed",
     "reviewNote": "Reworked in the requested Sergeant-exam scenario format; cross-checked against the available current PG 202-18 text, effective 06/02/26, R.O. 48. Prompt does not disclose the procedure number."
